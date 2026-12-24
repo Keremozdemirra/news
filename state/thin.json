@@ -1,8 +1,4 @@
 {
- "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/": {
-  "at": "2026-12-23T06:16:18+00:00",
-  "n": 1
- },
  "http://www.africanews.com/2026/12/23/funding-our-childrens-future-senegals-finance-minister-defends-imf-bailout/": {
   "at": "2026-12-23T07:20:40+00:00",
   "n": 1
@@ -189,6 +185,10 @@
  },
  "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1": {
   "at": "2026-12-24T05:24:01+00:00",
+  "n": 1
+ },
+ "https://businessday.ng/technology/article/nigerias-telecoms-revenue-surges-40-to-n10-72trn-in-2025-on-tariff-hike-ussd-billing-reforms/": {
+  "at": "2026-12-24T06:33:32+00:00",
   "n": 1
  }
 }

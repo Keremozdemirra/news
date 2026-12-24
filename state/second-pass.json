@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T13:38:12+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T13:42:48+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T14:14:07+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,49 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T06:33:22+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T06:34:21+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "headline": "Indian nonprofit wants Muse blocked on WhatsApp unless rival AI is allowed",
-   "claim": "H",
-   "text": "Indian nonprofit wants Muse blocked on WhatsApp unless rival AI is allowed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
-   "claim": "H",
-   "text": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "headline": "China confirms three MERS cases in Urumqi, including one death",
-   "claim": "H",
-   "text": "China confirms three MERS cases in Urumqi, including one death",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
-   "headline": "Nigeria partially closes Niger border after thousands of nomads are expelled",
-   "claim": "H",
-   "text": "Nigeria partially closes Niger border after thousands of nomads are expelled",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
-   "headline": "Turkey considers barring some officials from trading stocks",
-   "claim": "H",
-   "text": "Turkey considers barring some officials from trading stocks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
    "headline": "Draft rules put three options for gas-fired electricity up for public input",
@@ -3746,6 +3706,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T05:57:49+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
+   "claim": "W",
+   "text": "Fortescue shareholders no longer face the year-end deadline the miner set out in October.",
+   "why": "Sources never mention shareholders; the consequence is inferred.",
+   "verdict": "line dropped",
+   "at": "2026-12-24T06:33:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
+   "claim": "C",
+   "text": "Fortescue strikes iron ore supply deal with China",
+   "why": "Drops 'state buyer' qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T06:33:22+00:00"
+  },
+  {
+   "url": "https://businessday.ng/technology/article/nigerias-telecoms-revenue-surges-40-to-n10-72trn-in-2025-on-tariff-hike-ussd-billing-reforms/",
+   "headline": "Nigeria's telecoms revenue rises 40% to N10.72 trillion in 2025",
+   "claim": "C",
+   "text": "Nigeria's telecoms revenue rises 40% to N10.72 trillion",
+   "why": "Drops 'in 2025' period qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T06:33:22+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
+   "claim": "H",
+   "text": "Fortescue strikes iron ore supply deal with China's state buyer",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T06:33:22+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+   "headline": "Kimi Antonelli becomes youngest Formula 1 world champion",
+   "claim": "H",
+   "text": "Kimi Antonelli becomes youngest Formula 1 world champion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T06:34:21+00:00"
   }
  ]
 }
