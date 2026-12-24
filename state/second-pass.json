@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T22:50:44+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T22:52:16+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T23:24:47+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,68 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T15:33:58+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T15:34:52+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
-   "headline": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
-   "claim": "H",
-   "text": "Argentina's Supreme Court blocks Insfrán's bid for a ninth term in Formosa",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T18:43:30+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
-   "headline": "Argentina's Senate fails to open US trade deal session",
-   "claim": "H",
-   "text": "Argentina's Senate fails to open US trade deal session",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T18:43:30+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
-   "headline": "Kell Brook ends retirement for Chris Eubank Jr fight on March 6",
-   "claim": "H",
-   "text": "The former world champion returns to face his fellow Briton in a super-middleweight bout at the AO Arena in Manchester.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T18:43:55+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621",
-   "headline": "Italy's EU-backed AI gigafactory bid is at risk, sources say",
-   "claim": "C",
-   "text": "Italy's EU AI gigafactory bid at risk, sources say",
-   "why": "drops 'EU-backed', so gigafactory reads as EU-run",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T19:20:33+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
-   "headline": "Argentina's Supreme Court rejects Insfrán's ninth-term bid in Formosa",
-   "claim": "C",
-   "text": "Argentina's Supreme Court rejects Insfrán's ninth term",
-   "why": "says rejects the term itself, not the bid",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T19:20:33+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621",
-   "headline": "Italy's EU-backed AI gigafactory bid is at risk, sources say",
-   "claim": "H",
-   "text": "Italy's EU-backed AI gigafactory bid is at risk, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T19:20:33+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/argentina/supreme-court-blocks-insfrans-bid-for-ninth-term-in-formosa.phtml",
-   "headline": "Argentina's Supreme Court rejects Insfrán's ninth-term bid in Formosa",
-   "claim": "H",
-   "text": "Argentina's Supreme Court rejects Insfrán's ninth-term bid in Formosa",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T19:20:33+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/imf-approves-1-6-billion-in-fresh-financing-for-ukraine",
    "headline": "IMF board approves about $1.6 billion for Ukraine",
@@ -3749,6 +3690,66 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "W",
+   "text": "Buyers of oil keep paying prices above $90.",
+   "why": "Source gives one Thursday price; 'keep paying' predicts continuation",
+   "verdict": "line dropped",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "C",
+   "text": "Oil above $90 as Trump rules out immediate action",
+   "why": "Adds Trump ruling out action, absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "W",
+   "text": "Imperial Brands shareholders now have a takeover offer that the company provisionally supports.",
+   "why": "Adds shareholders and 'now'; sources state neither",
+   "verdict": "line dropped",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+   "headline": "MUFG's main brokerage arm aims to lift Japan revenue by more than 40%",
+   "claim": "C",
+   "text": "MUFG arm aims for more than 40% revenue growth",
+   "why": "Drops 'Japan operations', broadening the 40% growth claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "H",
+   "text": "Oil holds above $90",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+   "headline": "MUFG's main brokerage arm aims to lift Japan revenue by more than 40%",
+   "claim": "H",
+   "text": "MUFG's main brokerage arm aims to lift Japan revenue by more than 40%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:33:58+00:00"
   }
  ]
 }
