@@ -116,5 +116,22 @@
    "video": true,
    "format": "video"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 15,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-24T23:01:32+00:00"
+  },
+  "facebook": {
+   "comments": 0,
+   "reactions": 0,
+   "at": "2026-12-24T23:01:38+00:00"
+  }
  }
 }
