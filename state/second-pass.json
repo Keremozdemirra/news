@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T11:54:17+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T11:56:55+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T12:28:34+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T04:08:10+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T04:09:54+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
-   "headline": "Red Cross seeks White House talks",
-   "claim": "H",
-   "text": "Red Cross seeks White House talks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
-   "headline": "Turkey considers barring some officials from trading stocks",
-   "claim": "H",
-   "text": "Turkey considers barring some officials from trading stocks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
-   "headline": "Draft rules give three options for gas-fired power",
-   "claim": "H",
-   "text": "Draft rules give three options for gas-fired power",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/people/sold-sim-cards-cleaned-hotel-rooms-and-started-oyo-at-19-ritesh-agarwal-shares-his-story-after-ipo-success-11797941580976.html",
-   "headline": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
-   "claim": "H",
-   "text": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
   {
    "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
    "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
@@ -3743,6 +3711,40 @@
    "text": "Naveen Jindal bids at least €200 million for Romanian steel mill",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T03:32:44+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+   "headline": "Florida federal judge dismisses lawsuit",
+   "claim": "C",
+   "text": "Florida judge dismisses suit over Trump library tower",
+   "why": "adds Trump library tower; sources don't tie skyscraper to library",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T04:08:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/china-says-us-violated-wto-obligations-in-annual-compliance-report",
+   "headline": "China says US broke WTO obligations in its annual compliance report",
+   "claim": "H",
+   "text": "China says US broke WTO obligations in its annual compliance report",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T04:08:10+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html",
+   "headline": "Naveen Jindal bids at least €200 million for bankrupt Romanian steel mill",
+   "claim": "H",
+   "text": "Naveen Jindal bids at least €200 million for bankrupt Romanian steel mill",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T04:08:10+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "headline": "Iraola says Bayern links to Ngumoha do not worry him",
+   "claim": "H",
+   "text": "The Liverpool coach says Rio Ngumoha is in a good spot at Anfield, so the Bayern Munich talk leaves him calm.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T04:09:54+00:00"
   }
  ]
 }

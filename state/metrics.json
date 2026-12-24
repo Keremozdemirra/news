@@ -3222,16 +3222,16 @@
    "alarms": []
   },
   "2026-12-24": {
-   "attempted": 28,
-   "rejected": 16,
+   "attempted": 35,
+   "rejected": 19,
    "voice_rejected": 1,
-   "copied_cut": 10,
+   "copied_cut": 13,
    "rejected_by": {
-    "other": 15,
+    "other": 18,
     "voice_tells": 1
    },
    "models": {
-    "claude-sonnet-5-5": 28
+    "claude-sonnet-5-5": 35
    }
   }
  },

@@ -1,29 +1,5 @@
 {
  "cache": {
-  "9fa0b54b7827c5ddc959": {
-   "ok": true,
-   "why": "Exterior of Hinkle Fieldhouse, the venue named in the story, with a sign visible.",
-   "file": "Hinkle Fieldhouse Exterior.jpg",
-   "at": "2026-12-12T01:49:19+00:00"
-  },
-  "4395397991e5470f236f": {
-   "ok": true,
-   "why": "Smiling boxer with London 2012 medal in GB kit; file title names Anthony Joshua.",
-   "file": "Anthony Joshua.jpg",
-   "at": "2026-12-12T01:49:42+00:00"
-  },
-  "262db143acf1a229c8ac": {
-   "ok": false,
-   "why": "Man at a podium before a 'London Conference on Afghanistan' backdrop; an unnamed IMF deputy, not the IMF head.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-12T02:34:07+00:00"
-  },
-  "2d65236e343b0118450d": {
-   "ok": false,
-   "why": "Dim photo of a 1946 typed document in a museum display case, archival and hard to read",
-   "file": "Articles of Agreement of the International Monetary Fund.jpg",
-   "at": "2026-12-12T02:34:10+00:00"
-  },
   "9d033556a83414764336": {
    "ok": true,
    "why": "Nasdaq MarketSite studio at Times Square with Nasdaq signage; the institution's own location.",
@@ -8999,6 +8975,30 @@
    "why": "Aerial view of the Supreme Court of Korea building, the institution named in the story",
    "file": "Supreme Court of Korea (2020).jpg",
    "at": "2026-12-24T03:32:50+00:00"
+  },
+  "6e3a83da94557fda0f77": {
+   "ok": false,
+   "why": "A regional Bank of Japan branch building in Matsumoto, not the head office or the governor.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-24T04:08:17+00:00"
+  },
+  "4c61ca03f920087fd51c": {
+   "ok": false,
+   "why": "Bank of Japan Kofu Branch building, a regional branch, not the speech event or Ueda.",
+   "file": "Bank of Japan Kofu Branch.jpg",
+   "at": "2026-12-24T04:08:21+00:00"
+  },
+  "13883b015919ae8c7e83": {
+   "ok": true,
+   "why": "Bank of Japan Matsuyama Branch building, the institution's own building, seen from the street.",
+   "file": "Bank of Japan Matsuyama Branch - panoramio.jpg",
+   "at": "2026-12-24T04:08:27+00:00"
+  },
+  "68bf2d0afcc2ff6aa6cb": {
+   "ok": true,
+   "why": "Street beside Anfield stadium in Liverpool, the story's named ground, with hoardings.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-24T04:10:01+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 11,
-   "refused": 5,
+   "calls": 15,
+   "refused": 7,
    "error": 0
   }
  }
