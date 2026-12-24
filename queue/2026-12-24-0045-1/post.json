@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-24-0045-1",
+ "batch": "2026-12-24-0045",
+ "n": 1,
+ "created": "2026-12-24T00:45:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Senate Democrats",
+    "licence": "CC BY 2.0",
+    "file": "U.S. Capitol east front in 2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+    "title": "U.S. Capitol east front in 2020",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manfred tells Congress MLB has lost money in seven years\n\nMLB, Rob Manfred · Sport\n\nRob Manfred wrote to Congress on Wednesday that the league has lost money in seven years as he defended its push for a salary cap. Baseball is now in its 10th work stoppage.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-24-0045-1\n\nSend this on if you follow MLB labor talks.\n\n#mlb #robmanfred #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+ ],
+ "links": [
+  "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+  "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+ ],
+ "headlines": [
+  "Manfred tells Congress MLB has lost money in seven years"
+ ],
+ "cover": "Manfred tells Congress MLB lost money seven years",
+ "share_for": "if you follow MLB labor talks",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "U.S. Capitol east front in 2020.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "U.S. Capitol east front in 2020.jpg",
+ "score": 8.144,
+ "figure": "",
+ "company": "MLB",
+ "ticker": null,
+ "person": "Rob Manfred",
+ "person_role": "American baseball executive, MLB commissioner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "Rob Manfred wrote to Congress on Wednesday that the league has lost money in seven years as he defended its push for a salary cap.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The league says the losses came in seven straight seasons. Baseball is now in its 10th work stoppage.",
+ "supported": "9631c6e281de",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-23T21:01:04+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-24T00:32:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+  "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+ ],
+ "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "U.S. Capitol east front in 2020.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Senate Democrats",
+  "licence": "CC BY 2.0",
+  "file": "U.S. Capitol east front in 2020.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:U.S._Capitol_east_front_in_2020.jpg",
+  "title": "U.S. Capitol east front in 2020",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T00:45:34+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

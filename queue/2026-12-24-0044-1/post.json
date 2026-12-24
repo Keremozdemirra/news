@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-24-0044-1",
+ "batch": "2026-12-24-0044",
+ "n": 1,
+ "created": "2026-12-24T00:44:38+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI CEO Sam Altman calls for new US agency to lead AI safety\n\nOpenAI, Sam Altman · AI\n\nOpenAI co-founder and Chief Executive Sam Altman wants the agency to lead the government's AI safety efforts. Altman wrote on X: \"Models are now smarter than people in some important ways.\"\n\nReported by SiliconANGLE; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-24-0044-1\n\nSend this on if you build or buy AI systems.\n\n#openai #samaltman #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+ ],
+ "headlines": [
+  "OpenAI CEO Sam Altman calls for new US agency to lead AI safety"
+ ],
+ "cover": "OpenAI CEO Altman calls for new US AI safety agency",
+ "share_for": "if you build or buy AI systems",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.461,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "Sam Altman",
+ "person_role": "American entrepreneur, OpenAI chief executive",
+ "image_query": "OpenAI headquarters",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI co-founder and Chief Executive Sam Altman wants the agency to lead the government's AI safety efforts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Altman says AI safety needs the federal government's attention. Its job would include making sure AI stays accessible and beneficial to all citizens. Altman calls this an urgent moment for AI. Altman wrote on X: \"Models are now smarter than people in some important ways.\"",
+ "supported": "58b61761bf4c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-23T22:19:38+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-23T23:24:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T00:44:38+00:00",
+ "story": ""
+}

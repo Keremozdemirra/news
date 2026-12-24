@@ -1,17 +1,5 @@
 {
  "cache": {
-  "7667538d8b874e186ea0": {
-   "ok": true,
-   "why": "Marine One on the White House South Lawn, the named place in the story",
-   "file": "Marine One on the South Lawn of the White House.jpg",
-   "at": "2026-12-11T22:49:51+00:00"
-  },
-  "0336b956d7759e668458": {
-   "ok": true,
-   "why": "Marine One helicopter on the White House South Lawn, the named place, clearly visible.",
-   "file": "Marine One on the South Lawn of the White House.jpg",
-   "at": "2026-12-11T23:28:51+00:00"
-  },
   "47856c89ef86e0ca57c2": {
    "ok": true,
    "why": "Street beside Anfield stadium, Liverpool's ground, named in the story; plain but correct.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story",
    "file": "Lincoln Financial Field (Aerial view).jpg",
    "at": "2026-12-23T23:34:42+00:00"
+  },
+  "48c81e245e75aa5f3ce4": {
+   "ok": true,
+   "why": "U.S. Capitol east front, the Congress building named in the story; clear daytime shot.",
+   "file": "U.S. Capitol east front in 2020.jpg",
+   "at": "2026-12-24T00:45:16+00:00"
+  },
+  "423a8bf0ded962e0fcab": {
+   "ok": true,
+   "why": "The Hawthorns, West Brom's home ground, pitch-level view of stands and grass",
+   "file": "The Hawthorns pitch level.jpg",
+   "at": "2026-12-24T00:45:22+00:00"
   }
  },
  "days": {
@@ -9070,6 +9070,11 @@
   "2026-12-23": {
    "calls": 96,
    "refused": 31,
+   "error": 0
+  },
+  "2026-12-24": {
+   "calls": 2,
+   "refused": 0,
    "error": 0
   }
  }

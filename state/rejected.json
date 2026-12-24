@@ -4,50 +4,10 @@
   "n": 1,
   "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
  },
- "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": {
-  "at": "2026-12-22T22:54:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R26"
- },
- "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/": {
-  "at": "2026-12-22T22:54:32+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
- "https://arxiv.org/abs/2612.32595": {
-  "at": "2026-12-22T23:34:13+00:00",
-  "n": 1,
-  "why": "linkedin_post: points back 'They', not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/": {
-  "at": "2026-12-22T23:34:13+00:00",
-  "n": 2,
-  "why": "same event as story 0"
- },
  "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/": {
   "at": "2026-12-23T06:44:30+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf": {
-  "at": "2026-12-23T00:09:05+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/": {
-  "at": "2026-12-23T00:09:05+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm": {
-  "at": "2026-12-23T00:09:05+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/": {
-  "at": "2026-12-23T00:09:05+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-washington-arizona-state-pistons-thunder-nba-bowl-games/": {
   "at": "2026-12-23T06:17:02+00:00",
@@ -265,9 +225,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-23T18:21:33+00:00",
-  "n": 4,
-  "why": "repeats recent headline R34"
+  "at": "2026-12-24T00:44:21+00:00",
+  "n": 3,
+  "why": "repeats recent headline R54"
  },
  "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss": {
   "at": "2026-12-23T19:31:04+00:00",
@@ -313,5 +273,10 @@
   "at": "2026-12-23T22:25:23+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/": {
+  "at": "2026-12-24T00:44:21+00:00",
+  "n": 4,
+  "why": "repeats recent headline R56"
  }
 }

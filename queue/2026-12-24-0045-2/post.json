@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-24-0045-2",
+ "batch": "2026-12-24-0045",
+ "n": 2,
+ "created": "2026-12-24T00:45:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The Hawthorns pitch level.jpg",
+   "credit": "Photo: Tony Hisgett, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Hisgett",
+    "licence": "CC BY 2.0",
+    "file": "The Hawthorns pitch level.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Hawthorns_pitch_level.jpg",
+    "title": "The Hawthorns pitch level",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Former West Brom goalkeeper Russell Hoult dies aged 54\n\nWest Bromwich Albion, Russell Hoult · Sport\n\nWest Bromwich Albion confirmed his death. In August 2024 he learned he had stage four bile duct cancer.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-24-0045-2\n\n#hoult #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54"
+ ],
+ "headlines": [
+  "Former West Brom goalkeeper Russell Hoult dies aged 54"
+ ],
+ "share_for": "if you follow West Brom or Derby",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "The Hawthorns pitch level.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Hawthorns pitch level.jpg",
+ "score": 7.965,
+ "figure": "54",
+ "company": "West Bromwich Albion",
+ "ticker": null,
+ "person": "Russell Hoult",
+ "person_role": "English former footballer, goalkeeper for West Brom and Derby",
+ "image_query": "The Hawthorns",
+ "orgs": [],
+ "venue": "The Hawthorns",
+ "logo_names": [],
+ "dek": "Russell Hoult, who kept goal for West Brom and Derby and starred in West Brom's great escape season, has died at 54.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "West Bromwich Albion confirmed his death. In August 2024 he learned he had stage four bile duct cancer. West Brom, Derby and Leicester paid tribute, as did others across English football. Hoult spent the defining years of his career at West Brom.",
+ "supported": "667e687a07e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-23T21:14:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-23T23:26:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 52,
+    "s": "54",
+    "quote": "… dies aged 54.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 113,
+    "s": "54",
+    "quote": "… dies aged 54.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+  "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Tony Hisgett, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Hawthorns pitch level.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Hisgett",
+  "licence": "CC BY 2.0",
+  "file": "The Hawthorns pitch level.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Hawthorns_pitch_level.jpg",
+  "title": "The Hawthorns pitch level",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T00:45:47+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
