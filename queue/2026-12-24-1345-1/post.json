@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-24-1345-1",
+ "batch": "2026-12-24-1345",
+ "n": 1,
+ "created": "2026-12-24T13:45:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UAE royal-linked investors quit Trump's crypto firm\n\nInvestors tied to the UAE ruling family divest, and Emirati officials viewed the stake as a possible source of US-UAE friction. Abu Dhabi braces for scrutiny of deals with the president and his affiliates.\n\nReported by Mint; Financial Times.\nFull article and sources: boardread.news/s/2026-12-24-1345-1\n\nSend this on if you track US-UAE ties or AI chip exports.\n\n#crypto #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html"
+ ],
+ "links": [
+  "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+  "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html"
+ ],
+ "headlines": [
+  "UAE royal-linked investors quit Trump's crypto firm"
+ ],
+ "share_for": "if you track US-UAE ties or AI chip exports",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.182,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Abu Dhabi skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Investors tied to the UAE ruling family divest, and Emirati officials viewed the stake as a possible source of US-UAE friction.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Abu Dhabi braces for scrutiny of deals with the president and his affiliates. The potential scrutiny involves UAE access to US AI chips.",
+ "supported": "5923324fbdaa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-23T19:28:30+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-24T10:30:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/uae-ruling-family-linked-investors-quit-trumps-crypto-firm-amid-potential-scrutiny-over-us-ai-chip-access-report-11798106779631.html",
+  "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T13:45:20+00:00",
+ "story": ""
+}

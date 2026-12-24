@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-24-1345-2",
+ "batch": "2026-12-24-1345",
+ "n": 2,
+ "created": "2026-12-24T13:45:30+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tom Lee defends $188 million Bitmine pay package as shares fall\n\nBitmine, Tom Lee · Business\n\nBitmine shares are down about 51% this year. Ether is down 48% this year.\n\nReported by CNBC; Mint.\nFull article and sources: boardread.news/s/2026-12-24-1345-2\n\nSend this on if you hold Bitmine shares or ether.\n\n#bitmine #tomlee #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+  "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html"
+ ],
+ "headlines": [
+  "Tom Lee defends $188 million Bitmine pay package as shares fall"
+ ],
+ "cover": "Tom Lee defends $188 million Bitmine pay package",
+ "share_for": "if you hold Bitmine shares or ether",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.453,
+ "figure": "$188M",
+ "company": "Bitmine",
+ "ticker": null,
+ "person": "Tom Lee",
+ "person_role": "American Fundstrat co-founder, Bitmine chairman",
+ "image_query": "cryptocurrency coins",
+ "orgs": [
+  "Bitmine",
+  "Fundstrat"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Fundstrat co-founder Tom Lee says most of the $188 million depends on five-year performance targets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bitmine shares are down about 51% this year. Ether is down 48% this year.",
+ "supported": "1bd69d97c665",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-24T13:19:19+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-24T13:35:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 16,
+    "s": "$188 million",
+    "quote": "Tom Lee defends $188 million Bitmine pay package as shares and ether …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 46,
+    "s": "$188 million",
+    "quote": "Tom Lee defends $188 million Bitmine pay package as shares and ether …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 30,
+    "s": "51%",
+    "quote": "Bitmine is down about 51% this year, while ether is down 48%.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 59,
+    "s": "48%",
+    "quote": "Bitmine is down about 51% this year, while ether is down 48%.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Tom Lee defends $188 million Bitmine pay package as shares fall",
+  "figure": "$188 million",
+  "rows": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "span": "Tom Lee defends $188 million Bitmine pay package as shares and ether",
+    "figure": "$188 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html",
+    "span": "The Fundstrat co-founder has defended his whopping $188 million Bitmine pay package",
+    "figure": "$188 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+  "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T13:45:30+00:00",
+ "story": ""
+}

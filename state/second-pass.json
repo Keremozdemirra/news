@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T21:09:21+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T21:11:01+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T21:43:47+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,45 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T13:44:26+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T13:46:13+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/white-house-ai-task-force-says-us-already-has-laws-protect-americans-6732231",
-   "headline": "White House AI task force memo documents existing consumer protections",
-   "claim": "H",
-   "text": "The Tuesday memo says AI developers bear responsibility for harms their products cause, and that US law already covers consumers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T17:26:58+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-   "headline": "Albanian PM Edi Rama accuses Farage of lazy scapegoating over visas",
-   "claim": "S1",
-   "text": "The sources criticized the king and Sir Clive Alderton over a palace statement that implicitly challenged Burnham's plan for Lords reform.",
-   "why": "Different event from headline: palace briefing, not Albania-Farage visas",
-   "verdict": "line dropped",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/jensen-huang-nvidia-emergency-succession-plan-hit-by-bus-2026-12",
-   "headline": "Jensen Huang says Nvidia has an emergency succession plan",
-   "claim": "W",
-   "text": "Nvidia's shareholders and employees now have a plan for running the company if its CEO is suddenly absent.",
-   "why": "Plan is the company's; shareholders and employees not mentioned",
-   "verdict": "line dropped",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/blow-for-milei-as-senate-session-on-us-trade-deal-fails-to-get-going.phtml",
-   "headline": "Argentina's Senate session on US trade deal fails to start",
-   "claim": "C",
-   "text": "Argentina's Senate trade deal session fails to start",
-   "why": "Drops 'US', leaving the trade deal's partner unidentified",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T17:59:57+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
    "headline": "Senegal President Bassirou Diomaye Faye welcomes $2 billion IMF loan",
@@ -3750,6 +3714,40 @@
    "text": "Imperial Brands set to leave FTSE 100 in £30bn takeover",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T13:08:03+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+   "headline": "CSB Bank detects unauthorized transactions after suspected cyber incident",
+   "claim": "C",
+   "text": "CSB Bank detects unauthorized transactions in accounts",
+   "why": "adds 'in accounts', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T13:44:26+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+   "headline": "CSB Bank detects unauthorized transactions after suspected cyber incident",
+   "claim": "H",
+   "text": "CSB Bank detects unauthorized transactions after suspected cyber incident",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T13:44:26+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
+   "claim": "C",
+   "text": "Richarlison to join Trabzonspor from Tottenham",
+   "why": "Drops the 'up to £10m' qualifier the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T13:46:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
+   "claim": "H",
+   "text": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T13:46:13+00:00"
   }
  ]
 }

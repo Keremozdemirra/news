@@ -4,21 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R47"
  },
- "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-23T13:15:49+00:00",
-  "n": 4,
-  "why": "repeats recent headline R26"
- },
- "https://businessday.ng/africa/article/five-charts-that-reveal-africas-biggest-economic-winners-and-losers-in-2026/": {
-  "at": "2026-12-23T13:43:50+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/": {
-  "at": "2026-12-23T13:43:59+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
   "at": "2026-12-24T09:04:54+00:00",
   "n": 2,
@@ -278,5 +263,20 @@
   "at": "2026-12-24T12:38:46+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs": {
+  "at": "2026-12-24T13:44:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window": {
+  "at": "2026-12-24T13:46:13+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba": {
+  "at": "2026-12-24T13:46:13+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }
