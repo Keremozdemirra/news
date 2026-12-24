@@ -1,16 +1,16 @@
 {
- "date": "2026-12-23",
- "attempted": "2026-12-23T17:30:22+00:00",
- "subject": "Wed 23 Dec: Court finds FBI broke Section 702 surveillance rules; Trump says no immediate Iran plan after Eisenkot talks",
+ "date": "2026-12-24",
+ "attempted": "2026-12-24T17:30:20+00:00",
+ "subject": "Thu 24 Dec: Hong Kong top court clears 11 democracy activists to appeal convictions",
  "posts": [
-  "2026-12-23-1233-2",
-  "2026-12-23-0155-1",
-  "2026-12-23-1600-2",
-  "2026-12-23-1051-2",
-  "2026-12-23-1420-3",
-  "2026-12-23-1016-3",
-  "2026-12-23-0943-1",
-  "2026-12-23-0418-1"
+  "2026-12-24-1128-1",
+  "2026-12-24-0943-1",
+  "2026-12-24-1534-1",
+  "2026-12-24-0449-1",
+  "2026-12-24-0333-1",
+  "2026-12-24-0524-1",
+  "2026-12-24-0558-1",
+  "2026-12-24-0823-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -156,6 +156,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "id": "em_0fdyds79hd9bn936t5j866qczr",
+   "status": "sent",
+   "confirmed": "2026-12-23T17:30:43+00:00",
+   "at": "2026-12-23T17:30:22+00:00",
+   "attempted": "2026-12-23T17:30:22+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -230,10 +242,14 @@
   "2026-12-23": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-24": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_0fdyds79hd9bn936t5j866qczr",
+ "id": "em_2fz0wyz30b91sb23bkh7axpwj5",
  "status": "sent",
- "at": "2026-12-23T17:30:22+00:00",
- "confirmed": "2026-12-23T17:30:43+00:00"
+ "at": "2026-12-24T17:30:21+00:00",
+ "confirmed": "2026-12-24T17:30:41+00:00"
 }
