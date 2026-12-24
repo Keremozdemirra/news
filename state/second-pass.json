@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T13:05:25+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T13:38:12+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,43 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T05:57:49+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
-   "claim": "C",
-   "text": "Bitcoin down about 45.5%, on track for worst quarter",
-   "why": "drops 'since 2022' scope from the worst-quarter claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
-   "headline": "More Australian home sellers walk away without a profit in September quarter",
-   "claim": "C",
-   "text": "More Australian sellers walk away without a profit",
-   "why": "drops 'in the September quarter' time scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-   "headline": "KBW downgrades Coinbase, says cyberattack fears keep pressure on bitcoin",
-   "claim": "H",
-   "text": "KBW downgrades Coinbase, says cyberattack fears keep pressure on bitcoin",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
-   "headline": "Red Cross wants White House meeting",
-   "claim": "H",
-   "text": "Red Cross wants White House meeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
   {
    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
    "headline": "Indian nonprofit wants Muse blocked on WhatsApp unless rival AI is allowed",
@@ -3745,6 +3711,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T05:23:37+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Fortescue signs supply deal with China's state-backed iron ore buyer",
+   "claim": "C",
+   "text": "Fortescue signs supply deal with China's state buyer",
+   "why": "'state buyer' implies state ownership; source says state-backed",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T05:57:49+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10979791",
+   "headline": "Bank of Korea union wants South Korea's National Assembly to probe move",
+   "claim": "C",
+   "text": "Bank of Korea union wants probe of Sejong move",
+   "why": "Adds 'Sejong' and drops 'National Assembly' from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T05:57:49+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Fortescue signs supply deal with China's state-backed iron ore buyer",
+   "claim": "H",
+   "text": "Fortescue signs supply deal with China's state-backed iron ore buyer",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T05:57:49+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10979791",
+   "headline": "Bank of Korea union wants South Korea's National Assembly to probe move",
+   "claim": "H",
+   "text": "The central bank's labor union kept protesting at headquarters, while lawmakers filed bills both to enable and to block the move to Sejong.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T05:57:49+00:00"
   }
  ]
 }

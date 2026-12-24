@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b200da54777ea9964e0f": {
-   "ok": false,
-   "why": "Empty Scotiabank Arena concourse in Toronto; no link to Modi's visit or trade talks.",
-   "file": "Scotiabank Arena Entrance to PATH 2021.jpeg",
-   "at": "2026-12-12T09:03:06+00:00"
-  },
   "6889bfdb00162e5d5b82": {
    "ok": false,
    "why": "Scotiabank Arena exterior with an Iron Maiden concert ad; no link to Modi or the trade deal.",
@@ -8999,6 +8993,12 @@
    "why": "Bank of Korea's own building with its Korean sign visible, a regional branch in Cheongju",
    "file": "The Bank of Korea Chungbuk Branch.jpg",
    "at": "2026-12-24T05:23:58+00:00"
+  },
+  "9d108e1b629713c74625": {
+   "ok": true,
+   "why": "Bank of Korea's own building with its sign (Chungbuk branch), a plain but correct picture.",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-24T05:58:08+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 23,
+   "calls": 24,
    "refused": 11,
    "error": 0
   }
