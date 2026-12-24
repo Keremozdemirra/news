@@ -1,23 +1,5 @@
 {
  "cache": {
-  "6889bfdb00162e5d5b82": {
-   "ok": false,
-   "why": "Scotiabank Arena exterior with an Iron Maiden concert ad; no link to Modi or the trade deal.",
-   "file": "Scotiabank Arena Exterior.jpg",
-   "at": "2026-12-12T09:03:13+00:00"
-  },
-  "6c44b531ab805e597c80": {
-   "ok": true,
-   "why": "CN Tower and Air Canada Centre, recognisable Toronto landmarks, matching the story's named city.",
-   "file": "Air Canada Centre and CN Tower from Bay St.jpg",
-   "at": "2026-12-12T09:03:19+00:00"
-  },
-  "7b19e69b94064503a4ce": {
-   "ok": false,
-   "why": "Irving Oil refinery in Saint John, Canada, not Niger's Soraz refinery or CNPC.",
-   "file": "Irving Oil Refinery - Saint John, NB.jpg",
-   "at": "2026-12-12T09:12:22+00:00"
-  },
   "8d2694fc08f176cbdf7c": {
    "ok": false,
    "why": "Irving Oil refinery in Saint John, Canada; not Niger or the Chinese-operated firms named.",
@@ -8999,6 +8981,24 @@
    "why": "Bank of Korea's own building with its sign (Chungbuk branch), a plain but correct picture.",
    "file": "The Bank of Korea Chungbuk Branch.jpg",
    "at": "2026-12-24T05:58:08+00:00"
+  },
+  "121673d854c48324d08c": {
+   "ok": true,
+   "why": "Portrait of the person the story names, per the file title: Donald Trump, in suit and tie.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-24T06:10:17+00:00"
+  },
+  "c7aef5af3340541cb39c": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue striped tie, file title names Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-24T06:10:26+00:00"
+  },
+  "474bbdc28304e6b0aa40": {
+   "ok": true,
+   "why": "Smiling man in suit and blue striped tie, file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-24T06:10:35+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 24,
+   "calls": 27,
    "refused": 11,
    "error": 0
   }

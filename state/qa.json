@@ -175,6 +175,17 @@
    "cost_usd": 0.2921,
    "seconds": 67.9,
    "dry": 0
+  },
+  "2026-12-24": {
+   "calls": 2,
+   "pass": 1,
+   "fail": 1,
+   "error": 0,
+   "cached": 0,
+   "deterministic": 0,
+   "cost_usd": 0.0519,
+   "seconds": 9.7,
+   "dry": 0
   }
  },
  "cache": {
@@ -3594,6 +3605,34 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0297,
    "seconds": 8.0
+  },
+  "aed3ef946dd879f1347f20c6": {
+   "key": "aed3ef946dd879f1347f20c6",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame2",
+     "detail": "The map labelled 'THE PLACE Chey' puts its dot in western France on a map of Europe and the Atlantic, but the story is about South Korea and SK chairman Chey (a person), so the place and map do not match the story."
+    }
+   ],
+   "at": "2026-12-24T06:09:04+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0248,
+   "seconds": 4.4
+  },
+  "558c6120e9740b5b956acc6f": {
+   "key": "558c6120e9740b5b956acc6f",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-24T06:13:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 5.3
   }
  }
 }

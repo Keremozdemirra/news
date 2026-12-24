@@ -1996,5 +1996,132 @@
     }
    ]
   }
+ },
+ "2026-12-24-0147-1": {
+  "file": "2026-12-24-0603-trial-2026-12-24-0147-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-24T06:13:24+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.89,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.39,
+    "parts": {
+     "importance": 1.81,
+     "people": 1.0,
+     "complexity": 0.58,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.48,
+     0
+    ],
+    [
+     2.48,
+     4.84,
+     1
+    ],
+    [
+     4.84,
+     7.68,
+     6
+    ],
+    [
+     7.68,
+     10.68,
+     1
+    ],
+    [
+     10.68,
+     12.84,
+     2
+    ],
+    [
+     12.84,
+     16.19,
+     3
+    ],
+    [
+     16.19,
+     19.89,
+     7
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:Lawmakers agreed to hold off on the Republican-led food stamp cuts so the spending measure could pass",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:Beef producers and people who receive SNAP food assistance are among those who come out ahead"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
