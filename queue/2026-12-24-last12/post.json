@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-24T06:32:16+00:00",
  "publish_after": "2026-12-24T06:32:16+00:00",
- "status": "queued",
+ "status": "failed",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -25,5 +25,7 @@
   "cost_usd": 0.0151,
   "attempts": 1,
   "dry": false
- }
+ },
+ "attempted": "2026-12-24T06:50:50+00:00",
+ "error": "POST 17841480765165673/media_publish: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with ID 17,880,135,348,692,173 cannot be found.\",\"error_user_title\":\"Media not found\",\"fbtrace_id\":\"AFaH3Ft2HE1Qt5BMypL-a7I\"}}"
 }
