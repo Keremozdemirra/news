@@ -4340,27 +4340,18 @@
   "2026-12-24-board|og|2026-12-24-board": {
    "post": "2026-12-24-board",
    "platform": "og",
-   "at": "2026-12-24T14:05:40+00:00",
+   "at": "2026-12-24T14:35:58+00:00",
    "sent": "2026-12-24T13:51:40+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 1,
+   "tries": 2,
    "detail": "the article page is not on the site yet"
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-24T05:05:51+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-24T05:35:45+00:00",
    "looked": 0,
@@ -4531,8 +4522,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-24T14:35:58+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-24T14:05:40+00:00"
+ "last_run": "2026-12-24T14:35:58+00:00"
 }
