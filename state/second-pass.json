@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T10:45:22+00:00",
-   "checked": 7,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T10:46:21+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T02:17:20+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
-   "headline": "Red Cross seeks White House talks",
-   "claim": "C",
-   "text": "Red Cross seeks talks over reported $25M HQ sale",
-   "why": "Adds the $25M sale, which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin is down around 45.5% this quarter, its worst since 2022",
-   "claim": "H",
-   "text": "Bitcoin is down around 45.5% this quarter, its worst since 2022",
-   "why": "Source says 'on track for' worst quarter; headline states it as settled",
-   "at": "2026-12-22T14:05:26+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
    "headline": "Turkey considers barring some officials from trading stocks",
@@ -3744,6 +3727,23 @@
    "text": "Bank of Japan reports November services producer price index",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T01:46:11+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-asia/nepal-counts-human-cost-of-un-peacekeeping-after-israel-strike",
+   "headline": "Safety of Nepal's UN peacekeepers questioned",
+   "claim": "C",
+   "text": "Nepal UN troops' safety questioned after Israel strike",
+   "why": "adds 'after Israel strike', which headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T02:17:20+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "headline": "Bank of Japan reports November services producer price index",
+   "claim": "H",
+   "text": "Bank of Japan reports November services producer price index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T02:17:20+00:00"
   }
  ]
 }

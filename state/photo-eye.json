@@ -1,11 +1,5 @@
 {
  "cache": {
-  "df363c9d9cde0ab4b7aa": {
-   "ok": true,
-   "why": "Supreme Court Building exterior with scaffolding and a crowd, the institution's own building",
-   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
-   "at": "2026-12-12T01:13:27+00:00"
-  },
   "7e7f1228d8ed2ec93804": {
    "ok": true,
    "why": "Toronto skyline with the CN Tower, the city named in the headline.",
@@ -8999,6 +8993,12 @@
    "why": "Front of Parliament House, Melbourne, the Parliament of Victoria's own building, in clear daylight.",
    "file": "AUS Melbourne, Melbourne, Parliament House 001.jpg",
    "at": "2026-12-24T01:47:55+00:00"
+  },
+  "4d1ced27d7f07707f07a": {
+   "ok": false,
+   "why": "Amazon Spheres under construction in 2016: old scaffolded scene, generic stand-in for software story",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-24T02:17:35+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 9,
-   "refused": 4,
+   "calls": 10,
+   "refused": 5,
    "error": 0
   }
  }
