@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-24-1238-1",
+ "batch": "2026-12-24-1238",
+ "n": 1,
+ "created": "2026-12-24T12:38:22+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Singapore prosecutors set to charge Megaspeed on December 28\n\nMegaspeed International · Business\n\nUS authorities are investigating the data center firm over suspected smuggling of chips. Megaspeed International Pte sits at the center of a scandal involving Nvidia chips.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-24-1238-1\n\nSend this on if you work with Nvidia chips or data centers.\n\n#megaspeed #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+  "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+  "https://www.techmeme.com/261224/p2#a261224p2"
+ ],
+ "headlines": [
+  "Singapore prosecutors set to charge Megaspeed on December 28"
+ ],
+ "cover": "Singapore set to charge Megaspeed on December 28",
+ "share_for": "if you work with Nvidia chips or data centers",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.958,
+ "figure": "",
+ "company": "Megaspeed International",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Megaspeed International Pte",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US authorities are investigating the data center firm over suspected smuggling of chips.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Megaspeed International Pte sits at the center of a scandal involving Nvidia chips. The charges Singapore plans are criminal.",
+ "supported": "aa0471514d16",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-24T04:43:27+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-24T11:17:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+  "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T12:38:22+00:00",
+ "story": ""
+}

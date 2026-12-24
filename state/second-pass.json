@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T20:01:00+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T20:05:09+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T20:34:19+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T12:37:59+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T12:38:46+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-   "headline": "Red Cross says it has no mechanism to sell its D.C. HQ to Trump library",
-   "claim": "H",
-   "text": "The group's chief executive says it was never consulted on the $25 million deal, and incoming congressional Democrats call the transaction illegal.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T16:45:15+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-   "headline": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
-   "claim": "H",
-   "text": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:45:15+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
-   "headline": "Edward Jones' Mona Mahajan sees no US recession",
-   "claim": "H",
-   "text": "Edward Jones' Mona Mahajan sees no US recession",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:45:15+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
-   "headline": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
-   "claim": "H",
-   "text": "Doumbouya allies win over two-thirds of seats in Guinea's first Senate election",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T16:45:15+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
    "headline": "Spain's Supreme Court upholds Rubiales conviction for World Cup kiss",
@@ -3750,6 +3717,39 @@
    "text": "Bitcoin climbs above $48,000",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T12:04:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+   "headline": "Google turns to AI chips for sales growth",
+   "claim": "H",
+   "text": "Google turns to AI chips for sales growth",
+   "why": "sources say bets on AI chips; not that they drive sales growth",
+   "at": "2026-12-24T12:37:59+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+   "headline": "US sanctions a privately owned Cuban company for the first time",
+   "claim": "H",
+   "text": "US sanctions a privately owned Cuban company for the first time",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T12:37:59+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "headline": "Fleetwood receive a transfer ban",
+   "claim": "C",
+   "text": "Fleetwood receive transfer ban over late meal payment",
+   "why": "adds the cause, which the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T12:38:46+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "headline": "Fleetwood receive a transfer ban",
+   "claim": "H",
+   "text": "Fleetwood receive a transfer ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T12:38:46+00:00"
   }
  ]
 }
