@@ -1,40 +1,5 @@
 {
  "checked": {
-  "2026-12-20-chart|instagram|17993295294132349": {
-   "post": "2026-12-20-chart",
-   "platform": "instagram",
-   "at": "2026-12-20T17:05:45+00:00",
-   "sent": "2026-12-20T16:51:35+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 133118,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.01,
-      "bottom": 16.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-20-chart|og|2026-12-20-chart": {
-   "post": "2026-12-20-chart",
-   "platform": "og",
-   "at": "2026-12-20T18:35:42+00:00",
-   "sent": "2026-12-20T16:51:35+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-20-1739-2|threads|18002146083052540": {
    "post": "2026-12-20-1739-2",
    "platform": "threads",
@@ -4351,27 +4316,66 @@
   "2026-12-24-0558-1|facebook|3621236988723804": {
    "post": "2026-12-24-0558-1",
    "platform": "facebook",
-   "at": "2026-12-24T16:35:44+00:00",
+   "at": "2026-12-24T16:59:38+00:00",
    "sent": "2026-12-24T15:04:05+00:00",
    "findings": [],
    "assets": [],
+   "status": "unverified",
+   "tries": 4,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5FG"
+  },
+  "2026-12-24-data|instagram|17923032270661004": {
+   "post": "2026-12-24-data",
+   "platform": "instagram",
+   "at": "2026-12-24T16:59:38+00:00",
+   "sent": "2026-12-24T16:35:52+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1350",
+     "bytes": 99749,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.011,
+      "bottom": 4.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    },
+    {
+     "label": "instagram slide 2",
+     "size": "1080x1350",
+     "bytes": 246753,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.011,
+      "bottom": 10.1,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-24-data|og|2026-12-24-data": {
+   "post": "2026-12-24-data",
+   "platform": "og",
+   "at": "2026-12-24T16:59:38+00:00",
+   "sent": "2026-12-24T16:35:52+00:00",
+   "findings": [],
+   "assets": [],
    "status": "retry",
-   "tries": 3,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfuD"
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-24T07:35:36+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-24T08:05:45+00:00",
    "looked": 0,
@@ -4542,8 +4546,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-24T16:59:38+00:00",
+   "looked": 3,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 2,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-24T16:35:44+00:00"
+ "last_run": "2026-12-24T16:59:38+00:00"
 }
