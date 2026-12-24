@@ -24,7 +24,7 @@ class Recover(Base):
     # Instagram silent for its limit inside the day window
 
     def test_instagram_silent_fills_the_slot_without_the_subject_rule_and_logs_it(self):
-        self.post(published=ago(hours=4))
+        self.post(published=ago(hours=5))
         with mock.patch.object(desk, "fill_feed_slot", return_value="p9") as fill:
             done = recover.run(T, self.rows(), live_date=self.fresh)
         fill.assert_called_once_with(strict_subject=False)
@@ -37,13 +37,13 @@ class Recover(Base):
         self.post(published=ago(hours=2))
         with mock.patch.object(desk, "fill_feed_slot") as fill:
             self.assertEqual(recover.run(T, self.rows(), live_date=self.fresh), [])
-            self.post(published=ago(hours=4))
+            self.post(published=ago(hours=5))
             night = T.replace(hour=23)
             recover.run(night, [p for p, _ in desk.posts()][:1], live_date=self.fresh)
         fill.assert_not_called()
 
     def test_a_fix_that_did_not_take_is_tried_once_an_hour_and_logs_its_failure(self):
-        self.post(published=ago(hours=4))
+        self.post(published=ago(hours=5))
         with mock.patch.object(desk, "fill_feed_slot", return_value="") as fill:
             recover.run(T, self.rows(), live_date=self.fresh)
             recover.run(T + timedelta(minutes=10), self.rows(), live_date=self.fresh)

@@ -9,7 +9,7 @@ All times are UTC. The desk only expects posts inside the DAY window: the night 
 the window's end stays named through the night (30 Nov 2026 22:42 the issue closed while Instagram was still silent).
 """
 import re
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 
 from . import desk, selfrun
 
@@ -22,6 +22,9 @@ SHORT_BY_HOUR = 14          # a Short is due by now when growth.shorts is on
 # Since 30 Nov Threads, Bluesky and Telegram post on fixed UTC slots up to 4 hours apart (desk.json platform_slots_utc),
 # so their limit is the widest gap plus half an hour (1 Dec: Bluesky 08:00 -> 12:00 by design alarmed at 11:00)
 SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5}
+# A platform with fixed slots is quiet by design between them: since 24 Dec 2026 (fewer posts, the weight on YouTube) the slots are few, so
+# its limit is the widest planned stretch of day-window hours plus this long, whenever that is more (slot_silence)
+SLOT_LATE_HOURS = 1.5
 # Facebook follows its plan instead of a gap (facebook_plan): facebook_daily_min posts from facebook_floor_hours, each due this many
 # hours later. Since 1 Dec the Page sends both by early afternoon and then only news scoring 12+, so a gap limit alarmed nightly
 FACEBOOK_DUE_HOURS = 4
@@ -87,6 +90,17 @@ def _cooling(name):
     return desk.platform_cooldown(name)
 
 
+def slot_silence(name):
+    """The widest stretch of day-window hours between two of the platform's slots (desk.json platform_slots_utc), the last one to the
+    next day's first included, plus SLOT_LATE_HOURS; 0 for a platform without slots."""
+    hours = sorted((desk.CONFIG.get("platform_slots_utc") or {}).get(name) or [])
+    if not hours:
+        return 0
+    day = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    at = [day + timedelta(hours=h) for h in hours + [hours[0] + 24]]
+    return max(_day_quiet(a, b) for a, b in zip(at, at[1:])).total_seconds() / 3600 + SLOT_LATE_HOURS
+
+
 def silent_platforms(rows, t):
     """[(key, message)] for every enabled channel that has not sent for longer than its limit, counting day-window hours
     only: the night adds nothing, so it starts no alarm, and one found by 22:00 is still named at 03:00."""
@@ -95,7 +109,7 @@ def silent_platforms(rows, t):
     names = ["instagram"] + [n for n, on in (desk.CONFIG.get("platforms") or {}).items() if on]
     out += facebook_plan(rows, t) if "facebook" in names else []
     for name in names:
-        limit = limits.get(name)
+        limit = limits.get(name) and max(limits[name], slot_silence(name))
         # a channel with no send for a week is dead or off, not quiet: the credential and error alarms own that case
         if not limit or name not in last or t - last[name] > timedelta(days=7):
             continue

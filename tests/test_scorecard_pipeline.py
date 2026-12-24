@@ -8,6 +8,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
+from tests.busyslots import BUSY
+
 ROOT = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location("f_pipeline", ROOT / "scripts" / "scorecard_checks" / "f_pipeline.py")
 F = importlib.util.module_from_spec(spec)
@@ -32,8 +34,12 @@ def ctx(rows=(), live=False, root=ROOT, now=NOW):
 class Slots(unittest.TestCase):
     def test_the_real_first_of_december_fills_two_of_six_slots(self):
         """10:11 and 14:01 are on time; 12:20 (+20), the 17:30 data carousel, 21:00 (+60 on the 20:00 slot) and 07:00 are not."""
+        td = tempfile.TemporaryDirectory()
+        self.addCleanup(td.cleanup)
+        root = Path(td.name)
+        (root / "desk.json").write_text(json.dumps(BUSY))  # the hours of that day
         with mock.patch.object(F, "DAYS", 1):
-            met, ev = F.check_6c(ctx(REAL_FEED))
+            met, ev = F.check_6c(ctx(REAL_FEED, root=root))
         self.assertFalse(met)
         self.assertIn("2 of 6 Instagram feed slots", ev)
         self.assertIn("12-02 07:00", ev)   # 07:51 is not within 15 minutes
