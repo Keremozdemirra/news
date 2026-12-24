@@ -1,398 +1,4 @@
 {
- "2026-12-21-1124-5": {
-  "file": "2026-12-21-1135-short-2026-12-21-1124-5/short.mp4",
-  "lane": "short",
-  "at": "2026-12-21T11:35:18+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "figure",
-   "layout": "newsshort",
-   "seconds": 21.65,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.79,
-    "parts": {
-     "importance": 1.89,
-     "quotes": 1.0,
-     "complexity": 1.0,
-     "audience": 2.4,
-     "pictures": -2.5
-    },
-    "threshold": 9.5,
-    "left": 10,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service. Edited"
-   ],
-   "credit": "Video: European Union, CC BY 4.0, via the European Commission Audiovisual Service. Edited",
-   "beats": [
-    [
-     0.0,
-     3.79,
-     0
-    ],
-    [
-     3.79,
-     7.38,
-     4
-    ],
-    [
-     7.38,
-     10.89,
-     0
-    ],
-    [
-     10.89,
-     14.41,
-     5
-    ],
-    [
-     14.41,
-     17.76,
-     0
-    ],
-    [
-     17.76,
-     21.65,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:clip.jpg",
-    "card:The Commission cleared the plans under EU State aid rules for the period 2026 to 2030",
-    "photo:clip.jpg",
-    "card:The Commission says the €3 billion compensates La Poste",
-    "photo:clip.jpg",
-    "card:Territorial presence, and press transport and distribution"
-   ],
-   "silent_build": false,
-   "footage_seconds": 10.65,
-   "footage": "ecav-i-299601"
-  }
- },
- "2026-12-21-1340-3": {
-  "file": "2026-12-21-1431-trial-2026-12-21-1340-3/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-21T14:42:24+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.79,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.36,
-    "parts": {
-     "importance": 1.56,
-     "breaking": 1.5,
-     "people": 1.0,
-     "audience": 0.3,
-     "pictures": -1.0
-    },
-    "threshold": 11.5,
-    "left": 9,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: ian.mcrob from Barnsley, u.k., CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Romain DUBOIS, CC BY 3.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: ian.mcrob from Barnsley, u.k., CC BY 2.0, via Wikimedia Commons. Edited | Photo: Romain DUBOIS, CC BY 3.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.58,
-     0
-    ],
-    [
-     4.58,
-     7.97,
-     5
-    ],
-    [
-     7.97,
-     11.4,
-     1
-    ],
-    [
-     11.4,
-     14.93,
-     6
-    ],
-    [
-     14.93,
-     17.48,
-     1
-    ],
-    [
-     17.48,
-     20.79,
-     4
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:He starred in the films Aliens and The Terminator",
-    "photo:pic1.jpg",
-    "card:That one was Steven Spielberg's 1977 film, and it sits on his résumé beside the other two",
-    "photo:pic1.jpg",
-    "card:BBC and IGN reported the story"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-21-1155-1": {
-  "file": "2026-12-21-1518-short-2026-12-21-1155-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-21T15:18:09+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.57,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.51,
-    "parts": {
-     "importance": 2.41,
-     "breaking": 1.5,
-     "quotes": 1.0,
-     "complexity": 0.5,
-     "audience": 1.6,
-     "pictures": -2.5
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Росавтодор, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.16,
-     0
-    ],
-    [
-     4.16,
-     7.8,
-     3
-    ],
-    [
-     7.8,
-     11.51,
-     0
-    ],
-    [
-     11.51,
-     14.92,
-     4
-    ],
-    [
-     14.92,
-     18.57,
-     0
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:Ukrainian officials say the rail link is shut while inspectors check",
-    "photo:pic0.jpg",
-    "card:The New York Times says destroying the span has long been one of Ukraine's main objectives",
-    "photo:pic0.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-21-1530-4": {
-  "file": "2026-12-21-1755-short-2026-12-21-1530-4/short.mp4",
-  "lane": "short",
-  "at": "2026-12-21T17:55:31+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.53,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 5.7,
-    "parts": {
-     "importance": 2.7,
-     "people": 1.0,
-     "audience": 2.0
-    },
-    "threshold": 15.5,
-    "left": 7,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credit": "Photo: Minnesota Senate photographer's office, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     1.75,
-     0
-    ],
-    [
-     1.75,
-     3.9,
-     1
-    ],
-    [
-     3.9,
-     7.24,
-     2
-    ],
-    [
-     7.24,
-     9.86,
-     4
-    ],
-    [
-     9.86,
-     12.63,
-     3
-    ],
-    [
-     12.63,
-     15.4,
-     6
-    ],
-    [
-     15.4,
-     18.24,
-     5
-    ],
-    [
-     18.24,
-     20.53,
-     9
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic4.jpg",
-    "photo:pic3.jpg",
-    "photo:pic6.jpg",
-    "photo:pic5.jpg",
-    "photo:pic9.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
- "2026-12-21-1746-4": {
-  "file": "2026-12-21-1912-short-2026-12-21-1746-4/short.mp4",
-  "lane": "short",
-  "at": "2026-12-21T19:12:39+00:00",
-  "design": "d-6a746761f7",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 22.62,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 8.09,
-    "parts": {
-     "importance": 2.37,
-     "breaking": 1.5,
-     "people": 1.0,
-     "quotes": 1.0,
-     "complexity": 0.62,
-     "audience": 1.6
-    },
-    "threshold": 3.5,
-    "left": 6,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Air Force Staff Sgt. Jack Sanders / U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0, via Wikimedia Commons. Edited | Photo: U.S. Embassy Tel Aviv, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     2.33,
-     0
-    ],
-    [
-     2.33,
-     4.82,
-     1
-    ],
-    [
-     4.82,
-     7.86,
-     2
-    ],
-    [
-     7.86,
-     11.14,
-     4
-    ],
-    [
-     11.14,
-     14.62,
-     5
-    ],
-    [
-     14.62,
-     19.26,
-     2
-    ],
-    [
-     19.26,
-     22.62,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic4.jpg",
-    "card:(32.0, 53.0, 'Iran')",
-    "photo:pic2.jpg",
-    "card:He gave that order before Eisenkot took office"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": ""
-  }
- },
  "2026-12-21-1640-1": {
   "file": "2026-12-22-0608-trial-2026-12-21-1640-1/reel.mp4",
   "lane": "trial",
@@ -2091,6 +1697,121 @@
      "file": "Bank of Korea Changwon.jpg",
      "kind": "place",
      "solo": false,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-24-1959-1": {
+  "file": "2026-12-24-2006-trial-2026-12-24-1959-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-24T20:10:46+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 22.23,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.51,
+    "parts": {
+     "importance": 2.54,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.57,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 10,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.96,
+     0
+    ],
+    [
+     3.96,
+     7.78,
+     4
+    ],
+    [
+     7.78,
+     11.49,
+     0
+    ],
+    [
+     11.49,
+     15.17,
+     5
+    ],
+    [
+     15.17,
+     18.79,
+     0
+    ],
+    [
+     18.79,
+     22.23,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:It calls for using digital weapons more aggressively in war",
+    "photo:pic0.jpg",
+    "card:It also builds closer ties with firms that do cyber work",
+    "photo:pic0.jpg",
+    "card:Bloomberg says the strategy aims to draw on fast advances in artificial intelligence"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Aerial photograph of the Pentagon.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Aerial photograph of the Pentagon.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Aerial photograph of the Pentagon.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     }
    ]
