@@ -1,4120 +1,5 @@
 {
  "urls": {
-  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html": {
-   "posts": [
-    "2026-12-17-0239-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5bb252cb",
-    "title_nums": [],
-    "sents": {
-     "ba46deae": [
-      "29"
-     ],
-     "1a04b19c": [
-      "3"
-     ],
-     "e3032455": [
-      "31"
-     ],
-     "60b91123": [
-      "31"
-     ],
-     "f654c6f1": [
-      "8"
-     ],
-     "f7186b9e": [
-      "3"
-     ]
-    },
-    "marks": 0,
-    "chars": 2807
-   }
-  },
-  "https://www.channelnewsasia.com/business/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-6721766": {
-   "posts": [
-    "2026-12-17-0239-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "95f631e0",
-    "title_nums": [],
-    "sents": {
-     "530f9b3c": [
-      "20"
-     ],
-     "0ff0eb19": [
-      "16"
-     ],
-     "7572ef6a": [
-      "17",
-      "20",
-      "73",
-      "55"
-     ]
-    },
-    "marks": 0,
-    "chars": 3171
-   }
-  },
-  "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house": {
-   "posts": [
-    "2026-12-17-0239-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "3810d932",
-    "title_nums": [],
-    "sents": {
-     "29ae7cee": [
-      "94",
-      "40"
-     ],
-     "0cf70cce": [
-      "220",
-      "230",
-      "260"
-     ],
-     "d8d3a996": [
-      "6"
-     ],
-     "b00cf549": [
-      "300"
-     ],
-     "a56ea8aa": [
-      "300"
-     ],
-     "ca556ea8": [
-      "24"
-     ],
-     "8e8201fa": [
-      "60"
-     ],
-     "53f6e635": [
-      "60"
-     ],
-     "dd286372": [
-      "60"
-     ],
-     "c8a09072": [
-      "60",
-      "60"
-     ],
-     "a2f50c5b": [
-      "60"
-     ],
-     "177464e2": [
-      "60"
-     ],
-     "8d7f9592": [
-      "100%"
-     ],
-     "0d36ae13": [
-      "175"
-     ],
-     "e15210ce": [
-      "260"
-     ],
-     "e90daffa": [
-      "60"
-     ],
-     "ab186e9f": [
-      "3"
-     ],
-     "2bb057a2": [
-      "2"
-     ],
-     "dad76db8": [
-      "90"
-     ]
-    },
-    "marks": 0,
-    "chars": 42374
-   }
-  },
-  "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/": {
-   "posts": [
-    "2026-12-17-0239-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "3717000a",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 1422
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai": {
-   "posts": [
-    "2026-12-17-0239-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.scmp.com/news/world/united-states-canada/article/3378394/canadas-carney-hit-us69-ethics-fine-not-disclosing-friendship-telesat-ceo": {
-   "posts": [
-    "2026-12-17-0239-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo": {
-   "posts": [
-    "2026-12-17-0239-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html": {
-   "posts": [
-    "2026-12-17-0239-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech": {
-   "posts": [
-    "2026-12-17-0239-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "6bb3a6f0",
-    "title_nums": [],
-    "sents": {
-     "40c589b4": [
-      "3",
-      "1",
-      "2"
-     ]
-    },
-    "marks": 0,
-    "chars": 4030
-   }
-  },
-  "https://www.lemonde.fr/en/international/article/2026/12/17/a-same-sex-french-japanese-couple-is-at-the-forefront-of-japan-s-fight-for-marriage-equality_6805900_4.html": {
-   "posts": [
-    "2026-12-17-0239-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "466d7044",
-    "title_nums": [],
-    "sents": {
-     "456898e3": [
-      "15"
-     ],
-     "64278bcc": [
-      "77.94%"
-     ],
-     "bacc532f": [
-      "2.49"
-     ],
-     "edf38344": [
-      "2.49"
-     ],
-     "edbc04a3": [
-      "530"
-     ]
-    },
-    "marks": 0,
-    "chars": 2988
-   }
-  },
-  "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html": {
-   "posts": [
-    "2026-12-17-0239-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack": {
-   "posts": [
-    "2026-12-17-0311-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "80172df0",
-    "title_nums": [],
-    "sents": {
-     "14f9e873": [
-      "17",
-      "10",
-      "19",
-      "17",
-      "06",
-      "23",
-      "17"
-     ],
-     "9d7296e5": [
-      "17"
-     ],
-     "5e5c21f3": [
-      "17"
-     ],
-     "d0a5e769": [
-      "17"
-     ],
-     "8847ca4b": [
-      "20"
-     ],
-     "32c7d482": [
-      "17"
-     ]
-    },
-    "marks": 0,
-    "chars": 4019
-   }
-  },
-  "https://www.channelnewsasia.com/business/australias-opposition-plans-summon-woolworths-executives-over-cyberattack-6721841": {
-   "posts": [
-    "2026-12-17-0311-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "ed07bb28",
-    "title_nums": [],
-    "sents": {
-     "8d7be21a": [
-      "17"
-     ]
-    },
-    "marks": 0,
-    "chars": 4456
-   }
-  },
-  "https://www.bangkokpost.com/business/general/3374034/cabinet-approves-50-export-duty-on-some-scrap-metal": {
-   "posts": [
-    "2026-12-17-0345-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "e1f9c781",
-    "title_nums": [
-     "50%"
-    ],
-    "sents": {
-     "7a5a9803": [
-      "17",
-      "10",
-      "18",
-      "50%"
-     ],
-     "430ea1ef": [
-      "1.42",
-      "50%"
-     ]
-    },
-    "marks": 0,
-    "chars": 1240
-   }
-  },
-  "https://www.channelnewsasia.com/business/thailand-approves-50-export-duty-some-scrap-metal-6722011": {
-   "posts": [
-    "2026-12-17-0345-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "87fc95a7",
-    "title_nums": [
-     "50%"
-    ],
-    "sents": {
-     "122963a9": [
-      "14"
-     ],
-     "45712c5d": [
-      "17",
-      "50"
-     ],
-     "e05176f3": [
-      "1.42",
-      "50"
-     ]
-    },
-    "marks": 0,
-    "chars": 2188
-   }
-  },
-  "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html": {
-   "posts": [
-    "2026-12-17-0345-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms": {
-   "posts": [
-    "2026-12-17-0345-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf": {
-   "posts": [
-    "2026-12-17-0419-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "e5afea24",
-    "title_nums": [],
-    "sents": {
-     "d66b67f2": [
-      "10"
-     ],
-     "129038d5": [
-      "11",
-      "15"
-     ],
-     "cb2d4d9d": [
-      "31"
-     ],
-     "014d778c": [
-      "12"
-     ],
-     "345397eb": [
-      "10"
-     ],
-     "dac0683f": [
-      "81"
-     ],
-     "f4fca189": [
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 2680
-   }
-  },
-  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-0419-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2ce7c680",
-    "title_nums": [],
-    "sents": {
-     "d5245ab5": [
-      "31"
-     ],
-     "d87d1eef": [
-      "15",
-      "11"
-     ],
-     "fea95eba": [
-      "10"
-     ],
-     "c4943154": [
-      "31",
-      "81"
-     ],
-     "7f16b7b3": [
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 2178
-   }
-  },
-  "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0419-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.cbssports.com/soccer/news/klara-buhl-leads-bayern-to-surprise-4-2-win-over-barcelona-to-close-league-phase-of-womens-champions-league/": {
-   "posts": [
-    "2026-12-17-0420-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "4f3f96a6",
-    "title_nums": [
-     "4",
-     "2"
-    ],
-    "sents": {
-     "3b4d2e9e": [
-      "4",
-      "2"
-     ],
-     "a6265aca": [
-      "18",
-      "3",
-      "0"
-     ],
-     "94c05f8f": [
-      "3",
-      "0",
-      "0.06"
-     ],
-     "c3843f25": [
-      "18"
-     ],
-     "2d15ea4f": [
-      "24"
-     ],
-     "220e62fe": [
-      "60"
-     ],
-     "fbb7f5bc": [
-      "12"
-     ],
-     "bab15fb1": [
-      "5",
-      "1",
-      "0",
-      "24",
-      "0",
-      "24",
-      "16",
-      "2"
-     ],
-     "3db507c0": [
-      "4",
-      "2",
-      "0",
-      "17",
-      "7",
-      "10",
-      "14",
-      "3"
-     ],
-     "cb5536a1": [
-      "4",
-      "2",
-      "0",
-      "8",
-      "0",
-      "8",
-      "14",
-      "4"
-     ],
-     "1b889b29": [
-      "4",
-      "1",
-      "1",
-      "28",
-      "7",
-      "21",
-      "13",
-      "5"
-     ],
-     "7694016e": [
-      "3",
-      "3",
-      "0",
-      "16",
-      "6",
-      "10",
-      "12",
-      "6"
-     ],
-     "7b69ac5b": [
-      "3",
-      "3",
-      "0",
-      "13",
-      "5",
-      "8",
-      "12",
-      "7"
-     ],
-     "a3849ee0": [
-      "3",
-      "2",
-      "1",
-      "13",
-      "6",
-      "7",
-      "11",
-      "8"
-     ],
-     "55bee3e8": [
-      "3",
-      "0",
-      "3",
-      "10",
-      "10",
-      "0",
-      "9",
-      "9"
-     ],
-     "bf1de683": [
-      "2",
-      "2",
-      "2",
-      "9",
-      "5",
-      "4",
-      "8",
-      "10"
-     ],
-     "be93f41c": [
-      "2",
-      "2",
-      "2",
-      "8",
-      "12",
-      "4",
-      "8",
-      "11"
-     ],
-     "5c2c9d85": [
-      "2",
-      "1",
-      "3",
-      "10",
-      "14",
-      "4",
-      "7",
-      "12"
-     ],
-     "c8bd6442": [
-      "2",
-      "1",
-      "3",
-      "6",
-      "17",
-      "11",
-      "7",
-      "13"
-     ],
-     "4d73492f": [
-      "1",
-      "2",
-      "3",
-      "10",
-      "16",
-      "6",
-      "5",
-      "14"
-     ],
-     "c5160d75": [
-      "1",
-      "1",
-      "4",
-      "5",
-      "20",
-      "15",
-      "4",
-      "15"
-     ],
-     "f1d09513": [
-      "1",
-      "0",
-      "5",
-      "7",
-      "23",
-      "16",
-      "3",
-      "16"
-     ],
-     "eeb9fed2": [
-      "0",
-      "2",
-      "4",
-      "1",
-      "9",
-      "8",
-      "2",
-      "17"
-     ],
-     "3feefb69": [
-      "0",
-      "2",
-      "4",
-      "2",
-      "17",
-      "15",
-      "2",
-      "18"
-     ],
-     "d6efd80f": [
-      "0",
-      "1",
-      "5",
-      "3",
-      "16",
-      "13",
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 2968
-   }
-  },
-  "https://www.koreaherald.com/article/10972704": {
-   "posts": [
-    "2026-12-17-0456-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "65261a4b",
-    "title_nums": [
-     "26%"
-    ],
-    "sents": {
-     "88086493": [
-      "17",
-      "13",
-      "51",
-      "01"
-     ],
-     "c266bd39": [
-      "26"
-     ],
-     "53f363ec": [
-      "229",
-      "169.5",
-      "182"
-     ],
-     "6a95be3a": [
-      "15254",
-      "50",
-      "300"
-     ],
-     "de2bfe14": [
-      "2.4",
-      "3451"
-     ],
-     "792e31db": [
-      "8.2",
-      "3.5"
-     ],
-     "41c1c038": [
-      "232.9"
-     ],
-     "2a524c62": [
-      "108",
-      "11"
-     ],
-     "6e4c732b": [
-      "6041",
-      "0.5"
-     ],
-     "1cd6bbed": [
-      "20",
-      "16.9",
-      "12",
-      "5.2"
-     ],
-     "1ee87028": [
-      "2.3",
-      "0.3"
-     ]
-    },
-    "marks": 0,
-    "chars": 2041
-   }
-  },
-  "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0556-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election": {
-   "posts": [
-    "2026-12-17-0556-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0556-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-0556-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "af7c4b8c",
-    "title_nums": [],
-    "sents": {
-     "56d61032": [
-      "18"
-     ],
-     "dd6ee522": [
-      "2"
-     ],
-     "1c6256b2": [
-      "4"
-     ],
-     "80be68c3": [
-      "100000",
-      "107000"
-     ]
-    },
-    "marks": 0,
-    "chars": 2353
-   }
-  },
-  "https://www.lemonde.fr/en/politics/article/2026/12/16/french-top-court-rejects-marine-le-pen-s-constitutional-challenge-paving-way-for-pre-election-ruling_6805768_5.html": {
-   "posts": [
-    "2026-12-17-0556-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "f90d0463",
-    "title_nums": [],
-    "sents": {
-     "12e4c783": [
-      "16"
-     ],
-     "631b20b3": [
-      "4"
-     ],
-     "edbc04a3": [
-      "530"
-     ]
-    },
-    "marks": 0,
-    "chars": 2162
-   }
-  },
-  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-0631-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "de38e03f",
-    "title_nums": [],
-    "sents": {
-     "a53cc05d": [
-      "415",
-      "5",
-      "98",
-      "1"
-     ],
-     "954cb933": [
-      "20"
-     ],
-     "7ea29e66": [
-      "4"
-     ],
-     "2636b2e3": [
-      "3"
-     ]
-    },
-    "marks": 0,
-    "chars": 5847
-   }
-  },
-  "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-0631-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "56f0a9df",
-    "title_nums": [],
-    "sents": {
-     "4c81a6bf": [
-      "9"
-     ]
-    },
-    "marks": 0,
-    "chars": 2125
-   }
-  },
-  "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto": {
-   "posts": [
-    "2026-12-17-0631-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files": {
-   "posts": [
-    "2026-12-17-0631-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/trump-epstein-files-deadline/": {
-   "posts": [
-    "2026-12-17-0631-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "c08f0ca0",
-    "title_nums": [],
-    "sents": {
-     "de439e54": [
-      "419"
-     ]
-    },
-    "marks": 0,
-    "chars": 1293
-   }
-  },
-  "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban": {
-   "posts": [
-    "2026-12-17-0631-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video": {
-   "posts": [
-    "2026-12-17-0631-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.channelnewsasia.com/business/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns-6721801": {
-   "posts": [
-    "2026-12-17-0702-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "bf25f7d2",
-    "title_nums": [
-     "3"
-    ],
-    "sents": {
-     "c5bb5ed4": [
-      "10"
-     ],
-     "cc805ecd": [
-      "17",
-      "3"
-     ],
-     "7a5067f2": [
-      "3.14",
-      "3.64",
-      "89.32",
-      "1",
-      "17"
-     ],
-     "d8f7e9f1": [
-      "3.09",
-      "3.94",
-      "81.43"
-     ],
-     "1df67d17": [
-      "3"
-     ],
-     "25e23f18": [
-      "24"
-     ],
-     "d5aa9066": [
-      "100"
-     ],
-     "00b3277c": [
-      "80",
-      "90"
-     ],
-     "cdeccceb": [
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 4512
-   }
-  },
-  "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-0702-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "fe2cf4b1",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0702-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0702-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html": {
-   "posts": [
-    "2026-12-17-0702-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2786e801",
-    "title_nums": [
-     "7.5"
-    ],
-    "sents": {
-     "9ff8fa78": [
-      "1",
-      "7.5"
-     ],
-     "7267542c": [
-      "60%",
-      "11%"
-     ],
-     "d935b91a": [
-      "3.5%"
-     ],
-     "79362c73": [
-      "210000"
-     ],
-     "359e941e": [
-      "7000"
-     ],
-     "587f020f": [
-      "90"
-     ],
-     "d3345e72": [
-      "100"
-     ],
-     "9933b008": [
-      "22",
-      "733000"
-     ],
-     "b671b0bd": [
-      "1.3"
-     ]
-    },
-    "marks": 0,
-    "chars": 3204
-   }
-  },
-  "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video": {
-   "posts": [
-    "2026-12-17-0702-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again": {
-   "posts": [
-    "2026-12-17-0702-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "98af5a49",
-    "title_nums": [],
-    "sents": {
-     "99a094a3": [
-      "17"
-     ],
-     "1e11afef": [
-      "17",
-      "10",
-      "38",
-      "17",
-      "06",
-      "20",
-      "17"
-     ],
-     "f26bbe61": [
-      "3.7%",
-      "2%"
-     ],
-     "4e533d15": [
-      "2.75%"
-     ],
-     "d110778f": [
-      "17"
-     ],
-     "b61e139e": [
-      "18"
-     ],
-     "8b132f4e": [
-      "21"
-     ],
-     "e90a7da3": [
-      "17"
-     ],
-     "04df8922": [
-      "1%",
-      "2%"
-     ],
-     "3bd0658f": [
-      "17"
-     ],
-     "89a3ed4c": [
-      "16"
-     ]
-    },
-    "marks": 0,
-    "chars": 4486
-   }
-  },
-  "https://www.japantimes.co.jp/news/2026/12/17/japan/crime-legal/japan-police-stalkers-gps-tracking/": {
-   "posts": [
-    "2026-12-17-0702-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "645c3c57",
-    "title_nums": [],
-    "sents": {
-     "6adf385b": [
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 1114
-   }
-  },
-  "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers": {
-   "posts": [
-    "2026-12-17-0702-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029": {
-   "posts": [
-    "2026-12-17-0801-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/": {
-   "posts": [
-    "2026-12-17-0801-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7516fa05",
-    "title_nums": [
-     "10.5"
-    ],
-    "sents": {
-     "734a5229": [
-      "13",
-      "10.5",
-      "30",
-      "350"
-     ],
-     "93a0181a": [
-      "2.5"
-     ],
-     "c6ca4d27": [
-      "30"
-     ],
-     "30dcb5ae": [
-      "19.9"
-     ],
-     "9888c999": [
-      "8"
-     ],
-     "e7350033": [
-      "8",
-      "266.67",
-      "616.67"
-     ],
-     "086db0d3": [
-      "15"
-     ],
-     "1d9b489e": [
-      "21"
-     ],
-     "c79a290b": [
-      "32"
-     ]
-    },
-    "marks": 0,
-    "chars": 2347
-   }
-  },
-  "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41": {
-   "posts": [
-    "2026-12-17-0801-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "aa435730",
-    "title_nums": [],
-    "sents": {
-     "70f80565": [
-      "1",
-      "3",
-      "5"
-     ],
-     "18fc9290": [
-      "391",
-      "8"
-     ],
-     "1bd16e1c": [
-      "372",
-      "93.2"
-     ],
-     "09e6208e": [
-      "7",
-      "1",
-      "4",
-      "1",
-      "1"
-     ],
-     "147ba6f0": [
-      "6",
-      "6"
-     ],
-     "a2a5efb6": [
-      "328",
-      "8",
-      "72"
-     ],
-     "cadbfedb": [
-      "160",
-      "2",
-      "30"
-     ]
-    },
-    "marks": 0,
-    "chars": 454
-   }
-  },
-  "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates": {
-   "posts": [
-    "2026-12-17-0801-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-0835-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7b46b39d",
-    "title_nums": [],
-    "sents": {
-     "c2ba7593": [
-      "18"
-     ]
-    },
-    "marks": 0,
-    "chars": 3404
-   }
-  },
-  "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe": {
-   "posts": [
-    "2026-12-17-0835-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.straitstimes.com/asia/australianz/not-my-finest-moment-new-zealand-mayor-sorry-for-threat-to-kill-journalist": {
-   "posts": [
-    "2026-12-17-0835-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "04bcf59f",
-    "title_nums": [],
-    "sents": {
-     "e4db3957": [
-      "17",
-      "10",
-      "30",
-      "17",
-      "10",
-      "57",
-      "17"
-     ],
-     "9ceff552": [
-      "17"
-     ]
-    },
-    "marks": 0,
-    "chars": 2202
-   }
-  },
-  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-0835-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "d1c38e94",
-    "title_nums": [],
-    "sents": {
-     "2b2d0a43": [
-      "13",
-      "05",
-      "838",
-      "240"
-     ],
-     "042bae25": [
-      "408.9"
-     ],
-     "c70b04ca": [
-      "24"
-     ],
-     "352930e3": [
-      "23",
-      "4000"
-     ],
-     "897b1060": [
-      "27",
-      "39"
-     ],
-     "fc15f651": [
-      "13625",
-      "4223"
-     ]
-    },
-    "marks": 0,
-    "chars": 6090
-   }
-  },
-  "https://allafrica.com/stories/202612170119.html": {
-   "posts": [
-    "2026-12-17-0835-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "33e49263",
-    "title_nums": [],
-    "sents": {
-     "bfacbf28": [
-      "330",
-      "837.9"
-     ],
-     "5bad1647": [
-      "1",
-      "05"
-     ],
-     "8eaad499": [
-      "330",
-      "408.9"
-     ],
-     "89895c9f": [
-      "1",
-      "2",
-      "429"
-     ],
-     "d2c29b07": [
-      "13",
-      "05",
-      "16"
-     ],
-     "941ab2d8": [
-      "837.9"
-     ],
-     "7483624e": [
-      "500"
-     ],
-     "446637a7": [
-      "1350"
-     ],
-     "ff5230c5": [
-      "350",
-      "500"
-     ],
-     "aaa87475": [
-      "24",
-      "600",
-      "100",
-      "500"
-     ],
-     "834727b2": [
-      "600",
-      "100"
-     ]
-    },
-    "marks": 0,
-    "chars": 5241
-   }
-  },
-  "https://allafrica.com/stories/202612170127.html": {
-   "posts": [
-    "2026-12-17-0835-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "6fc7134c",
-    "title_nums": [
-     "0.5"
-    ],
-    "sents": {
-     "50849927": [
-      "0.50",
-      "2830.75"
-     ],
-     "ce56bb6a": [
-      "2",
-      "14",
-      "1"
-     ],
-     "5deb78c3": [
-      "4061.93",
-      "1",
-      "20",
-      "4000.73",
-      "6"
-     ],
-     "8c20ee13": [
-      "1",
-      "2830.75",
-      "0.50"
-     ],
-     "064e276e": [
-      "11"
-     ],
-     "67e61a51": [
-      "4",
-      "41",
-      "75",
-      "30",
-      "30",
-      "90",
-      "75",
-      "300"
-     ],
-     "1ae07173": [
-      "13",
-      "05",
-      "16"
-     ],
-     "5bcbda73": [
-      "330",
-      "13",
-      "05",
-      "408.9"
-     ],
-     "dae705f4": [
-      "1",
-      "2",
-      "429"
-     ],
-     "06593517": [
-      "838.8",
-      "5000"
-     ],
-     "2b7c3360": [
-      "23",
-      "4000"
-     ],
-     "a4d8910c": [
-      "27",
-      "39"
-     ],
-     "2f826242": [
-      "19",
-      "3840",
-      "477",
-      "330"
-     ],
-     "b49e5c8e": [
-      "600",
-      "100",
-      "500"
-     ],
-     "834727b2": [
-      "600",
-      "100"
-     ]
-    },
-    "marks": 0,
-    "chars": 5356
-   }
-  },
-  "https://www.straitstimes.com/asia/malaysia-pm-says-bid-to-topple-government-on-hold": {
-   "posts": [
-    "2026-12-17-0835-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "650bf57f",
-    "title_nums": [],
-    "sents": {
-     "4ada6fb8": [
-      "8"
-     ],
-     "15a80668": [
-      "17",
-      "03",
-      "56",
-      "17",
-      "03",
-      "56",
-      "17"
-     ]
-    },
-    "marks": 0,
-    "chars": 2288
-   }
-  },
-  "https://www.channelnewsasia.com/asia/malaysia-anwar-plot-topple-government-failed-6722541": {
-   "posts": [
-    "2026-12-17-0835-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "a15f08ea",
-    "title_nums": [],
-    "sents": {
-     "d0cf72c6": [
-      "17"
-     ],
-     "08e7e183": [
-      "17"
-     ],
-     "7df862b6": [
-      "17"
-     ],
-     "6a4cdd60": [
-      "15"
-     ],
-     "5c1011c5": [
-      "15"
-     ]
-    },
-    "marks": 0,
-    "chars": 4327
-   }
-  },
-  "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress": {
-   "posts": [
-    "2026-12-17-0922-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates": {
-   "posts": [
-    "2026-12-17-0944-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-0944-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/norway-votes-out-nobel-peace-prize-head-after-criticism": {
-   "posts": [
-    "2026-12-17-1020-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.japantimes.co.jp/news/2026/12/17/world/politics/norway-parliament-nobel-prize-head/": {
-   "posts": [
-    "2026-12-17-1020-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5d7b3093",
-    "title_nums": [],
-    "sents": {
-     "b4869ca5": [
-      "2"
-     ],
-     "b63a6305": [
-      "1895"
-     ],
-     "710847fb": [
-      "1"
-     ],
-     "8f3a71af": [
-      "1.2"
-     ]
-    },
-    "marks": 0,
-    "chars": 2873
-   }
-  },
-  "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868": {
-   "posts": [
-    "2026-12-17-1059-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7e51f461",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867": {
-   "posts": [
-    "2026-12-17-1059-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7e51f461",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869": {
-   "posts": [
-    "2026-12-17-1059-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7e51f461",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-1059-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "80f62bff",
-    "title_nums": [],
-    "sents": {
-     "817684f8": [
-      "9",
-      "14",
-      "00"
-     ],
-     "4d40b332": [
-      "5"
-     ],
-     "23ee7e84": [
-      "228"
-     ],
-     "76fa36cd": [
-      "11"
-     ],
-     "ddde1b95": [
-      "23"
-     ],
-     "1c13131d": [
-      "20",
-      "25%"
-     ]
-    },
-    "marks": 0,
-    "chars": 5862
-   }
-  },
-  "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia": {
-   "posts": [
-    "2026-12-17-1141-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-1141-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "b45d7160",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 5792
-   }
-  },
-  "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia": {
-   "posts": [
-    "2026-12-17-1141-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2cf8ddb5",
-    "title_nums": [],
-    "sents": {
-     "8e77d3eb": [
-      "11"
-     ]
-    },
-    "marks": 0,
-    "chars": 2536
-   }
-  },
-  "https://www.straitstimes.com/asia/east-asia/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training-state-media": {
-   "posts": [
-    "2026-12-17-1141-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "a4da2ec2",
-    "title_nums": [],
-    "sents": {
-     "130c4ccf": [
-      "17",
-      "07",
-      "19",
-      "17",
-      "07",
-      "32",
-      "16"
-     ],
-     "8f95acf7": [
-      "14"
-     ]
-    },
-    "marks": 0,
-    "chars": 2975
-   }
-  },
-  "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment": {
-   "posts": [
-    "2026-12-17-1141-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html": {
-   "posts": [
-    "2026-12-17-1254-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "28defa52",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/": {
-   "posts": [
-    "2026-12-17-1335-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "b74d6998",
-    "title_nums": [
-     "2"
-    ],
-    "sents": {
-     "dc4b0525": [
-      "1.91",
-      "2"
-     ],
-     "79245fcb": [
-      "15",
-      "500"
-     ],
-     "a2d03694": [
-      "2"
-     ]
-    },
-    "marks": 0,
-    "chars": 2449
-   }
-  },
-  "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502": {
-   "posts": [
-    "2026-12-17-1335-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "619cfd50",
-    "title_nums": [
-     "3"
-    ],
-    "sents": {
-     "cb64c8d8": [
-      "3.1"
-     ],
-     "aed85b02": [
-      "3"
-     ],
-     "289a4796": [
-      "1.91",
-      "3.1"
-     ],
-     "e20c5f1e": [
-      "189",
-      "27"
-     ],
-     "c21ca98c": [
-      "5"
-     ],
-     "a934b627": [
-      "500",
-      "15"
-     ]
-    },
-    "marks": 0,
-    "chars": 3316
-   }
-  },
-  "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html": {
-   "posts": [
-    "2026-12-17-1335-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "4767e12c",
-    "title_nums": [
-     "2"
-    ],
-    "sents": {
-     "50e9e5f5": [
-      "2"
-     ],
-     "40b5a851": [
-      "1.91",
-      "2.04"
-     ],
-     "923d62fe": [
-      "24",
-      "7"
-     ],
-     "fed03a1f": [
-      "550"
-     ],
-     "54ad740d": [
-      "6",
-      "189"
-     ]
-    },
-    "marks": 0,
-    "chars": 2227
-   }
-  },
-  "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html": {
-   "posts": [
-    "2026-12-17-1335-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-1335-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.lemonde.fr/en/international/article/2026/12/17/eu-anti-graft-prosecutors-search-madrid-office-of-spanish-far-right-party-vox_6806198_4.html": {
-   "posts": [
-    "2026-12-17-1335-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "b89b791c",
-    "title_nums": [],
-    "sents": {
-     "aef5efc3": [
-      "17"
-     ],
-     "edbc04a3": [
-      "530"
-     ]
-    },
-    "marks": 0,
-    "chars": 1646
-   }
-  },
-  "https://www.politico.eu/article/eu-prosecutors-raid-vox-madrid-hq-after-seeking-lift-immunity-party-heavyweight/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
-   "posts": [
-    "2026-12-17-1335-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7fc57462",
-    "title_nums": [],
-    "sents": {
-     "1ddcb65b": [
-      "29",
-      "52"
-     ]
-    },
-    "marks": 0,
-    "chars": 2139
-   }
-  },
-  "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid": {
-   "posts": [
-    "2026-12-17-1335-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-1335-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "bebd317b",
-    "title_nums": [],
-    "sents": {
-     "56dd8339": [
-      "52",
-      "33"
-     ]
-    },
-    "marks": 0,
-    "chars": 2892
-   }
-  },
-  "http://www.africanews.com/2026/12/17/congo-suspends-tv5monde-over-report-on-probe-into-presidents-family/": {
-   "posts": [
-    "2026-12-17-1335-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "8d759d13",
-    "title_nums": [],
-    "sents": {
-     "df548330": [
-      "78"
-     ],
-     "e3fdfa31": [
-      "477"
-     ]
-    },
-    "marks": 0,
-    "chars": 1540
-   }
-  },
-  "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-1335-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "8f533036",
-    "title_nums": [],
-    "sents": {
-     "e0f03b3b": [
-      "78"
-     ],
-     "71454bef": [
-      "14"
-     ],
-     "e8658587": [
-      "17"
-     ],
-     "0e726805": [
-      "15"
-     ],
-     "60048fb3": [
-      "16"
-     ],
-     "b8a0a037": [
-      "15",
-      "446",
-      "477"
-     ],
-     "67884b58": [
-      "16",
-      "78"
-     ]
-    },
-    "marks": 0,
-    "chars": 3606
-   }
-  },
-  "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026": {
-   "posts": [
-    "2026-12-17-1335-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "aa9c166b",
-    "title_nums": [],
-    "sents": {
-     "e7bdc061": [
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 713
-   }
-  },
-  "https://www.theglobeandmail.com/business/international-business/article-us-democrat-probes-doj-fbi-jensen-huang-nvidia-chip-smuggling/": {
-   "posts": [
-    "2026-12-17-1335-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-1335-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts": {
-   "posts": [
-    "2026-12-17-1337-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-1337-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "759a7ee0",
-    "title_nums": [],
-    "sents": {
-     "77329ded": [
-      "21"
-     ],
-     "22da3730": [
-      "18",
-      "23"
-     ],
-     "d0784e36": [
-      "1000"
-     ],
-     "4871a876": [
-      "23"
-     ],
-     "967866d5": [
-      "20"
-     ]
-    },
-    "marks": 0,
-    "chars": 5779
-   }
-  },
-  "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/": {
-   "posts": [
-    "2026-12-17-1407-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "4a9cc5ec",
-    "title_nums": [
-     "13"
-    ],
-    "sents": {
-     "f91d08d6": [
-      "13"
-     ],
-     "defc7040": [
-      "13",
-      "14",
-      "15"
-     ],
-     "9db2a82d": [
-      "16"
-     ],
-     "6098972e": [
-      "20"
-     ]
-    },
-    "marks": 0,
-    "chars": 3238
-   }
-  },
-  "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html": {
-   "posts": [
-    "2026-12-17-1407-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss": {
-   "posts": [
-    "2026-12-17-1440-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "63e8af3d",
-    "title_nums": [
-     "3000"
-    ],
-    "sents": {
-     "7d726527": [
-      "3000"
-     ],
-     "28882b3b": [
-      "3028"
-     ],
-     "dc589d52": [
-      "938"
-     ],
-     "93231b4d": [
-      "700000",
-      "3"
-     ],
-     "575ea058": [
-      "104"
-     ]
-    },
-    "marks": 0,
-    "chars": 5999
-   }
-  },
-  "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government": {
-   "posts": [
-    "2026-12-17-1440-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/": {
-   "posts": [
-    "2026-12-17-1518-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "4b6a2513",
-    "title_nums": [],
-    "sents": {
-     "f1daef10": [
-      "30"
-     ],
-     "c491e2a6": [
-      "30"
-     ]
-    },
-    "marks": 0,
-    "chars": 1519
-   }
-  },
-  "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in": {
-   "posts": [
-    "2026-12-17-1518-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "72c76ba5",
-    "title_nums": [],
-    "sents": {
-     "9c208110": [
-      "10"
-     ],
-     "16248906": [
-      "16"
-     ],
-     "19d705bf": [
-      "18"
-     ],
-     "9a2c5759": [
-      "2"
-     ]
-    },
-    "marks": 0,
-    "chars": 2093
-   }
-  },
-  "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open": {
-   "posts": [
-    "2026-12-17-1518-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "3395c048",
-    "title_nums": [
-     "200"
-    ],
-    "sents": {
-     "e926ac1e": [
-      "30",
-      "200",
-      "300"
-     ],
-     "eac17850": [
-      "15",
-      "10"
-     ],
-     "52019b67": [
-      "100"
-     ],
-     "6a759da8": [
-      "1.2"
-     ],
-     "9373b109": [
-      "9000"
-     ]
-    },
-    "marks": 0,
-    "chars": 1722
-   }
-  },
-  "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-1518-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.koreaherald.com/article/10972916": {
-   "posts": [
-    "2026-12-17-1551-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "022e22c4",
-    "title_nums": [],
-    "sents": {
-     "88086493": [
-      "17",
-      "15",
-      "32",
-      "05"
-     ],
-     "1781600c": [
-      "12",
-      "8.9"
-     ],
-     "3285a624": [
-      "12"
-     ],
-     "c3dea45a": [
-      "5.8"
-     ],
-     "52737e31": [
-      "1"
-     ],
-     "a2f3a126": [
-      "181.6",
-      "56.9"
-     ],
-     "dc3a0f68": [
-      "87.7",
-      "31.5",
-      "63.4"
-     ],
-     "bfaf5e05": [
-      "13"
-     ],
-     "6fcf7e4c": [
-      "100"
-     ]
-    },
-    "marks": 0,
-    "chars": 5539
-   }
-  },
-  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877": {
-   "posts": [
-    "2026-12-17-1551-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7e51f461",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html": {
-   "posts": [
-    "2026-12-17-1628-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "8518d058",
-    "title_nums": [
-     "3350"
-    ],
-    "sents": {
-     "9f3467a6": [
-      "7%"
-     ],
-     "634a15b3": [
-      "3350"
-     ],
-     "123652bd": [
-      "7%",
-      "1"
-     ],
-     "39d843b3": [
-      "7%"
-     ],
-     "87c738ec": [
-      "18"
-     ],
-     "5d80c873": [
-      "3350",
-      "1.74"
-     ],
-     "66d6c50f": [
-      "268",
-      "154"
-     ],
-     "d9f217cd": [
-      "2.64",
-      "1.58"
-     ],
-     "4f104475": [
-      "1.46"
-     ],
-     "5318cd40": [
-      "12",
-      "13",
-      "12",
-      "13",
-      "22957"
-     ],
-     "b752786d": [
-      "1507"
-     ],
-     "e56a13db": [
-      "18"
-     ]
-    },
-    "marks": 0,
-    "chars": 6153
-   }
-  },
-  "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html": {
-   "posts": [
-    "2026-12-17-1628-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/": {
-   "posts": [
-    "2026-12-17-1628-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "c85e74e4",
-    "title_nums": [],
-    "sents": {
-     "a3f5c43c": [
-      "10"
-     ],
-     "f08822e7": [
-      "10",
-      "100"
-     ],
-     "f7166b7f": [
-      "18"
-     ],
-     "4089d7af": [
-      "35",
-      "365"
-     ]
-    },
-    "marks": 0,
-    "chars": 3489
-   }
-  },
-  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2876": {
-   "posts": [
-    "2026-12-17-1700-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7e51f461",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 0
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/fcc-loosens-anti-consolidation-rules-for-broadcast-stations": {
-   "posts": [
-    "2026-12-17-1700-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-1702-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "40359c78",
-    "title_nums": [],
-    "sents": {
-     "d9abc834": [
-      "3",
-      "0",
-      "21",
-      "12500"
-     ],
-     "4363b477": [
-      "15",
-      "12"
-     ],
-     "41629e77": [
-      "5000",
-      "1",
-      "16"
-     ],
-     "02bf1b38": [
-      "10",
-      "5"
-     ],
-     "b16b5b29": [
-      "2",
-      "1"
-     ],
-     "f4c4fd36": [
-      "2",
-      "0",
-      "16",
-      "6000"
-     ],
-     "6b7a7391": [
-      "70000",
-      "20%",
-      "6000",
-      "13000"
-     ],
-     "18f8194f": [
-      "6000"
-     ],
-     "ba2d13dc": [
-      "43000",
-      "2",
-      "2",
-      "64000",
-      "2",
-      "1"
-     ],
-     "d614f000": [
-      "5"
-     ],
-     "6e9f96ec": [
-      "23"
-     ],
-     "480eadf0": [
-      "126"
-     ],
-     "9407f8e5": [
-      "17",
-      "3",
-      "1"
-     ]
-    },
-    "marks": 0,
-    "chars": 8765
-   }
-  },
-  "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html": {
-   "posts": [
-    "2026-12-17-1738-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season": {
-   "posts": [
-    "2026-12-17-1738-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/videos/2026-12-17/democratic-senator-kim-calls-on-lutnick-to-resign-video": {
-   "posts": [
-    "2026-12-17-1738-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/": {
-   "posts": [
-    "2026-12-17-1738-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "32738c87",
-    "title_nums": [],
-    "sents": {
-     "ed1cd1e4": [
-      "45"
-     ],
-     "b3c07354": [
-      "40"
-     ],
-     "b4c0bfeb": [
-      "290",
-      "235",
-      "10"
-     ],
-     "29737791": [
-      "13"
-     ],
-     "b7312bef": [
-      "100"
-     ],
-     "4443abf3": [
-      "127000",
-      "25%"
-     ],
-     "4e153631": [
-      "127000"
-     ],
-     "7f4da724": [
-      "15%"
-     ]
-    },
-    "marks": 0,
-    "chars": 10478
-   }
-  },
-  "https://www.bloomberg.com/news/videos/2026-12-17/senator-kim-calls-for-lutnick-s-resignation-video": {
-   "posts": [
-    "2026-12-17-1738-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil": {
-   "posts": [
-    "2026-12-17-1814-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.cnbc.com/2026/12/17/trump-fires-tammy-bruce-deputy-un-ambassador.html": {
-   "posts": [
-    "2026-12-17-1814-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "ba46ebf0",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 3387
-   }
-  },
-  "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador": {
-   "posts": [
-    "2026-12-17-1814-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/": {
-   "posts": [
-    "2026-12-17-1814-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "14abab40",
-    "title_nums": [],
-    "sents": {
-     "e382c5a1": [
-      "17"
-     ],
-     "4db17c34": [
-      "99.77"
-     ]
-    },
-    "marks": 0,
-    "chars": 1052
-   }
-  },
-  "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html": {
-   "posts": [
-    "2026-12-17-1848-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "d0456b56",
-    "title_nums": [
-     "165"
-    ],
-    "sents": {
-     "888b0e41": [
-      "17.8",
-      "28.7"
-     ],
-     "3312e89e": [
-      "165"
-     ],
-     "cf761312": [
-      "500"
-     ],
-     "390131d6": [
-      "5",
-      "0"
-     ],
-     "712b81be": [
-      "15",
-      "1"
-     ],
-     "39cd0a64": [
-      "6.2%",
-      "11",
-      "25"
-     ],
-     "27defc37": [
-      "12.1%",
-      "1.1%"
-     ],
-     "a59ddeff": [
-      "2"
-     ],
-     "6e666913": [
-      "3"
-     ],
-     "17ddf409": [
-      "5"
-     ],
-     "c1cae85e": [
-      "6"
-     ],
-     "71246ec1": [
-      "7"
-     ],
-     "2f3b69a9": [
-      "8"
-     ],
-     "94ea072f": [
-      "9"
-     ],
-     "8015f66e": [
-      "10"
-     ],
-     "fdce3aa0": [
-      "11"
-     ],
-     "7e45ef9d": [
-      "12"
-     ]
-    },
-    "marks": 0,
-    "chars": 7756
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval": {
-   "posts": [
-    "2026-12-17-1848-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html": {
-   "posts": [
-    "2026-12-17-1848-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2ca4d40a",
-    "title_nums": [],
-    "sents": {
-     "e79e0ab2": [
-      "15%"
-     ],
-     "67a0255f": [
-      "20%"
-     ],
-     "dedf57e4": [
-      "22%"
-     ]
-    },
-    "marks": 0,
-    "chars": 2007
-   }
-  },
-  "https://www.channelnewsasia.com/business/anthropic-offers-scientists-up-100-million-in-grants-test-biology-conjectures-6723886": {
-   "posts": [
-    "2026-12-17-1848-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "62542608",
-    "title_nums": [
-     "100"
-    ],
-    "sents": {
-     "4e9c538b": [
-      "10"
-     ],
-     "c9bba0a6": [
-      "17",
-      "100"
-     ],
-     "0f075db4": [
-      "120000",
-      "100000"
-     ]
-    },
-    "marks": 0,
-    "chars": 2207
-   }
-  },
-  "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/": {
-   "posts": [
-    "2026-12-17-1848-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "cb7234dd",
-    "title_nums": [],
-    "sents": {
-     "8d2b4e49": [
-      "100"
-     ],
-     "86619b41": [
-      "100"
-     ],
-     "7dd4e683": [
-      "120000",
-      "20%",
-      "100000"
-     ],
-     "22658f41": [
-      "2",
-      "170000"
-     ],
-     "bc949aea": [
-      "50",
-      "100",
-      "10",
-      "21"
-     ],
-     "54a098e1": [
-      "5"
-     ]
-    },
-    "marks": 0,
-    "chars": 9107
-   }
-  },
-  "https://www.skysports.com/cricket/news/12040/13624985/asa-tribe-england-22-year-old-test-debutant-loved-every-minute-of-half-century-against-south-africa": {
-   "posts": [
-    "2026-12-17-1849-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2514242b",
-    "title_nums": [
-     "22"
-    ],
-    "sents": {
-     "9599e117": [
-      "56",
-      "7.30",
-      "8",
-      "17",
-      "18",
-      "37"
-     ],
-     "be3b37a1": [
-      "56",
-      "94",
-      "84"
-     ],
-     "b6132a98": [
-      "173",
-      "342",
-      "9"
-     ],
-     "e730443a": [
-      "24"
-     ],
-     "39fe9d9b": [
-      "22",
-      "6",
-      "75"
-     ],
-     "1b8d445b": [
-      "136"
-     ],
-     "ab2095e6": [
-      "3",
-      "80",
-      "87"
-     ],
-     "1776f736": [
-      "23",
-      "25"
-     ],
-     "12f2debd": [
-      "50",
-      "170"
-     ],
-     "78bb04bd": [
-      "342",
-      "9",
-      "7.30",
-      "8"
-     ]
-    },
-    "marks": 0,
-    "chars": 5815
-   }
-  },
-  "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss": {
-   "posts": [
-    "2026-12-17-1849-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "e93f735d",
-    "title_nums": [],
-    "sents": {
-     "59c9b2d2": [
-      "151"
-     ],
-     "3d17ef5b": [
-      "151"
-     ],
-     "2b748f17": [
-      "22",
-      "26"
-     ]
-    },
-    "marks": 0,
-    "chars": 1636
-   }
-  },
-  "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876": {
-   "posts": [
-    "2026-12-17-1900-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "4c08e11b",
-    "title_nums": [
-     "365"
-    ],
-    "sents": {
-     "e8f12934": [
-      "13"
-     ],
-     "6e8cdf82": [
-      "17",
-      "38",
-      "365"
-     ],
-     "f32d9452": [
-      "5",
-      "13",
-      "15",
-      "33",
-      "1",
-      "30"
-     ]
-    },
-    "marks": 0,
-    "chars": 2184
-   }
-  },
-  "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground": {
-   "posts": [
-    "2026-12-17-1902-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man": {
-   "posts": [
-    "2026-12-17-1902-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reserved": true
-  },
-  "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/": {
-   "posts": [
-    "2026-12-17-1932-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "d90d2a51",
-    "title_nums": [],
-    "sents": {
-     "a3b492a0": [
-      "60",
-      "50"
-     ]
-    },
-    "marks": 0,
-    "chars": 1602
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers": {
-   "posts": [
-    "2026-12-17-1932-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1": {
-   "posts": [
-    "2026-12-17-2043-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible": {
-   "posts": [
-    "2026-12-17-2043-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move": {
-   "posts": [
-    "2026-12-17-2043-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "a8f09495",
-    "title_nums": [
-     "4%"
-    ],
-    "sents": {
-     "e437f9f2": [
-      "4%"
-     ],
-     "6ead223b": [
-      "4.25%"
-     ],
-     "4534614a": [
-      "74%"
-     ],
-     "fb5522a8": [
-      "2%"
-     ],
-     "3facbb20": [
-      "5",
-      "3.75%",
-      "4%"
-     ],
-     "aae3eb15": [
-      "28"
-     ],
-     "6b06a248": [
-      "2",
-      "15"
-     ],
-     "0080c933": [
-      "2.75%"
-     ],
-     "f6947e08": [
-      "4"
-     ]
-    },
-    "marks": 0,
-    "chars": 2346
-   }
-  },
-  "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21": {
-   "posts": [
-    "2026-12-17-2043-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/": {
-   "posts": [
-    "2026-12-17-2043-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/": {
-   "posts": [
-    "2026-12-17-2144-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "e884c368",
-    "title_nums": [
-     "5"
-    ],
-    "sents": {
-     "86738e5f": [
-      "15",
-      "25",
-      "17",
-      "5"
-     ],
-     "98c0be18": [
-      "5",
-      "95",
-      "7",
-      "1",
-      "10"
-     ],
-     "844f52e8": [
-      "35.6",
-      "5.5"
-     ],
-     "ad4606a9": [
-      "5",
-      "422",
-      "24"
-     ],
-     "9a544239": [
-      "90%"
-     ],
-     "e5a1e565": [
-      "5",
-      "21",
-      "2.5",
-      "60"
-     ],
-     "0928777e": [
-      "5",
-      "1.05",
-      "1.25",
-      "30"
-     ],
-     "348a2043": [
-      "4",
-      "4",
-      "1",
-      "52"
-     ],
-     "b0bfcd5b": [
-      "5"
-     ],
-     "d6ded495": [
-      "15"
-     ],
-     "d0169c17": [
-      "2.25",
-      "84.4",
-      "45",
-      "2.25"
-     ],
-     "a636b742": [
-      "1"
-     ],
-     "db97b362": [
-      "1"
-     ],
-     "44013ca2": [
-      "1",
-      "84.4"
-     ],
-     "7eb42e53": [
-      "1"
-     ],
-     "af515b0d": [
-      "1",
-      "45"
-     ],
-     "c646f11f": [
-      "2"
-     ]
-    },
-    "marks": 0,
-    "chars": 4327
-   }
-  },
-  "https://mistral.ai/news/mistral-5/": {
-   "posts": [
-    "2026-12-17-2144-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7409b104",
-    "title_nums": [
-     "5"
-    ],
-    "sents": {
-     "e1e5f22c": [
-      "17",
-      "10",
-      "5"
-     ],
-     "8f1a47d6": [
-      "5"
-     ],
-     "453b93ff": [
-      "5",
-      "5"
-     ],
-     "58adb359": [
-      "5",
-      "1",
-      "10",
-      "95",
-      "7"
-     ],
-     "ff44e6ee": [
-      "7"
-     ],
-     "1d3eed9c": [
-      "5",
-      "422",
-      "24"
-     ],
-     "5d86aae8": [
-      "40.4",
-      "90%"
-     ],
-     "98bd2422": [
-      "5"
-     ],
-     "3ad26d8b": [
-      "1"
-     ],
-     "3bb0e576": [
-      "5"
-     ],
-     "eb6d019f": [
-      "5",
-      "2",
-      "5"
-     ],
-     "3782aae2": [
-      "5",
-      "0.21",
-      "0.025",
-      "0.60",
-      "5",
-      "0.105",
-      "0.0125",
-      "0.30"
-     ],
-     "10111aaa": [
-      "5"
-     ],
-     "00b8c45f": [
-      "5"
-     ],
-     "eab40242": [
-      "5"
-     ],
-     "086f4009": [
-      "5"
-     ],
-     "1348c600": [
-      "5"
-     ],
-     "176739b6": [
-      "200"
-     ],
-     "a782bf7c": [
-      "6%",
-      "2",
-      "60%",
-      "4",
-      "77%",
-      "5"
-     ],
-     "0bca8bfc": [
-      "4",
-      "5.5"
-     ],
-     "74adb39b": [
-      "95",
-      "5",
-      "4",
-      "15"
-     ],
-     "7213493e": [
-      "5"
-     ],
-     "8ae77b2a": [
-      "5"
-     ],
-     "acad3ba9": [
-      "1"
-     ],
-     "b3e0afb7": [
-      "301"
-     ],
-     "c891fc85": [
-      "5",
-      "45",
-      "4"
-     ],
-     "cfdc7727": [
-      "5"
-     ],
-     "780b4b10": [
-      "5"
-     ],
-     "f6947a0f": [
-      "68%",
-      "64%",
-      "4.1",
-      "1214"
-     ],
-     "2e5c37e3": [
-      "2.0",
-      "5"
-     ],
-     "19148899": [
-      "5"
-     ],
-     "cda67662": [
-      "2.0"
-     ],
-     "4bd093fa": [
-      "100",
-      "12",
-      "3"
-     ],
-     "92b61630": [
-      "5",
-      "5.5",
-      "2",
-      "1012"
-     ],
-     "8d819e71": [
-      "5",
-      "5.5"
-     ],
-     "53256913": [
-      "3"
-     ],
-     "f0b57f8c": [
-      "5"
-     ],
-     "a2c76487": [
-      "4",
-      "5.2"
-     ],
-     "36ddd614": [
-      "5"
-     ],
-     "aa9e94ef": [
-      "5",
-      "6.1"
-     ],
-     "20b81516": [
-      "5"
-     ],
-     "f2641799": [
-      "5",
-      "5.1"
-     ],
-     "8b5f514a": [
-      "5",
-      "4",
-      "5.5"
-     ],
-     "e70ff781": [
-      "3"
-     ],
-     "ee5a7519": [
-      "5",
-      "5.5",
-      "4"
-     ],
-     "8a01703f": [
-      "5"
-     ],
-     "6b293c75": [
-      "28"
-     ],
-     "9e50f0b1": [
-      "5",
-      "4"
-     ],
-     "f8ce6919": [
-      "4"
-     ],
-     "5b379bee": [
-      "5"
-     ],
-     "4e7d069c": [
-      "0.21",
-      "0.025",
-      "0.6",
-      "5",
-      "5"
-     ],
-     "d12462c7": [
-      "0.105",
-      "0.0125",
-      "0.3",
-      "5",
-      "0%"
-     ]
-    },
-    "marks": 1,
-    "chars": 12774
-   }
-  },
-  "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/": {
-   "posts": [
-    "2026-12-17-2144-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "617db736",
-    "title_nums": [],
-    "sents": {
-     "1da35ea3": [
-      "16",
-      "23",
-      "17"
-     ],
-     "475e1ec7": [
-      "87"
-     ],
-     "e20cae12": [
-      "1"
-     ],
-     "65b54893": [
-      "200",
-      "70"
-     ],
-     "f41c4f54": [
-      "11"
-     ],
-     "d6ded495": [
-      "15"
-     ],
-     "d0169c17": [
-      "2.25",
-      "84.4",
-      "45",
-      "2.25"
-     ],
-     "a636b742": [
-      "1"
-     ],
-     "db97b362": [
-      "1"
-     ],
-     "44013ca2": [
-      "1",
-      "84.4"
-     ],
-     "7eb42e53": [
-      "1"
-     ],
-     "af515b0d": [
-      "1",
-      "45"
-     ],
-     "c646f11f": [
-      "2"
-     ]
-    },
-    "marks": 0,
-    "chars": 4771
-   }
-  },
-  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": {
-   "posts": [
-    "2026-12-17-2144-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2a7de1ee",
-    "title_nums": [],
-    "sents": {
-     "d8805592": [
-      "4",
-      "1"
-     ],
-     "21429bb9": [
-      "200"
-     ]
-    },
-    "marks": 0,
-    "chars": 1298
-   }
-  },
-  "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/": {
-   "posts": [
-    "2026-12-17-2144-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "2df8e821",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 1994
-   }
-  },
-  "https://allafrica.com/stories/202612170198.html": {
-   "posts": [
-    "2026-12-17-2144-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "476cd0b7",
-    "title_nums": [],
-    "sents": {
-     "b49e5c8e": [
-      "600",
-      "100",
-      "500"
-     ],
-     "834727b2": [
-      "600",
-      "100"
-     ]
-    },
-    "marks": 0,
-    "chars": 2255
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program": {
-   "posts": [
-    "2026-12-17-2144-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/": {
-   "posts": [
-    "2026-12-17-2144-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "1949049d",
-    "title_nums": [
-     "8.9"
-    ],
-    "sents": {
-     "87e89a6d": [
-      "8.9",
-      "0.3%"
-     ],
-     "4b342c06": [
-      "1%"
-     ],
-     "65a2cf06": [
-      "100"
-     ],
-     "16c14adf": [
-      "8%"
-     ],
-     "59921ae9": [
-      "7%"
-     ]
-    },
-    "marks": 0,
-    "chars": 4925
-   }
-  },
-  "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html": {
-   "posts": [
-    "2026-12-17-2144-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theglobeandmail.com/investing/article-micron-forecasts-second-quarter-revenue-above-estimates-on-steady/": {
-   "posts": [
-    "2026-12-17-2221-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.channelnewsasia.com/business/micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates-6724116": {
-   "posts": [
-    "2026-12-17-2221-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "7cc9e432",
-    "title_nums": [],
-    "sents": {
-     "a627210a": [
-      "8",
-      "5"
-     ],
-     "5b87b1f8": [
-      "17"
-     ],
-     "4ef12a99": [
-      "68",
-      "1.5",
-      "67.64"
-     ],
-     "ee112d24": [
-      "7",
-      "17"
-     ],
-     "0a43bc00": [
-      "5"
-     ],
-     "c70f2be3": [
-      "16"
-     ],
-     "4758f7cc": [
-      "42.50",
-      "44.50",
-      "87",
-      "42.22",
-      "86.65"
-     ],
-     "d993dad4": [
-      "36"
-     ],
-     "87511b5c": [
-      "25"
-     ],
-     "c399eee3": [
-      "8.5"
-     ],
-     "7f974979": [
-      "41.8"
-     ],
-     "b285155d": [
-      "13.66",
-      "26.55",
-      "12.90"
-     ],
-     "6535d043": [
-      "11.73",
-      "119.15"
-     ]
-    },
-    "marks": 0,
-    "chars": 3952
-   }
-  },
-  "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html": {
-   "posts": [
-    "2026-12-17-2221-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "d3e191d3",
-    "title_nums": [],
-    "sents": {
-     "a4aec333": [
-      "200%",
-      "5.4%",
-      "5.19"
-     ],
-     "2b0dec7e": [
-      "13.64"
-     ],
-     "51934b4e": [
-      "86.7%",
-      "56%"
-     ],
-     "a7ccb647": [
-      "68",
-      "43.15"
-     ],
-     "b5271c9f": [
-      "67.64",
-      "42.33"
-     ],
-     "a4845774": [
-      "20%"
-     ],
-     "b91cf883": [
-      "47.2",
-      "41.19",
-      "5.24",
-      "4.60"
-     ],
-     "fccd9b11": [
-      "36"
-     ],
-     "f169b5d5": [
-      "20.9",
-      "33%"
-     ],
-     "dea90004": [
-      "8.5"
-     ],
-     "67f73d20": [
-      "25"
-     ],
-     "1dc3ae97": [
-      "100",
-      "9000"
-     ],
-     "1bb30b4e": [
-      "25"
-     ],
-     "d73ae0b6": [
-      "50%",
-      "15%"
-     ],
-     "fe492f3c": [
-      "1"
-     ],
-     "8e18cb9b": [
-      "50"
-     ]
-    },
-    "marks": 0,
-    "chars": 3923
-   }
-  },
-  "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html": {
-   "posts": [
-    "2026-12-17-2221-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theglobeandmail.com/world/video-lutnick-says-he-expects-alice-huang-to-be-indicted/": {
-   "posts": [
-    "2026-12-17-2221-2"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model": {
-   "posts": [
-    "2026-12-17-2221-3"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump": {
-   "posts": [
-    "2026-12-17-2221-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "5888b0a8",
-    "title_nums": [],
-    "sents": {},
-    "marks": 0,
-    "chars": 36
-   }
-  },
-  "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e": {
-   "posts": [
-    "2026-12-17-2221-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html": {
-   "posts": [
-    "2026-12-17-2221-4"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": {
-   "posts": [
-    "2026-12-17-2221-5"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "fdb03992",
-    "title_nums": [
-     "20"
-    ],
-    "sents": {
-     "10829089": [
-      "17",
-      "3",
-      "30"
-     ],
-     "8017cfa3": [
-      "20"
-     ],
-     "12673c46": [
-      "60"
-     ],
-     "7238d600": [
-      "202",
-      "452",
-      "2955"
-     ]
-    },
-    "marks": 0,
-    "chars": 1839
-   }
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say": {
-   "posts": [
-    "2026-12-17-2221-6"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": false
-  },
-  "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally": {
-   "posts": [
-    "2026-12-17-2247-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "ca7e1f94",
-    "title_nums": [
-     "4%"
-    ],
-    "sents": {
-     "2dc87b56": [
-      "16"
-     ],
-     "43f7606a": [
-      "18",
-      "05",
-      "39",
-      "18",
-      "05",
-      "39",
-      "17"
-     ],
-     "b7927cd1": [
-      "12%",
-      "23"
-     ],
-     "bd99fe6a": [
-      "15",
-      "50%"
-     ],
-     "de20b7d8": [
-      "500",
-      "11"
-     ],
-     "eb301264": [
-      "8%",
-      "9",
-      "10"
-     ],
-     "0adefe4d": [
-      "8%",
-      "15%"
-     ],
-     "3615a5e1": [
-      "500",
-      "4%"
-     ],
-     "996c7548": [
-      "500",
-      "223.37",
-      "3.20%",
-      "7197.45",
-      "974.92",
-      "4.16%",
-      "24423.41"
-     ],
-     "ba3ece99": [
-      "1065.60",
-      "2.22%",
-      "48982.02"
-     ],
-     "95c3eac9": [
-      "500"
-     ],
-     "744b123e": [
-      "16"
-     ],
-     "b4d8a370": [
-      "15"
-     ],
-     "261dab66": [
-      "25",
-      "32"
-     ],
-     "3bad3d47": [
-      "57"
-     ]
-    },
-    "marks": 0,
-    "chars": 4309
-   }
-  },
-  "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121": {
-   "posts": [
-    "2026-12-17-2247-1"
-   ],
-   "first": "2026-12-20T02:20:23+00:00",
-   "last": "2026-12-20T02:20:23+00:00",
-   "reachable": true,
-   "fp": {
-    "title": "09e21c8d",
-    "title_nums": [
-     "4%"
-    ],
-    "sents": {
-     "6f645652": [
-      "500",
-      "11"
-     ],
-     "0cb652cc": [
-      "12"
-     ],
-     "65d341e7": [
-      "17"
-     ],
-     "d8f3841a": [
-      "12",
-      "23"
-     ],
-     "25e23f18": [
-      "50"
-     ],
-     "de20b7d8": [
-      "500",
-      "11"
-     ],
-     "94068477": [
-      "8",
-      "9",
-      "10"
-     ],
-     "18e42ef2": [
-      "8",
-      "15"
-     ],
-     "7b2ce5b6": [
-      "500",
-      "4"
-     ],
-     "968bded9": [
-      "500",
-      "223.37",
-      "3.20",
-      "7197.45",
-      "974.92",
-      "4.16",
-      "24423.41"
-     ],
-     "20ec705d": [
-      "1065.60",
-      "2.22",
-      "48982.02"
-     ],
-     "95c3eac9": [
-      "500"
-     ],
-     "f7b3067f": [
-      "25"
-     ],
-     "d2aad580": [
-      "57"
-     ]
-    },
-    "marks": 0,
-    "chars": 5004
-   }
-  },
   "https://www.straitstimes.com/asia/australianz/how-one-obscure-hack-compromised-a-long-list-of-australian-brands": {
    "posts": [
     "2026-12-18-0237-1"
@@ -11483,7 +7368,7 @@
     "2026-12-21-0235-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "dc8c7320",
@@ -11512,7 +7397,7 @@
      ]
     },
     "marks": 0,
-    "chars": 869
+    "chars": 868
    }
   },
   "https://www.cbssports.com/nfl/news/joe-milton-injury-update-eagles-qb-high-ankle-sprain/": {
@@ -11520,7 +7405,7 @@
     "2026-12-21-0235-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "c51afa56",
@@ -11551,7 +7436,7 @@
     "2026-12-21-0304-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html": {
@@ -11559,7 +7444,7 @@
     "2026-12-21-0418-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss": {
@@ -11567,7 +7452,7 @@
     "2026-12-21-0418-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "04e3b8ee",
@@ -11625,7 +7510,7 @@
     "2026-12-21-0453-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.channelnewsasia.com/asia/philippines-marcos-nominates-vicente-sotto-vice-president-duterte-impeached-6728861": {
@@ -11633,7 +7518,7 @@
     "2026-12-21-0453-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "80d716ec",
@@ -11658,7 +7543,7 @@
     "2026-12-21-0530-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -11673,7 +7558,7 @@
     "2026-12-21-0530-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "45aa523b",
@@ -11702,7 +7587,7 @@
     "2026-12-21-0532-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "93610af2",
@@ -11761,7 +7646,7 @@
     "2026-12-21-0532-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "dad4c9a7",
@@ -11836,7 +7721,7 @@
     "2026-12-21-0628-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss": {
@@ -11844,7 +7729,7 @@
     "2026-12-21-0706-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "48e99414",
@@ -11992,7 +7877,7 @@
     "2026-12-21-0706-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "fd0aa9d7",
@@ -12126,7 +8011,7 @@
     "2026-12-21-0746-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "57083402",
@@ -12154,7 +8039,7 @@
     "2026-12-21-0746-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "692b9395",
@@ -12250,7 +8135,7 @@
      ]
     },
     "marks": 0,
-    "chars": 9891
+    "chars": 10115
    }
   },
   "https://www.scmp.com/news/world/united-states-canada/article/3378824/frankie-valli-four-seasons-lead-singer-dies-92": {
@@ -12258,7 +8143,7 @@
     "2026-12-21-0746-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92": {
@@ -12266,7 +8151,7 @@
     "2026-12-21-0746-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -12281,7 +8166,7 @@
     "2026-12-21-0746-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge": {
@@ -12289,7 +8174,7 @@
     "2026-12-21-0746-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "dea641a9",
@@ -12345,7 +8230,7 @@
     "2026-12-21-0820-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share": {
@@ -12353,7 +8238,7 @@
     "2026-12-21-0820-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-imperial-brands-6729216": {
@@ -12361,7 +8246,7 @@
     "2026-12-21-0820-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "d3b8d7f8",
@@ -12423,7 +8308,7 @@
     "2026-12-21-0856-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "b47397fa",
@@ -12480,7 +8365,7 @@
     "2026-12-21-0856-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "245e4f01",
@@ -12528,119 +8413,14 @@
     "2026-12-21-0936-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
-    "title": "0b92d51c",
+    "title": "5888b0a8",
     "title_nums": [],
-    "sents": {
-     "4096c2f0": [
-      "19",
-      "10"
-     ],
-     "3ed17e13": [
-      "100",
-      "4.7%"
-     ],
-     "218e0236": [
-      "100"
-     ],
-     "c1891f3f": [
-      "11",
-      "51"
-     ],
-     "45a7d665": [
-      "10%",
-      "1"
-     ],
-     "18c2ab83": [
-      "31"
-     ],
-     "de49e4b0": [
-      "5%",
-      "34"
-     ],
-     "a2ffcc1c": [
-      "39.77"
-     ],
-     "fdc67548": [
-      "29"
-     ],
-     "7984e40a": [
-      "5"
-     ],
-     "efd0d144": [
-      "50.1",
-      "164600"
-     ],
-     "7e43e927": [
-      "17"
-     ],
-     "3957c8f2": [
-      "29"
-     ],
-     "10d04721": [
-      "39.77",
-      "52",
-      "2.6"
-     ],
-     "c5c309bd": [
-      "15",
-      "52"
-     ],
-     "0a762bfe": [
-      "38.50",
-      "0.4335",
-      "25%"
-     ],
-     "57ccc103": [
-      "0.7%",
-      "3.5%"
-     ],
-     "49fdb3b2": [
-      "2.5%",
-      "1.8%"
-     ],
-     "75c7ca80": [
-      "1.3%"
-     ],
-     "544d4e93": [
-      "77%"
-     ],
-     "238f3d06": [
-      "100",
-      "7",
-      "0.07%",
-      "10677"
-     ],
-     "bab7e5b4": [
-      "2.8%",
-      "1.95%"
-     ],
-     "f0da1b18": [
-      "29.87"
-     ],
-     "e70d411b": [
-      "28.8"
-     ],
-     "a0831317": [
-      "5",
-      "24"
-     ],
-     "848f0ce6": [
-      "3%"
-     ],
-     "3e4bf637": [
-      "1.5%"
-     ],
-     "bbff3b69": [
-      "11",
-      "1.30",
-      "3"
-     ]
-    },
+    "sents": {},
     "marks": 0,
-    "chars": 18228
+    "chars": 36
    }
   },
   "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video": {
@@ -12648,7 +8428,7 @@
     "2026-12-21-0936-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says": {
@@ -12656,7 +8436,7 @@
     "2026-12-21-1005-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation": {
@@ -12664,7 +8444,7 @@
     "2026-12-21-1005-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html": {
@@ -12672,7 +8452,7 @@
     "2026-12-21-1005-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "56674c70",
@@ -12694,7 +8474,7 @@
     "2026-12-21-1124-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076": {
@@ -12702,7 +8482,7 @@
     "2026-12-21-1124-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "1327168f",
@@ -12727,7 +8507,7 @@
     "2026-12-21-1124-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893": {
@@ -12735,7 +8515,7 @@
     "2026-12-21-1124-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "7e51f461",
@@ -12750,7 +8530,7 @@
     "2026-12-21-1124-4"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.channelnewsasia.com/asia/thailand-rescue-bangladesh-rohingya-migrants-human-trafficking-ring-6729131": {
@@ -12758,7 +8538,7 @@
     "2026-12-21-1124-4"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "92ebdb3e",
@@ -12805,7 +8585,7 @@
     "2026-12-21-1124-4"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "14dd220e",
@@ -12864,7 +8644,7 @@
     "2026-12-21-1124-5"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "7e51f461",
@@ -12879,7 +8659,7 @@
     "2026-12-21-1155-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss": {
@@ -12887,7 +8667,7 @@
     "2026-12-21-1155-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "829a11ca",
@@ -12917,7 +8697,7 @@
     "2026-12-21-1155-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies": {
@@ -12925,7 +8705,7 @@
     "2026-12-21-1155-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -12940,7 +8720,7 @@
     "2026-12-21-1155-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "630f0c0a",
@@ -12970,7 +8750,7 @@
     "2026-12-21-1157-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "f5181bf1",
@@ -13030,7 +8810,7 @@
     "2026-12-21-1157-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "9dcd824c",
@@ -13063,7 +8843,7 @@
     "2026-12-21-1304-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961": {
@@ -13071,7 +8851,7 @@
     "2026-12-21-1340-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "d847ad66",
@@ -13114,7 +8894,7 @@
     "2026-12-21-1340-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "e072048a",
@@ -13163,7 +8943,7 @@
     "2026-12-21-1340-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bloomberg.com/news/videos/2026-12-21/israel-gives-hamas-three-months-to-disarm-or-face-action-video": {
@@ -13171,7 +8951,7 @@
     "2026-12-21-1340-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss": {
@@ -13179,7 +8959,7 @@
     "2026-12-21-1340-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "79ffbd8d",
@@ -13219,7 +8999,7 @@
     "2026-12-21-1340-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "d8f63de0",
@@ -13253,7 +9033,7 @@
     "2026-12-21-1456-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "944e8f28",
@@ -13275,7 +9055,7 @@
     "2026-12-21-1456-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "18c80894",
@@ -13298,7 +9078,7 @@
     "2026-12-21-1456-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "01272481",
@@ -13337,7 +9117,7 @@
     "2026-12-21-1456-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "96764e98",
@@ -13382,7 +9162,7 @@
     "2026-12-21-1456-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12": {
@@ -13390,7 +9170,7 @@
     "2026-12-21-1456-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "9c7e735b",
@@ -13412,15 +9192,32 @@
     "2026-12-21-1456-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
-   "reachable": false
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "56e32459",
+    "title_nums": [
+     "25"
+    ],
+    "sents": {
+     "460a34c2": [
+      "25"
+     ],
+     "d89e3163": [
+      "150",
+      "2"
+     ]
+    },
+    "marks": 0,
+    "chars": 5171
+   }
   },
   "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal": {
    "posts": [
     "2026-12-21-1459-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -13435,7 +9232,7 @@
     "2026-12-21-1530-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "ae0301e8",
@@ -13450,14 +9247,14 @@
      "f3304dd6": [
       "6"
      ],
-     "641092c8": [
+     "6b6922a5": [
       "24",
       "24",
       "20"
      ]
     },
     "marks": 0,
-    "chars": 5828
+    "chars": 5803
    }
   },
   "https://openai.com/index/gpt-ada-physics/": {
@@ -13465,7 +9262,7 @@
     "2026-12-21-1530-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "ae0301e8",
@@ -13480,14 +9277,14 @@
      "f3304dd6": [
       "6"
      ],
-     "641092c8": [
+     "6b6922a5": [
       "24",
       "24",
       "20"
      ]
     },
     "marks": 0,
-    "chars": 5828
+    "chars": 5803
    }
   },
   "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html": {
@@ -13495,7 +9292,7 @@
     "2026-12-21-1530-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "ba595e66",
@@ -13557,7 +9354,7 @@
     "2026-12-21-1530-2"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "3d2426e3",
@@ -13598,7 +9395,7 @@
     "2026-12-21-1530-3"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "298cb708",
@@ -13628,7 +9425,7 @@
     "2026-12-21-1530-4"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement": {
@@ -13636,7 +9433,7 @@
     "2026-12-21-1530-4"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -13651,7 +9448,7 @@
     "2026-12-21-1606-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": false
   },
   "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts": {
@@ -13659,7 +9456,7 @@
     "2026-12-21-1606-1"
    ],
    "first": "2026-12-23T02:20:26+00:00",
-   "last": "2026-12-23T02:20:26+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
    "reachable": true,
    "fp": {
     "title": "5888b0a8",
@@ -13667,6 +9464,2028 @@
     "sents": {},
     "marks": 0,
     "chars": 36
+   }
+  },
+  "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban": {
+   "posts": [
+    "2026-12-21-1640-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html": {
+   "posts": [
+    "2026-12-21-1640-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/": {
+   "posts": [
+    "2026-12-21-1642-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "54588ccb",
+    "title_nums": [],
+    "sents": {
+     "e8bf20f1": [
+      "8"
+     ],
+     "e69666d1": [
+      "46"
+     ],
+     "02faf897": [
+      "30"
+     ],
+     "030be538": [
+      "4"
+     ],
+     "044829ee": [
+      "18"
+     ],
+     "3e08ea75": [
+      "176"
+     ],
+     "dcb61a97": [
+      "81",
+      "51.4"
+     ]
+    },
+    "marks": 0,
+    "chars": 2097
+   }
+  },
+  "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update": {
+   "posts": [
+    "2026-12-21-1642-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat": {
+   "posts": [
+    "2026-12-21-1712-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.scmp.com/news/world/europe/article/3378895/ex-prince-andrew-tells-court-balaclava-clad-man-seemed-hostile-threat": {
+   "posts": [
+    "2026-12-21-1712-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins": {
+   "posts": [
+    "2026-12-21-1713-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "69ea9a32",
+    "title_nums": [],
+    "sents": {
+     "8ca1dc54": [
+      "10"
+     ],
+     "ab903e05": [
+      "8",
+      "6",
+      "28",
+      "7"
+     ],
+     "aacde108": [
+      "2"
+     ],
+     "ba8dd312": [
+      "21",
+      "7",
+      "1"
+     ],
+     "1a01793f": [
+      "79.7"
+     ],
+     "6f219ff9": [
+      "22",
+      "82"
+     ],
+     "de45a4a0": [
+      "47",
+      "163"
+     ],
+     "66ef904f": [
+      "225",
+      "230",
+      "221",
+      "219",
+      "2"
+     ]
+    },
+    "marks": 0,
+    "chars": 3473
+   }
+  },
+  "https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins": {
+   "posts": [
+    "2026-12-21-1713-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d4d65d19",
+    "title_nums": [],
+    "sents": {
+     "e3e74f67": [
+      "21",
+      "12",
+      "29"
+     ],
+     "16b2489c": [
+      "28",
+      "7"
+     ],
+     "e431532f": [
+      "7",
+      "8",
+      "6",
+      "11",
+      "3"
+     ],
+     "a92c19cf": [
+      "11",
+      "3",
+      "10",
+      "4"
+     ],
+     "43e2ed86": [
+      "22",
+      "82"
+     ],
+     "0ed4628a": [
+      "10"
+     ],
+     "ec511db8": [
+      "21",
+      "31",
+      "215",
+      "47"
+     ],
+     "ec176353": [
+      "14"
+     ]
+    },
+    "marks": 0,
+    "chars": 2845
+   }
+  },
+  "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": {
+   "posts": [
+    "2026-12-21-1746-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "df6b4f33",
+    "title_nums": [],
+    "sents": {
+     "6780002e": [
+      "5",
+      "25"
+     ],
+     "31b2449e": [
+      "17382"
+     ]
+    },
+    "marks": 0,
+    "chars": 2190
+   }
+  },
+  "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/": {
+   "posts": [
+    "2026-12-21-1746-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "caa10503",
+    "title_nums": [
+     "59"
+    ],
+    "sents": {
+     "59e2fc61": [
+      "42"
+     ],
+     "8288a2a0": [
+      "59"
+     ],
+     "92653dd4": [
+      "73",
+      "39"
+     ],
+     "92e31692": [
+      "2.5"
+     ],
+     "feb92648": [
+      "110"
+     ]
+    },
+    "marks": 0,
+    "chars": 4027
+   }
+  },
+  "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356": {
+   "posts": [
+    "2026-12-21-1746-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "aea72e50",
+    "title_nums": [
+     "75"
+    ],
+    "sents": {
+     "a3a67382": [
+      "10"
+     ],
+     "a8d4e4bb": [
+      "21",
+      "75"
+     ],
+     "3e9696ca": [
+      "15"
+     ],
+     "7ea031cc": [
+      "109"
+     ],
+     "68b5809e": [
+      "150"
+     ],
+     "a4a6ad03": [
+      "45",
+      "75"
+     ],
+     "a65e930a": [
+      "59",
+      "43"
+     ],
+     "6abc91a0": [
+      "70",
+      "39"
+     ],
+     "90c24d08": [
+      "177"
+     ]
+    },
+    "marks": 0,
+    "chars": 3270
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo": {
+   "posts": [
+    "2026-12-21-1746-3"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot": {
+   "posts": [
+    "2026-12-21-1746-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss": {
+   "posts": [
+    "2026-12-21-1746-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "72b33150",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 349
+   }
+  },
+  "https://www.lemonde.fr/en/international/article/2026/12/21/eu-and-uk-agree-to-delay-electric-car-tariffs_6809893_4.html": {
+   "posts": [
+    "2026-12-21-1820-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "08497e13",
+    "title_nums": [],
+    "sents": {
+     "72f365d3": [
+      "21"
+     ],
+     "d76758aa": [
+      "10%",
+      "27"
+     ],
+     "4fdbe599": [
+      "1.8",
+      "2"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 2111
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again": {
+   "posts": [
+    "2026-12-21-1820-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window/": {
+   "posts": [
+    "2026-12-21-1821-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0fc53db7",
+    "title_nums": [],
+    "sents": {
+     "a71d7d08": [
+      "21"
+     ],
+     "79c42abe": [
+      "6"
+     ],
+     "a74c4b1e": [
+      "20"
+     ],
+     "eac45656": [
+      "9"
+     ],
+     "33aa708b": [
+      "30",
+      "23"
+     ],
+     "104736f8": [
+      "8",
+      "6"
+     ],
+     "a0766b1a": [
+      "18"
+     ],
+     "b1f455c0": [
+      "14"
+     ],
+     "c09a3c1b": [
+      "16"
+     ],
+     "09111cab": [
+      "21",
+      "19",
+      "11"
+     ],
+     "d500c801": [
+      "16",
+      "89"
+     ]
+    },
+    "marks": 0,
+    "chars": 2458
+   }
+  },
+  "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week": {
+   "posts": [
+    "2026-12-21-1821-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f33e0b1f",
+    "title_nums": [],
+    "sents": {
+     "8b540937": [
+      "6"
+     ],
+     "f0a06bde": [
+      "9"
+     ],
+     "894fb23f": [
+      "30",
+      "480"
+     ],
+     "a3a6dea0": [
+      "8",
+      "6",
+      "16",
+      "24.9%"
+     ]
+    },
+    "marks": 0,
+    "chars": 1587
+   }
+  },
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
+   "posts": [
+    "2026-12-21-2003-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "134c7d3d",
+    "title_nums": [
+     "3"
+    ],
+    "sents": {
+     "daec01f0": [
+      "5.6"
+     ],
+     "b74b4b92": [
+      "5.5"
+     ],
+     "a18ab070": [
+      "3",
+      "3",
+      "3",
+      "3"
+     ],
+     "7a275d4e": [
+      "5.6"
+     ],
+     "9e79cdf2": [
+      "3"
+     ],
+     "ab290f19": [
+      "3"
+     ],
+     "3ab94ad6": [
+      "3"
+     ]
+    },
+    "marks": 0,
+    "chars": 2968
+   }
+  },
+  "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html": {
+   "posts": [
+    "2026-12-21-2003-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "c9b1e6c9",
+    "title_nums": [],
+    "sents": {
+     "8df4a0ea": [
+      "6.2"
+     ],
+     "8bac0d96": [
+      "5.6"
+     ],
+     "7da6d62c": [
+      "5.6"
+     ],
+     "49805778": [
+      "5.6",
+      "5.6",
+      "5.6"
+     ]
+    },
+    "marks": 0,
+    "chars": 4428
+   }
+  },
+  "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/": {
+   "posts": [
+    "2026-12-21-2003-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "edb23ff6",
+    "title_nums": [
+     "5.6",
+     "5.6"
+    ],
+    "sents": {
+     "c85f79c2": [
+      "5.6",
+      "5.6"
+     ],
+     "66a0c300": [
+      "5.5"
+     ],
+     "fc65c2dc": [
+      "30"
+     ],
+     "1bedca73": [
+      "5.6"
+     ],
+     "104c9f24": [
+      "5"
+     ],
+     "c5d5d164": [
+      "5.6"
+     ],
+     "0fb8c570": [
+      "8"
+     ],
+     "cac25dac": [
+      "5.5",
+      "5.5",
+      "5.6",
+      "4",
+      "5.6",
+      "2"
+     ],
+     "1f423802": [
+      "6.2",
+      "6"
+     ],
+     "92a4fb98": [
+      "2",
+      "3",
+      "4"
+     ],
+     "507adb80": [
+      "24",
+      "11",
+      "59"
+     ]
+    },
+    "marks": 0,
+    "chars": 3248
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism": {
+   "posts": [
+    "2026-12-21-2003-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/": {
+   "posts": [
+    "2026-12-21-2003-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f3f71b32",
+    "title_nums": [],
+    "sents": {
+     "5548ebcd": [
+      "19"
+     ]
+    },
+    "marks": 0,
+    "chars": 2707
+   }
+  },
+  "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models": {
+   "posts": [
+    "2026-12-21-2003-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036": {
+   "posts": [
+    "2026-12-21-2003-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3c2f333d",
+    "title_nums": [],
+    "sents": {
+     "a7bb7741": [
+      "11"
+     ],
+     "5b3512ce": [
+      "21"
+     ]
+    },
+    "marks": 0,
+    "chars": 964
+   }
+  },
+  "https://www.businessinsider.com/skydance-legal-team-leadership-memo-makan-delrahim-paramount-wbd-deal-2026-12": {
+   "posts": [
+    "2026-12-21-2003-3"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "c5498fb7",
+    "title_nums": [],
+    "sents": {
+     "82660d08": [
+      "6"
+     ]
+    },
+    "marks": 0,
+    "chars": 2563
+   }
+  },
+  "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/": {
+   "posts": [
+    "2026-12-21-2003-3"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "fd308ce3",
+    "title_nums": [],
+    "sents": {
+     "dfa07582": [
+      "18"
+     ],
+     "c375d79f": [
+      "30"
+     ],
+     "cf55be72": [
+      "12"
+     ],
+     "8cb565ac": [
+      "30"
+     ]
+    },
+    "marks": 0,
+    "chars": 6894
+   }
+  },
+  "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/": {
+   "posts": [
+    "2026-12-21-2003-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "eb9651ad",
+    "title_nums": [],
+    "sents": {
+     "a73e16f8": [
+      "27.5"
+     ]
+    },
+    "marks": 0,
+    "chars": 2981
+   }
+  },
+  "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/": {
+   "posts": [
+    "2026-12-21-2003-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7ef159fb",
+    "title_nums": [],
+    "sents": {
+     "d013744e": [
+      "10",
+      "27.5"
+     ],
+     "ec1dbfcb": [
+      "140"
+     ]
+    },
+    "marks": 0,
+    "chars": 4454
+   }
+  },
+  "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi": {
+   "posts": [
+    "2026-12-21-2003-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "a4f5d85d",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 3680
+   }
+  },
+  "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/": {
+   "posts": [
+    "2026-12-21-2003-5"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f036aabc",
+    "title_nums": [],
+    "sents": {
+     "1d3dc54c": [
+      "13"
+     ],
+     "3645fba9": [
+      "74"
+     ],
+     "bdbedf3d": [
+      "13"
+     ]
+    },
+    "marks": 0,
+    "chars": 1783
+   }
+  },
+  "https://www.lemonde.fr/en/international/article/2026/12/21/togo-opposition-leader-calls-for-protests-over-french-billionaire-bollore-s-trial_6809827_4.html": {
+   "posts": [
+    "2026-12-21-2003-5"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "eeb0b4ca",
+    "title_nums": [],
+    "sents": {
+     "b640f2b9": [
+      "13"
+     ],
+     "3645fba9": [
+      "74"
+     ],
+     "5f0be97d": [
+      "13"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 2228
+   }
+  },
+  "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12": {
+   "posts": [
+    "2026-12-21-2035-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "de3e3844",
+    "title_nums": [],
+    "sents": {
+     "db6f2bad": [
+      "9.2"
+     ],
+     "83b79685": [
+      "2.8",
+      "152"
+     ],
+     "8ab1a0ed": [
+      "31"
+     ],
+     "1655d399": [
+      "6.25",
+      "250",
+      "25"
+     ],
+     "4c54a2f9": [
+      "90%",
+      "25"
+     ],
+     "85ee8ff1": [
+      "14",
+      "2"
+     ]
+    },
+    "marks": 0,
+    "chars": 1962
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/trump-thanks-musk-executives-for-investment-account-donations": {
+   "posts": [
+    "2026-12-21-2035-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html": {
+   "posts": [
+    "2026-12-21-2035-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12": {
+   "posts": [
+    "2026-12-21-2035-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "4f101ebf",
+    "title_nums": [],
+    "sents": {
+     "c7f51d5a": [
+      "415",
+      "757",
+      "8198"
+     ]
+    },
+    "marks": 0,
+    "chars": 1540
+   }
+  },
+  "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html": {
+   "posts": [
+    "2026-12-21-2035-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d36179ae",
+    "title_nums": [],
+    "sents": {
+     "9af76e7b": [
+      "40%",
+      "11%"
+     ],
+     "7edc721b": [
+      "2"
+     ],
+     "892b8657": [
+      "33"
+     ]
+    },
+    "marks": 0,
+    "chars": 4649
+   }
+  },
+  "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/": {
+   "posts": [
+    "2026-12-21-2035-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0446494a",
+    "title_nums": [],
+    "sents": {
+     "e1dab9b0": [
+      "21",
+      "42000"
+     ],
+     "3575ff28": [
+      "23",
+      "2.6"
+     ]
+    },
+    "marks": 0,
+    "chars": 5089
+   }
+  },
+  "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/": {
+   "posts": [
+    "2026-12-21-2112-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "6c624e35",
+    "title_nums": [
+     "16"
+    ],
+    "sents": {
+     "54a0c095": [
+      "16"
+     ],
+     "2022f713": [
+      "13",
+      "13"
+     ],
+     "3bd38240": [
+      "3"
+     ],
+     "f67b2604": [
+      "76"
+     ],
+     "22d25b7e": [
+      "26",
+      "39",
+      "229"
+     ],
+     "44fc258b": [
+      "2",
+      "2"
+     ],
+     "8ffdb471": [
+      "53"
+     ],
+     "ababddf9": [
+      "31"
+     ],
+     "573b6053": [
+      "3"
+     ],
+     "bf54eb29": [
+      "4",
+      "0"
+     ],
+     "4afb6d52": [
+      "16"
+     ],
+     "2033ac82": [
+      "13"
+     ],
+     "1aa132cf": [
+      "26",
+      "24",
+      "24"
+     ]
+    },
+    "marks": 0,
+    "chars": 5712
+   }
+  },
+  "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured": {
+   "posts": [
+    "2026-12-21-2112-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ec33624f",
+    "title_nums": [],
+    "sents": {
+     "4d2e0721": [
+      "3"
+     ],
+     "9508987b": [
+      "73%",
+      "4010",
+      "35"
+     ]
+    },
+    "marks": 0,
+    "chars": 3712
+   }
+  },
+  "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window": {
+   "posts": [
+    "2026-12-21-2112-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.lemonde.fr/en/international/article/2026/12/21/lebanon-begins-legal-action-against-ex-president-aoun-over-2020-port-blast_6809959_4.html": {
+   "posts": [
+    "2026-12-21-2144-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "268f0d77",
+    "title_nums": [],
+    "sents": {
+     "883b4f17": [
+      "21"
+     ],
+     "6a4317fa": [
+      "220",
+      "6500"
+     ],
+     "0def7ffd": [
+      "30"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 3677
+   }
+  },
+  "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast": {
+   "posts": [
+    "2026-12-21-2144-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-12-21-2145-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d01e81a2",
+    "title_nums": [],
+    "sents": {
+     "cc8b8cbc": [
+      "115"
+     ],
+     "c6c6ad22": [
+      "30"
+     ],
+     "76c3e2c9": [
+      "115"
+     ],
+     "cee9c1a8": [
+      "920"
+     ],
+     "66ee8d1c": [
+      "830",
+      "958"
+     ],
+     "49436268": [
+      "207"
+     ]
+    },
+    "marks": 0,
+    "chars": 2880
+   }
+  },
+  "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end": {
+   "posts": [
+    "2026-12-21-2145-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f826c64d",
+    "title_nums": [],
+    "sents": {
+     "b4edae7d": [
+      "100",
+      "14",
+      "21",
+      "20",
+      "23",
+      "100"
+     ],
+     "e33affd9": [
+      "1",
+      "14"
+     ],
+     "cf2b834a": [
+      "10"
+     ],
+     "2f30c156": [
+      "958"
+     ],
+     "8ba28d07": [
+      "30"
+     ],
+     "6a9fb5d9": [
+      "21",
+      "20"
+     ],
+     "de6fe69b": [
+      "958"
+     ],
+     "7bb6de4a": [
+      "24"
+     ],
+     "7113f8d3": [
+      "09",
+      "30",
+      "10",
+      "20"
+     ],
+     "ac142f5e": [
+      "22",
+      "21",
+      "12"
+     ],
+     "27383ff3": [
+      "72"
+     ],
+     "9981fcdc": [
+      "72"
+     ],
+     "92a30b43": [
+      "19"
+     ],
+     "5130bced": [
+      "6"
+     ]
+    },
+    "marks": 0,
+    "chars": 8493
+   }
+  },
+  "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches": {
+   "posts": [
+    "2026-12-21-2145-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e3d9997c",
+    "title_nums": [],
+    "sents": {
+     "5e1efba6": [
+      "114",
+      "30",
+      "22",
+      "08",
+      "13",
+      "114"
+     ],
+     "65c6324d": [
+      "30",
+      "20"
+     ],
+     "fc0e7ba9": [
+      "20"
+     ],
+     "6f08c0b8": [
+      "14",
+      "12"
+     ],
+     "6d369725": [
+      "1",
+      "24"
+     ],
+     "930a447f": [
+      "21"
+     ],
+     "469106d1": [
+      "10"
+     ],
+     "ff5c64a0": [
+      "114",
+      "830"
+     ],
+     "081ecff1": [
+      "30"
+     ],
+     "cde56e3c": [
+      "20"
+     ],
+     "a02f0203": [
+      "10"
+     ],
+     "4375cdde": [
+      "20"
+     ],
+     "2ec16cf9": [
+      "6"
+     ]
+    },
+    "marks": 0,
+    "chars": 5556
+   }
+  },
+  "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform": {
+   "posts": [
+    "2026-12-21-2251-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html": {
+   "posts": [
+    "2026-12-21-2251-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "87089aad",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1452
+   }
+  },
+  "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns": {
+   "posts": [
+    "2026-12-22-0001-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/": {
+   "posts": [
+    "2026-12-22-0035-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3e634df6",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1359
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/eastern-libya-military-leader-haftar-hands-over-reigns-to-son": {
+   "posts": [
+    "2026-12-22-0110-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/": {
+   "posts": [
+    "2026-12-22-0110-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b0467401",
+    "title_nums": [],
+    "sents": {
+     "43b86689": [
+      "83"
+     ]
+    },
+    "marks": 0,
+    "chars": 1484
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss": {
+   "posts": [
+    "2026-12-22-0110-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "99158c58",
+    "title_nums": [],
+    "sents": {
+     "e5f7ce16": [
+      "12"
+     ],
+     "5f67437a": [
+      "10"
+     ],
+     "2816048a": [
+      "106"
+     ],
+     "543eb559": [
+      "6"
+     ],
+     "27fdb855": [
+      "4",
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 7672
+   }
+  },
+  "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official": {
+   "posts": [
+    "2026-12-22-0110-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks": {
+   "posts": [
+    "2026-12-22-0149-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/australianz/australia-warns-second-wave-of-cyberattacks-could-be-coming": {
+   "posts": [
+    "2026-12-22-0149-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "6c79ced9",
+    "title_nums": [],
+    "sents": {
+     "000d8739": [
+      "90"
+     ],
+     "26aec6a8": [
+      "22",
+      "06",
+      "55",
+      "22",
+      "04",
+      "59",
+      "22"
+     ],
+     "91090756": [
+      "100",
+      "130"
+     ],
+     "09bddefb": [
+      "20"
+     ],
+     "d4e6f6fe": [
+      "22"
+     ],
+     "e42e323f": [
+      "90"
+     ]
+    },
+    "marks": 0,
+    "chars": 3224
+   }
+  },
+  "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal": {
+   "posts": [
+    "2026-12-22-0150-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d77dd5d4",
+    "title_nums": [],
+    "sents": {
+     "7c0133b0": [
+      "1",
+      "21"
+     ],
+     "38fea330": [
+      "3591",
+      "58%",
+      "634",
+      "25",
+      "21"
+     ],
+     "173ec5c1": [
+      "1"
+     ],
+     "b7957f7f": [
+      "13",
+      "2820",
+      "17",
+      "9",
+      "4"
+     ],
+     "5ee82f85": [
+      "6",
+      "4",
+      "230"
+     ],
+     "b82e4102": [
+      "21",
+      "18"
+     ],
+     "9ee8ca06": [
+      "8",
+      "15",
+      "6"
+     ],
+     "02ca6f54": [
+      "31",
+      "7",
+      "18",
+      "16"
+     ],
+     "14a1fa70": [
+      "4",
+      "45",
+      "0"
+     ],
+     "282c5fae": [
+      "6",
+      "6"
+     ]
+    },
+    "marks": 0,
+    "chars": 2624
+   }
+  },
+  "https://www.cbssports.com/college-football/news/bryce-underwood-michigan-timeline-no-1-recruit-transfer-portal/": {
+   "posts": [
+    "2026-12-22-0150-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "678f6089",
+    "title_nums": [
+     "1"
+    ],
+    "sents": {
+     "c744f23c": [
+      "1"
+     ],
+     "60dd89ff": [
+      "1"
+     ],
+     "8524c966": [
+      "37.5%",
+      "142",
+      "24",
+      "13"
+     ],
+     "61af2009": [
+      "65.3%",
+      "956"
+     ],
+     "c060f8f9": [
+      "50%",
+      "63",
+      "27",
+      "9"
+     ],
+     "7a5da281": [
+      "16"
+     ],
+     "c76d9892": [
+      "13",
+      "12",
+      "1"
+     ],
+     "595e5ada": [
+      "50%",
+      "170"
+     ],
+     "86863db0": [
+      "87"
+     ],
+     "2ac47d10": [
+      "38"
+     ],
+     "99c23898": [
+      "33"
+     ],
+     "b629c82e": [
+      "8"
+     ],
+     "569f0575": [
+      "21",
+      "10"
+     ],
+     "6f52a14b": [
+      "45",
+      "0",
+      "17",
+      "86"
+     ]
+    },
+    "marks": 0,
+    "chars": 6631
+   }
+  },
+  "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/": {
+   "posts": [
+    "2026-12-22-0150-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3fe23e8b",
+    "title_nums": [],
+    "sents": {
+     "6efc99a6": [
+      "5"
+     ],
+     "ce87c0ad": [
+      "147"
+     ],
+     "71730d63": [
+      "1"
+     ],
+     "5b5bcd20": [
+      "58.3%",
+      "3591",
+      "17",
+      "16",
+      "634"
+     ],
+     "f5736ca9": [
+      "8",
+      "4"
+     ],
+     "59d1ee5c": [
+      "24"
+     ]
+    },
+    "marks": 0,
+    "chars": 7339
+   }
+  },
+  "https://www.espn.com/college-football/story/_/id/50851932/bryce-underwood-michigan-wolverines-six-fits": {
+   "posts": [
+    "2026-12-22-0150-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "a7328652",
+    "title_nums": [],
+    "sents": {
+     "2f69ef42": [
+      "1",
+      "21"
+     ],
+     "2380183f": [
+      "9",
+      "4"
+     ],
+     "fbd6d5e5": [
+      "12"
+     ],
+     "ae5bfaf0": [
+      "4"
+     ],
+     "e9612117": [
+      "2"
+     ],
+     "8ec31459": [
+      "88"
+     ]
+    },
+    "marks": 0,
+    "chars": 6427
+   }
+  },
+  "https://www.japantimes.co.jp/business/2026/12/22/companies/sony-tamron-takeover-abandon/": {
+   "posts": [
+    "2026-12-22-0301-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "73e66e3a",
+    "title_nums": [],
+    "sents": {
+     "39e429b0": [
+      "17%",
+      "3.1%"
+     ],
+     "28ecb93e": [
+      "230",
+      "1.4"
+     ]
+    },
+    "marks": 0,
+    "chars": 1769
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market": {
+   "posts": [
+    "2026-12-22-0301-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss": {
+   "posts": [
+    "2026-12-22-0301-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ee90bb7d",
+    "title_nums": [],
+    "sents": {
+     "fc4192f3": [
+      "16"
+     ],
+     "81667b62": [
+      "22"
+     ]
+    },
+    "marks": 0,
+    "chars": 302
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch": {
+   "posts": [
+    "2026-12-22-0301-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video": {
+   "posts": [
+    "2026-12-22-0301-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/": {
+   "posts": [
+    "2026-12-22-0301-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "913bd0ac",
+    "title_nums": [],
+    "sents": {
+     "9cdccad9": [
+      "16"
+     ],
+     "9adcc14e": [
+      "16",
+      "15"
+     ],
+     "8fe9e83d": [
+      "21"
+     ],
+     "fd1d7f88": [
+      "21",
+      "15"
+     ],
+     "d11b53e5": [
+      "16"
+     ],
+     "6942b043": [
+      "24",
+      "1"
+     ],
+     "28f88d25": [
+      "21"
+     ]
+    },
+    "marks": 0,
+    "chars": 1948
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack": {
+   "posts": [
+    "2026-12-22-0301-3"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921": {
+   "posts": [
+    "2026-12-22-0301-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "74a7243f",
+    "title_nums": [],
+    "sents": {
+     "8f203190": [
+      "21",
+      "22"
+     ],
+     "9ca9adb8": [
+      "22"
+     ],
+     "bc7da8b0": [
+      "57"
+     ]
+    },
+    "marks": 0,
+    "chars": 5163
+   }
+  },
+  "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces": {
+   "posts": [
+    "2026-12-22-0301-4"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "dc882806",
+    "title_nums": [],
+    "sents": {
+     "6d27e360": [
+      "21"
+     ],
+     "c4f1acf6": [
+      "22",
+      "06",
+      "40",
+      "22",
+      "12",
+      "14",
+      "22"
+     ],
+     "4f8d7515": [
+      "18"
+     ],
+     "fd46e12f": [
+      "57"
+     ],
+     "e2148073": [
+      "21"
+     ]
+    },
+    "marks": 0,
+    "chars": 4283
+   }
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video": {
+   "posts": [
+    "2026-12-22-0336-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.theglobeandmail.com/business/international-business/us-business/article-microsoft-nadella-warns-ai-making-cyberattacks-easier/": {
+   "posts": [
+    "2026-12-22-0336-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/china-tells-japan-trade-ties-require-better-political-foundation": {
+   "posts": [
+    "2026-12-22-0336-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation": {
+   "posts": [
+    "2026-12-22-0336-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ffa3a440",
+    "title_nums": [],
+    "sents": {
+     "1996c0d0": [
+      "20"
+     ],
+     "6d2bea36": [
+      "21",
+      "08",
+      "56",
+      "21",
+      "08",
+      "56",
+      "21"
+     ]
+    },
+    "marks": 0,
+    "chars": 1769
+   }
+  },
+  "https://www.espn.com/soccer/story/_/id/50851646/chelsea-sam-kerr-return-gotham-six-months-exit": {
+   "posts": [
+    "2026-12-22-0337-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "71e12a5c",
+    "title_nums": [],
+    "sents": {
+     "22b958dd": [
+      "17"
+     ],
+     "45e992c6": [
+      "180"
+     ],
+     "fba75b59": [
+      "50",
+      "90",
+      "381"
+     ],
+     "23be09df": [
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 1833
+   }
+  },
+  "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc": {
+   "posts": [
+    "2026-12-22-0337-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/": {
+   "posts": [
+    "2026-12-22-0409-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f387699c",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1285
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance": {
+   "posts": [
+    "2026-12-22-0409-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html": {
+   "posts": [
+    "2026-12-22-0409-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "aaba0023",
+    "title_nums": [],
+    "sents": {
+     "ecbd18dc": [
+      "56",
+      "42",
+      "60"
+     ],
+     "7fc941a4": [
+      "65"
+     ]
+    },
+    "marks": 0,
+    "chars": 2444
+   }
+  },
+  "https://www.theglobeandmail.com/business/article-anthropic-claude-safeguards-unauthorized-actions-ai-models/": {
+   "posts": [
+    "2026-12-22-0447-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/business/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-6730481": {
+   "posts": [
+    "2026-12-22-0447-1"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ae7933d0",
+    "title_nums": [],
+    "sents": {
+     "60e8d341": [
+      "21"
+     ],
+     "56eaf4a9": [
+      "21"
+     ],
+     "5051a48b": [
+      "14"
+     ],
+     "bd8aa8d5": [
+      "11",
+      "100"
+     ]
+    },
+    "marks": 0,
+    "chars": 4154
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss": {
+   "posts": [
+    "2026-12-22-0447-2"
+   ],
+   "first": "2026-12-24T02:21:05+00:00",
+   "last": "2026-12-24T02:21:05+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "48d65639",
+    "title_nums": [],
+    "sents": {
+     "53b74450": [
+      "1.1",
+      "713.8"
+     ]
+    },
+    "marks": 0,
+    "chars": 2319
    }
   }
  },
