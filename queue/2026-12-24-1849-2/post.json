@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-24-1849-2",
+ "batch": "2026-12-24-1849",
+ "n": 2,
+ "created": "2026-12-24T18:50:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "HBO reportedly spends $300 million on Harry Potter season one\n\nHBO · Culture\n\nThe spend on the first season comes with plans for at least six more, and the show could end up the costliest series ever made. Season one, titled Harry Potter and the Philosopher's Stone, arrives on Christmas Day.\n\nReported by The Sydney Morning Herald; Polygon.\nFull article and sources: boardread.news/s/2026-12-24-1849-2\n\nSend this on if you work in streaming or media.\n\n#hbo #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "links": [
+  "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/",
+  "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "headlines": [
+  "HBO reportedly spends $300 million on Harry Potter season one"
+ ],
+ "cover": "HBO reportedly spends $300M on Harry Potter season one",
+ "share_for": "if you work in streaming or media",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.041,
+ "figure": "$300M",
+ "company": "HBO",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Harry Potter books",
+ "orgs": [
+  "HBO"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The spend on the first season comes with plans for at least six more, and the show could end up the costliest series ever made.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Season one, titled Harry Potter and the Philosopher's Stone, arrives on Christmas Day.",
+ "supported": "05fa40457b3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Sydney Morning Herald",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Polygon",
+   "2026-12-24T17:30:18+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-24T18:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$300 million",
+    "quote": "The network is reportedly spending $300 million on the first season …",
+    "outlet": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "Culture label on a story with no culture in it"
+ ]
+}

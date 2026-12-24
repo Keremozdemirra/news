@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T01:48:26+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T01:49:46+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T02:18:05+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T18:48:54+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T18:50:49+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "headline": "OpenAI says it uses safety cases to decide when to start or pause training",
-   "claim": "H",
-   "text": "OpenAI says it uses safety cases to decide when to start or pause training",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
-   "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
-   "claim": "H",
-   "text": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-   "headline": "FCC appeals court ruling in Disney license renewal dispute",
-   "claim": "H",
-   "text": "FCC appeals court ruling in Disney license renewal dispute",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-   "headline": "ICC official says states must act now on US sanctions",
-   "claim": "H",
-   "text": "ICC official says states must act now on US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
   {
    "url": "https://businessday.ng/companies/article/sovereign-trust-sees-n5bn-off-market-block-trade/",
    "headline": "Sovereign Trust Insurance records N5bn off-market block trade",
@@ -3752,6 +3720,42 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T18:13:39+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips on Thursday",
+   "claim": "C",
+   "text": "Oil slips as Trump eases Iran supply concerns",
+   "why": "Adds Trump causation and Iran framing not in headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T18:48:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261224/p21#a261224p21",
+   "headline": "Trump says he will sign chip export controls bill despite misgivings",
+   "claim": "C",
+   "text": "Trump says he will sign chip export controls bill",
+   "why": "Drops 'despite misgivings' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T18:48:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips on Thursday",
+   "claim": "H",
+   "text": "Crude fell after Trump ruled out near-term military action on Iran, easing supply worries, but is still on track for a big annual gain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T18:48:54+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "HBO reportedly spends $300 million on Harry Potter season one",
+   "claim": "H",
+   "text": "The spend on the first season comes with plans for at least six more, and the show could end up the costliest series ever made.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T18:48:54+00:00"
   }
  ]
 }
