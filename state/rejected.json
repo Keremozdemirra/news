@@ -210,9 +210,9 @@
   "why": "repeats recent headline R56"
  },
  "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/": {
-  "at": "2026-12-24T01:47:04+00:00",
+  "at": "2026-12-24T08:23:32+00:00",
   "n": 2,
-  "why": "repeats recent headline R47"
+  "why": "repeats recent headline R59"
  },
  "https://www.straitstimes.com/asia/australianz/australian-government-services-go-dark-on-holiday-cyberattack-fears": {
   "at": "2026-12-24T02:53:12+00:00",
@@ -263,5 +263,20 @@
   "at": "2026-12-24T07:49:44+00:00",
   "n": 1,
   "why": "same event as story 6"
+ },
+ "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide": {
+  "at": "2026-12-24T08:24:45+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team": {
+  "at": "2026-12-24T08:24:45+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner": {
+  "at": "2026-12-24T08:24:45+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

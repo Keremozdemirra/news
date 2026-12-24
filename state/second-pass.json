@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T15:29:10+00:00",
-   "checked": 9,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T15:31:56+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T16:05:44+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T08:23:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T08:24:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-   "headline": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
-   "claim": "H",
-   "text": "KBW downgrades Coinbase, citing AI cyberattack risk to bitcoin",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T15:15:14+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
    "headline": "Red Cross seeks White House meeting",
@@ -3749,6 +3741,15 @@
    "text": "Kimi Antonelli becomes youngest Formula 1 world champion",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T07:51:01+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "headline": "South Korean students protest chief justice's impeachment",
+   "claim": "H",
+   "text": "About 5,000 students, by organizers' count, marched from Sinchon across the Han River to parliament as the president's approval fell.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T08:23:17+00:00"
   }
  ]
 }

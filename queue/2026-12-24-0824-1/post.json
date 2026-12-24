@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-24-0824-1",
+ "batch": "2026-12-24-0824",
+ "n": 1,
+ "created": "2026-12-24T08:25:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kimi Antonelli becomes youngest Formula 1 world champion\n\nMercedes, Kimi Antonelli · Sport\n\nMercedes driver Kimi Antonelli is Formula 1's 36th different world champion, crowned this year. Mercedes had a spectacular season.\n\nEarlier on BoardRead: On 12 Dec: Kimi Antonelli collects his F1 drivers' trophy in Shanghai.\n\nReported by Sky Sports.\nFull article and sources: boardread.news/s/2026-12-24-0824-1\n\n#mercedes #antonelli #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1"
+ ],
+ "links": [
+  "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1"
+ ],
+ "headlines": [
+  "Kimi Antonelli becomes youngest Formula 1 world champion"
+ ],
+ "cover": "Antonelli becomes youngest Formula 1 world champion",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.13,
+ "figure": "",
+ "company": "Mercedes",
+ "ticker": null,
+ "person": "Kimi Antonelli",
+ "person_role": "Italian racing driver, Mercedes Formula 1 driver",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mercedes driver Kimi Antonelli is Formula 1's 36th different world champion, crowned this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Antonelli raced into the record books this year. Mercedes had a spectacular season.",
+ "supported": "76b9c90800d7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-24T06:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-12-1543-1/",
+  "ref": "2026-12-12-1543-1",
+  "text": "On 12 Dec: Kimi Antonelli collects his F1 drivers' trophy in Shanghai."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T08:25:04+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

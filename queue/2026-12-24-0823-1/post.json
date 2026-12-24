@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-24-0823-1",
+ "batch": "2026-12-24-0823",
+ "n": 1,
+ "created": "2026-12-24T08:23:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korean students protest chief justice's impeachment\n\nAbout 5,000 students, by organizers' count, marched from Sinchon across the Han River to parliament as the president's approval fell.\n\nReported by Al Jazeera; CNA.\nFull article and sources: boardread.news/s/2026-12-24-0823-1\n\nSend this on if you follow South Korean politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321"
+ ],
+ "headlines": [
+  "South Korean students protest chief justice's impeachment"
+ ],
+ "cover": "South Korean students protest chief justice impeachment",
+ "share_for": "if you follow South Korean politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.13,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Han River bridge Seoul",
+ "orgs": [],
+ "venue": "National Assembly of South Korea",
+ "logo_names": [],
+ "dek": "About 5,000 students, by organizers' count, marched from Sinchon across the Han River to parliament as the president's approval fell.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "0239ae4dd7da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T13:00:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-24T08:07:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 6,
+    "s": "5,000",
+    "quote": "An estimated 5,000 members, according to organisers, converged in the college neighbourhood …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T08:23:53+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

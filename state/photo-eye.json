@@ -1,17 +1,5 @@
 {
  "cache": {
-  "60c53edabc4fcf156d4a": {
-   "ok": false,
-   "why": "Dim museum photo of a typewritten 1946 IMF Articles of Agreement; archival document, hard to read.",
-   "file": "Articles of Agreement of the International Monetary Fund.jpg",
-   "at": "2026-12-12T10:23:10+00:00"
-  },
-  "2f442d9da0a0f7bab582": {
-   "ok": true,
-   "why": "Official portrait of the president, who is named in the story, per the file title.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-12T10:23:35+00:00"
-  },
   "24eaa2746bf702e98f20": {
    "ok": true,
    "why": "Man in McLaren-branded hoodie at a table; file title identifies Lando Norris, the story's subject.",
@@ -8999,6 +8987,18 @@
    "why": "Bank of Japan's Kofu Branch building, a brick institution building, per file title",
    "file": "Bank of Japan Kofu Branch.jpg",
    "at": "2026-12-24T07:49:36+00:00"
+  },
+  "79a4408bf2197460b866": {
+   "ok": false,
+   "why": "Cyclist and photographer under a bridge; generic scene, not parliament or a protest.",
+   "file": "Han river bridge, Seoul - panoramio.jpg",
+   "at": "2026-12-24T08:23:25+00:00"
+  },
+  "764a54886f20978cacde": {
+   "ok": false,
+   "why": "Small driver walking beside a barrier, lost in a wide frame of grass and road.",
+   "file": "2025 Imola GP Kimi Antonelli (cropped).jpg",
+   "at": "2026-12-24T08:24:43+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 29,
-   "refused": 12,
+   "calls": 31,
+   "refused": 14,
    "error": 0
   }
  }
