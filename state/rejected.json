@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance": {
-  "at": "2026-12-23T01:55:53+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['19'], headline: drops the source's hedge ('Miles better? The running data that could help P"
- },
  "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/": {
   "at": "2026-12-23T06:44:30+00:00",
   "n": 1,
@@ -13,16 +8,6 @@
   "at": "2026-12-23T06:17:02+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/": {
-  "at": "2026-12-23T02:02:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041": {
-  "at": "2026-12-23T02:35:58+00:00",
-  "n": 1,
-  "why": "same event as story 4"
  },
  "https://fortune.com/2026/12/22/kevin-durant-loss-lifetime-nike-contract-turnaround-stock-down/": {
   "at": "2026-12-23T03:09:45+00:00",
@@ -155,7 +140,7 @@
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  },
  "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
-  "at": "2026-12-23T20:38:10+00:00",
+  "at": "2026-12-24T02:53:12+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },
@@ -278,5 +263,15 @@
   "at": "2026-12-24T01:47:04+00:00",
   "n": 2,
   "why": "repeats recent headline R47"
+ },
+ "https://www.straitstimes.com/asia/australianz/australian-government-services-go-dark-on-holiday-cyberattack-fears": {
+  "at": "2026-12-24T02:53:12+00:00",
+  "n": 2,
+  "why": "repeats recent headline R61"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video": {
+  "at": "2026-12-24T02:53:12+00:00",
+  "n": 2,
+  "why": "repeats recent headline R46"
  }
 }
