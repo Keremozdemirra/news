@@ -6,13 +6,13 @@
  "n": 1,
  "created": "2026-12-24T17:03:33+00:00",
  "tier": "instagram",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-24T17:22:07+00:00",
  "cards": [
   "cover.jpg",
   "figures.jpg"
  ],
- "caption": "South Korea's top court orders SK chairman Chey to pay ex-wife\n\nBy the numbers:\nS$917 million: SK Group chairman Chey Tae-won has to pay his former wife S$917 million.\n17.9%: The case had drawn investor attention because of Chey’s 17.9% stake in SK Inc, the main source of his wealth.\n32%: SK Inc holds a stake of about 32% in the top shareholder of chipmaker SK Hynix\n\nSource: The Straits Times, 24 Dec 2026, https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement\nFigures and lines are printed in the source article.\n\nPhoto: Seoul Institute, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.",
+ "caption": "South Korea's top court orders SK chairman Chey to pay ex-wife\n\nBy the numbers:\nS$917 million: SK Group chairman Chey Tae-won has to pay his former wife S$917 million.\n17.9%: The case had drawn investor attention because of Chey’s 17.9% stake in SK Inc, the main source of his wealth.\n32%: SK Inc holds a stake of about 32% in the top shareholder of chipmaker SK Hynix\n\nSource: The Straits Times, 24 Dec 2026, https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement\nFigures and lines are printed in the source article.\n\nPhoto: Seoul Institute, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.\n\nWritten by AI from named newsrooms.",
  "urls": [],
  "headlines": [
   "By the numbers: South Korea's top court orders SK chairman Chey to pay ex-wife"
@@ -33,5 +33,9 @@
  "refs": [
   "2026-12-24-0333-1"
  ],
- "issue": 139
+ "issue": 139,
+ "attempted": "2026-12-24T17:30:59+00:00",
+ "published": "2026-12-24T17:31:49+00:00",
+ "media_id": "18293205172288981",
+ "permalink": "https://www.instagram.com/p/DhVvp5FD3yz/"
 }
