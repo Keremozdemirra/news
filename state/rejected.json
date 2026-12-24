@@ -9,26 +9,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers": {
-  "at": "2026-12-23T15:35:25+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france": {
-  "at": "2026-12-23T15:35:25+00:00",
-  "n": 2,
-  "why": "an allegation with no response from the accused in any source: held, report: drops the source's hedge ('Florent Montacla"
- },
- "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/": {
-  "at": "2026-12-23T15:36:03+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-football/news/jaron-keawe-sagapolutele-transfer-portal-cal-qb/": {
-  "at": "2026-12-23T15:36:03+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss": {
   "at": "2026-12-23T16:00:16+00:00",
   "n": 2,
@@ -292,6 +272,11 @@
  "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances": {
   "at": "2026-12-24T15:34:52+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/": {
+  "at": "2026-12-24T15:57:58+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

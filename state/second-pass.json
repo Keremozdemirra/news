@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T23:24:47+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T23:26:16+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,51 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T15:57:43+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/imf-approves-1-6-billion-in-fresh-financing-for-ukraine",
-   "headline": "IMF board approves about $1.6 billion for Ukraine",
-   "claim": "S1",
-   "text": "The funding is meant to bolster the country's finances.",
-   "why": "source: funding bolsters finances as fact; copy: only meant to",
-   "verdict": "line dropped",
-   "at": "2026-12-22T19:54:11+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621",
-   "headline": "Italy's EU-backed AI gigafactory bid is at risk, sources say",
-   "claim": "H",
-   "text": "Italy's EU-backed AI gigafactory bid is at risk, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T19:54:11+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-   "headline": "FCC appeals ruling in Disney license renewal dispute",
-   "claim": "H",
-   "text": "FCC appeals ruling in Disney license renewal dispute",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T19:54:11+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-   "headline": "Top ICC official says states must act now on US sanctions",
-   "claim": "H",
-   "text": "Top ICC official says states must act now on US sanctions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T19:54:11+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/imf-approves-1-6-billion-in-fresh-financing-for-ukraine",
-   "headline": "IMF board approves about $1.6 billion for Ukraine",
-   "claim": "H",
-   "text": "The IMF executive board's approval bolsters Ukraine's finances after nearly five years of war.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T19:54:11+00:00"
-  },
   {
    "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
    "headline": "Mexico's antitrust authority lets Volaris and Viva merge under conditions",
@@ -3750,6 +3708,48 @@
    "text": "MUFG's main brokerage arm aims to lift Japan revenue by more than 40%",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T15:33:58+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "C",
+   "text": "Oil stays above $90 as Trump rejects immediate action",
+   "why": "Adds Trump-rejection clause the headline lacks.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T15:57:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+   "headline": "MUFG aims to lift Japan brokerage revenue by more than 40% in three years",
+   "claim": "C",
+   "text": "MUFG targets more than 40% brokerage revenue growth",
+   "why": "Drops 'Japan' and 'in three years' the headline keeps.",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T15:57:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil holds above $90",
+   "claim": "H",
+   "text": "Oil holds above $90",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:57:43+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion bid from Altria, Japan Tobacco",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion bid from Altria, Japan Tobacco",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:57:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+   "headline": "MUFG aims to lift Japan brokerage revenue by more than 40% in three years",
+   "claim": "H",
+   "text": "MUFG aims to lift Japan brokerage revenue by more than 40% in three years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T15:57:43+00:00"
   }
  ]
 }

@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T15:47:30+00:00",
-   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "urls": [
-    "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
-    "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-    "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-22T15:47:30+00:00",
-   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "urls": [
-    "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
-    "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-22T16:42:56+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
    "urls": [
@@ -349,6 +330,15 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-24T15:55:44+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
    ],
    "facts": 0,
    "kept": []
