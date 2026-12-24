@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T09:30:06+00:00",
-   "checked": 7,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T09:31:06+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T09:35:36+00:00",
    "checked": 7,
    "held": 4,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T00:07:20+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T00:07:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
-   "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "claim": "H",
-   "text": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T12:57:25+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-   "headline": "Chip stocks fall after House votes 331-0 to tighten export curbs",
-   "claim": "W",
-   "text": "Chipmakers that sell advanced AI chips to Chinese customers face tighter US export limits.",
-   "why": "Sources say House passed bill only; no effect or enactment stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-22T13:30:16+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10977710",
    "headline": "Bitcoin nears worst quarter since 2022 with 45.5% drop",
@@ -3744,6 +3727,22 @@
    "text": "Manfred says MLB has lost money seven straight years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-23T23:34:32+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "headline": "Bank of Japan releases November services producer price index",
+   "claim": "H",
+   "text": "Bank of Japan releases November services producer price index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T00:07:20+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+   "headline": "Former West Brom goalkeeper Russell Hoult dies aged 54",
+   "claim": "H",
+   "text": "Former West Brom goalkeeper Russell Hoult dies aged 54",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T00:07:43+00:00"
   }
  ]
 }
