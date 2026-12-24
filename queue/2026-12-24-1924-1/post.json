@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-24-1924-1",
+ "batch": "2026-12-24-1924",
+ "n": 1,
+ "created": "2026-12-24T19:25:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CeeDee Lamb says he has paid well over $200,000 in NFL fines\n\nDallas Cowboys, CeeDee Lamb · Sport\n\nLamb, 27, posted on social media about being fined routinely by the NFL this season. The five-time Pro Bowler is tied for the NFL lead in receptions.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-24-1924-1\n\nSend this on if you follow the Cowboys or the NFL.\n\n#dallascowboys #ceedeelamb #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000"
+ ],
+ "headlines": [
+  "CeeDee Lamb says he has paid well over $200,000 in NFL fines"
+ ],
+ "cover": "Lamb says he paid well over $200,000 in fines",
+ "share_for": "if you follow the Cowboys or the NFL",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.455,
+ "figure": "",
+ "company": "Dallas Cowboys",
+ "ticker": null,
+ "person": "CeeDee Lamb",
+ "person_role": "American NFL wide receiver, Dallas Cowboys",
+ "image_query": "AT&T Stadium",
+ "orgs": [],
+ "venue": "AT&T Stadium",
+ "logo_names": [],
+ "dek": "Dallas Cowboys wide receiver CeeDee Lamb says the NFL has fined him for every game, with the total paid well over $200,000.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lamb, 27, posted on social media about being fined routinely by the NFL this season. The five-time Pro Bowler is tied for the NFL lead in receptions.",
+ "supported": "66fada3bc901",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-24T19:05:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "$200,000",
+    "quote": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 114,
+    "s": "$200,000",
+    "quote": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 6,
+    "s": "27",
+    "quote": "… 27 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T19:25:10+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T02:18:05+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T02:58:55+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T03:35:43+00:00",
    "checked": 8,
    "held": 3,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T19:23:25+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T19:24:21+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/companies/article/sovereign-trust-sees-n5bn-off-market-block-trade/",
-   "headline": "Sovereign Trust Insurance records N5bn off-market block trade",
-   "claim": "H",
-   "text": "Sovereign Trust Insurance records N5bn off-market block trade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
-   "headline": "Trump makes Jarrod Agen White House communications director",
-   "claim": "W",
-   "text": "The White House communications staff answers to a new director with an energy policy background.",
-   "why": "Reporting line and energy-policy background are not stated in sources.",
-   "verdict": "line dropped",
-   "at": "2026-12-22T21:41:02+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/22/trump-names-jarrod-agen-as-new-communications-director_6810764_4.html",
    "headline": "Trump makes Jarrod Agen White House communications director",
@@ -3756,6 +3739,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T18:48:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips as Trump rules out immediate Iran action",
+   "claim": "H",
+   "text": "Oil slips as Trump rules out immediate Iran action",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T19:23:25+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T19:23:25+00:00"
   }
  ]
 }
