@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T16:39:39+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T16:41:37+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T17:11:54+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T09:04:39+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T09:05:01+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-   "headline": "KBW cuts Coinbase rating, citing AI cyberattack risk to bitcoin",
-   "claim": "H",
-   "text": "KBW cuts Coinbase rating, citing AI cyberattack risk to bitcoin",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T15:50:31+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "headline": "Indian nonprofit asks to block Meta's Muse on WhatsApp unless rivals join",
-   "claim": "H",
-   "text": "Indian nonprofit asks to block Meta's Muse on WhatsApp unless rivals join",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T15:50:31+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
    "headline": "Doumbouya's allies win over two-thirds of seats in Guinea's first Senate vote",
@@ -3750,6 +3734,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T08:31:24+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10980044",
+   "headline": "Goldman Sachs to buy 81.5% of Tmap Mobility for 600 billion won ($449 million)",
+   "claim": "H",
+   "text": "Goldman Sachs to buy 81.5% of Tmap Mobility for 600 billion won ($449 million)",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T09:04:39+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "headline": "US retail diesel falls below $5 a gallon for first time since July",
+   "claim": "H",
+   "text": "US retail diesel falls below $5 a gallon for first time since July",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T09:04:39+00:00"
   }
  ]
 }

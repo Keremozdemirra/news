@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T08:42:34+00:00",
-   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-    "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-22T09:16:56+00:00",
    "url": "https://www.techmeme.com/261222/p8#a261222p8",
    "urls": [
@@ -450,6 +441,16 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWxHMjgwNnhMWnQtSE9zdm5zS3BTalpoazRlVmxzX2hOYlVmcGttNThtY1NlT000b1RGV1RXcGFyMHNsTTBSbG5uTl9HQ252d2Q2dmRRd1F0N2JLMHl3LTRielRFLTIzb2ZVNHZIdC1MQVA1TW8wNUViRlBNdkQ3RjBqeWFLMktPVWVkNEZoYUE?oc=5",
     "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
     "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-24T09:02:34+00:00",
+   "url": "https://www.koreaherald.com/article/10980044",
+   "urls": [
+    "https://www.channelnewsasia.com/business/goldman-sachs-take-control-south-koreas-tmap-mobility-in-449-million-deal-6735891",
+    "https://www.koreaherald.com/article/10980044"
    ],
    "facts": 0,
    "kept": []
