@@ -153,29 +153,7 @@
    "urls": [
     "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "AI Era reported revenue of $9.0 million for the year ended Aug 31, 2026, in its 10-K filed Dec 15, 2026, against $6.4 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000414/0001663577-26-000414-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001605331 10-K filed 2026-12-15: 2025-09-01 to 2026-08-31 val 8970017; year earlier 2024-09-01 to 2025-08-31 val 6368563",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001605331/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "AI Era reported net loss of $1.9 million for the year ended Aug 31, 2026, in its 10-K filed Dec 15, 2026, against $1.5 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000414/0001663577-26-000414-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001605331 10-K filed 2026-12-15: 2025-09-01 to 2026-08-31 val -1909341; year earlier 2024-09-01 to 2025-08-31 val 1455448",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001605331/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-23T22:23:17+00:00",
@@ -262,6 +240,15 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-24T20:32:04+00:00",
+   "url": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
+   "urls": [
+    "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471"
    ],
    "facts": 0,
    "kept": []

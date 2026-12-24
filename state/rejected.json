@@ -19,11 +19,6 @@
   "n": 3,
   "why": "repeats recent headline R54"
  },
- "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html": {
-  "at": "2026-12-23T20:07:23+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
@@ -258,5 +253,10 @@
   "at": "2026-12-24T17:39:17+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon": {
+  "at": "2026-12-24T20:34:08+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

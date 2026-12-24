@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T04:09:04+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T04:45:50+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T05:21:02+00:00",
    "checked": 8,
    "held": 6,
@@ -1199,44 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T20:33:10+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T20:34:08+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-   "headline": "FCC appeals court ruling in dispute",
-   "claim": "H",
-   "text": "The appeal concerns Disney's licence renewal and adds to a wider fight over press freedom in the US.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T21:41:02+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-   "headline": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
-   "claim": "C",
-   "text": "Rangers' St Johnstone allocation cut by 1,250 tickets",
-   "why": "drops 'after pyrotechnics' cause from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T21:43:43+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-   "headline": "Manchester United consider January move for England striker Ivan Toney",
-   "claim": "H",
-   "text": "United are weighing Toney as one of several forwards they are studying while they decide how to strengthen the squad this winter.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T21:43:43+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-   "headline": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
-   "claim": "H",
-   "text": "Rangers' St Johnstone ticket allocation cut by 1,250 after pyrotechnics",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:43:43+00:00"
-  },
   {
    "url": "https://mexiconewsdaily.com/business/volaris-viva-merger/",
    "headline": "Mexico's antitrust authority approves Volaris-Viva merger with conditions",
@@ -3755,6 +3720,39 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T20:00:19+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "headline": "KPMG global bosses approve bailout of Australian business",
+   "claim": "C",
+   "text": "KPMG global bosses approve Australia unit bailout",
+   "why": "adds 'unit'; source says 'business'",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T20:33:10+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
+   "headline": "State attorneys general urge regulators to reject Dave's bank charter bid",
+   "claim": "H",
+   "text": "State attorneys general urge regulators to reject Dave's bank charter bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T20:33:10+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "headline": "KPMG global bosses approve bailout of Australian business",
+   "claim": "H",
+   "text": "KPMG global bosses approve bailout of Australian business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T20:33:10+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+   "headline": "Broncos LB Alex Singleton out until playoffs after ankle surgery, per report",
+   "claim": "H",
+   "text": "Broncos LB Alex Singleton out until playoffs after ankle surgery, per report",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T20:34:08+00:00"
   }
  ]
 }
