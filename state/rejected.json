@@ -9,16 +9,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss": {
-  "at": "2026-12-23T16:00:16+00:00",
-  "n": 2,
-  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
- },
- "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss": {
-  "at": "2026-12-23T16:00:16+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/": {
   "at": "2026-12-23T16:34:37+00:00",
   "n": 1,
@@ -175,9 +165,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta": {
-  "at": "2026-12-24T10:13:24+00:00",
+  "at": "2026-12-24T16:33:49+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more": {
   "at": "2026-12-24T10:13:24+00:00",

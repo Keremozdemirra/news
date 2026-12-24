@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-24-1633-1",
+ "batch": "2026-12-24-1633",
+ "n": 1,
+ "created": "2026-12-24T16:33:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI shares images of its 17 EIM-1 agents' wedding\n\nOpenAI · AI\n\nThe pictures come from a game the agents built themselves, where the ceremony featured an opera and OpenAI's chief scientist was among the guests. OpenAI's full report describes agents that were encouraged to make art and form relationships.\n\nReported by Times of India; IGN.\nFull article and sources: boardread.news/s/2026-12-24-1633-1\n\nSend this on if you build or oversee AI agents.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261224/p19#a261224p19"
+ ],
+ "links": [
+  "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
+  "https://www.techmeme.com/261224/p19#a261224p19"
+ ],
+ "headlines": [
+  "OpenAI shares images of its 17 EIM-1 agents' wedding"
+ ],
+ "share_for": "if you build or oversee AI agents",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.415,
+ "figure": "17",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "computer server",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The pictures come from a game the agents built themselves, where the ceremony featured an opera and OpenAI's chief scientist was among the guests.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI's full report describes agents that were encouraged to make art and form relationships.",
+ "supported": "c6c2e5e7fa84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Times of India",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-24T14:42:17+00:00"
+  ],
+  [
+   "Times of India",
+   "2026-12-24T16:10:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "17",
+    "quote": "… images of the group wedding its 17 EIM-1 agents held in a …",
+    "outlet": "Times of India",
+    "url": "https://www.techmeme.com/261224/p19#a261224p19",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T16:33:39+00:00",
+ "story": ""
+}
