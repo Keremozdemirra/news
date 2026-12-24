@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T07:09:02+00:00",
-   "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
-   "urls": [
-    "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-22T08:42:34+00:00",
    "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
    "urls": [

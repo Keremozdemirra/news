@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-24-0749-3",
+ "batch": "2026-12-24-0749",
+ "n": 3,
+ "created": "2026-12-24T07:50:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India eases disclosure rules for investment from China, neighbors\n\nThe change is meant to attract overseas capital into the country. India aims to bolster its domestic manufacturing with the looser rules, which reach investment from China and other neighboring nations.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-24-0749-3\n\nSend this on if you invest in India or sell from China.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors"
+ ],
+ "headlines": [
+  "India eases disclosure rules for investment from China, neighbors"
+ ],
+ "cover": "India eases China, neighbor investment disclosure rules",
+ "share_for": "if you invest in India or sell from China",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.401,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "factory assembly line",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The change is meant to attract overseas capital into the country.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "India aims to bolster its domestic manufacturing with the looser rules, which reach investment from China and other neighboring nations.",
+ "supported": "c867482ba9bf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-24T07:10:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T07:50:28+00:00",
+ "story": ""
+}

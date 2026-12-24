@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-24-0749-2",
+ "batch": "2026-12-24-0749",
+ "n": 2,
+ "created": "2026-12-24T07:50:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Japan Kofu Branch.jpg",
+   "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Suikotei",
+    "licence": "CC BY 4.0",
+    "file": "Bank of Japan Kofu Branch.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kofu_Branch.jpg",
+    "title": "Bank of Japan Kofu Branch",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan's Bond Market Group minutes cover December 7-8 meetings\n\nThe minutes record the twenty-fifth round of meetings held by the Bond Market Group.\n\nReported by Bank of Japan.\nFull article and sources: boardread.news/s/2026-12-24-0749-2\n\n#centralbanks #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
+ ],
+ "links": [
+  "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
+ ],
+ "headlines": [
+  "Bank of Japan's Bond Market Group minutes cover December 7-8 meetings"
+ ],
+ "cover": "Bank of Japan bond group minutes cover December talks",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Kofu Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Kofu Branch.jpg",
+ "score": 9.374,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Bank of Japan",
+ "logo_names": [],
+ "dek": "The minutes record the twenty-fifth round of meetings held by the Bond Market Group.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "e31374c48f63",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of Japan"
+ ],
+ "coverage": [
+  [
+   "Bank of Japan",
+   "2026-12-24T07:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Kofu Branch.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Kofu Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kofu_Branch.jpg",
+  "title": "Bank of Japan Kofu Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T07:50:23+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

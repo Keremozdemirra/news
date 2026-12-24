@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-24-0749-4",
+ "batch": "2026-12-24-0749",
+ "n": 4,
+ "created": "2026-12-24T07:50:34+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "APC sets 2 million vote goal for Tinubu in Oyo\n\nBola Ahmed Tinubu · Politics\n\nThe All Progressives Congress launched grassroots mobilization in Oyo and aims for 2 million votes for President Bola Ahmed Tinubu. The structure aims to deepen support for Tinubu's re-election and for APC candidates.\n\nReported by BusinessDay Nigeria.\nFull article and sources: boardread.news/s/2026-12-24-0749-4\n\n#tinubu #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/apc-inaugurates-grassroots-mobilisation-machinery-in-oyo-targets-2m-votes-for-tinubu/"
+ ],
+ "links": [
+  "https://businessday.ng/news-2/article/apc-inaugurates-grassroots-mobilisation-machinery-in-oyo-targets-2m-votes-for-tinubu/"
+ ],
+ "headlines": [
+  "APC sets 2 million vote goal for Tinubu in Oyo"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.395,
+ "figure": "2m",
+ "company": "",
+ "ticker": null,
+ "person": "Bola Ahmed Tinubu",
+ "person_role": "Nigerian president, All Progressives Congress",
+ "image_query": "",
+ "orgs": [
+  "All Progressives Congress"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The All Progressives Congress launched grassroots mobilization in Oyo and aims for 2 million votes for President Bola Ahmed Tinubu.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The structure aims to deepen support for Tinubu's re-election and for APC candidates.",
+ "supported": "dc149acf6252",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria"
+ ],
+ "coverage": [
+  [
+   "BusinessDay Nigeria",
+   "2026-12-24T07:07:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/news-2/article/apc-inaugurates-grassroots-mobilisation-machinery-in-oyo-targets-2m-votes-for-tinubu/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T07:50:34+00:00",
+ "story": ""
+}
