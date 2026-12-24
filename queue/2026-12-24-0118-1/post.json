@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-24-0118-1",
+ "batch": "2026-12-24-0118",
+ "n": 1,
+ "created": "2026-12-24T01:18:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nissan shares rise most in two years on Toyota report\n\nNissan (TSE Tokyo: 7201) · Markets\n\nNissan stock had its biggest gain in two years after Reuters cited a person familiar saying Toyota approached it about engines. Toyota offered to supply Nissan with hybrid technology, the person familiar with the matter told Reuters.\n\nReported by CNA; CNBC.\nFull article and sources: boardread.news/s/2026-12-24-0118-1\n\nSend this on if you hold Nissan shares or work with Toyota.\n\n#nissan #toyota #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136",
+  "https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-tie-up-nikkei-says-6733901",
+  "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html"
+ ],
+ "headlines": [
+  "Nissan shares rise most in two years on Toyota report"
+ ],
+ "share_for": "if you hold Nissan shares or work with Toyota",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.386,
+ "figure": "",
+ "company": "Nissan",
+ "ticker": {
+  "exchange": "TSE Tokyo",
+  "symbol": "7201"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nissan headquarters Yokohama",
+ "orgs": [
+  "Nissan",
+  "Toyota",
+  "Reuters"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nissan",
+  "Toyota"
+ ],
+ "dek": "Nissan stock had its biggest gain in two years after Reuters cited a person familiar saying Toyota approached it about engines.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Toyota offered to supply Nissan with hybrid technology, the person familiar with the matter told Reuters.",
+ "supported": "2556158187e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-23T08:43:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-23T16:07:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136",
+  "https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-tie-up-nikkei-says-6733901",
+  "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nissan",
+   "file": "Nissan brand wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Nissan",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_brand_wordmark.svg",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "name": "Toyota",
+   "file": "Toyota.svg",
+   "licence": "Public domain",
+   "creator": "Toyota Motor Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toyota.svg",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-24T01:18:19+00:00",
+ "story": ""
+}

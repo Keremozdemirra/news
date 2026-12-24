@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T10:05:03+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T10:06:17+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,25 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T01:17:28+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/people/sold-sim-cards-cleaned-hotel-rooms-and-started-oyo-at-19-ritesh-agarwal-shares-his-story-after-ipo-success-11797941580976.html",
-   "headline": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
-   "claim": "H",
-   "text": "OYO founder Ritesh Agarwal says two earlier IPO attempts failed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T13:30:16+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-draft-rules-green-taxonomy-public-input-gas-powered-electricity/",
-   "headline": "Draft guidelines offer three options for gas-fired electricity",
-   "claim": "H",
-   "text": "Draft guidelines offer three options for gas-fired electricity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T13:30:16+00:00"
-  },
   {
    "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
    "headline": "SAP proposes to buy French AI start-up Pigment, its biggest deal in 8 years",
@@ -3742,6 +3726,23 @@
    "text": "Bank of Japan releases services producer price index for November",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T00:44:06+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136",
+   "headline": "Nissan shares rise most in two years on Toyota report",
+   "claim": "S2",
+   "text": "The talks concern cooperation on engines.",
+   "why": "source hedges talks as reportedly; copy states them as fact",
+   "verdict": "line dropped",
+   "at": "2026-12-24T01:17:28+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "headline": "Bank of Japan releases November services producer price index",
+   "claim": "H",
+   "text": "Bank of Japan releases November services producer price index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T01:17:28+00:00"
   }
  ]
 }
