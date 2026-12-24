@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R47"
  },
- "https://www.straitstimes.com/asia/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai": {
-  "at": "2026-12-23T09:42:52+00:00",
-  "n": 5,
-  "why": "repeats recent headline R47"
- },
  "https://businessday.ng/news-2/article/okrika-community-bans-indecent-dressing-announces-n50000-fine-for-offenders/": {
   "at": "2026-12-23T10:15:30+00:00",
   "n": 1,
@@ -273,5 +268,15 @@
   "at": "2026-12-24T09:05:01+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta": {
+  "at": "2026-12-24T10:13:24+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more": {
+  "at": "2026-12-24T10:13:24+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
