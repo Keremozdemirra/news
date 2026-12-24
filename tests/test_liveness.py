@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest import mock
 
 from aidaily import desk, liveness, status
+from tests.busyslots import BUSY
 
 T = datetime(2026, 11, 27, 15, 0, tzinfo=timezone.utc)
 
@@ -21,7 +22,7 @@ class Base(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.n = 0
-        cfg = {**desk.CONFIG, "platforms": {"threads": True, "bluesky": True, "telegram": True, "facebook": True},
+        cfg = {**desk.CONFIG, **BUSY, "platforms": {"threads": True, "bluesky": True, "telegram": True, "facebook": True},
                "growth": {**desk.CONFIG.get("growth", {}), "shorts": True}, "token_expiry": {}}
         for p in (mock.patch.object(desk, "QUEUE", root / "queue"), mock.patch.object(desk, "STATE", root / "state"),
                   mock.patch.object(desk, "PAUSED", root / "PAUSED"), mock.patch.object(desk, "HERE", root),
@@ -92,6 +93,14 @@ class Platforms(Base):
         self.sent("threads", hours=15)  # 00:00
         self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=9)), [])
         self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=12, minute=45)), ["silent-threads"])
+
+    def test_few_slots_are_not_silence(self):
+        with mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {"instagram": [12, 15, 17], "threads": [15, 18]}}):
+            self.assertEqual(liveness.slot_silence("instagram"), 10.5)  # 17:00-22:00, 08:00-12:00, and the hour and a half
+            self.post(published=(T - timedelta(days=1)).replace(hour=17, minute=10).isoformat(timespec="seconds"))
+            self.post(platforms={"threads": {"id": "x", "at": (T - timedelta(days=1)).replace(hour=18, minute=5).isoformat()}})
+            self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=12, minute=30)), [])
+            self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=17)), ["silent-instagram", "silent-threads"])
 
     def test_a_stall_that_spans_the_night_alarms_at_the_window_start(self):
         # 1 Dec: Instagram's last feed post was 30 Nov 10:32; the old count restarted at 08:00 and saw one hour at 09:00

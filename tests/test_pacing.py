@@ -9,6 +9,7 @@ import unittest
 from unittest import mock
 
 from aidaily import desk, insights
+from tests.busyslots import BUSY
 from tests.test_desk import Tmp
 
 
@@ -26,13 +27,31 @@ def setUpModule():
     unittest.addModuleCleanup(gate.stop)
 
 
+class Shipped(Tmp):
+    """24 Dec 2026, the owner: fewer posts, the weight on YouTube. Two or three posts a day on each channel, most of them from 15 to
+    18 UTC."""
+
+    def test_each_channel_has_as_many_slots_as_its_cap(self):
+        # the slots pace a channel, not the cap (platform_room): a cap of 2 over eight slots would still send eight
+        slots = REAL["platform_slots_utc"]
+        for name, cap in {**REAL["platform_daily_max"], "instagram": REAL["instagram_feed_daily_max"]}.items():
+            self.assertEqual(len(slots[name]), cap, name)
+        self.assertEqual(slots["instagram"], [12, 15, 17])
+
+    def test_the_data_carousel_keeps_one_instagram_slot_and_the_news_two(self):
+        with mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in ("platform_slots_utc", "instagram_feed_daily_max", "data_carousel_at")}):
+            for hour, room in ((9, 0), (12, 1), (15, 1), (17, 0)):  # a Wednesday: 17:00 waits for the carousel
+                with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 2, hour, 5, tzinfo=timezone.utc)):
+                    self.assertEqual(desk.feed_room(news=True), room, hour)
+
+
 class Pacing(Tmp):
     def setUp(self):
         super().setUp()
         keys = ("platform_daily_max", "platform_slots_utc", "platform_topics", "story_repeat_hours",
                 "instagram_feed_daily_max", "bluesky_link_cards_daily_max", "platform_min_score",
                 "subject_repeat_hours", "instagram_min_score", "subject_daily_max")
-        real = mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in keys})
+        real = mock.patch.dict(desk.CONFIG, {**{k: REAL[k] for k in keys}, **BUSY})
         real.start()
         self.addCleanup(real.stop)
 

@@ -9,6 +9,7 @@ import unittest
 from unittest import mock
 
 from aidaily import desk, liveness
+from tests.busyslots import BUSY
 from tests.test_desk import Tmp
 
 REAL = json.loads(Path(__file__).resolve().parent.parent.joinpath("desk.json").read_text())
@@ -30,7 +31,7 @@ class Base(Tmp):
         super().setUp()
         keys = ("platform_daily_max", "platform_slots_utc", "platform_topics", "story_repeat_hours",
                 "instagram_feed_daily_max", "bluesky_link_cards_daily_max", "platform_min_score", "subject_repeat_hours")
-        real = mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in keys})
+        real = mock.patch.dict(desk.CONFIG, {**{k: REAL[k] for k in keys}, **BUSY})
         real.start()
         self.addCleanup(real.stop)
         self.n = 0
