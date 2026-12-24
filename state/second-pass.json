@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T06:04:22+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T06:36:00+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,35 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T21:13:09+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
-   "headline": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
-   "claim": "H",
-   "text": "Chiefs' Chris Jones says Super Bowl is far-fetched after another loss",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:49:45+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
-   "claim": "W",
-   "text": "Investors who held bitcoin through the quarter have seen its price fall around 45.5%.",
-   "why": "Quarter not over; 'held through the quarter' outruns sources.",
-   "verdict": "line dropped",
-   "at": "2026-12-22T22:19:42+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10977710",
-   "headline": "Bitcoin heads for its worst quarter since 2022, down 45.5%",
-   "claim": "C",
-   "text": "Bitcoin down 45.5% in worst quarter since 2022",
-   "why": "Drops 'heads for' hedge; states unfinished quarter as settled.",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T22:19:42+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "headline": "Bridge attacks by Russia and Ukraine rise before first Christmas ceasefire",
@@ -3750,6 +3724,30 @@
    "text": "KPMG's global leaders approve bailout of Australian business",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T21:08:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
+   "headline": "Ukrainian rights leader says Christmas ceasefire shows no sign of peace",
+   "claim": "H",
+   "text": "Ukrainian rights leader says Christmas ceasefire shows no sign of peace",
+   "why": "Source says 'no sign of lasting peace'; headline drops 'lasting'",
+   "at": "2026-12-24T21:13:09+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:13:09+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "headline": "KPMG's global leadership approves a bailout of its Australian business",
+   "claim": "H",
+   "text": "KPMG's global leadership approves a bailout of its Australian business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T21:13:09+00:00"
   }
  ]
 }
