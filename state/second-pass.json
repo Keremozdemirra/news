@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T17:11:54+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T17:12:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T17:44:38+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T09:43:05+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T09:43:53+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/",
-   "headline": "Doumbouya's allies win over two-thirds of seats in Guinea's first Senate vote",
-   "claim": "H",
-   "text": "Doumbouya's allies win over two-thirds of seats in Guinea's first Senate vote",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T15:50:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-weighs-stock-trading-ban-for-officials-after-fund-scandal",
-   "headline": "Turkey considers stock trading ban for some officials",
-   "claim": "H",
-   "text": "The idea follows a fund crisis that pulled in key bureaucrats, among them a former deputy leader of Erdogan's ruling party.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-22T15:50:31+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-   "headline": "Beirut judge issues new arrest warrants",
-   "claim": "C",
-   "text": "Beirut judge issues new arrest warrants over port blast",
-   "why": "adds 'over port blast', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "headline": "Indian nonprofit asks regulator to block Meta's Muse on WhatsApp",
-   "claim": "C",
-   "text": "Nonprofit asks India regulator to block WhatsApp Muse",
-   "why": "adds 'India' to regulator; headline lacks it",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-   "headline": "Spain's Supreme Court upholds Rubiales conviction",
-   "claim": "C",
-   "text": "Spain's top court upholds Rubiales kiss conviction",
-   "why": "adds 'kiss', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T16:15:58+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "headline": "Red Cross seeks White House meeting",
@@ -3750,6 +3706,50 @@
    "text": "US retail diesel falls below $5 a gallon for first time since July",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T09:04:39+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
+   "headline": "Seoul appeals court raises Han Hak-ja's jail term to 28 months",
+   "claim": "C",
+   "text": "Seoul court raises Han Hak-ja's jail term to 28 months",
+   "why": "drops 'appeals', broadening the court level named in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "headline": "US retail diesel falls below $5 a gallon for first time since July",
+   "claim": "W",
+   "text": "Businesses that burn diesel see relief on a cost that rose across the economy for months.",
+   "why": "Source never mentions businesses burning diesel; adds unstated beneficiaries",
+   "verdict": "line dropped",
+   "at": "2026-12-24T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "headline": "US retail diesel falls below $5 a gallon for first time since July",
+   "claim": "C",
+   "text": "US diesel falls below $5, first time since July",
+   "why": "drops 'retail', broadening the claim from retail diesel to all diesel",
+   "verdict": "cover dropped",
+   "at": "2026-12-24T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "headline": "US retail diesel falls below $5 a gallon for first time since July",
+   "claim": "H",
+   "text": "Retail diesel dipped under $5 for the first time since July, easing inflation pressure after a September record high tied to the Iran and Ukraine wars.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
+   "headline": "Adam Silver says NBA approved Las Vegas expansion before Seattle",
+   "claim": "H",
+   "text": "Adam Silver says NBA approved Las Vegas expansion before Seattle",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T09:43:53+00:00"
   }
  ]
 }

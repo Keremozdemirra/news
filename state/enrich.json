@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T09:16:56+00:00",
-   "url": "https://www.techmeme.com/261222/p8#a261222p8",
-   "urls": [
-    "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-    "https://www.techmeme.com/261222/p8#a261222p8"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-22T11:42:58+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
    "urls": [
@@ -129,8 +120,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-23T10:47:03+00:00",

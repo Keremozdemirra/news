@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-24-0943-1",
+ "batch": "2026-12-24-0943",
+ "n": 1,
+ "created": "2026-12-24T09:43:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "ink within 72 px of the left edge: 84 px at x 66 to 69, y 1018 to 1039"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Seoul appeals court raises Han Hak-ja's jail term to 28 months\n\nHan Hak-ja · Politics\n\nUnification Church leader Han Hak-ja gets 28 months in jail, up from the two years a lower court imposed. The court ruled on efforts to gain influence with the administration of former President Yoon Suk Yeol.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-24-0943-1\n\nSend this on if you follow South Korean politics.\n\n#hanhakja #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
+  "https://www.straitstimes.com/asia/seoul-court-orders-28-months-jail-for-unification-church-leader-yonhap-says"
+ ],
+ "headlines": [
+  "Seoul appeals court raises Han Hak-ja's jail term to 28 months"
+ ],
+ "share_for": "if you follow South Korean politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.582,
+ "figure": "28",
+ "company": "",
+ "ticker": null,
+ "person": "Han Hak-ja",
+ "person_role": "South Korean Unification Church leader",
+ "image_query": "courthouse Seoul",
+ "orgs": [
+  "Unification Church"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Unification Church leader Han Hak-ja gets 28 months in jail, up from the two years a lower court imposed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The court ruled on efforts to gain influence with the administration of former President Yoon Suk Yeol.",
+ "supported": "6b6a698e3f94",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-24T07:27:07+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-24T09:09:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 53,
+    "s": "28",
+    "quote": "Seoul court orders 28 months' jail for Unification Church leader.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 42,
+    "s": "28",
+    "quote": "Seoul court orders 28 months' jail for Unification Church leader.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
+  "https://www.straitstimes.com/asia/seoul-court-orders-28-months-jail-for-unification-church-leader-yonhap-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-24T09:43:33+00:00",
+ "story": ""
+}
