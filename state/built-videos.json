@@ -1816,5 +1816,119 @@
     }
    ]
   }
+ },
+ "2026-12-24-2222-1": {
+  "file": "2026-12-24-2233-trial-2026-12-24-2222-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-24T22:38:18+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.18,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.15,
+    "parts": {
+     "importance": 1.55,
+     "audience": 1.6
+    },
+    "threshold": 3.5,
+    "left": 9,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Nightscream, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: andrew.napier, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Nightscream, CC BY 3.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: andrew.napier, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.75,
+     0
+    ],
+    [
+     3.75,
+     5.79,
+     7
+    ],
+    [
+     5.79,
+     7.73,
+     2
+    ],
+    [
+     7.73,
+     10.28,
+     8
+    ],
+    [
+     10.28,
+     12.94,
+     3
+    ],
+    [
+     12.94,
+     16.18,
+     1
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:A six-month truce between the US and China lifted sentiment",
+    "photo:pic2.jpg",
+    "card:Gains in megacap stocks helped as well, and Wall Street closed higher at the end of the session",
+    "photo:pic3.jpg",
+    "photo:pic1.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "New York Stock Exchange building, 20231002 171816.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Wall Street (55314253740).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "New York Stock Exchange (10197531115).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    }
+   ]
+  }
  }
 }
