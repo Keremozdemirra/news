@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-24T10:11:58+00:00",
  "publish_after": "2026-12-24T10:11:58+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 7,
  "urls": [],
@@ -26,5 +26,6 @@
   "id": "2177712116172863",
   "url": "https://www.facebook.com/2177712116172863",
   "at": "2026-12-24T10:22:16+00:00"
- }
+ },
+ "error": "too old to go out"
 }
