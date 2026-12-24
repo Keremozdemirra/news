@@ -1,11 +1,5 @@
 {
  "cache": {
-  "24eaa2746bf702e98f20": {
-   "ok": true,
-   "why": "Man in McLaren-branded hoodie at a table; file title identifies Lando Norris, the story's subject.",
-   "file": "Lando Norris Formula 1 Driver (49379469418) (cropped) (cropped).jpg",
-   "at": "2026-12-12T11:32:55+00:00"
-  },
   "3936d36aeff7172a9279": {
    "ok": true,
    "why": "Head-and-shoulders portrait of man in navy suit, file title identifies him as Bart De Wever, the story's subject",
@@ -8999,6 +8993,12 @@
    "why": "Small driver walking beside a barrier, lost in a wide frame of grass and road.",
    "file": "2025 Imola GP Kimi Antonelli (cropped).jpg",
    "at": "2026-12-24T08:24:43+00:00"
+  },
+  "055aa6928650ff2b6e77": {
+   "ok": false,
+   "why": "Carved wooden tree-trunk sculpture on grass; no tennis, player or Australian Open content visible.",
+   "file": "AUS Melbourne, Central Business District, Melbourne Park 016.jpg",
+   "at": "2026-12-24T08:31:33+00:00"
   }
  },
  "days": {
@@ -9073,8 +9073,8 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 31,
-   "refused": 14,
+   "calls": 32,
+   "refused": 15,
    "error": 0
   }
  }

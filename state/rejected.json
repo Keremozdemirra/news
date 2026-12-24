@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-23T08:31:06+00:00",
-  "n": 5,
-  "why": "repeats recent headline R46"
- },
  "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/": {
   "at": "2026-12-23T21:11:39+00:00",
   "n": 2,
@@ -145,7 +140,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams": {
-  "at": "2026-12-23T17:10:10+00:00",
+  "at": "2026-12-24T08:31:52+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -278,5 +273,10 @@
   "at": "2026-12-24T08:24:45+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell": {
+  "at": "2026-12-24T08:31:52+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }
