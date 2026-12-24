@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T01:11:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T01:42:34+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T01:48:26+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T18:13:06+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T18:13:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "headline": "Zelensky says a Ukrainian-made ballistic missile hit a Russian target",
-   "claim": "C",
-   "text": "Zelensky says Ukraine's ballistic missile hit Russia",
-   "why": "says hit Russia; headline says only a Russian target",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/sovereign-trust-sees-n5bn-off-market-block-trade/",
-   "headline": "Sovereign Trust Insurance records N5bn off-market block trade",
-   "claim": "C",
-   "text": "Sovereign Trust Insurance records N5bn off-market trade",
-   "why": "drops 'block'; sources say block trade",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "headline": "Trump says his library foundation signed contract to buy Red Cross headquarters",
-   "claim": "H",
-   "text": "Trump says his library foundation signed contract to buy Red Cross headquarters",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-22T21:04:49+00:00"
-  },
   {
    "url": "https://openai.com/index/openai-safety-cases-update",
    "headline": "OpenAI says it uses safety cases to decide when to start or pause training",
@@ -3753,6 +3727,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-24T17:39:51+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
+   "headline": "Imperial Brands provisionally backs US$38.5 billion Altria, Japan Tobacco bid",
+   "claim": "H",
+   "text": "Imperial Brands provisionally backs US$38.5 billion Altria, Japan Tobacco bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T18:13:06+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "HBO reportedly spends $300 million on first Harry Potter season",
+   "claim": "H",
+   "text": "HBO reportedly spends $300 million on first Harry Potter season",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-24T18:13:06+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+   "headline": "Rams keep Davante Adams on injured reserve for Seahawks game",
+   "claim": "H",
+   "text": "Adams will miss Friday's Christmas Day game, and Seattle is trying to hold the NFC's last playoff spot against Los Angeles.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T18:13:39+00:00"
   }
  ]
 }

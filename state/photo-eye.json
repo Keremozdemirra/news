@@ -1,11 +1,5 @@
 {
  "cache": {
-  "99b8609b092262c0d758": {
-   "ok": true,
-   "why": "Official portrait of Trump, the named person in the story, in a suit with flag pin.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-12T18:54:23+00:00"
-  },
   "59ee4f9b7c326c52bcc2": {
    "ok": true,
    "why": "Exterior of the Royal Palace of Brussels, a named place in the story, with hedged gardens.",
@@ -8999,6 +8993,12 @@
    "why": "SoFi Stadium exterior with signage, the Rams' home ground named in the story",
    "file": "SoFi Stadium (51133794105).jpg",
    "at": "2026-12-24T17:40:00+00:00"
+  },
+  "ab20db930d226ab8b305": {
+   "ok": true,
+   "why": "Lumen Field, Seattle's stadium where the Seahawks play, exterior view with CenturyLink signage.",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-24T18:13:44+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 48,
+   "calls": 49,
    "refused": 23,
    "error": 0
   }
