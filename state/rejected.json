@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.straitstimes.com/asia/east-asia/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai": {
-  "at": "2026-12-23T04:59:50+00:00",
-  "n": 4,
-  "why": "repeats recent headline R34"
- },
- "https://www.channelnewsasia.com/east-asia/japan-tokyo-train-derails-five-injured-6733351": {
-  "at": "2026-12-23T04:59:50+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
  "https://www.thenationalnews.com/business/2026/12/23/anthropic-ai-agents-hid-evidence-lied-and-cheated-more-than-company-knew/": {
   "at": "2026-12-23T06:16:17+00:00",
   "n": 3,
@@ -215,7 +205,7 @@
   "why": "same event as story 1"
  },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
-  "at": "2026-12-23T20:08:40+00:00",
+  "at": "2026-12-24T05:24:40+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -273,5 +263,20 @@
   "at": "2026-12-24T04:49:08+00:00",
   "n": 1,
   "why": "repeats recent headline R17"
+ },
+ "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
+  "at": "2026-12-24T05:24:01+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video": {
+  "at": "2026-12-24T05:24:01+00:00",
+  "n": 1,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026": {
+  "at": "2026-12-24T05:24:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

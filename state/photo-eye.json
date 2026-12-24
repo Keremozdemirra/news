@@ -1,17 +1,5 @@
 {
  "cache": {
-  "928ef4d0f1ea589d7e6f": {
-   "ok": true,
-   "why": "Exterior of T-Mobile Arena in Las Vegas, the place named in the story",
-   "file": "T-Mobile Arena, Las Vegas (34836465501).jpg",
-   "at": "2026-12-12T07:53:44+00:00"
-  },
-  "72c5741a32fb3b98619c": {
-   "ok": true,
-   "why": "CNPC's own headquarters building in Beijing, a tower complex beside a tree-lined road.",
-   "file": "中国石油总部.jpg",
-   "at": "2026-12-12T08:40:46+00:00"
-  },
   "b200da54777ea9964e0f": {
    "ok": false,
    "why": "Empty Scotiabank Arena concourse in Toronto; no link to Modi's visit or trade talks.",
@@ -8999,6 +8987,18 @@
    "why": "Bank of Japan's Matsuyama Branch building entrance, per file title; the institution's own building.",
    "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
    "at": "2026-12-24T04:49:34+00:00"
+  },
+  "49763821cb7d46e6da27": {
+   "ok": true,
+   "why": "Man in suit at desk with nameplate 'Hu Henghua', matching the story's named subject.",
+   "file": "胡衡华 (53287447433).jpg",
+   "at": "2026-12-24T05:23:41+00:00"
+  },
+  "f568b7932b7dab77d839": {
+   "ok": true,
+   "why": "Bank of Korea's own building with its Korean sign visible, a regional branch in Cheongju",
+   "file": "The Bank of Korea Chungbuk Branch.jpg",
+   "at": "2026-12-24T05:23:58+00:00"
   }
  },
  "days": {
@@ -9073,7 +9073,7 @@
    "error": 0
   },
   "2026-12-24": {
-   "calls": 21,
+   "calls": 23,
    "refused": 11,
    "error": 0
   }

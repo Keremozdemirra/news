@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-24-0524-1",
+ "batch": "2026-12-24-0524",
+ "n": 1,
+ "created": "2026-12-24T05:24:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's party expels ex-Chongqing mayor Hu Henghua\n\nHu Henghua · Politics\n\nHu Henghua, 63, was expelled citing graft and 'political' books after a watchdog investigation opened earlier this year. Hundreds of top officials have been purged.\n\nReported by The Japan Times; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-24-0524-1\n\n#huhenghua #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-corruption-chongqing-mayor-hu-henghua-6734266",
+  "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/",
+  "https://www.straitstimes.com/asia/east-asia/china-expels-ex-chongqing-mayor-cites-corruption-political-books"
+ ],
+ "headlines": [
+  "China's party expels ex-Chongqing mayor Hu Henghua"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "胡衡华 (53287447433).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "胡衡华 (53287447433).jpg",
+ "score": 8.545,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Hu Henghua",
+ "person_role": "Chinese politician, former mayor of Chongqing",
+ "image_query": "Chongqing skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hu Henghua, 63, was expelled citing graft and 'political' books after a watchdog investigation opened earlier this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China's discipline-enforcing and anti-graft watchdog placed Hu under investigation earlier this year. Hundreds of top officials have been purged.",
+ "supported": "3d3d15edca3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-23T12:34:43+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-23T13:25:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-24T02:24:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/",
+  "https://www.channelnewsasia.com/east-asia/china-corruption-chongqing-mayor-hu-henghua-6734266",
+  "https://www.straitstimes.com/asia/east-asia/china-expels-ex-chongqing-mayor-cites-corruption-political-books"
+ ],
+ "credit": "Photo: Governo do Estado de São Paulo, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "胡衡华 (53287447433).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Governo do Estado de São Paulo",
+  "licence": "CC BY 2.0",
+  "file": "胡衡华 (53287447433).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%E8%83%A1%E8%A1%A1%E5%8D%8E_%2853287447433%29.jpg",
+  "title": "胡衡华 (53287447433)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-24T05:24:19+00:00",
+ "story": ""
+}

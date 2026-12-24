@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-21T12:29:12+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-21T13:03:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-21T13:05:25+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T05:23:37+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-24T05:24:40+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-   "headline": "A judge issues new arrest warrants",
-   "claim": "C",
-   "text": "Judge issues new arrest warrants over Beirut port blast",
-   "why": "adds 'over Beirut port blast', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-22T14:41:56+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10977710",
    "headline": "Bitcoin heads for worst quarter since 2022, down about 45.5%",
@@ -3745,6 +3736,15 @@
    "text": "China says the US violated its WTO obligations in yearly report",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-24T04:48:30+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10979791",
+   "headline": "Bank of Korea union demands parliamentary probe of Sejong move",
+   "claim": "H",
+   "text": "Lawmakers have filed bills to ease or block the relocation, and the union kept protesting at its Seoul headquarters after a head-shaving rally.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-24T05:23:37+00:00"
   }
  ]
 }
