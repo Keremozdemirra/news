@@ -622,8 +622,8 @@ def candidates():
     """Posts that may become a Short now, best first."""
     st = _state()
     tried, seen = used_stories(st)
-    since = desk.now() - timedelta(hours=float(cfg("shorts_max_age_hours", 12)))
-    floor = float(desk.CONFIG.get("social_min_score", 0) or 0)
+    since = desk.now() - timedelta(hours=max_age(st))
+    floor = score_floor(st)
     refused = (st.get("refused") or {}).get(f"{desk.now():%Y-%m-%d}") or {}
     rows = []
     for p, _ in desk.posts():
@@ -678,9 +678,9 @@ def candidates():
     # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
     from . import videodesk
     for p in rows:
-        if PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2 and videodesk.pick(p):
+        if personnel(p) and recognised(p) < 2 and videodesk.pick(p):
             print(f"shorts: {p['id']} has its own clip but is no candidate: personnel news with no household name leading it")
-    rows = [p for p in rows if not (PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2)]
+    rows = [p for p in rows if not (personnel(p) and recognised(p) < 2)]
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0) + RECOGNISED_BONUS * recognised(p)
                              + (EFFECT_BONUS if EFFECT.search(consequence(p)) else 0)
                              + (CONSEQUENCE_BONUS if has_consequence(p) and consequence(p) else 0), p.get("published", "")), reverse=True)
@@ -755,6 +755,34 @@ EFFECT = re.compile(r"\b(?:prices?|pay|paid|costs?|cheaper|dearer|fees?|bills?|j
                     r"products?|phones?|cars?|flights?|fares?|rents?|mortgages?|savings)\b", re.I)
 PERSONNEL = re.compile(r"\b(?:appoints?|appointed|names? .{0,30}(?:as|chief|head|ceo)|steps? down|resigns?|successor|"
                        r"board|governance|strategy|reshuffle|chairman|chairwoman|chief executive)\b", re.I)
+
+
+COMPANY_ONLY = {"board", "governance", "strategy"}  # in politics these words name policy: a Pentagon cyber strategy is news
+
+
+def personnel(post):
+    """True for the strategy, governance and personnel news E128 keeps out of the Short slot. A government's strategy is not
+    (24 Dec 2026: "Pentagon releases cyber strategy", 9.38, was the day's only candidate and fell to this rule)."""
+    hits = {m.lower() for m in PERSONNEL.findall(post["headlines"][0])}
+    return bool(hits - COMPANY_ONLY if post.get("topic") == "Politics" else hits)
+
+
+def quiet(st=None):
+    """True once no Short went out for growth.shorts_quiet_hours. On 24 and 25 Dec 2026 half the usual stories came in, none
+    passed 8.8 with a picture, and the channel was silent for 36 hours. A quiet spell lowers the bar to growth.shorts_quiet_floor
+    and lets a story be growth.shorts_quiet_age_hours old. Every other check stays as it is."""
+    last = max((v.get("at", "") for v in (st or _state()).get("attempted", {}).values()), default="")
+    return bool(last) and _dt(last) < desk.now() - timedelta(hours=float(cfg("shorts_quiet_hours", 10)))
+
+
+def score_floor(st=None):
+    floor = float(desk.CONFIG.get("social_min_score", 0) or 0)
+    return min(floor, float(cfg("shorts_quiet_floor", floor))) if quiet(st) else floor
+
+
+def max_age(st=None):
+    hours = float(cfg("shorts_max_age_hours", 12))
+    return max(hours, float(cfg("shorts_quiet_age_hours", hours))) if quiet(st) else hours
 
 
 def recognised(post):
