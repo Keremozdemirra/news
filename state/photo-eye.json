@@ -1,17 +1,5 @@
 {
  "cache": {
-  "05ccc03a01e8987f49d1": {
-   "ok": false,
-   "why": "A Tetris-style lamp of glowing colored blocks; generic stand-in, not Tracebit, AWS or the experiment.",
-   "file": "Tetris lamp.jpg",
-   "at": "2026-12-13T15:22:13+00:00"
-  },
-  "452b2af3d70571a2113a": {
-   "ok": false,
-   "why": "Man in white cap and sunglasses holding a microphone on stage; unrelated to Tracebit, AWS or AI agents.",
-   "file": "Gameboy Tetris (2022) (cropped).jpg",
-   "at": "2026-12-13T15:22:18+00:00"
-  },
   "ea04cb0e1c05ede294b5": {
    "ok": true,
    "why": "Portrait of a man in navy suit and red tie, titled as JD Vance, the story's named subject",
@@ -8999,6 +8987,18 @@
    "why": "Spurs player in San Antonio jersey dribbling a basketball; file title names Wembanyama.",
    "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
    "at": "2026-12-25T20:23:41+00:00"
+  },
+  "0892f708c5373f1daad5": {
+   "ok": true,
+   "why": "Nissan Stadium, the Titans' home ground, seen across the river with signage visible.",
+   "file": "Nissan Stadium (2024).jpg",
+   "at": "2026-12-25T21:30:17+00:00"
+  },
+  "6c893734bb13e0ce4883": {
+   "ok": true,
+   "why": "Aerial view of M&T Bank Stadium in Baltimore, the Ravens' home ground named in the story.",
+   "file": "M&T Bank Stadium 20220706.jpg",
+   "at": "2026-12-25T21:30:22+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 41,
+   "calls": 43,
    "refused": 12,
    "error": 0
   }

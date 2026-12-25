@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T03:09:15+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T03:10:30+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,25 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T21:29:49+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in market value on AI drug discovery bet",
-   "claim": "H",
-   "text": "Lab equipment makers add $270bn in market value on AI drug discovery bet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:36:41+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
-   "headline": "Akasa Air is in talks to buy more than 200 Boeing 737 Max jets",
-   "claim": "H",
-   "text": "Akasa Air is in talks to buy more than 200 Boeing 737 Max jets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:36:41+00:00"
-  },
   {
    "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
    "headline": "FT forecast sees Bank of England raising rates in February, then pausing",
@@ -3752,6 +3736,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T20:23:30+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+   "headline": "Bears start rookie Logan Jones at center",
+   "claim": "C",
+   "text": "Bears start rookie Logan Jones at center over Bradbury",
+   "why": "adds 'over Bradbury', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T21:29:49+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+   "headline": "Titans rule out Carnell Tate for Sunday's game against Raiders",
+   "claim": "C",
+   "text": "Titans rule out Carnell Tate against Raiders",
+   "why": "drops 'Sunday' timing qualifier present in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T21:29:49+00:00"
   }
  ]
 }
