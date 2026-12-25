@@ -24,11 +24,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/": {
-  "at": "2026-12-24T14:18:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.lemonde.fr/en/france/article/2026/12/24/suspect-in-french-press-card-data-breach-to-face-trial-in-february_6812005_7.html": {
   "at": "2026-12-24T14:53:33+00:00",
   "n": 1,
@@ -161,6 +156,26 @@
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-on-bills-vs-broncos-rams-vs-seahawks-nfl-christmas-day/": {
   "at": "2026-12-25T14:04:20+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": {
+  "at": "2026-12-25T14:37:57+00:00",
+  "n": 1,
+  "why": "period: 16 is tied to year ['2025'] in the copy, ['2026', '2027'] in the source, does not fit its slot, not relevant to "
+ },
+ "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe": {
+  "at": "2026-12-25T14:37:57+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/": {
+  "at": "2026-12-25T14:38:02+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-packers-bears-bills-broncos-nfl-christmas-day/": {
+  "at": "2026-12-25T14:38:02+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

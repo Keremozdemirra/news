@@ -1,17 +1,5 @@
 {
  "cache": {
-  "0857035bbf1f20827831": {
-   "ok": false,
-   "why": "Generic panelized circuit boards, not tied to Celestica or its receivables story; stock stand-in.",
-   "file": "Printed Circuit Boards in a sheet.jpg",
-   "at": "2026-12-13T14:18:02+00:00"
-  },
-  "472332dd0de20ef97608": {
-   "ok": false,
-   "why": "Distant Google campus is a thin strip between dry grass and sky; hard to read.",
-   "file": "Google-headquarters.jpg",
-   "at": "2026-12-13T14:47:40+00:00"
-  },
   "7061a2d7f3ef193c3689": {
    "ok": true,
    "why": "Google's own building with its logo visible, matching the company named in the story.",
@@ -8999,6 +8987,18 @@
    "why": "The James Forrestal Building's facade with its name sign, the building the story names.",
    "file": "James Forrestal Building (53839146837).jpg",
    "at": "2026-12-25T14:04:12+00:00"
+  },
+  "b294f3ec96044237c5df": {
+   "ok": false,
+   "why": "Aerial view of Sofia building housing EU delegation; story is about a missile over Finland, not Bulgaria.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-25T14:37:43+00:00"
+  },
+  "997d2e29a5f67455d9b4": {
+   "ok": true,
+   "why": "The Berlaymont building, European Commission headquarters in Brussels, the institution von der Leyen leads",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-25T14:37:47+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 26,
-   "refused": 10,
+   "calls": 28,
+   "refused": 11,
    "error": 0
   }
  }
