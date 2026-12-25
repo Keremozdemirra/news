@@ -15,6 +15,7 @@
   "ig-failed",
   "live-verify-unreadable",
   "qa-gate-kept",
+  "quality-drift",
   "strong-story-held",
   "trial-unavailable",
   "wf-audit"
