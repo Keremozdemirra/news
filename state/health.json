@@ -13,6 +13,8 @@
   "live-verify-brake",
   "live-verify-flaw",
   "live-verify-unreadable",
+  "silent-fb-stories",
+  "silent-ig-stories",
   "trial-unavailable",
   "wf-audit"
  ],
@@ -24,6 +26,6 @@
   "silent-fb-stories": "No story went out on the Page for 2 hours (last 25 Dec 20:59 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
-  "live-verify-unreadable": "42 platform copies could not be read back in 4 tries (e.g. 2026-12-21-markets-b|og|2026-12-21-markets-b); nothing was verified or deleted for them."
+  "live-verify-unreadable": "41 platform copies could not be read back in 4 tries (e.g. 2026-12-22-last12|og|2026-12-22-last12); nothing was verified or deleted for them."
  }
 }
