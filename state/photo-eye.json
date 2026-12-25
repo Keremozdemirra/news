@@ -1,17 +1,5 @@
 {
  "cache": {
-  "b3cfa6c195565d835a7b": {
-   "ok": false,
-   "why": "T. rex skeleton with pink flamingos outside a building; a quirky landmark, not Mercor or the story's subject.",
-   "file": "Don't be evil - Googleplex - IMG 2445.JPG",
-   "at": "2026-12-13T14:54:01+00:00"
-  },
-  "c2bc2a1bcf0a47638b18": {
-   "ok": true,
-   "why": "Googleplex campus courtyard with office buildings, per file title; Google's own premises, which the story names.",
-   "file": "Googleplex - panoramio (11).jpg",
-   "at": "2026-12-13T14:54:06+00:00"
-  },
   "8dc7670c838055d3522e": {
    "ok": true,
    "why": "Google's own sign at 1489 Charleston Rd, with flowers and lawn in foreground",
@@ -8999,6 +8987,18 @@
    "why": "Close portrait of a woman in an olive blazer; file title and categories indicate von der Leyen, the named subject.",
    "file": "Ursel gut frisiert.jpg",
    "at": "2026-12-25T15:54:02+00:00"
+  },
+  "b7480ea6c53c3e1c95cf": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, per file title",
+   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
+   "at": "2026-12-25T16:07:51+00:00"
+  },
+  "16f8c9c98016f87c363b": {
+   "ok": true,
+   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own premises.",
+   "file": "Facebook Campus, Menlo Park, CA.jpg",
+   "at": "2026-12-25T16:07:56+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 31,
+   "calls": 33,
    "refused": 11,
    "error": 0
   }

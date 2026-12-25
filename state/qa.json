@@ -188,14 +188,14 @@
    "dry": 0
   },
   "2026-12-25": {
-   "calls": 1,
+   "calls": 2,
    "pass": 1,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 1,
    "deterministic": 0,
-   "cost_usd": 0.0235,
-   "seconds": 4.4,
+   "cost_usd": 0.0501,
+   "seconds": 10.5,
    "dry": 0
   }
  },
@@ -3750,6 +3750,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0235,
    "seconds": 4.4
+  },
+  "0aff83ee4cc3a99b11785200": {
+   "key": "0aff83ee4cc3a99b11785200",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "video frame2",
+     "detail": "The 'THE PLACE Meta' map puts its marker in northern South America (Colombia), not Meta's California base or the Netherlands where the ruling applies."
+    }
+   ],
+   "at": "2026-12-25T16:11:33+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0266,
+   "seconds": 6.1
   }
  }
 }
