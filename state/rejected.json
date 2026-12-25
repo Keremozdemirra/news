@@ -233,5 +233,10 @@
   "at": "2026-12-25T00:44:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss": {
+  "at": "2026-12-25T01:18:28+00:00",
+  "n": 2,
+  "why": "same event as story 0"
  }
 }

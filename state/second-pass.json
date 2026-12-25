@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T09:54:48+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T09:56:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T01:18:13+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
-   "headline": "9.9% of recent Australian home buyers sell at a loss",
-   "claim": "H",
-   "text": "9.9% of recent Australian home buyers sell at a loss",
-   "why": "9.9% is share of quarter sellers, not all recent buyers",
-   "at": "2026-12-23T00:44:53+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "headline": "Russian strikes kill seven in Kyiv and Zaporizhzhia, officials say",
-   "claim": "S1",
-   "text": "Russia and Ukraine have both intensified attacks on bridges before the first Christmas ceasefire.",
-   "why": "Bridge attacks are a different event than the headline's strikes",
-   "verdict": "line dropped",
-   "at": "2026-12-23T01:18:32+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
    "headline": "Russian strikes kill seven in Kyiv and Zaporizhzhia, officials say",
@@ -3752,6 +3735,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T00:43:42+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips after Trump rules out immediate military action on Iran",
+   "claim": "H",
+   "text": "Oil slips after Trump rules out immediate military action on Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T01:18:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/indian-tax-agency-summonses-samsungs-south-west-asia-ceo-and-others-sources-say",
+   "headline": "Indian tax agency summons Samsung's South-west Asia CEO, sources say",
+   "claim": "H",
+   "text": "Indian tax agency summons Samsung's South-west Asia CEO, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T01:18:13+00:00"
   }
  ]
 }

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "1239763133af8059f782": {
-   "ok": false,
-   "why": "Bear sculpture outside Shenzhen Stock Exchange; story is about Trump-Xi dinner in Miami, not relevant.",
-   "file": "Bear sculpture outside Shenzhen Stock Exchange, around the cow sculpture 1 (40984980445).jpg",
-   "at": "2026-12-13T06:02:19+00:00"
-  },
   "1142c2afe99b6c08eca3": {
    "ok": false,
    "why": "Bear sculpture outside Shenzhen Stock Exchange; unrelated to Trump, Xi, G20 or Miami dinner.",
@@ -8999,6 +8993,12 @@
    "why": "Small Culebra, Puerto Rico airstrip under grey sky; not the US airports or Delta flights in story.",
    "file": "Culebra airport runway, Culebra, Puerto Rico.jpg",
    "at": "2026-12-25T00:44:18+00:00"
+  },
+  "b4cea727607f9450aae7": {
+   "ok": true,
+   "why": "The International Space Station in orbit above Earth, the subject of the story.",
+   "file": "ISS-56 International Space Station fly-around (05).jpg",
+   "at": "2026-12-25T01:18:19+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 5,
+   "calls": 6,
    "refused": 3,
    "error": 0
   }
