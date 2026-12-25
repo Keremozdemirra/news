@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-25-0008-1",
+ "batch": "2026-12-25-0008",
+ "n": 1,
+ "created": "2026-12-25T00:09:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Charter sues Lakers to avoid airing team's games\n\nCharter Communications · Business\n\nCharter Communications asks a federal court in California to find it has no obligation under the Lakers' local TV contract. Charter filed the suit on Dec. 23 in the U.S. District Court for the Central District of California Western Division.\n\nReported by Mint; Variety.\nFull article and sources: boardread.news/s/2026-12-25-0008-1\n\nSend this on if you follow Charter or the Lakers.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+  "https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html"
+ ],
+ "headlines": [
+  "Charter sues Lakers to avoid airing team's games"
+ ],
+ "share_for": "if you follow Charter or the Lakers",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.618,
+ "figure": "",
+ "company": "Charter Communications",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cable television",
+ "orgs": [
+  "Charter Communications",
+  "Los Angeles Lakers",
+  "Spectrum SportsNet"
+ ],
+ "venue": "United States District Court for the Central District of California",
+ "logo_names": [],
+ "dek": "Charter Communications asks a federal court in California to find it has no obligation under the Lakers' local TV contract.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Charter filed the suit on Dec. 23 in the U.S. District Court for the Central District of California Western Division. Charter sought the ruling preemptively, asking for a declaration of \"no obligation or liability\" under the contract. The suit is the latest step in a dispute between the NBA team and the cable company.",
+ "supported": "882aaed7818d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-24T16:19:54+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-24T23:47:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html",
+  "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T00:09:07+00:00",
+ "story": ""
+}

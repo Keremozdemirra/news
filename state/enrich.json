@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T23:32:22+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-    "https://www.theglobeandmail.com/business/article-brookfield-sells-stake-in-google-linked-hydropower-plants/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-23T03:07:22+00:00",
    "url": "https://fortune.com/2026/12/22/kevin-durant-loss-lifetime-nike-contract-turnaround-stock-down/",
    "urls": [
@@ -146,8 +137,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
     "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-24T09:02:34+00:00",

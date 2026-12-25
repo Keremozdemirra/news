@@ -1,9 +1,4 @@
 {
- "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/": {
-  "at": "2026-12-23T21:11:39+00:00",
-  "n": 2,
-  "why": "repeats recent headline R47"
- },
  "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
   "at": "2026-12-24T09:04:54+00:00",
   "n": 2,
@@ -22,31 +17,6 @@
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown": {
-  "at": "2026-12-23T21:43:39+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
- "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-23T22:25:23+00:00",
-  "n": 2,
-  "why": "repeats recent headline R80"
- },
- "https://www.bloomberg.com/news/articles/2026-12-23/should-trump-invade-cuba-s-limited-military-could-still-resist": {
-  "at": "2026-12-23T22:25:23+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6085763/what-know-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop": {
-  "at": "2026-12-23T22:25:23+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/": {
-  "at": "2026-12-23T22:25:23+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/": {
@@ -258,5 +228,10 @@
   "at": "2026-12-24T20:34:08+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/": {
+  "at": "2026-12-25T00:09:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,17 +1,5 @@
 {
  "cache": {
-  "1d34c623ff57961f0838": {
-   "ok": true,
-   "why": "Smiling uniformed man with Israeli flag; file title identifies Gadi Eizenkot, the story's named subject.",
-   "file": "Gadi Eizenkot (2016).jpg",
-   "at": "2026-12-13T03:51:36+00:00"
-  },
-  "d096ba0a0bc95ea03a0b": {
-   "ok": false,
-   "why": "G20 South Africa 2025 group photo with banner; story is the Miami summit, and Xi is not singled out.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-13T05:03:22+00:00"
-  },
   "6fa2410ba1f178458a7a": {
    "ok": true,
    "why": "ANA's own office building with its logo sign, in Beijing",
@@ -8999,6 +8987,18 @@
    "why": "Football player in Michigan uniform carrying the ball; file title identifies him as Zach Charbonnet.",
    "file": "Zach Charbonnet 2019.09.07 (48870334696) (cropped).jpg",
    "at": "2026-12-24T22:58:56+00:00"
+  },
+  "7aa46de858a9f72eb119": {
+   "ok": true,
+   "why": "Air India Boeing 777 in red-and-white livery on an airport taxiway, the airline's own aircraft.",
+   "file": "Air India 777.jpg",
+   "at": "2026-12-25T00:08:29+00:00"
+  },
+  "8c4cd05939c8c89dd3ad": {
+   "ok": true,
+   "why": "Bank of Canada head office building in Ottawa, the institution's own building.",
+   "file": "Bank of Canada Head Office (46969259934).jpg",
+   "at": "2026-12-25T00:08:40+00:00"
   }
  },
  "days": {
@@ -9075,6 +9075,11 @@
   "2026-12-24": {
    "calls": 73,
    "refused": 26,
+   "error": 0
+  },
+  "2026-12-25": {
+   "calls": 2,
+   "refused": 0,
    "error": 0
   }
  }
