@@ -3352,16 +3352,16 @@
    "alarms": []
   },
   "2026-12-25": {
-   "attempted": 58,
-   "rejected": 38,
-   "voice_rejected": 14,
-   "copied_cut": 27,
+   "attempted": 62,
+   "rejected": 42,
+   "voice_rejected": 16,
+   "copied_cut": 29,
    "rejected_by": {
-    "voice_tells": 14,
-    "other": 24
+    "voice_tells": 16,
+    "other": 26
    },
    "models": {
-    "claude-sonnet-5-5": 58
+    "claude-sonnet-5-5": 62
    }
   }
  },
