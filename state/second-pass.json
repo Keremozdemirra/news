@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T18:43:55+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T19:20:33+00:00",
    "checked": 7,
    "held": 2,
@@ -1199,43 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T09:19:02+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261223/p2#a261223p2",
-   "headline": "JFrog finds more than 8,000 malicious AI coding skills",
-   "claim": "H",
-   "text": "Some of the skills, which install a Windows infostealer, were pushed to the top of the skills.sh \"Hot\" list.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/",
-   "headline": "Mizuho plans Japan buyout loan fund with outside money",
-   "claim": "H",
-   "text": "The fund is among the largest moves by Japanese banks to draw outside capital as demand for acquisition financing keeps growing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
-   "headline": "Judge tells litigants suing bosses to have AI keep it brief",
-   "claim": "H",
-   "text": "Judge tells litigants suing bosses to have AI keep it brief",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-   "headline": "India's local-currency corporate bond sales head for a December-quarter record",
-   "claim": "H",
-   "text": "India's local-currency corporate bond sales head for a December-quarter record",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/china-ai-toys-safety-concerns-6733521",
    "headline": "China's AI toy market totals nearly 25 billion yuan ($3.7 billion) for 2024",
@@ -3745,6 +3711,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T08:48:31+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+   "headline": "Pope Leo XIV speaks of hope and peace at Christmas Eve Mass",
+   "claim": "S1",
+   "text": "The pope voiced hope that the peace Christmas brings would spread to every corner of the world.",
+   "why": "Source: 'could spread across the world'; copy says 'would', 'every corner'.",
+   "verdict": "line dropped",
+   "at": "2026-12-25T09:19:02+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+   "headline": "Malaysia issues biometric digital IDs to foreign MyNIISe users from Jan 1",
+   "claim": "C",
+   "text": "Malaysia issues biometric IDs to foreign MyNIISe users",
+   "why": "Drops 'from Jan 1' date qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T09:19:02+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "headline": "Oil ends the week flat",
+   "claim": "C",
+   "text": "Oil ends week flat despite Iran's ship attacks",
+   "why": "Adds 'despite Iran's ship attacks', not in headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T09:19:02+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "headline": "Oil ends the week flat",
+   "claim": "H",
+   "text": "Oil ends the week flat",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T09:19:02+00:00"
   }
  ]
 }

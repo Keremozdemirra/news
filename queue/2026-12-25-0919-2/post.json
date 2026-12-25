@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-25-0919-2",
+ "batch": "2026-12-25-0919",
+ "n": 2,
+ "created": "2026-12-25T09:20:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia issues biometric digital IDs to foreign MyNIISe users from Jan 1\n\nExisting non-citizen users will get their FDID numbers automatically by e-mail, while new users must register biometric details. Malaysia's unique identification numbers for current users will be delivered by email.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-25-0919-2\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+  "https://www.straitstimes.com/asia/se-asia/biometric-digital-ids-for-foreign-myniise-users-in-malaysia-from-jan-1"
+ ],
+ "headlines": [
+  "Malaysia issues biometric digital IDs to foreign MyNIISe users from Jan 1"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.057,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Existing non-citizen users will get their FDID numbers automatically by e-mail, while new users must register biometric details.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Malaysia's unique identification numbers for current users will be delivered by email.",
+ "supported": "f1749f70eca6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-25T06:05:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-25T08:35:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+  "https://www.straitstimes.com/asia/se-asia/biometric-digital-ids-for-foreign-myniise-users-in-malaysia-from-jan-1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T09:20:03+00:00",
+ "story": ""
+}

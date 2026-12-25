@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-25-0919-1",
+ "batch": "2026-12-25-0919",
+ "n": 1,
+ "created": "2026-12-25T09:19:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Korea Customs Service says suspected AI hack hit 860,000 travelers\n\nKorea Customs Service · Tech\n\nThe agency detected abnormal access to its traveler declaration system on Tuesday, and an estimated 860,000 people's data was exposed. The Korea Customs Service said on Friday that it took emergency security measures immediately after the detection.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-25-0919-1\n\nSend this on if you manage cybersecurity or travel to South Korea.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers"
+ ],
+ "headlines": [
+  "Korea Customs Service says suspected AI hack hit 860,000 travelers"
+ ],
+ "cover": "Korea Customs says suspected AI hack hit 860,000",
+ "share_for": "if you manage cybersecurity or travel to South Korea",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.85,
+ "figure": "860,000",
+ "company": "Korea Customs Service",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "airport customs checkpoint",
+ "orgs": [
+  "Korea Customs Service"
+ ],
+ "venue": "Korea Customs Service",
+ "logo_names": [],
+ "dek": "The agency detected abnormal access to its traveler declaration system on Tuesday, and an estimated 860,000 people's data was exposed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Korea Customs Service said on Friday that it took emergency security measures immediately after the detection.",
+ "supported": "2ec6a9623b01",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-25T06:38:22+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-25T07:14:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "860,000",
+    "quote": "South Korea flags suspected AI hack that exposed data of 860,000 travellers.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "860,000",
+    "quote": "South Korea flags suspected AI hack that exposed data of 860,000 travellers.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+  "https://www.straitstimes.com/asia/east-asia/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T09:19:55+00:00",
+ "story": ""
+}
