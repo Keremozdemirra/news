@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander": {
-  "at": "2026-12-24T17:03:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
  "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs": {
   "at": "2026-12-25T08:47:34+00:00",
   "n": 1,
@@ -13,11 +8,6 @@
   "at": "2026-12-25T10:29:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html": {
-  "at": "2026-12-24T17:03:31+00:00",
-  "n": 2,
-  "why": "headline: two stories in one (two actions joined by \"and\": 'Spin Master stocks are bound for a boost'), does not fit its"
  },
  "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html": {
   "at": "2026-12-24T17:39:17+00:00",
@@ -166,6 +156,11 @@
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-packers-vs-bears-nfl-christmas-day-week-16/": {
   "at": "2026-12-25T16:53:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/": {
+  "at": "2026-12-25T17:28:00+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

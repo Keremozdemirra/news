@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T00:45:31+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T01:18:32+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T01:20:25+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T17:27:34+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T17:27:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "headline": "FT's central scenario has BoE raising rates in February, then pausing",
-   "claim": "H",
-   "text": "FT's central scenario has BoE raising rates in February, then pausing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:30:05+00:00"
-  },
   {
    "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
    "headline": "FT forecast sees Bank of England raising rates in February, then pausing",
@@ -3752,6 +3744,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T16:23:26+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Von der Leyen says missile, very likely Russian, flew over Finland",
+   "claim": "H",
+   "text": "Von der Leyen says missile, very likely Russian, flew over Finland",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T17:27:34+00:00"
   }
  ]
 }

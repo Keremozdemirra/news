@@ -1,11 +1,5 @@
 {
  "cache": {
-  "599f5900d5ace55c6139": {
-   "ok": true,
-   "why": "Googleplex campus grounds with a glass Google building, matching the story's named company.",
-   "file": "Googleplex - panoramio (10).jpg",
-   "at": "2026-12-13T14:54:28+00:00"
-  },
   "ded860e9e33962beeec7": {
    "ok": true,
    "why": "Google's Googleplex campus: buildings, walkway and lawn, the company's own premises named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "Close-up portrait of an older woman in olive jacket; file title identifies the story's named subject, von der Leyen.",
    "file": "Ursel gut frisiert.jpg",
    "at": "2026-12-25T16:53:20+00:00"
+  },
+  "dd9d06a688d23f021c5f": {
+   "ok": true,
+   "why": "Exterior of Lumen Field in Seattle, the stadium where the game is played.",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-25T17:27:58+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 36,
+   "calls": 37,
    "refused": 11,
    "error": 0
   }
