@@ -188,14 +188,14 @@
    "dry": 0
   },
   "2026-12-25": {
-   "calls": 2,
+   "calls": 3,
    "pass": 1,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 1,
    "deterministic": 0,
-   "cost_usd": 0.0501,
-   "seconds": 10.5,
+   "cost_usd": 0.0783,
+   "seconds": 17.7,
    "dry": 0
   }
  },
@@ -3767,6 +3767,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0266,
    "seconds": 6.1
+  },
+  "da351b1b29bb73f59c1f58bf": {
+   "key": "da351b1b29bb73f59c1f58bf",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame2",
+     "detail": "The 'THE PLACE Meta' map puts its dot in Colombia (the Meta department), but the story is about the company Meta and a Dutch court, so the place is wrong."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "short frame3",
+     "detail": "The same South America map with the dot in Colombia is repeated under 'Meta processes footage from the cameras', which does not match the Netherlands or the company."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "short frame1",
+     "detail": "The photo is an aerial view of an office campus with marshland, not the Ray-Ban Meta glasses named in the Commons title, and it shows nothing that identifies Meta."
+    }
+   ],
+   "at": "2026-12-25T19:59:01+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0282,
+   "seconds": 7.2
   }
  }
 }

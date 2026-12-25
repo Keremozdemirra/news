@@ -1359,12 +1359,12 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: wrong_subject: The cover photo shows a soldier in camouflage with an 'EJERCITO ARGENTINO' (Argentine Army) patch, which does not match a story about India's trade ties with Western nations.; other: The frame opens 'To get there, his government...' with no antecedent for 'his' or 'there', and frames ",
+ "build_error": "story: wrong_subject: The 'THE PLACE Meta' map puts its dot in Colombia (the Meta department), but the story is about the company Meta and a Dutch court, so the place is wrong.; wrong_subject: The same South America map with the dot in Colombia is repeated under 'Meta processes footage from the cameras', w",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-22": {
+  "2026-12-25": {
    "story": 1
   }
  },
