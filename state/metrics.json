@@ -3352,17 +3352,17 @@
    "alarms": []
   },
   "2026-12-25": {
-   "attempted": 165,
-   "rejected": 101,
+   "attempted": 169,
+   "rejected": 103,
    "voice_rejected": 23,
    "copied_cut": 69,
    "rejected_by": {
     "voice_tells": 23,
-    "other": 77,
+    "other": 79,
     "fact_mismatch": 1
    },
    "models": {
-    "claude-sonnet-5-5": 165
+    "claude-sonnet-5-5": 169
    }
   }
  },

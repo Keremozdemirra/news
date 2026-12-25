@@ -1,11 +1,5 @@
 {
  "cache": {
-  "ea04cb0e1c05ede294b5": {
-   "ok": true,
-   "why": "Portrait of a man in navy suit and red tie, titled as JD Vance, the story's named subject",
-   "file": "Undated Portrait of JD Vance.jpg",
-   "at": "2026-12-13T15:57:57+00:00"
-  },
   "f0a7b394ea0594b18f09": {
    "ok": true,
    "why": "Smiling man in navy suit and red tie; file title names JD Vance, the story's subject",
@@ -8999,6 +8993,12 @@
    "why": "Aerial view of M&T Bank Stadium in Baltimore, the Ravens' home ground named in the story.",
    "file": "M&T Bank Stadium 20220706.jpg",
    "at": "2026-12-25T21:30:22+00:00"
+  },
+  "c72714ebbd0382742e95": {
+   "ok": false,
+   "why": "Vintage cartoon postcard of a man on goalpost at Soldier Field; an old illustration, not current news.",
+   "file": "Soldier Field . . . And I Got the Best Seat - Famous Chicago Attractions Postcard (11447946755).jpg",
+   "at": "2026-12-25T22:03:39+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 43,
-   "refused": 12,
+   "calls": 44,
+   "refused": 13,
    "error": 0
   }
  }
