@@ -1,16 +1,16 @@
 {
- "date": "2026-12-24",
- "attempted": "2026-12-24T17:30:20+00:00",
- "subject": "Thu 24 Dec: Hong Kong top court clears 11 democracy activists to appeal convictions",
+ "date": "2026-12-25",
+ "attempted": "2026-12-25T17:30:22+00:00",
+ "subject": "Fri 25 Dec: Pope Leo laments wars before estimated 25,000; Dutch court orders Meta to stop selling AI smart glasses",
  "posts": [
-  "2026-12-24-1128-1",
-  "2026-12-24-0943-1",
-  "2026-12-24-1534-1",
-  "2026-12-24-0449-1",
-  "2026-12-24-0333-1",
-  "2026-12-24-0524-1",
-  "2026-12-24-0558-1",
-  "2026-12-24-0823-1"
+  "2026-12-25-1514-1",
+  "2026-12-25-1554-1",
+  "2026-12-25-1139-2",
+  "2026-12-25-1403-1",
+  "2026-12-25-1139-1",
+  "2026-12-25-0513-1",
+  "2026-12-25-0919-1",
+  "2026-12-25-0214-2"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -168,6 +168,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-24",
+   "id": "em_2fz0wyz30b91sb23bkh7axpwj5",
+   "status": "sent",
+   "confirmed": "2026-12-24T17:30:41+00:00",
+   "at": "2026-12-24T17:30:21+00:00",
+   "attempted": "2026-12-24T17:30:20+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -246,10 +258,14 @@
   "2026-12-24": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-25": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_2fz0wyz30b91sb23bkh7axpwj5",
+ "id": "em_3daw0aphaa97fsbyhy48p5mmmw",
  "status": "sent",
- "at": "2026-12-24T17:30:21+00:00",
- "confirmed": "2026-12-24T17:30:41+00:00"
+ "at": "2026-12-25T17:30:22+00:00",
+ "confirmed": "2026-12-25T17:31:03+00:00"
 }
