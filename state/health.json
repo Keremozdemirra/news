@@ -1,6 +1,5 @@
 {
  "since": {
-  "ig-failed": "2026-12-24T06:52:15+00:00",
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "wf-audit": "2026-12-22T09:14:47+00:00",
   "big-story-dropped": "2026-12-24T15:44:40+00:00",
@@ -12,7 +11,6 @@
  "issue": 65,
  "reported": [
   "big-story-dropped",
-  "ig-failed",
   "live-verify-unreadable",
   "qa-gate-kept",
   "quality-drift",
@@ -22,7 +20,6 @@
  ],
  "clear_since": null,
  "active": {
-  "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-24-last12 (HTTP 400 · code 24/2207006 · other error).",
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-30T10:30 UTC and returns to it when accepted.",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Suicide Bombing Kills at Least 21 at Funeral in Pakistan (4 newsrooms, dropped as: select: skip topic 'Suicide').",
