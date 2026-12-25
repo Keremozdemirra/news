@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T02:02:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T02:34:51+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T02:37:28+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T20:22:24+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T20:23:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-   "headline": "European stocks gain for a fifth session",
-   "claim": "H",
-   "text": "European stocks gain for a fifth session",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:36:41+00:00"
-  },
   {
    "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
    "headline": "Lab equipment makers add $270bn in market value on AI drug discovery bet",
@@ -3751,6 +3743,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T19:12:46+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+   "headline": "Wembanyama scores 41 as Spurs beat Knicks 93-91 on Christmas Day",
+   "claim": "H",
+   "text": "The Spurs star hit a late four-point play at the Garden, and the Knicks, who beat San Antonio in the June finals, fell to 15-16.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T20:23:30+00:00"
   }
  ]
 }

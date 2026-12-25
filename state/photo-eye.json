@@ -1,23 +1,5 @@
 {
  "cache": {
-  "2d49143a490d874c09e6": {
-   "ok": false,
-   "why": "Dinosaur skeleton among flowers on a lawn; no visible Google sign or clear link to the story.",
-   "file": "Googleplex - panoramio (4).jpg",
-   "at": "2026-12-13T14:54:41+00:00"
-  },
-  "300dbc6d5f1f00fe8da5": {
-   "ok": false,
-   "why": "A stone bust on a stand in a garden; not Mercor or Google-identifiable.",
-   "file": "Googleplex - panoramio (3).jpg",
-   "at": "2026-12-13T14:54:43+00:00"
-  },
-  "d709cc317145b62dacbd": {
-   "ok": false,
-   "why": "A dress with Tetris block pattern on a mannequin; unrelated to Tracebit, AWS or AI agents.",
-   "file": "Tetris Dress.jpg",
-   "at": "2026-12-13T15:22:07+00:00"
-  },
   "05ccc03a01e8987f49d1": {
    "ok": false,
    "why": "A Tetris-style lamp of glowing colored blocks; generic stand-in, not Tracebit, AWS or the experiment.",
@@ -8999,6 +8981,24 @@
    "why": "Official portrait of a smiling woman in a pale blazer, file titled as Ursula von der Leyen, the named subject.",
    "file": "Ursula von der Leyen 2024.jpg",
    "at": "2026-12-25T18:02:22+00:00"
+  },
+  "a86e623e32e65a3eeedd": {
+   "ok": true,
+   "why": "Al Jazeera Network building with its sign visible, beyond a car park with shade canopies.",
+   "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+   "at": "2026-12-25T20:22:31+00:00"
+  },
+  "bbcff4cfc5226f6e6e9b": {
+   "ok": false,
+   "why": "Office tower with a Borders store dominates; Madison Square Garden is only a small part at right.",
+   "file": "Madison Square Garden (6279248505).jpg",
+   "at": "2026-12-25T20:23:37+00:00"
+  },
+  "471da39c81938d8d1439": {
+   "ok": true,
+   "why": "Spurs player in San Antonio jersey dribbling a basketball; file title names Wembanyama.",
+   "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+   "at": "2026-12-25T20:23:41+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 38,
-   "refused": 11,
+   "calls": 41,
+   "refused": 12,
    "error": 0
   }
  }

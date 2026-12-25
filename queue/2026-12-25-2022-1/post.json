@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-25-2022-1",
+ "batch": "2026-12-25-2022",
+ "n": 1,
+ "created": "2026-12-25T20:22:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+   "credit": "Photo: Carlos Duarte Do Nascimento @ Flickr.com, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Carlos Duarte Do Nascimento @ Flickr.com",
+    "licence": "CC BY 2.0",
+    "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
+    "title": "Al Jazeera Network building in Wadi Al Sail Doha",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pakistan closes Al Jazeera's Islamabad bureau\n\nAl Jazeera · Politics\n\nPakistan's information ministry objected to Al Jazeera calling militants from banned groups \"fighters\" and \"separatists\" in its coverage. CCTV footage shows security officials taking part in the closure, Al Jazeera says.\n\nReported by Al Jazeera; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-25-2022-1\n\nSend this on if you work in media or report from Pakistan.\n\n#aljazeera #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+  "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack"
+ ],
+ "headlines": [
+  "Pakistan closes Al Jazeera's Islamabad bureau"
+ ],
+ "share_for": "if you work in media or report from Pakistan",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+ "score": 8.071,
+ "figure": "",
+ "company": "Al Jazeera",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Islamabad Pakistan",
+ "orgs": [
+  "Al Jazeera",
+  "information ministry"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Pakistan's information ministry objected to Al Jazeera calling militants from banned groups \"fighters\" and \"separatists\" in its coverage.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pakistan shut the office after Al Jazeera's coverage of a militant attack. CCTV footage shows security officials taking part in the closure, Al Jazeera says.",
+ "supported": "48b476e8e90a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-25T17:37:05+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-25T18:23:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+  "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack"
+ ],
+ "credit": "Photo: Carlos Duarte Do Nascimento @ Flickr.com, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Carlos Duarte Do Nascimento @ Flickr.com",
+  "licence": "CC BY 2.0",
+  "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
+  "title": "Al Jazeera Network building in Wadi Al Sail Doha",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-25T20:22:52+00:00",
+ "story": ""
+}
