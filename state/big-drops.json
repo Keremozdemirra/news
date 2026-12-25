@@ -1,22 +1,11 @@
 {
- "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss": {
-  "at": "2026-12-24T04:46:44+00:00",
-  "first": "2026-12-23T21:09:45+00:00",
-  "headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-  "why": "select: skip topic 'kill at least 20'",
-  "newsrooms": 4,
-  "score": 9.56,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html": {
-  "at": "2026-12-25T04:36:36+00:00",
+  "at": "2026-12-25T05:11:56+00:00",
   "first": "2026-12-24T15:32:01+00:00",
   "headline": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
   "why": "select: skip topic 'Suicide'",
   "newsrooms": 4,
-  "score": 8.29,
+  "score": 8.23,
   "dek": "",
   "person": "",
   "company": ""

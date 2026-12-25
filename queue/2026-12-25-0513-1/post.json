@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-25-0513-1",
+ "batch": "2026-12-25-0513",
+ "n": 1,
+ "created": "2026-12-25T05:13:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thousands of Nepal flood families still lack proper housing\n\nMore than three months after the late August floods, families remain in temporary homes while rebuilding funds barely cover clean-up costs. As winter begins, residents dig mud from their homes with shovels and wheelbarrows.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-25-0513-1\n\nSend this on if you follow Nepal's flood recovery.\n\n#housing #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress"
+ ],
+ "links": [
+  "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+  "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress"
+ ],
+ "headlines": [
+  "Thousands of Nepal flood families still lack proper housing"
+ ],
+ "cover": "Thousands of Nepal families still lack proper housing",
+ "share_for": "if you follow Nepal's flood recovery",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.139,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nepal flood",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "More than three months after the late August floods, families remain in temporary homes while rebuilding funds barely cover clean-up costs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "As winter begins, residents dig mud from their homes with shovels and wheelbarrows.",
+ "supported": "bdbe997b821f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-25T05:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-25T05:00:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+  "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T05:13:26+00:00",
+ "story": ""
+}

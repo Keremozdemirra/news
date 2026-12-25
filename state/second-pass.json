@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T15:15:14+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T15:16:31+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T05:12:56+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/",
-   "headline": "Canada widens trade in tariff-free sectors",
-   "claim": "H",
-   "text": "Canada widens trade in tariff-free sectors",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T03:09:15+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-announces-plans-to-move-central-bank-outside-seoul",
-   "headline": "South Korea announces plan to move Bank of Korea out of Seoul",
-   "claim": "H",
-   "text": "The Bank of Korea had opposed the relocation in the run-up to the government's announcement.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T03:09:15+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-   "headline": "Bucks fire general manager Jon Horst",
-   "claim": "C",
-   "text": "Bucks fire GM Jon Horst after NBA suspension",
-   "why": "adds 'after NBA suspension', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T03:10:30+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
-   "headline": "NFL places Ravens receiver Rashod Bateman on commissioner exempt list",
-   "claim": "H",
-   "text": "A Georgia grand jury indicted the Ravens wideout in a domestic violence case, and he is barred from team games and activities.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T03:10:30+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4",
    "headline": "Australia's securities regulator suspends online services until Jan 4",
@@ -3746,6 +3711,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T04:37:15+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
+   "claim": "C",
+   "text": "HKEX foundation raises 64% more in first nine months",
+   "why": "drops the 2026 period qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T05:12:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
+   "claim": "S1",
+   "text": "Hong Kong's strong 2026 IPO market has brought bigger bonuses for bankers.",
+   "why": "about bankers' bonuses, not foundation donations",
+   "verdict": "line dropped",
+   "at": "2026-12-25T05:12:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
+   "claim": "H",
+   "text": "HKEX charity foundation raises 64% more in first nine months of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T05:12:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+   "headline": "Thousands of Nepal flood families still lack proper housing",
+   "claim": "H",
+   "text": "More than three months after the late August floods, families remain in temporary homes while rebuilding funds barely cover clean-up costs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T05:12:56+00:00"
   }
  ]
 }
