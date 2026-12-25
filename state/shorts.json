@@ -1319,6 +1319,42 @@
    "video_id": "vmJ_UD2Vu2U",
    "url": "https://youtube.com/shorts/vmJ_UD2Vu2U",
    "playlist": "PLF-ETdqthwto"
+  },
+  "2026-12-24-1959-1": {
+   "at": "2026-12-25T09:44:51+00:00",
+   "headline": "Pentagon releases cyber strategy to embed contractors in attack operations",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.51,
+    "parts": {
+     "importance": 2.54,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.57,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 10,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "Pentagon releases cyber strategy to embed contractors",
+   "recognised": 0,
+   "consequence": false,
+   "media": "2026-12-25-0944-short-2026-12-24-1959-1",
+   "video_id": "0V9QXOBuy0k",
+   "url": "https://youtube.com/shorts/0V9QXOBuy0k",
+   "playlist": "PLfPVkPhyHNVY"
   }
  },
  "build_date": "2026-11-28",
