@@ -1,18 +1,8 @@
 {
- "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026": {
-  "at": "2026-12-24T09:04:54+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.straitstimes.com/asia/australianz/australian-government-services-go-dark-on-holiday-cyberattack-fears": {
-  "at": "2026-12-24T09:04:54+00:00",
-  "n": 2,
-  "why": "repeats recent headline R73"
  },
  "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026": {
   "at": "2026-12-24T11:29:38+00:00",
@@ -29,25 +19,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T09:05:01+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions": {
-  "at": "2026-12-24T09:05:01+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta": {
   "at": "2026-12-24T16:33:49+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
- "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more": {
-  "at": "2026-12-24T10:13:24+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander": {
   "at": "2026-12-24T17:03:58+00:00",
@@ -100,7 +75,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window": {
-  "at": "2026-12-25T04:05:21+00:00",
+  "at": "2026-12-25T10:29:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -185,7 +160,7 @@
   "why": "repeats recent headline R27"
  },
  "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats": {
-  "at": "2026-12-25T03:29:54+00:00",
+  "at": "2026-12-25T10:29:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -221,6 +196,11 @@
  },
  "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits": {
   "at": "2026-12-25T08:48:39+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner": {
+  "at": "2026-12-25T10:29:10+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
