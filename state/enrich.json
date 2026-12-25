@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T09:36:56+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/ecb-will-probably-have-to-raise-rates-further-simkus-says"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-23T10:47:03+00:00",
    "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
    "urls": [

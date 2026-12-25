@@ -1,8 +1,4 @@
 {
- "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars": {
-  "at": "2026-12-24T09:43:12+00:00",
-  "n": 2
- },
  "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england": {
   "at": "2026-12-24T10:13:25+00:00",
   "n": 1
@@ -145,6 +141,10 @@
  },
  "https://businessday.ng/sports/article/nigerian-football-set-for-n34bn-windfall-as-fifa-approves-2-7bn-funding/": {
   "at": "2026-12-25T09:19:32+00:00",
+  "n": 1
+ },
+ "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/": {
+  "at": "2026-12-25T09:52:26+00:00",
   "n": 1
  }
 }
