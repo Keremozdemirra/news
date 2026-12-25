@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T11:57:02+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-    "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
-    "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-23T13:13:15+00:00",
    "url": "https://www.techmeme.com/261223/p19#a261223p19",
    "urls": [

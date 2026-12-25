@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:05:39+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T21:41:02+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,25 +1193,15 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T12:13:44+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
-   "headline": "European Commission delegation makes trip to Israel",
-   "claim": "H",
-   "text": "European Commission delegation makes trip to Israel",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
-   "claim": "H",
-   "text": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/thailand-blocks-researchgate-site-over-illegal-content",
    "headline": "Thailand blocks ResearchGate over illegal content",
@@ -3749,6 +3733,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T11:38:29+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "headline": "Amazon partners with AI agent Instinct to recommend its products",
+   "claim": "H",
+   "text": "Amazon partners with AI agent Instinct to recommend its products",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T12:13:44+00:00"
+  },
+  {
+   "url": "https://businessday.ng/politics/article/atikus-2027-candidacy-not-decided-by-adc-leadership-ruling-appeal-court-clarifies/",
+   "headline": "Nigeria's Court of Appeal says ADC ruling did not decide Atiku's 2027 bid",
+   "claim": "H",
+   "text": "The Abuja court said its judgment nullifying the David Mark-led ADC leadership made no finding on Atiku's candidacy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T12:13:44+00:00"
   }
  ]
 }

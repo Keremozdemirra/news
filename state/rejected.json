@@ -19,21 +19,6 @@
   "n": 1,
   "why": "does not fit its slot"
  },
- "https://www.lemonde.fr/en/economy/article/2026/12/24/from-real-estate-to-crypto-trump-blurs-line-between-public-office-and-private-profit_6811906_19.html": {
-  "at": "2026-12-24T12:04:42+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/world/article/how-green-card-applicants-could-face-10-year-ban-after-one-trip-abroad/": {
-  "at": "2026-12-24T12:04:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym": {
-  "at": "2026-12-24T12:05:02+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-24T12:38:03+00:00",
   "n": 3,
@@ -188,5 +173,10 @@
   "at": "2026-12-25T11:39:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way": {
+  "at": "2026-12-25T12:14:07+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

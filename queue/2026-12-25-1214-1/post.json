@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-25-1214-1",
+ "batch": "2026-12-25-1214",
+ "n": 1,
+ "created": "2026-12-25T12:14:25+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "detail slide: font not loaded: Libre Franklin"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Finland says downed flying object was likely a Russian missile\n\nStubb said the object that violated Finnish airspace was likely a Russian missile. A Finnish fighter jet shot it down on Wednesday, December 23, in central Finland between Pihtiputaa and Pyhasalmi.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-25-1214-1\n\nSend this on if you track Russia's border incidents with Finland.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+  "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+ ],
+ "headlines": [
+  "Finland says downed flying object was likely a Russian missile"
+ ],
+ "cover": "Finland says downed object was likely Russian missile",
+ "share_for": "if you track Russia's border incidents with Finland",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.168,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Finnish politician, President of Finland",
+ "image_query": "fighter jet",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Stubb said the object that violated Finnish airspace was likely a Russian missile.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A Finnish fighter jet shot it down on Wednesday, December 23, in central Finland between Pihtiputaa and Pyhasalmi.",
+ "supported": "52c2d7f69a62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-25T10:58:42+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-25T12:10:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+  "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: font not loaded: Libre Franklin"
+ ]
+}

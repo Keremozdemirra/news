@@ -1,23 +1,5 @@
 {
  "cache": {
-  "6f0350df6e54207e882e": {
-   "ok": false,
-   "why": "Cyclists on a tree-lined park road; not the golf course, and the subject is small.",
-   "file": "Bicycles in East Potomac Park 2026-10-20 13-07-36.jpg",
-   "at": "2026-12-13T12:09:49+00:00"
-  },
-  "5985bbebd8cdde93f873": {
-   "ok": false,
-   "why": "Close-up of tree leaves and branches; a plant detail, not the golf course or story subject.",
-   "file": "Populus heterophylla foliage, East Potomac Park (2x3).jpg",
-   "at": "2026-12-13T12:09:51+00:00"
-  },
-  "783e128e65e227adbeb1": {
-   "ok": true,
-   "why": "Formal portrait of the president, per file title, whose administration the story names.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-13T12:09:55+00:00"
-  },
   "418a2a2256c836a101a0": {
    "ok": true,
    "why": "United States Capitol east front with dome, the institution's own building, clear daytime view",
@@ -8999,6 +8981,24 @@
    "why": "Amazon-branded fulfillment center building with visible Amazon sign, the company the story is about.",
    "file": "Amazon Fulfillment Center, Ocala.jpg",
    "at": "2026-12-25T11:39:38+00:00"
+  },
+  "ed45df183e1f6e567684": {
+   "ok": false,
+   "why": "Generic server rack branded Legrand, a different company from OpenAI; a stand-in image.",
+   "file": "Legrand S.A. server rack.jpg",
+   "at": "2026-12-25T12:13:54+00:00"
+  },
+  "f22e8be4c95b1ff21db9": {
+   "ok": false,
+   "why": "Generic empty server racks in a corridor; no link to OpenAI or the story.",
+   "file": "Empty server rack - IMG 3677.jpg",
+   "at": "2026-12-25T12:13:58+00:00"
+  },
+  "7412ee93f6c4811564b8": {
+   "ok": false,
+   "why": "Generic server rack in a server room; not OpenAI's own equipment or facility.",
+   "file": "Server rack holes - IMG 3429.jpg",
+   "at": "2026-12-25T12:14:02+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 21,
-   "refused": 7,
+   "calls": 24,
+   "refused": 10,
    "error": 0
   }
  }
