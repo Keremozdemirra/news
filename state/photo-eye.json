@@ -1,11 +1,5 @@
 {
  "cache": {
-  "7061a2d7f3ef193c3689": {
-   "ok": true,
-   "why": "Google's own building with its logo visible, matching the company named in the story.",
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "at": "2026-12-13T14:47:55+00:00"
-  },
   "207c172433434b83c3f9": {
    "ok": true,
    "why": "Google's own office building with visible Google sign, matching the story's company Google.",
@@ -8999,6 +8993,12 @@
    "why": "The Berlaymont building, European Commission headquarters in Brussels, the institution von der Leyen leads",
    "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
    "at": "2026-12-25T14:37:47+00:00"
+  },
+  "75e93927964959ad9ef7": {
+   "ok": true,
+   "why": "The Berlaymont building, the European Commission's headquarters, which is the institution named in the story.",
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "at": "2026-12-25T15:13:36+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 28,
+   "calls": 29,
    "refused": 11,
    "error": 0
   }

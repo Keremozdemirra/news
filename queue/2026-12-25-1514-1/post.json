@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-25-1514-1",
+ "batch": "2026-12-25-1514",
+ "n": 1,
+ "created": "2026-12-25T15:14:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pope Leo laments wars in Christmas message to an estimated 25,000\n\nSpeaking in St Peter's Square during a fragile two-day Ukraine truce, Leo repeated his warnings about the risks of artificial intelligence. Leo said civilian victims of Russia's war on Ukraine are becoming \"ever more numerous.\"\n\nReported by The Guardian; Le Monde in English; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-25-1514-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+  "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+  "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html"
+ ],
+ "headlines": [
+  "Pope Leo laments wars in Christmas message to an estimated 25,000"
+ ],
+ "cover": "Pope Leo laments wars before estimated 25,000",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.134,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American-born pope, head of the Catholic Church",
+ "image_query": "St. Peter's Square",
+ "orgs": [],
+ "venue": "St. Peter's Square",
+ "logo_names": [],
+ "dek": "Speaking in St Peter's Square during a fragile two-day Ukraine truce, Leo repeated his warnings about the risks of artificial intelligence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Leo said civilian victims of Russia's war on Ukraine are becoming \"ever more numerous.\"",
+ "supported": "ee65fc93affb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Le Monde in English",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Arise News",
+   "2026-12-25T13:47:59+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-25T14:57:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 59,
+    "s": "25,000",
+    "quote": "Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+  "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T15:14:11+00:00",
+ "story": ""
+}
