@@ -14,6 +14,8 @@
   "big-story-dropped",
   "live-verify-unreadable",
   "qa-gate-kept",
+  "silent-fb-stories",
+  "silent-ig-stories",
   "strong-story-held",
   "trial-unavailable",
   "wf-audit"
