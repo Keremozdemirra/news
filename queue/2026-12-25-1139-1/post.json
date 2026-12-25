@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-25-1139-1",
+ "batch": "2026-12-25-1139",
+ "n": 1,
+ "created": "2026-12-25T11:40:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nvidia sign.jpg",
+   "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "file": "Nvidia sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "title": "Nvidia sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia\n\nNvidia (NASDAQ: NVDA), Jensen Huang · Business\n\nHuang built Nvidia into the chip supplier behind AI training, and his net worth soared before the affairs scandal put his hold on the company in question.\n\nEarlier on BoardRead: BoardRead's 6th report on Nvidia in seven days. On 17 Dec: Nvidia lobbying shifted Trump administration export controls, NYT says.\n\nReported by Business Insider; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-25-1139-1\n\nSend this on if you follow Nvidia or the AI boom.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/jensen-huang"
+ ],
+ "links": [
+  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+  "https://www.businessinsider.com/jensen-huang"
+ ],
+ "headlines": [
+  "Reports of more Jensen Huang affairs revive key-man risk at Nvidia"
+ ],
+ "share_for": "if you follow Nvidia or the AI boom",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 12.337,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Jensen Huang",
+ "person_role": "American businessman, Nvidia cofounder and CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Huang built Nvidia into the chip supplier behind AI training, and his net worth soared before the affairs scandal put his hold on the company in question.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c189860f9e01",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "HN Front Page",
+   "2026-12-24T11:33:09+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-24T13:31:08+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-25T11:03:01+00:00"
+  ]
+ ],
+ "consequence": "Nvidia investors carry added risk because the company depends on one executive.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1628-2/",
+  "ref": "2026-12-17-1628-2",
+  "text": "BoardRead's 6th report on Nvidia in seven days. On 17 Dec: Nvidia lobbying shifted Trump administration export controls, NYT says."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/jensen-huang",
+  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-25"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-25T11:40:06+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

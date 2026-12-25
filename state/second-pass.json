@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:04:49+00:00",
-   "checked": 7,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T21:05:39+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,51 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T11:38:29+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
-   "headline": "Judge tells employment tribunal litigants to have AI keep it brief",
-   "claim": "H",
-   "text": "Judge tells employment tribunal litigants to have AI keep it brief",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T06:44:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in market value in 2026 on AI bet",
-   "claim": "C",
-   "text": "Lab equipment makers add $270bn in 2026 value",
-   "why": "Drops 'on AI bet' from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q",
-   "headline": "Central Bank of Seychelles holds key rate at record low 1.75%",
-   "claim": "C",
-   "text": "Seychelles central bank holds key rate at 1.75%",
-   "why": "Drops 'record low' from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
-   "headline": "U.S. court finds FBI violated rules on domestic surveillance program",
-   "claim": "H",
-   "text": "U.S. court finds FBI violated rules on domestic surveillance program",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/haidilao-china-gold-rewards-long-term-staff-6733606",
-   "headline": "Haidilao spends nearly 100 million yuan on gold awards for staff",
-   "claim": "H",
-   "text": "Haidilao spends nearly 100 million yuan on gold awards for staff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
    "headline": "European Commission delegation makes trip to Israel",
@@ -3746,6 +3704,51 @@
    "why": "says the wildcard spot is at stake; headline says hopes",
    "verdict": "cover dropped",
    "at": "2026-12-25T11:03:47+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/jensen-huang",
+   "headline": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia",
+   "claim": "C",
+   "text": "Huang affairs reports revive key-man risk at Nvidia",
+   "why": "Drops 'more' from the headline; sources say 'more' affairs",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T11:38:29+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
+   "headline": "North Koreans flee to South Korea by the shortest route despite crackdown",
+   "claim": "C",
+   "text": "North Koreans flee to South Korea by shortest route",
+   "why": "Drops 'despite crackdown', a qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T11:38:29+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/jensen-huang",
+   "headline": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia",
+   "claim": "H",
+   "text": "Huang built Nvidia into the chip supplier behind AI training, and his net worth soared before the affairs scandal put his hold on the company in question.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T11:38:29+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+   "headline": "Japan says data of 300,000 My Number accounts may have leaked",
+   "claim": "H",
+   "text": "Most of the exposed data is names and addresses, and the government has suspended Mynaportal services, aiming to restore them in the new year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T11:38:29+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "headline": "Amazon partners with AI agent Instinct to recommend its products",
+   "claim": "H",
+   "text": "Amazon is discussing tie-ins with Meta and OpenAI, even though AI shopping agents threaten its advertising revenue.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T11:38:29+00:00"
   }
  ]
 }

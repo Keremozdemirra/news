@@ -1,17 +1,5 @@
 {
  "cache": {
-  "2708ee08f8d922b8ee8a": {
-   "ok": true,
-   "why": "Felled trees on East Potomac golf course, the named place and subject of the story.",
-   "file": "Felled trees on East Potomac Golf Links 2026-10-20 12-57-50.jpg",
-   "at": "2026-12-13T12:08:09+00:00"
-  },
-  "60f3473d6d2e9a672672": {
-   "ok": false,
-   "why": "Picnic tables and a playground in a park; not the golf course the story covers.",
-   "file": "Picnic tables and playground East Potomac Park Washington DC 2026-10-30 11-23-42.jpg",
-   "at": "2026-12-13T12:09:46+00:00"
-  },
   "6f0350df6e54207e882e": {
    "ok": false,
    "why": "Cyclists on a tree-lined park road; not the golf course, and the subject is small.",
@@ -8999,6 +8987,18 @@
    "why": "Exterior of Lumen Field stadium in Seattle, the story's venue, with CenturyLink signage visible.",
    "file": "Lumen Field @ Seattle (6258750489).jpg",
    "at": "2026-12-25T11:03:55+00:00"
+  },
+  "2c041a2fe197fc723ec2": {
+   "ok": true,
+   "why": "Nvidia's own company sign with logo at its Scott Blvd. site, clearly legible.",
+   "file": "Nvidia sign.jpg",
+   "at": "2026-12-25T11:38:51+00:00"
+  },
+  "a0e0838b0689a802f902": {
+   "ok": true,
+   "why": "Amazon-branded fulfillment center building with visible Amazon sign, the company the story is about.",
+   "file": "Amazon Fulfillment Center, Ocala.jpg",
+   "at": "2026-12-25T11:39:38+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 19,
+   "calls": 21,
    "refused": 7,
    "error": 0
   }

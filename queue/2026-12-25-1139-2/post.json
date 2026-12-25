@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-25-1139-2",
+ "batch": "2026-12-25-1139",
+ "n": 2,
+ "created": "2026-12-25T11:40:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan residents sue GLP to halt data center project\n\nGLP · Business\n\nThe residents argue the project would threaten their well-being. The suit is the first one filed against the developer.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-25-1139-2\n\n#glp #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911",
+  "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer"
+ ],
+ "headlines": [
+  "Japan residents sue GLP to halt data center project"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.508,
+ "figure": "",
+ "company": "GLP",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "GLP"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The residents argue the project would threaten their well-being.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The suit is the first one filed against the developer.",
+ "supported": "9a001cbc9e37",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-25T09:58:25+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-25T10:37:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
+  "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T11:40:18+00:00",
+ "story": ""
+}

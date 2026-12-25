@@ -1,14 +1,4 @@
 {
- "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
-  "at": "2026-12-24T11:29:38+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026": {
-  "at": "2026-12-24T11:29:38+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.skysports.com/nba/news/12040/13627154/nba-christmas-day-blockbuster-five-game-schedule-live-on-sky-sports-previewed-by-nicolas-batum": {
   "at": "2026-12-24T13:08:09+00:00",
   "n": 1,
@@ -26,16 +16,6 @@
  },
  "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander": {
   "at": "2026-12-24T17:03:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T10:54:49+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours": {
-  "at": "2026-12-24T10:54:49+00:00",
   "n": 1,
   "why": "does not fit its slot"
  },
@@ -201,6 +181,11 @@
  },
  "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner": {
   "at": "2026-12-25T10:29:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/opinion/article/2026/12/25/ai-ushers-in-a-new-era-that-will-bear-its-signature-but-2026-was-marked-by-warnings_6812632_23.html": {
+  "at": "2026-12-25T11:39:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
