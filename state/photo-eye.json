@@ -1,11 +1,5 @@
 {
  "cache": {
-  "095f957bf70a025c2a71": {
-   "ok": false,
-   "why": "Derelict brick building with a 'Dangerous Building' sign; unrelated to GM, a generic stand-in.",
-   "file": "Madelvic Car Factory Production Block.jpg",
-   "at": "2026-12-13T11:34:09+00:00"
-  },
   "2708ee08f8d922b8ee8a": {
    "ok": true,
    "why": "Felled trees on East Potomac golf course, the named place and subject of the story.",
@@ -8999,6 +8993,12 @@
    "why": "Exterior of St. Peter's Basilica facade with clock and statues, the named place.",
    "file": "Saint Peter's Basilica Vatican Vaticano Holy See Italy Italia Roma - Castielli - CC0 - panoramio.jpg",
    "at": "2026-12-25T09:19:28+00:00"
+  },
+  "486058e1e2d34d0b87e6": {
+   "ok": true,
+   "why": "Exterior of Lumen Field stadium in Seattle, the story's venue, with CenturyLink signage visible.",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-25T11:03:55+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 18,
+   "calls": 19,
    "refused": 7,
    "error": 0
   }

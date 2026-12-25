@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T20:29:06+00:00",
-   "checked": 4,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T20:29:20+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T21:04:49+00:00",
    "checked": 7,
    "held": 6,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T11:03:01+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T11:03:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
-   "headline": "U.S. court finds FBI violated rules on domestic surveillance program",
-   "claim": "H",
-   "text": "U.S. court finds FBI violated rules on domestic surveillance program",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T06:44:05+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/china-ai-toys-safety-concerns-6733521",
-   "headline": "China's AI toy market totals nearly 25 billion yuan ($3.7 billion) for 2024",
-   "claim": "H",
-   "text": "The Straits Times says online sales of AI toys in the first half of 2026 jumped 184% over the same stretch a year before.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T06:44:05+00:00"
-  },
   {
    "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
    "headline": "Judge tells employment tribunal litigants to have AI keep it brief",
@@ -3746,6 +3729,23 @@
    "why": "adds Iran escalation detail the headline does not state",
    "verdict": "cover dropped",
    "at": "2026-12-25T09:52:24+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
+   "headline": "Japan residents file first suit against GLP to halt data center project",
+   "claim": "H",
+   "text": "Japan residents file first suit against GLP to halt data center project",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T11:03:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+   "headline": "Rams face Seattle on Christmas Day with NFC wildcard hopes at stake",
+   "claim": "C",
+   "text": "Rams face Seattle with NFC wildcard spot at stake",
+   "why": "says the wildcard spot is at stake; headline says hopes",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T11:03:47+00:00"
   }
  ]
 }
