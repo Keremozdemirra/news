@@ -1,23 +1,5 @@
 {
  "cache": {
-  "d0427d2b79b1b0c0d211": {
-   "ok": true,
-   "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-13T06:02:38+00:00"
-  },
-  "baade25dbd55c50db20b": {
-   "ok": true,
-   "why": "Close-up of a SIM card, the very item the SIM-linking rule concerns.",
-   "file": "30C3 Congress Sim card.jpg",
-   "at": "2026-12-13T06:11:43+00:00"
-  },
-  "e5ed48a2e2b3ddb878b1": {
-   "ok": true,
-   "why": "Woolworths Scan&Go smart trolley in store, the company's own store and product.",
-   "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
-   "at": "2026-12-13T07:21:51+00:00"
-  },
   "66a7b6ab19c8bbeeb788": {
    "ok": false,
    "why": "Woolworths Food store in Johannesburg, South Africa, a different company from the Australian Woolworths in the story.",
@@ -8999,6 +8981,24 @@
    "why": "Formal portrait of a man in presidential sash, file title names Javier Milei, the story's subject.",
    "file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
    "at": "2026-12-25T02:14:31+00:00"
+  },
+  "0b92da27828cbcdfc968": {
+   "ok": false,
+   "why": "Abstract puddle reflecting a building; no signage or identifiable Japan Tobacco link visible to readers.",
+   "file": "Puddle @ Headquarters of Japan Tobacco International @ Genève (50625367126).jpg",
+   "at": "2026-12-25T02:53:27+00:00"
+  },
+  "a0cfbd10c2c831abc1c3": {
+   "ok": true,
+   "why": "A Japan Tobacco company building in Hiroshima, per file title and categories; a named company in the story.",
+   "file": "JT Hiroshima 140803.JPG",
+   "at": "2026-12-25T02:53:36+00:00"
+  },
+  "84e202866129269012fb": {
+   "ok": true,
+   "why": "World Health Organization website with its logo seen through a magnifying glass on a screen",
+   "file": "WHO World Health Organization website on Coronavirus pandemic COVID-19.jpg",
+   "at": "2026-12-25T02:53:55+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 8,
-   "refused": 4,
+   "calls": 11,
+   "refused": 5,
    "error": 0
   }
  }

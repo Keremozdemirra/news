@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T11:47:09+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T12:22:43+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T12:23:48+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T02:53:18+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T02:54:44+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
-   "headline": "Australia's securities regulator suspends online services until January 4",
-   "claim": "H",
-   "text": "Australia's securities regulator suspends online services until January 4",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T01:54:32+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
-   "headline": "Australian securities regulator suspends online services until January 4",
-   "claim": "C",
-   "text": "Australian regulator suspends online services to Jan. 4",
-   "why": "drops 'securities' from regulator description",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T02:01:40+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "headline": "Russian strikes kill one in Kyiv, six in Zaporizhzhia",
-   "claim": "H",
-   "text": "The Kyiv death came in a ballistic missile attack, while Russia and Ukraine stepped up strikes on bridges before a Christmas ceasefire.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T02:01:40+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/australias-securities-regulator-suspend-online-services-until-january-4-6733041",
-   "headline": "Australian securities regulator suspends online services until January 4",
-   "claim": "H",
-   "text": "Australian securities regulator suspends online services until January 4",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T02:01:40+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
    "headline": "Ravens place Rashod Bateman on NFL exempt list after indictment",
@@ -3749,6 +3715,40 @@
    "text": "Oil slips after Trump rules out immediate military action on Iran",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-25T02:13:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips on Thursday",
+   "claim": "C",
+   "text": "Oil slips after Trump rules out immediate Iran action",
+   "why": "adds Trump-ruling cause the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T02:53:18+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
+   "headline": "Imperial Brands is minded to recommend £30.2bn bid from Altria, Japan Tobacco",
+   "claim": "H",
+   "text": "The board extended the deadline for a firm offer to Jan. 15 so a deal can be struck, after turning down four earlier approaches.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T02:53:18+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "headline": "Oil slips on Thursday",
+   "claim": "H",
+   "text": "Oil slips on Thursday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T02:53:18+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+   "headline": "Kyle Sinckler signs for Saracens, making him eligible for England",
+   "claim": "H",
+   "text": "Kyle Sinckler signs for Saracens, making him eligible for England",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T02:54:44+00:00"
   }
  ]
 }

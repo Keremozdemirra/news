@@ -24,11 +24,6 @@
   "n": 2,
   "why": "repeats recent headline R73"
  },
- "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video": {
-  "at": "2026-12-24T02:53:12+00:00",
-  "n": 2,
-  "why": "repeats recent headline R46"
- },
  "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace": {
   "at": "2026-12-24T03:33:42+00:00",
   "n": 2,
@@ -238,5 +233,10 @@
   "at": "2026-12-25T01:18:28+00:00",
   "n": 2,
   "why": "same event as story 0"
+ },
+ "https://www.smh.com.au/business/companies/openai-reveals-why-bots-went-rogue-and-staged-a-virtual-wedding-20261225-p61ora.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-25T02:53:56+00:00",
+  "n": 3,
+  "why": "repeats recent headline R27"
  }
 }

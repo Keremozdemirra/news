@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-25-0253-1",
+ "batch": "2026-12-25-0253",
+ "n": 1,
+ "created": "2026-12-25T02:54:12+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Imperial Brands is minded to recommend £30.2bn bid from Altria, Japan Tobacco\n\nImperial Brands · Business\n\nThe board extended the deadline for a firm offer to Jan. 15 so a deal can be struck, after turning down four earlier approaches. Imperial Brands owns Davidoff cigarettes and Blu vapes.\n\nReported by The Japan Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-25-0253-1\n\nSend this on if you hold Imperial Brands shares.\n\n#imperialbrands #altria #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
+  "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+ ],
+ "headlines": [
+  "Imperial Brands is minded to recommend £30.2bn bid from Altria, Japan Tobacco"
+ ],
+ "cover": "Imperial Brands minded to back £30.2bn takeover offer",
+ "share_for": "if you hold Imperial Brands shares",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.975,
+ "figure": "£30.2bn",
+ "company": "Imperial Brands",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cigarette pack",
+ "orgs": [
+  "Imperial Brands",
+  "Altria Group",
+  "Japan Tobacco"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Imperial Brands",
+  "Japan Tobacco"
+ ],
+ "dek": "The board extended the deadline for a firm offer to Jan. 15 so a deal can be struck, after turning down four earlier approaches.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company said the extra time allows a deal to be struck. Imperial Brands owns Davidoff cigarettes and Blu vapes.",
+ "supported": "40812a894fdd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-24T07:55:50+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-25T01:39:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "£30.2bn",
+    "quote": "… that values FTSE 100 firm at £30.2bn Look through the boardroom fug: …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
+  "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Imperial Brands",
+   "file": "Imperialbrands textlogo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Imperialbrands_textlogo.svg",
+   "retrieved": "2026-12-25"
+  },
+  {
+   "name": "Japan Tobacco",
+   "file": "Japan Tobacco logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Japan_Tobacco_logo.svg",
+   "retrieved": "2026-12-25"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-25T02:54:12+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "JT Hiroshima 140803.JPG",
+  "kind": "company",
+  "why": [
+   "photo 'JT Hiroshima 140803.JPG' shows nothing the headline or dek names",
+   "photo 'JT Hiroshima 140803.JPG' does not name the company the story is about"
+  ],
+  "at": "2026-12-25T02:54:18+00:00"
+ }
+}
