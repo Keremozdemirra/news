@@ -232,6 +232,37 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-25T12:46:43+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "The Commission says it will present a European Security Strategy early in the new year to strengthen preparedness and deterrence.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+     "evidence": "And early in the new year, we will present a European Security Strategy to strengthen our preparedness and deterrence.",
+     "kind": "release"
+    },
+    {
+     "text": "Von der Leyen named two initiatives, Eastern Flank Watch and European Air Shield, as the means to reinforce the Eastern flank and protect European skies.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+     "evidence": "We will reinforce our Eastern flank and protect our skies through our Eastern Flank Watch, and European Air Shield initiatives. And early in the new year, we will present a European Security Strategy to strengthen our preparedness and deterrence.",
+     "kind": "release"
+    },
+    {
+     "text": "Von der Leyen praised Finnish authorities for their quick and decisive response to the incident.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+     "evidence": "I commend the Finnish authorities for their swift and decisive response. These provocations only reinforce European unity and strangthen our resolve to help Ukraine prevail.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }

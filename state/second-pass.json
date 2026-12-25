@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:41:02+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T21:43:43+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,34 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T12:48:14+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/thailand-blocks-researchgate-site-over-illegal-content",
-   "headline": "Thailand blocks ResearchGate over illegal content",
-   "claim": "H",
-   "text": "Thailand blocks ResearchGate over illegal content",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "headline": "FT sees Bank of England raising rates in February, then pausing",
-   "claim": "H",
-   "text": "FT sees Bank of England raising rates in February, then pausing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:20:17+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/23/economy/record-budget-unveil/",
-   "headline": "Japan plans record budget of more than ¥150 trillion",
-   "claim": "S3",
-   "text": "The government projects higher tax revenue as inflation continues.",
-   "why": "source says 'amid inflation'; 'continues' is added",
-   "verdict": "line dropped",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
    "headline": "Thailand's central bank holds its key interest rate",
@@ -3750,6 +3725,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T12:13:44+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
+   "claim": "C",
+   "text": "Von der Leyen says missile over Finland likely Russian",
+   "why": "drops 'with explosives' qualifier present in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T12:48:14+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
+   "claim": "H",
+   "text": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T12:48:14+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html",
+   "headline": "Softa Technologies plans 70% creator revenue share on Zktor and Zhan",
+   "claim": "H",
+   "text": "The firm offers businesses hyperlocal advertising without user tracking, and plans a ₹150 crore data centre.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T12:48:14+00:00"
   }
  ]
 }

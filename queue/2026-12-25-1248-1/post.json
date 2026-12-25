@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-25-1248-1",
+ "batch": "2026-12-25-1248",
+ "n": 1,
+ "created": "2026-12-25T12:48:40+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Softa Technologies plans 70% creator revenue share on Zktor and Zhan\n\nSofta Technologies · Business\n\nThe firm offers businesses hyperlocal advertising without user tracking, and plans a ₹150 crore data centre. The company plans to expand Zktor and Zhan with a focus on privacy.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-25-1248-1\n\nSend this on if you create content or buy social ads.\n\n#softa #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html"
+ ],
+ "headlines": [
+  "Softa Technologies plans 70% creator revenue share on Zktor and Zhan"
+ ],
+ "cover": "Softa Technologies plans 70% creator revenue share",
+ "share_for": "if you create content or buy social ads",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.238,
+ "figure": "70%",
+ "company": "Softa Technologies",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Softa Technologies",
+  "Instagram"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The firm offers businesses hyperlocal advertising without user tracking, and plans a ₹150 crore data centre.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company plans to expand Zktor and Zhan with a focus on privacy.",
+ "supported": "06560b6d92ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-25T12:23:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 25,
+    "s": "70%",
+    "quote": "Indo-Finnish firm takes on Instagram with 70% creator revenue share …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "150",
+    "quote": "… and ₹150 crore data centre plans.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T12:48:40+00:00",
+ "story": ""
+}
