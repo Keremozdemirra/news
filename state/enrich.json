@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T13:13:15+00:00",
-   "url": "https://www.techmeme.com/261223/p19#a261223p19",
-   "urls": [
-    "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261223/p19#a261223p19"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-23T14:56:41+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
    "urls": [
@@ -263,6 +254,15 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-25T13:21:40+00:00",
+   "url": "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html",
+   "urls": [
+    "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

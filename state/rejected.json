@@ -1,9 +1,4 @@
 {
- "https://www.skysports.com/nba/news/12040/13627154/nba-christmas-day-blockbuster-five-game-schedule-live-on-sky-sports-previewed-by-nicolas-batum": {
-  "at": "2026-12-24T13:08:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide": {
   "at": "2026-12-24T14:53:44+00:00",
   "n": 1,
@@ -18,21 +13,6 @@
   "at": "2026-12-24T17:03:58+00:00",
   "n": 1,
   "why": "does not fit its slot"
- },
- "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T12:38:03+00:00",
-  "n": 3,
-  "why": "repeats recent headline R41"
- },
- "https://businessday.ng/pro/article/how-green-card-applicants-could-face-10-year-ban-after-one-trip-abroad/": {
-  "at": "2026-12-24T12:38:03+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T12:38:46+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs": {
   "at": "2026-12-25T08:47:34+00:00",
@@ -178,5 +158,10 @@
   "at": "2026-12-25T12:14:07+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html": {
+  "at": "2026-12-25T13:22:27+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

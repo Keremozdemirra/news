@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:43:43+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T21:48:28+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T13:22:27+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
-   "headline": "Thailand's central bank holds its key interest rate",
-   "claim": "H",
-   "text": "Thailand's central bank holds its key interest rate",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
    "headline": "Singapore's core inflation reaches 1.9% in November",
@@ -3751,6 +3743,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T12:48:14+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Commission says missile with explosives, likely Russian, flew over Finland",
+   "claim": "H",
+   "text": "Commission says missile with explosives, likely Russian, flew over Finland",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T13:22:27+00:00"
   }
  ]
 }
