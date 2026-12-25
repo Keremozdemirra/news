@@ -1,124 +1,5 @@
 {
  "checked": {
-  "2026-12-21-1746-4|instagram|17913409464331634": {
-   "post": "2026-12-21-1746-4",
-   "platform": "instagram",
-   "at": "2026-12-21T21:05:45+00:00",
-   "sent": "2026-12-21T20:43:48+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "640x800",
-     "bytes": 38903,
-     "signals": {
-      "white": 0.027,
-      "bottom": 45.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    },
-    {
-     "label": "instagram slide 2",
-     "size": "1080x1350",
-     "bytes": 361368,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.012,
-      "bottom": 4.0,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-21-1640-1|youtube|None": {
-   "post": "2026-12-21-1640-1",
-   "platform": "youtube",
-   "at": "2026-12-21T22:35:44+00:00",
-   "sent": "2026-12-21T20:55:14+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "youtube thumbnail",
-     "size": "405x720",
-     "bytes": 85605,
-     "signals": {
-      "white": 0.017,
-      "bottom": 32.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "youtube frame 25%: only 51 px wide: a thumbnail, not the media"
-  },
-  "2026-12-21-2035-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n57gouitfr2q": {
-   "post": "2026-12-21-2035-1",
-   "platform": "bluesky",
-   "at": "2026-12-21T21:05:45+00:00",
-   "sent": "2026-12-21T21:01:34+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "bluesky image 1",
-     "size": "1080x1350",
-     "bytes": 79976,
-     "phash_distance": 7,
-     "signals": {
-      "white": 0.023,
-      "bottom": 38.2,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-21-2035-1|og|2026-12-21-2035-1": {
-   "post": "2026-12-21-2035-1",
-   "platform": "og",
-   "at": "2026-12-21T22:35:44+00:00",
-   "sent": "2026-12-21T21:01:34+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
-  "2026-12-21-2035-1|telegram|301": {
-   "post": "2026-12-21-2035-1",
-   "platform": "telegram",
-   "at": "2026-12-21T21:05:45+00:00",
-   "sent": "2026-12-21T21:01:38+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 77189,
-     "phash_distance": 6,
-     "signals": {
-      "white": 0.022,
-      "bottom": 38.4,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-21-1746-4|threads|17878048590640156": {
    "post": "2026-12-21-1746-4",
    "platform": "threads",
@@ -3649,6 +3530,88 @@
    "status": "flaw",
    "detail": "telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it too (the render, not the platform, is stale)",
    "action": "not acted: 4 actions already in 24 h"
+  },
+  "2026-12-25-2022-1|threads|17952517413371000": {
+   "post": "2026-12-25-2022-1",
+   "platform": "threads",
+   "at": "2026-12-25T21:06:00+00:00",
+   "sent": "2026-12-25T20:32:53+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 139380,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.019,
+      "bottom": 31.4,
+      "plate": 0.004,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-25-2022-1|og|2026-12-25-2022-1": {
+   "post": "2026-12-25-2022-1",
+   "platform": "og",
+   "at": "2026-12-25T21:06:00+00:00",
+   "sent": "2026-12-25T20:32:53+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 62648,
+     "signals": {
+      "white": 0.029,
+      "bottom": 35.0,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-25-top5|instagram|17898612243617784": {
+   "post": "2026-12-25-top5",
+   "platform": "instagram",
+   "at": "2026-12-25T21:06:00+00:00",
+   "sent": "2026-12-25T20:58:35+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 235214,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.016,
+      "bottom": 5.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2026-12-25-top5|og|2026-12-25-top5": {
+   "post": "2026-12-25-top5",
+   "platform": "og",
+   "at": "2026-12-25T21:06:00+00:00",
+   "sent": "2026-12-25T20:58:35+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
   }
  },
  "open": {
@@ -3710,15 +3673,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-25T11:35:41+00:00",
-   "looked": 1,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-25T12:05:57+00:00",
    "looked": 0,
@@ -3889,8 +3843,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-25T21:06:00+00:00",
+   "looked": 4,
+   "ok": 3,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-25T20:35:44+00:00"
+ "last_run": "2026-12-25T21:06:00+00:00"
 }
