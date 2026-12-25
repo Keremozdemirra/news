@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T18:16:43+00:00",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "urls": [
-    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-23T18:16:43+00:00",
-   "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
-   "urls": [
-    "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
-    "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-23T20:02:50+00:00",
    "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
    "urls": [

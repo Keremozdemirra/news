@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T01:54:32+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T01:55:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T18:37:01+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "headline": "FT forecast sees Bank of England raising rates in February, then pausing",
-   "claim": "C",
-   "text": "FT sees BoE raising rates in February, then pausing",
-   "why": "drops 'forecast' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T08:36:41+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
    "headline": "European Commission reports on its delegation trip to Israel",
@@ -3752,6 +3743,14 @@
    "text": "Von der Leyen says missile, very likely Russian, flew over Finland",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-25T17:27:34+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Von der Leyen says missile, very likely Russian, flew over Finland",
+   "claim": "H",
+   "text": "Von der Leyen says missile, very likely Russian, flew over Finland",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T18:37:01+00:00"
   }
  ]
 }
