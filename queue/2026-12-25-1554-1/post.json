@@ -136,21 +136,6 @@
    "url": "https://www.facebook.com/1508957942295455_122116389939564316",
    "at": "2026-12-25T16:04:10+00:00",
    "format": "link"
-  },
-  "threads": {
-   "id": "17930076309448436",
-   "url": "https://www.threads.com/@boardread/post/DhYO0PGlhG1",
-   "at": "2026-12-25T16:43:09+00:00",
-   "format": "photo",
-   "reply": {
-    "id": "17897175405653164"
-   }
-  },
-  "telegram": {
-   "id": "335",
-   "url": "https://t.me/boardread/335",
-   "at": "2026-12-25T16:43:12+00:00",
-   "format": "photo"
   }
  },
  "live_verify": {
@@ -166,6 +151,17 @@
      },
      "removed": "2026-12-25T16:35:39+00:00",
      "removal": "unconfirmed"
+    },
+    {
+     "id": "17930076309448436",
+     "url": "https://www.threads.com/@boardread/post/DhYO0PGlhG1",
+     "at": "2026-12-25T16:43:09+00:00",
+     "format": "photo",
+     "reply": {
+      "id": "17897175405653164"
+     },
+     "removed": "2026-12-25T17:05:42+00:00",
+     "removal": "unconfirmed"
     }
    ],
    "telegram": [
@@ -175,6 +171,14 @@
      "at": "2026-12-25T16:03:22+00:00",
      "format": "photo",
      "removed": "2026-12-25T16:35:39+00:00",
+     "removal": "unconfirmed"
+    },
+    {
+     "id": "335",
+     "url": "https://t.me/boardread/335",
+     "at": "2026-12-25T16:43:12+00:00",
+     "format": "photo",
+     "removed": "2026-12-25T17:05:42+00:00",
      "removal": "unconfirmed"
     }
    ]
