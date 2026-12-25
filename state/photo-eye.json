@@ -1,17 +1,5 @@
 {
  "cache": {
-  "1142c2afe99b6c08eca3": {
-   "ok": false,
-   "why": "Bear sculpture outside Shenzhen Stock Exchange; unrelated to Trump, Xi, G20 or Miami dinner.",
-   "file": "Bear sculpture outside Shenzhen Stock Exchange, around the cow sculpture 2 (28014364148).jpg",
-   "at": "2026-12-13T06:02:23+00:00"
-  },
-  "2a4af89b76e5bf5bb437": {
-   "ok": true,
-   "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
-   "at": "2026-12-13T06:02:33+00:00"
-  },
   "d0427d2b79b1b0c0d211": {
    "ok": true,
    "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject",
@@ -8999,6 +8987,18 @@
    "why": "The International Space Station in orbit above Earth, the subject of the story.",
    "file": "ISS-56 International Space Station fly-around (05).jpg",
    "at": "2026-12-25T01:18:19+00:00"
+  },
+  "0b8332681cc1af0e422f": {
+   "ok": false,
+   "why": "Generic Hong Kong skyline from Victoria Peak; no person, company, or exchange shown.",
+   "file": "Hong Kong from Victoria Peak1.jpg",
+   "at": "2026-12-25T02:13:51+00:00"
+  },
+  "c6c9ae1295bfd2f6caaf": {
+   "ok": true,
+   "why": "Formal portrait of a man in presidential sash, file title names Javier Milei, the story's subject.",
+   "file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
+   "at": "2026-12-25T02:14:31+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 6,
-   "refused": 3,
+   "calls": 8,
+   "refused": 4,
    "error": 0
   }
  }

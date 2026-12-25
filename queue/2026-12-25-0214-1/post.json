@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-25-0214-1",
+ "batch": "2026-12-25-0214",
+ "n": 1,
+ "created": "2026-12-25T02:14:42+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Robert Walters says Hong Kong IPOs drive investment bank hiring\n\nRobert Walters, John Mullally · Business\n\nRobert Walters managing director John Mullally says bonuses are rising and the city draws talent from other financial hubs. Mullally says investment banking shows the strongest growth in overall concentration, especially in IPO and equity capital markets work.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-25-0214-1\n\nSend this on if you hire bankers or work in Hong Kong finance.\n\n#robertwalters #mullally #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters"
+ ],
+ "links": [
+  "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters"
+ ],
+ "headlines": [
+  "Robert Walters says Hong Kong IPOs drive investment bank hiring"
+ ],
+ "share_for": "if you hire bankers or work in Hong Kong finance",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.468,
+ "figure": "",
+ "company": "Robert Walters",
+ "ticker": null,
+ "person": "John Mullally",
+ "person_role": "Managing director, Robert Walters Hong Kong",
+ "image_query": "Hong Kong skyline",
+ "orgs": [
+  "Robert Walters"
+ ],
+ "venue": "Hong Kong Exchanges and Clearing",
+ "logo_names": [],
+ "dek": "Robert Walters managing director John Mullally says bonuses are rising and the city draws talent from other financial hubs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mullally says investment banking shows the strongest growth in overall concentration, especially in IPO and equity capital markets work.",
+ "supported": "f7c27460a908",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-25T02:00:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T02:14:42+00:00",
+ "story": ""
+}

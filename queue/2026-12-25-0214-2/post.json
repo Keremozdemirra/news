@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-25-0214-2",
+ "batch": "2026-12-25-0214",
+ "n": 2,
+ "created": "2026-12-25T02:15:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Argentina's Milei says Trump ties will help recover Falklands\n\nJavier Milei · Politics\n\nArgentine President Javier Milei says the UK is weakened by economic, demographic and political problems. Milei says his geopolitical alignment with Trump's White House will let Argentina \"recover the Malvinas,\" the Argentine name for the British overseas territory.\n\nEarlier on BoardRead: On 17 Dec: Argentina's Congress suspends 2027 primary elections.\n\nReported by South China Morning Post; Buenos Aires Times.\nFull article and sources: boardread.news/s/2026-12-25-0214-2\n\n#javiermilei #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/americas/article/3379297/argentinas-milei-bets-trump-ties-recover-falklands-uk"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml",
+  "https://www.scmp.com/news/world/americas/article/3379297/argentinas-milei-bets-trump-ties-recover-falklands-uk"
+ ],
+ "headlines": [
+  "Argentina's Milei says Trump ties will help recover Falklands"
+ ],
+ "cover": "Milei says Trump ties will help recover Falklands",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
+ "score": 8.158,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Javier Milei",
+ "person_role": "Argentine president",
+ "image_query": "Falkland Islands",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Argentine President Javier Milei says the UK is weakened by economic, demographic and political problems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Milei says his geopolitical alignment with Trump's White House will let Argentina \"recover the Malvinas,\" the Argentine name for the British overseas territory.",
+ "supported": "677fba5a0277",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Buenos Aires Times"
+ ],
+ "coverage": [
+  [
+   "Buenos Aires Times",
+   "2026-12-24T01:09:48+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-25T02:07:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-0201-3/",
+  "ref": "2026-12-17-0201-3",
+  "text": "On 17 Dec: Argentina's Congress suspends 2027 primary elections."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/americas/article/3379297/argentinas-milei-bets-trump-ties-recover-falklands-uk",
+  "https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml"
+ ],
+ "credit": "Photo: Cancillería Argentina, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Cancillería Argentina",
+  "licence": "CC BY 2.0",
+  "file": "Javier Milei en el Salón Blanco 2 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Javier_Milei_en_el_Sal%C3%B3n_Blanco_2_%28cropped%29.jpg",
+  "title": "Javier Milei en el Salón Blanco 2 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-25T02:15:05+00:00",
+ "story": ""
+}
