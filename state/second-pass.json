@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T14:05:26+00:00",
-   "checked": 7,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T14:41:56+00:00",
-   "checked": 12,
-   "held": 9,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T15:15:14+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T04:37:15+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T04:37:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-korea-announces-plans-to-move-central-bank-outside-seoul",
-   "headline": "South Korea announces plan to move Bank of Korea out of Seoul",
-   "claim": "C",
-   "text": "South Korea plans to move central bank from Seoul",
-   "why": "drops 'announces'; the announcement itself is lost",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T03:09:15+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/23/canada-trade-tariff-manufacturers/",
    "headline": "Canada widens trade in tariff-free sectors",
@@ -3746,6 +3737,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T04:05:19+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+   "headline": "SoftBank puts SB Energy IPO on hold",
+   "claim": "H",
+   "text": "SoftBank paused the listing of the unit that leads development of Masayoshi Son's $500 billion data center push, putting that effort to a test.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T04:37:15+00:00"
   }
  ]
 }
