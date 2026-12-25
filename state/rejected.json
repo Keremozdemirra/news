@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html": {
-  "at": "2026-12-24T17:39:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon": {
   "at": "2026-12-25T04:37:30+00:00",
   "n": 1,
@@ -45,7 +40,7 @@
   "why": "repeats recent headline R27"
  },
  "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats": {
-  "at": "2026-12-25T10:29:10+00:00",
+  "at": "2026-12-25T19:13:00+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -161,6 +156,11 @@
  },
  "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/": {
   "at": "2026-12-25T17:28:00+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion": {
+  "at": "2026-12-25T19:13:00+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
