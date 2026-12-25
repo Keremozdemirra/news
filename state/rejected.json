@@ -4,20 +4,10 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams": {
-  "at": "2026-12-24T08:31:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/": {
-  "at": "2026-12-24T08:23:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R59"
  },
  "https://www.straitstimes.com/asia/australianz/australian-government-services-go-dark-on-holiday-cyberattack-fears": {
   "at": "2026-12-24T09:04:54+00:00",
@@ -34,30 +24,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer": {
-  "at": "2026-12-24T07:49:44+00:00",
-  "n": 1,
-  "why": "same event as story 6"
- },
  "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide": {
   "at": "2026-12-24T14:53:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team": {
-  "at": "2026-12-24T08:24:45+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner": {
-  "at": "2026-12-24T08:24:45+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell": {
-  "at": "2026-12-24T08:31:52+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-24T09:05:01+00:00",
@@ -125,9 +95,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs": {
-  "at": "2026-12-25T02:14:08+00:00",
+  "at": "2026-12-25T08:47:34+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window": {
   "at": "2026-12-25T04:05:21+00:00",
@@ -233,5 +203,25 @@
   "at": "2026-12-25T07:37:48+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/south-asia/bangladesh-residents-fear-new-violence-as-hasina-vows-return": {
+  "at": "2026-12-25T08:47:34+00:00",
+  "n": 2,
+  "why": "repeats recent headline R50"
+ },
+ "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far": {
+  "at": "2026-12-25T08:48:39+00:00",
+  "n": 1,
+  "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
+ },
+ "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026": {
+  "at": "2026-12-25T08:48:39+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits": {
+  "at": "2026-12-25T08:48:39+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

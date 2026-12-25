@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T18:02:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T18:43:30+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T18:43:55+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,67 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T08:47:34+00:00",
+   "checked": 4,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T08:48:31+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
-   "headline": "Singapore's core inflation rises to 1.9% in November",
-   "claim": "H",
-   "text": "Singapore's core inflation rises to 1.9% in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T05:34:00+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-   "headline": "Clint Eastwood dies at 96",
-   "claim": "H",
-   "text": "Clint Eastwood dies at 96",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T05:34:00+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
-   "headline": "Judge tells employment tribunal litigants to tell AI to keep it brief",
-   "claim": "H",
-   "text": "Judge tells employment tribunal litigants to tell AI to keep it brief",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T05:34:00+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-   "headline": "India's company bond sales head for a record December quarter",
-   "claim": "H",
-   "text": "India's company bond sales head for a record December quarter",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T05:34:00+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
-   "headline": "Judge tells litigants suing bosses to have AI keep it brief",
-   "claim": "C",
-   "text": "Judge tells litigants to have AI keep it brief",
-   "why": "drops 'suing bosses' qualifier, broadening to all litigants",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-   "headline": "India's local-currency corporate bond sales head for a December-quarter record",
-   "claim": "C",
-   "text": "India corporate bonds head for record December quarter",
-   "why": "drops 'local-currency' qualifier, broadening scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
-   "headline": "Japan's new debt next fiscal year totals $318 billion",
-   "claim": "H",
-   "text": "Japan's new debt next fiscal year totals $318 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T06:15:43+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261223/p2#a261223p2",
    "headline": "JFrog finds more than 8,000 malicious AI coding skills",
@@ -3744,6 +3686,65 @@
    "text": "Alabama cornerback Dijon Lee Jr. plans to enter transfer portal, sources say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-25T07:04:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+   "headline": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
+   "claim": "C",
+   "text": "Malaysia to issue biometric digital IDs to foreigners",
+   "why": "drops MyNIISe app scope, implying all foreigners",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "headline": "Oil settles flat for the week",
+   "claim": "C",
+   "text": "Oil ends week flat as Iran escalates ship attacks",
+   "why": "adds Iran ship-attack clause the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+   "headline": "Korea Customs Service says suspected AI hack exposed 860,000 travelers' data",
+   "claim": "H",
+   "text": "Korea Customs Service says suspected AI hack exposed 860,000 travelers' data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
+   "headline": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
+   "claim": "H",
+   "text": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://businessday.ng/sports/article/nigerian-football-set-for-n34bn-windfall-as-fifa-approves-2-7bn-funding/",
+   "headline": "Nigerian football set for potential $25 million from FIFA funding",
+   "claim": "H",
+   "text": "Nigerian football set for potential $25 million from FIFA funding",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "headline": "Oil settles flat for the week",
+   "claim": "H",
+   "text": "Oil settles flat for the week",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T08:47:34+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+   "headline": "Jaguars' Trevor Lawrence clears concussion protocol before Cowboys game",
+   "claim": "H",
+   "text": "Lawrence sat out the Week 15 win over the Texans, says he feels great, and will start Sunday night against Dallas.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T08:48:31+00:00"
   }
  ]
 }
