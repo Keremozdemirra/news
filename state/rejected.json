@@ -9,20 +9,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T00:44:21+00:00",
-  "n": 3,
-  "why": "repeats recent headline R54"
- },
  "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/": {
-  "at": "2026-12-24T00:44:21+00:00",
-  "n": 4,
-  "why": "repeats recent headline R56"
  },
  "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/": {
   "at": "2026-12-24T08:23:32+00:00",
@@ -231,6 +221,16 @@
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/": {
   "at": "2026-12-25T00:09:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-25T00:44:20+00:00",
+  "n": 3,
+  "why": "repeats recent headline R59"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-nfl-thursday-night-football/": {
+  "at": "2026-12-25T00:44:48+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

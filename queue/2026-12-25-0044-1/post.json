@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-25-0044-1",
+ "batch": "2026-12-25-0044",
+ "n": 1,
+ "created": "2026-12-25T00:44:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Storms delay more than 6,700 US flights on Christmas Eve\n\nGround stops hit major New York-area airports, and a Delta plane slid off a taxiway in Minneapolis as holiday travelers headed to airports. Millions of holiday travelers head to airports for Christmas, one of the year's busiest air travel periods.\n\nReported by Business Insider; DW.\nFull article and sources: boardread.news/s/2026-12-25-0044-1\n\nSend this on if you travel through US airports this week.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12",
+  "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
+ ],
+ "headlines": [
+  "Storms delay more than 6,700 US flights on Christmas Eve"
+ ],
+ "cover": "Storms delay more than 6,700 US flights",
+ "share_for": "if you travel through US airports this week",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.144,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "airport runway",
+ "orgs": [
+  "FAA",
+  "Delta Air Lines",
+  "FlightAware"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ground stops hit major New York-area airports, and a Delta plane slid off a taxiway in Minneapolis as holiday travelers headed to airports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Millions of holiday travelers head to airports for Christmas, one of the year's busiest air travel periods.",
+ "supported": "49413729ea67",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "DW"
+ ],
+ "coverage": [
+  [
+   "DW",
+   "2026-12-24T21:31:00+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-25T00:32:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "6,700",
+    "quote": "Elijah Nouvelage/Bloomberg via Getty Images Over 6,700 flights have been delayed at …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12",
+  "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T00:44:41+00:00",
+ "story": ""
+}

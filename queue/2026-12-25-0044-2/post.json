@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-25-0044-2",
+ "batch": "2026-12-25-0044",
+ "n": 2,
+ "created": "2026-12-25T00:44:45+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tokyo core consumer prices rise 3.1% in December from a year earlier\n\nThe core consumer price index in Japan's capital accelerated in December, running 3.1% above its level a year earlier.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-25-0044-2\n\nSend this on if you track Japan's economy.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606",
+  "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes"
+ ],
+ "headlines": [
+  "Tokyo core consumer prices rise 3.1% in December from a year earlier"
+ ],
+ "cover": "Tokyo core prices rise 3.1% from a year earlier",
+ "share_for": "if you track Japan's economy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.105,
+ "figure": "3.1%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tokyo skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The core consumer price index in Japan's capital accelerated in December, running 3.1% above its level a year earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a12688550c00",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-24T23:41:17+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-25T00:18:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "3.1%",
+    "quote": "… consumer price index in Tokyo rose 3.1% in December from a year …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "3.1%",
+    "quote": "… consumer price index in Tokyo rose 3.1% in December from a year …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
+  "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T00:44:45+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

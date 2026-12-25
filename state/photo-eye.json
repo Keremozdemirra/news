@@ -1,23 +1,5 @@
 {
  "cache": {
-  "6fa2410ba1f178458a7a": {
-   "ok": true,
-   "why": "ANA's own office building with its logo sign, in Beijing",
-   "file": "ANABeijingOffice.JPG",
-   "at": "2026-12-13T05:37:17+00:00"
-  },
-  "78514eb247d29c7c009d": {
-   "ok": false,
-   "why": "Group photo of many G20 leaders at South Africa 2025 summit; story is about Miami G20.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-13T06:01:58+00:00"
-  },
-  "564a580b617358d2c3c4": {
-   "ok": false,
-   "why": "Shenzhen Stock Exchange tower; the story is a Trump–Xi dinner in Miami, so it's unrelated.",
-   "file": "Shenzhen Stock Exchange 2014.jpg",
-   "at": "2026-12-13T06:02:14+00:00"
-  },
   "1239763133af8059f782": {
    "ok": false,
    "why": "Bear sculpture outside Shenzhen Stock Exchange; story is about Trump-Xi dinner in Miami, not relevant.",
@@ -8999,6 +8981,24 @@
    "why": "Bank of Canada head office building in Ottawa, the institution's own building.",
    "file": "Bank of Canada Head Office (46969259934).jpg",
    "at": "2026-12-25T00:08:40+00:00"
+  },
+  "44dd4ded8c5cc1530843": {
+   "ok": false,
+   "why": "Generic Tokyo skyline of buildings; a stand-in that doesn't illustrate consumer prices.",
+   "file": "2015-01-17 Skyline in Tokyo.jpg",
+   "at": "2026-12-25T00:43:53+00:00"
+  },
+  "ca64382e24fd44a3050d": {
+   "ok": false,
+   "why": "Generic Tokyo skyline and water from a boat; a stand-in, not showing consumer prices.",
+   "file": "Tokyo Skyline from Anime Ship (7813814738).jpg",
+   "at": "2026-12-25T00:43:58+00:00"
+  },
+  "55981cf60c177682fa11": {
+   "ok": false,
+   "why": "Small Culebra, Puerto Rico airstrip under grey sky; not the US airports or Delta flights in story.",
+   "file": "Culebra airport runway, Culebra, Puerto Rico.jpg",
+   "at": "2026-12-25T00:44:18+00:00"
   }
  },
  "days": {
@@ -9078,8 +9078,8 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 2,
-   "refused": 0,
+   "calls": 5,
+   "refused": 3,
    "error": 0
   }
  }
