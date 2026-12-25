@@ -188,14 +188,14 @@
    "dry": 0
   },
   "2026-12-25": {
-   "calls": 3,
+   "calls": 4,
    "pass": 1,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0783,
-   "seconds": 17.7,
+   "cost_usd": 0.1038,
+   "seconds": 23.0,
    "dry": 0
   }
  },
@@ -3794,6 +3794,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0282,
    "seconds": 7.2
+  },
+  "4d5c3e2baf38514c15b92dac": {
+   "key": "4d5c3e2baf38514c15b92dac",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame3",
+     "detail": "The map marks a point in northwestern South America (Colombia) under 'THE PLACE', but the story is about a Dutch court order covering the Netherlands."
+    }
+   ],
+   "at": "2026-12-25T21:06:36+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0255,
+   "seconds": 5.3
   }
  }
 }
