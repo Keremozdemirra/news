@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d979cb0d3df2cc5cb3a4": {
-   "ok": false,
-   "why": "Riyadh skyline with a large flagpole and dirt foreground; PIF Tower is incidental, so it reads as a generic skyline.",
-   "file": "Public Investment Fund Tower 20260128 2.jpg",
-   "at": "2026-12-13T09:43:09+00:00"
-  },
   "d0bbb88cb123cfb15d5e": {
    "ok": true,
    "why": "Public Investment Fund Tower, the story's seller, stands central in Riyadh's KAFD skyline.",
@@ -8999,6 +8993,12 @@
    "why": "Exterior of Madison Square Garden, the Knicks' home arena named in the story.",
    "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
    "at": "2026-12-25T03:29:50+00:00"
+  },
+  "f20c561a83f10b62e657": {
+   "ok": true,
+   "why": "Bank of Japan's Matsumoto branch building, the institution's own premises, per file title",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-25T07:03:12+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 14,
+   "calls": 15,
    "refused": 7,
    "error": 0
   }
