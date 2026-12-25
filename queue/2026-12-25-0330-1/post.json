@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-25-0330-1",
+ "batch": "2026-12-25-0330",
+ "n": 1,
+ "created": "2026-12-25T03:30:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+   "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg",
+    "title": "Madison Square Garden (MSG) - Full (48124330357)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Knicks give Karl-Anthony Towns a four-year, $220 million extension\n\nKarl-Anthony Towns · Sport\n\nAll-Star center Karl-Anthony Towns is under contract through 2030-31 on a four-year, $220 million extension. Trade rumors surrounded Towns during a disappointing season, CBS Sports said.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-25-0330-1\n\nSend this on if you follow the Knicks or NBA contracts.\n\n#towns #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+  "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+ ],
+ "headlines": [
+  "Knicks give Karl-Anthony Towns a four-year, $220 million extension"
+ ],
+ "cover": "Knicks give Towns four-year, $220 million extension",
+ "share_for": "if you follow the Knicks or NBA contracts",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+ "score": 7.967,
+ "figure": "$220M",
+ "company": "",
+ "ticker": null,
+ "person": "Karl-Anthony Towns",
+ "person_role": "American basketball center, New York Knicks",
+ "image_query": "Madison Square Garden",
+ "orgs": [],
+ "venue": "Madison Square Garden",
+ "logo_names": [],
+ "dek": "All-Star center Karl-Anthony Towns is under contract through 2030-31 on a four-year, $220 million extension.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Knicks are the reigning NBA champions. Trade rumors surrounded Towns during a disappointing season, CBS Sports said.",
+ "supported": "a76fbaac0493",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-25T00:49:23+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-25T01:30:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "$220 million",
+    "quote": "Knicks lock up All-Star center Towns with four-year, $220 million extension.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 85,
+    "s": "$220 million",
+    "quote": "Knicks lock up All-Star center Towns with four-year, $220 million extension.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Knicks give Karl-Anthony Towns a four-year, $220 million extension",
+  "figure": "$220 million",
+  "rows": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+    "span": "$220 million extension",
+    "figure": "$220 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+    "span": "$220 million contract extension: Grading the deal.",
+    "figure": "$220 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+  "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+ ],
+ "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh from New York, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg",
+  "title": "Madison Square Garden (MSG) - Full (48124330357)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-25T03:30:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

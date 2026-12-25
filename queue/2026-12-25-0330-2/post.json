@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-25-0330-2",
+ "batch": "2026-12-25-0330",
+ "n": 2,
+ "created": "2026-12-25T03:30:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chantelle Cameron beats Mikaela Mayer again to keep WBA and WBO titles\n\nWBA, Chantelle Cameron · Sport\n\nBriton Chantelle Cameron won a unanimous decision over American Mikaela Mayer in Dubai to retain her unified titles. BBC Sports described the contest as enthralling.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-25-0330-2\n\nSend this on if you follow world title boxing.\n\n#wba #cameron #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/boxing/story/_/id/50875358/cameron-outpoints-mayer-dubai-rematch-dubai-unified-title"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/boxing/story/_/id/50875358/cameron-outpoints-mayer-dubai-rematch-dubai-unified-title"
+ ],
+ "headlines": [
+  "Chantelle Cameron beats Mikaela Mayer again to keep WBA and WBO titles"
+ ],
+ "cover": "Cameron beats Mayer again to keep WBA, WBO titles",
+ "share_for": "if you follow world title boxing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.598,
+ "figure": "",
+ "company": "WBA",
+ "ticker": null,
+ "person": "Chantelle Cameron",
+ "person_role": "British boxer, unified light-middleweight world champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Briton Chantelle Cameron won a unanimous decision over American Mikaela Mayer in Dubai to retain her unified titles.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mayer lost to Cameron for the second time. The two met in a title rematch at light-middleweight, a division called junior middleweight. BBC Sports described the contest as enthralling.",
+ "supported": "f3e775e1bec7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-24T22:41:12+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-24T23:38:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/boxing/story/_/id/50875358/cameron-outpoints-mayer-dubai-rematch-dubai-unified-title",
+  "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T03:30:24+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
