@@ -173,6 +173,20 @@ class Choice(Tmp):
             with mock.patch.object(SH, "urgent", return_value=True):
                 self.assertEqual(SH.due(), (True, ""))
 
+    def test_a_quiet_day_lowers_the_bar_and_a_recent_short_restores_it(self):
+        from datetime import timedelta
+        g = dict(desk.CONFIG["growth"], shorts_quiet_hours=10, shorts_quiet_floor=8.4, shorts_quiet_age_hours=18)
+        with mock.patch.dict(desk.CONFIG, {"growth": g}):
+            for hours, bar, age in ((36, 8.4, 18), (3, 8.8, 12)):
+                st = {"attempted": {"x": {"at": (desk.now() - timedelta(hours=hours)).isoformat()}}}
+                self.assertEqual((SH.score_floor(st), SH.max_age(st)), (bar, age))
+            self.assertEqual(SH.score_floor({"attempted": {}}), 8.8)
+
+    def test_a_government_strategy_is_not_personnel_news(self):
+        self.assertFalse(SH.personnel({"headlines": ["Pentagon releases cyber strategy"], "topic": "Politics"}))
+        self.assertTrue(SH.personnel({"headlines": ["Acme presents new strategy"], "topic": "Business"}))
+        self.assertTrue(SH.personnel({"headlines": ["Minister resigns over strategy"], "topic": "Politics"}))
+
     def test_candidates_follow_the_social_bar_and_licence(self):
         self.good("ok")
         self.good("sa", credit="Photo: X, CC BY-SA 4.0, via Wikimedia Commons", headlines=["Other one"])
