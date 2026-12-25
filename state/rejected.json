@@ -24,21 +24,6 @@
   "n": 2,
   "why": "repeats recent headline R73"
  },
- "https://www.techmeme.com/261223/p30#a261223p30": {
-  "at": "2026-12-24T04:49:08+00:00",
-  "n": 1,
-  "why": "repeats recent headline R17"
- },
- "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
-  "at": "2026-12-24T05:24:01+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video": {
-  "at": "2026-12-24T05:24:01+00:00",
-  "n": 1,
-  "why": "repeats recent headline R6"
- },
  "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026": {
   "at": "2026-12-24T11:29:38+00:00",
   "n": 1,
@@ -243,5 +228,10 @@
   "at": "2026-12-25T04:04:21+00:00",
   "n": 2,
   "why": "same event as story 0"
+ },
+ "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb": {
+  "at": "2026-12-25T05:52:50+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

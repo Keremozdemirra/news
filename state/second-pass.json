@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T15:16:31+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T15:50:31+00:00",
    "checked": 8,
    "held": 3,
@@ -1199,43 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T05:52:42+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4",
-   "headline": "Australia's securities regulator suspends online services until Jan 4",
-   "claim": "C",
-   "text": "Australia's securities regulator halts online services",
-   "why": "drops 'until Jan 4' end date",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T04:18:29+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/",
-   "headline": "Japan aims to finalize revised Fukushima road map around next summer",
-   "claim": "C",
-   "text": "Japan aims to finalize Fukushima map around next summer",
-   "why": "drops 'revised', implying a new map",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T04:18:29+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/",
-   "headline": "Japan aims to finalize revised Fukushima road map around next summer",
-   "claim": "H",
-   "text": "Japan aims to finalize revised Fukushima road map around next summer",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T04:18:29+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
-   "headline": "Thailand's first VC-backed startup goes public",
-   "claim": "H",
-   "text": "Thailand's first VC-backed startup goes public",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T04:18:29+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
    "headline": "Manchester United consider January move for Ivan Toney",
@@ -3746,6 +3712,42 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T05:12:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
+   "claim": "W",
+   "text": "Charities backed by the HKEX foundation receive more money while Hong Kong's listing market stays busy.",
+   "why": "'stays busy' projects continuation; sources only describe 2026",
+   "verdict": "line dropped",
+   "at": "2026-12-25T05:52:42+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
+   "claim": "C",
+   "text": "HKEX charity foundation raises 64% more on IPO boom",
+   "why": "drops nine-month period the 64% figure covers",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T05:52:42+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
+   "claim": "H",
+   "text": "The exchange operator's foundation took in HK$188.5 million from January to September, as a surge in new listings fed its fundraising.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T05:52:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+   "headline": "EQT-backed Straive files for an IPO in India",
+   "claim": "H",
+   "text": "The AI services firm, which is backed by EQT, has filed for a stock market listing in India.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T05:52:42+00:00"
   }
  ]
 }
