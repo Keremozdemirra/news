@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f39eb546935be01e2146": {
-   "ok": false,
-   "why": "Cemetery gravestones in Stanley; not shipping or ambassador, readers wouldn't see why it's there.",
-   "file": "Tombstones Falkland Islands.jpg",
-   "at": "2026-12-13T11:33:33+00:00"
-  },
   "7b37e3906c34e3faac46": {
    "ok": true,
    "why": "Coastal landscape of the Falkland Islands, the disputed place the story concerns",
@@ -8999,6 +8993,12 @@
    "why": "Bank of Japan's own branch building (Matsumoto), a gray stone institutional facade.",
    "file": "Bank of Japan(Matsumoto branch).jpg",
    "at": "2026-12-25T07:37:38+00:00"
+  },
+  "99781e69b92629e0c413": {
+   "ok": true,
+   "why": "Bank of Japan's own branch building (Matsumoto), a gray concrete institution exterior",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-25T08:14:24+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 16,
+   "calls": 17,
    "refused": 7,
    "error": 0
   }

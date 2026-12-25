@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-25-0815-1",
+ "batch": "2026-12-25-0815",
+ "n": 1,
+ "created": "2026-12-25T08:15:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Texans beat Eagles 17-13 on a late C.J. Stroud touchdown pass\n\nC.J. Stroud · Sport\n\nStroud found Marvin Harrison Jr. from 29 yards out with 46 seconds left on the clock. Houston's defense knocked down a last-gasp pass from Philadelphia's Tanner McKee in the end zone to seal it.\n\nReported by Sky Sports.\nFull article and sources: boardread.news/s/2026-12-25-0815-1\n\nSend this on if you follow the Texans or the Eagles.\n\n#cjstroud #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve"
+ ],
+ "headlines": [
+  "Texans beat Eagles 17-13 on a late C.J. Stroud touchdown pass"
+ ],
+ "share_for": "if you follow the Texans or the Eagles",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.251,
+ "figure": "17-13",
+ "company": "",
+ "ticker": null,
+ "person": "C.J. Stroud",
+ "person_role": "American football quarterback, Houston Texans",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Stroud found Marvin Harrison Jr. from 29 yards out with 46 seconds left on the clock.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Houston's defense knocked down a last-gasp pass from Philadelphia's Tanner McKee in the end zone to seal it.",
+ "supported": "79f6287ff1f1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-25T06:40:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "17",
+    "quote": "… end zone to beat the Philadelphia 17-13 on a rainy Christmas Eve.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 38,
+    "s": "29",
+    "quote": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "46",
+    "quote": "… pass to Marvin Harrison Jr. with 46 seconds left and the Texans …",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/nfl/news/12040/13627344/houston-texans-beat-philadelphia-eagles-after-marvin-harrison-jr-touchdown-in-final-seconds-on-christmas-eve"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T08:15:32+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
