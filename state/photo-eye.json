@@ -1,17 +1,5 @@
 {
  "cache": {
-  "8dc7670c838055d3522e": {
-   "ok": true,
-   "why": "Google's own sign at 1489 Charleston Rd, with flowers and lawn in foreground",
-   "file": "Googleplex - panoramio (2).jpg",
-   "at": "2026-12-13T14:54:11+00:00"
-  },
-  "6da53bd71760666f7147": {
-   "ok": true,
-   "why": "Google's own office building at night with illuminated Google sign; story names Google.",
-   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
-   "at": "2026-12-13T14:54:16+00:00"
-  },
   "be2d2f953bb655047db3": {
    "ok": true,
    "why": "Googleplex campus building with lawn and flowers; Google's own building, story names Google.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own premises.",
    "file": "Facebook Campus, Menlo Park, CA.jpg",
    "at": "2026-12-25T16:07:56+00:00"
+  },
+  "d9ecd8331c6049950bdb": {
+   "ok": true,
+   "why": "Close portrait of smiling man in wet hair; file title identifies him as Jake Paul, the story's subject.",
+   "file": "Jake Paul 2019.jpg",
+   "at": "2026-12-25T16:23:32+00:00"
+  },
+  "b50a79899fc0fe768500": {
+   "ok": true,
+   "why": "Home dressing room at Tottenham Hotspur Stadium, the named venue, with team shirts on display.",
+   "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-25T16:23:56+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 33,
+   "calls": 35,
    "refused": 11,
    "error": 0
   }

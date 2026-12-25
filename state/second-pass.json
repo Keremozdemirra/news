@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T23:35:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T00:08:43+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T00:09:41+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T16:22:50+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T16:23:26+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
-   "headline": "European Commission read-out covers delegation trip to Israel",
-   "claim": "H",
-   "text": "European Commission read-out covers delegation trip to Israel",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:30:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in market value in 2026",
-   "claim": "H",
-   "text": "Lab equipment makers add $270bn in market value in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T08:30:05+00:00"
-  },
   {
    "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
    "headline": "FT's central scenario has BoE raising rates in February, then pausing",
@@ -3751,6 +3735,23 @@
    "text": "Clarence Munyai, South Africa's 200m record holder, dies aged 28",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-25T15:54:57+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
+   "claim": "H",
+   "text": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T16:22:50+00:00"
+  },
+  {
+   "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
+   "headline": "Cédric Doumbé knocks out Jake Paul in round 6",
+   "claim": "H",
+   "text": "Doumbé landed a left hook that ended the fight on Thursday, and Paul says the loss will not define him and he will return.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T16:23:26+00:00"
   }
  ]
 }

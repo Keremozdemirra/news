@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/": {
-  "at": "2026-12-24T15:57:58+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html": {
   "at": "2026-12-24T17:03:31+00:00",
   "n": 2,
@@ -158,5 +153,20 @@
   "at": "2026-12-25T15:13:50+00:00",
   "n": 2,
   "why": "same event as story 2"
+ },
+ "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html": {
+  "at": "2026-12-25T16:22:50+00:00",
+  "n": 4,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents": {
+  "at": "2026-12-25T16:23:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop": {
+  "at": "2026-12-25T16:23:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
