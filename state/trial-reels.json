@@ -4198,7 +4198,7 @@
    "permalink": "https://www.instagram.com/reel/DhLrzo_tfIg/",
    "published": "2026-12-20T19:44:53+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-22T20:53:43+00:00"
+   "metrics_at": "2026-12-25T22:17:34+00:00"
   },
   {
    "id": "2026-12-21-0631-trial-2026-12-20-1848-2",
@@ -5150,7 +5150,7 @@
    "permalink": "https://www.instagram.com/reel/DhQtsb5zQp7/",
    "published": "2026-12-22T18:36:50+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-22T20:53:43+00:00"
+   "metrics_at": "2026-12-25T22:17:34+00:00"
   },
   {
    "id": "2026-12-22-2042-trial-2026-12-22-1646-2",
@@ -5224,7 +5224,7 @@
    "permalink": "https://www.instagram.com/reel/DhQ9R4Yqg9t/",
    "published": "2026-12-22T20:53:43+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T06:08:48+00:00"
+   "metrics_at": "2026-12-25T22:17:34+00:00"
   },
   {
    "id": "2026-12-23-0603-trial-2026-12-22-0409-1",
@@ -5877,7 +5877,87 @@
    "mode": "normal",
    "media_id": "18133569053513221",
    "permalink": "https://www.instagram.com/reel/DhYnS-DN1-C/",
-   "published": "2026-12-25T20:14:50+00:00"
+   "published": "2026-12-25T20:14:50+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-25T22:17:34+00:00"
+  },
+  {
+   "id": "2026-12-25-2213-trial-2026-12-25-2022-1",
+   "post": "2026-12-25-2022-1",
+   "built": "2026-12-25T22:13:42+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.04,
+    "parts": {
+     "importance": 1.55,
+     "quotes": 1.0,
+     "complexity": 0.59,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 11,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Pakistan closes Al Jazeera's Islamabad bureau\n\nAl Jazeera · Politics\n\nPakistan's information ministry objected to Al Jazeera calling militants from banned groups \"fighters\" and \"separatists\" in its coverage. CCTV footage shows security officials taking part in the closure, Al Jazeera says.\n\nReported by Al Jazeera; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-25-2022-1\nPhotos: chesterbr, CC BY 2.0, via Wikimedia Commons, edited; Map: Natural Earth, public domain. Archive photos from before this event. Voice: AI.\n\nSend this on if you work in media or report from Pakistan.\n\n#aljazeera #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.5,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.5,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.28,
+      0
+     ],
+     [
+      3.28,
+      6.91,
+      4
+     ],
+     [
+      6.91,
+      10.24,
+      0
+     ],
+     [
+      10.24,
+      13.86,
+      1
+     ],
+     [
+      13.86,
+      16.4,
+      0
+     ],
+     [
+      16.4,
+      19.5,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:It also took issue with the word \"separatists\" in the channel's coverage of a militant attack",
+     "photo:pic0.jpg",
+     "card:(33.698888888889, 73.036944444444, 'Islamabad')",
+     "photo:pic0.jpg",
+     "card:Al Jazeera says CCTV footage shows security officials taking part in the closure"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-25T22:17:34+00:00",
+   "mode": "normal",
+   "media_id": "18671551216033388",
+   "permalink": "https://www.instagram.com/reel/DhY1Pa2hp2e/",
+   "published": "2026-12-25T22:17:34+00:00"
   }
  ],
  "set_aside": {

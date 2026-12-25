@@ -1,737 +1,4 @@
 {
- "2026-12-22-0603-3": {
-  "file": "2026-12-22-1317-short-2026-12-22-0603-3/short.mp4",
-  "lane": "short",
-  "at": "2026-12-22T13:17:43+00:00",
-  "design": "d-f05e1cb5ee",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 16.47,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 1.39,
-    "parts": {
-     "importance": 2.29,
-     "audience": 1.6,
-     "pictures": -2.5
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.56,
-     0
-    ],
-    [
-     4.56,
-     7.94,
-     3
-    ],
-    [
-     7.94,
-     12.3,
-     0
-    ],
-    [
-     12.3,
-     16.47,
-     4
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:The Security Council made that recommendation on Monday",
-    "photo:pic0.jpg",
-    "card:She would serve in the role from January first"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "UN Security Council Nov 16 2023.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "UN Security Council Nov 16 2023.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-0001-1": {
-  "file": "2026-12-22-1053-trial-2026-12-22-0001-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T11:03:07+00:00",
-  "design": "d-1a12b3f7f4",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 20.28,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 7.97,
-    "parts": {
-     "importance": 1.83,
-     "breaking": 1.5,
-     "people": 1.0,
-     "quotes": 1.0,
-     "complexity": 0.64,
-     "audience": 2.0
-    },
-    "threshold": 11.5,
-    "left": 9,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: CaptMikey9, CC BY 2.0, via Wikimedia Commons. Edited | Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     4.69,
-     0
-    ],
-    [
-     4.69,
-     7.82,
-     2
-    ],
-    [
-     7.82,
-     10.79,
-     1
-    ],
-    [
-     10.79,
-     14.06,
-     4
-    ],
-    [
-     14.06,
-     17.57,
-     3
-    ],
-    [
-     17.57,
-     20.28,
-     7
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic2.jpg",
-    "photo:pic1.jpg",
-    "photo:pic4.jpg",
-    "photo:pic3.jpg",
-    "photo:pic7.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "U.S. Capitol east front in 2020.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "US Capitol Building, East Front-Senate Side.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "United States Capitol, east front (2014).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "The dome of the United States Capitol building.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-0746-2": {
-  "file": "2026-12-22-1317-trial-2026-12-22-0746-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T13:21:39+00:00",
-  "design": "d-f05e1cb5ee",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 16.65,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 2.6,
-    "parts": {
-     "importance": 1.6,
-     "audience": 2.0,
-     "pictures": -1.0
-    },
-    "threshold": 13.5,
-    "left": 8,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Jason7825, Public domain, via Wikimedia Commons",
-    "Photo: Klauskazamias, CC0, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons | Photo: Klauskazamias, CC0, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     4.06,
-     0
-    ],
-    [
-     4.06,
-     7.71,
-     4
-    ],
-    [
-     7.71,
-     12.19,
-     1
-    ],
-    [
-     12.19,
-     16.65,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:The Australian sharemarket still managed to edge up on Tuesday",
-    "photo:pic1.jpg",
-    "card:Ground in the afternoon, and the market pared the early gains it had made"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "Australian Securities Exchange entrance (cropped).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Asx-39-martin-place-office-sydney.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-0035-1": {
-  "file": "2026-12-22-1715-short-2026-12-22-0035-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-22T17:15:10+00:00",
-  "design": "d-f05e1cb5ee",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.16,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.47,
-    "parts": {
-     "importance": 1.77,
-     "audience": 1.7000000000000002
-    },
-    "threshold": 17.5,
-    "left": 6,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Austin McKinley, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Austin McKinley, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.8,
-     0
-    ],
-    [
-     3.8,
-     6.35,
-     6
-    ],
-    [
-     6.35,
-     8.97,
-     1
-    ],
-    [
-     8.97,
-     11.4,
-     7
-    ],
-    [
-     11.4,
-     14.9,
-     2
-    ],
-    [
-     14.9,
-     18.16,
-     8
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:Meta built Muse Network to link them",
-    "photo:pic1.jpg",
-    "card:The same network also lets agents coordinate plans with the agents of family and friends",
-    "photo:pic2.jpg",
-    "card:Meta describes personal superintelligence as AI that helps people do more of what matters to them"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "Facebook Campus, Menlo Park, CA.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Facebook Offices Menlo Park California (34183281176).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-1646-1": {
-  "file": "2026-12-22-1823-trial-2026-12-22-1646-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T18:36:35+00:00",
-  "design": "d-f05e1cb5ee",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.71,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 6.55,
-    "parts": {
-     "importance": 2.14,
-     "quotes": 1.0,
-     "complexity": 1.01,
-     "audience": 2.4
-    },
-    "threshold": 3.5,
-    "left": 6,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons",
-    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
-    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
-    "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: USCapitol, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Benoît Prieur, CC0, via Wikimedia Commons | Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.06,
-     0
-    ],
-    [
-     3.06,
-     5.47,
-     1
-    ],
-    [
-     5.47,
-     8.75,
-     2
-    ],
-    [
-     8.75,
-     11.63,
-     7
-    ],
-    [
-     11.63,
-     14.67,
-     3
-    ],
-    [
-     14.67,
-     16.7,
-     4
-    ],
-    [
-     16.7,
-     19.71,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic4.jpg",
-    "photo:pic0.jpg",
-    "photo:pic5.jpg",
-    "card:The Red Cross also says it has no mechanism to sell its D.C",
-    "photo:pic1.jpg",
-    "photo:pic2.jpg",
-    "photo:pic3.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-     "kind": "person",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "West Front of Capitol Sunset (8365553030).jpg",
-     "kind": "company",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
-     "kind": "person",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "American Red Cross National Headquarters - 2026 (55266857493).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "American Red Cross National Headquarters.JPG",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "American Red Cross National Headquarters (53844803298).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-1646-2": {
-  "file": "2026-12-22-2042-trial-2026-12-22-1646-2/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-22T20:53:32+00:00",
-  "design": "d-11df8b9918",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 18.58,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 7.06,
-    "parts": {
-     "importance": 1.96,
-     "breaking": 1.5,
-     "people": 1.0,
-     "complexity": 0.6,
-     "audience": 2.0
-    },
-    "threshold": 3.5,
-    "left": 5,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons",
-    "Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: USCapitol, Public domain, via Wikimedia Commons"
-   ],
-   "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jomar Thomas jmrthms, CC0, via Wikimedia Commons | Photo: dbking, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons. Edited | Photo: USCapitol, Public domain, via Wikimedia Commons",
-   "beats": [
-    [
-     0.0,
-     4.01,
-     0
-    ],
-    [
-     4.01,
-     7.21,
-     2
-    ],
-    [
-     7.21,
-     10.4,
-     1
-    ],
-    [
-     10.4,
-     14.75,
-     4
-    ],
-    [
-     14.75,
-     18.58,
-     6
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic2.jpg",
-    "photo:pic1.jpg",
-    "photo:pic4.jpg",
-    "photo:pic6.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "U.S. Capitol east front in 2020.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "US Capitol Building, East Front-Senate Side.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "West Front of Capitol Sunset (8365553030).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-22-0409-1": {
-  "file": "2026-12-22-2207-short-2026-12-22-0409-1/short.mp4",
-  "lane": "short",
-  "at": "2026-12-22T22:07:51+00:00",
-  "design": "d-11df8b9918",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 15.1,
-   "narrated": false,
-   "voice_plan": {},
-   "credits": [
-    "Video: Maj. Bertrice Smith-Tillman, public domain, via DVIDS"
-   ],
-   "credit": "Video: Maj. Bertrice Smith-Tillman, public domain, via DVIDS",
-   "beats": [
-    [
-     0.0,
-     3.0,
-     0
-    ],
-    [
-     3.0,
-     5.5,
-     1
-    ],
-    [
-     5.5,
-     9.5,
-     1
-    ],
-    [
-     9.5,
-     12.5,
-     1
-    ],
-    [
-     12.5,
-     15.1,
-     2
-    ]
-   ],
-   "beat_keys": [
-    "photo:clip.jpg",
-    "card:The ties are meant to counter China.",
-    "card:The goal is to draw Western investment and technology and turn India into a manufacturing hub.",
-    "card:China's growing economic dominance and tariff wars are remaking the world order.",
-    "card:end"
-   ],
-   "silent_build": true,
-   "footage_seconds": 3.0,
-   "footage": "dvids-1034166",
-   "sound": "no segment of clear English speech (scan): not English",
-   "files": [
-    {
-     "file": "dvids-1034166",
-     "kind": "footage",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    }
-   ]
-  }
- },
  "2026-12-23-0500-2": {
   "file": "2026-12-23-1023-trial-2026-12-23-0500-2/reel.mp4",
   "lane": "trial",
@@ -1692,6 +959,121 @@
      "file": "New York Stock Exchange (10197531115).jpg",
      "kind": "place",
      "solo": false,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-25-2022-1": {
+  "file": "2026-12-25-2213-trial-2026-12-25-2022-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-25T22:17:23+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.5,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.04,
+    "parts": {
+     "importance": 1.55,
+     "quotes": 1.0,
+     "complexity": 0.59,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 11,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: chesterbr, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain"
+   ],
+   "credit": "Photo: chesterbr, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
+   "beats": [
+    [
+     0.0,
+     3.28,
+     0
+    ],
+    [
+     3.28,
+     6.91,
+     4
+    ],
+    [
+     6.91,
+     10.24,
+     0
+    ],
+    [
+     10.24,
+     13.86,
+     1
+    ],
+    [
+     13.86,
+     16.4,
+     0
+    ],
+    [
+     16.4,
+     19.5,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:It also took issue with the word \"separatists\" in the channel's coverage of a militant attack",
+    "photo:pic0.jpg",
+    "card:(33.698888888889, 73.036944444444, 'Islamabad')",
+    "photo:pic0.jpg",
+    "card:Al Jazeera says CCTV footage shows security officials taking part in the closure"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
      "group": false
     }
    ]
