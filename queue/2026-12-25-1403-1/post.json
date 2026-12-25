@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-25-1403-1",
+ "batch": "2026-12-25-1403",
+ "n": 1,
+ "created": "2026-12-25T14:03:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Straive files for ₹3,000 crore IPO with no new shares\n\nStraive · Business\n\nExisting shareholders of Straive will sell the shares in an offer for sale that makes up the whole issue.\n\nReported by Mint; CNA.\nFull article and sources: boardread.news/s/2026-12-25-1403-1\n\n#straive #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+  "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html"
+ ],
+ "headlines": [
+  "Straive files for ₹3,000 crore IPO with no new shares"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.358,
+ "figure": "₹3,000 crore",
+ "company": "Straive",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Straive",
+  "EQT"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Existing shareholders of Straive will sell the shares in an offer for sale that makes up the whole issue.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "81c6eb3b5abf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-25T05:43:18+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-25T13:20:54+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "3,000",
+    "quote": "EQT-backed Straive files DRHP for ₹3,000 crore IPO; entire issue to be …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
+  "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T14:03:44+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

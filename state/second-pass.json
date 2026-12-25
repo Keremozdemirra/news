@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T21:48:28+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T21:49:45+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T22:19:42+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T14:03:18+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T14:04:20+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
-   "headline": "Singapore's core inflation reaches 1.9% in November",
-   "claim": "H",
-   "text": "Prices for private transport, services and food all climbed, and households worry that living costs may stay high into the new year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
-   "headline": "US court says FBI broke rules for a domestic surveillance program",
-   "claim": "H",
-   "text": "Intelligence officials made public a ruling that found the FBI broke the rules for a controversial program of domestic surveillance.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
    "headline": "European Commission delegation visits Israel",
@@ -3751,6 +3733,23 @@
    "text": "Commission says missile with explosives, likely Russian, flew over Finland",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-25T13:22:27+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
+   "headline": "Straive files for ₹3,000 crore IPO with no new shares",
+   "claim": "W",
+   "text": "Existing Straive shareholders sell shares to public investors, and the company issues none.",
+   "why": "Sources don't say the buyers are public investors",
+   "verdict": "line dropped",
+   "at": "2026-12-25T14:03:18+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "headline": "Commission says missile very likely from Russia crossed Finnish airspace",
+   "claim": "H",
+   "text": "Commission says missile very likely from Russia crossed Finnish airspace",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T14:03:18+00:00"
   }
  ]
 }

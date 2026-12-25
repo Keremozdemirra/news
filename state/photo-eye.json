@@ -1,17 +1,5 @@
 {
  "cache": {
-  "418a2a2256c836a101a0": {
-   "ok": true,
-   "why": "United States Capitol east front with dome, the institution's own building, clear daytime view",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-13T12:42:41+00:00"
-  },
-  "a0405a9bad4c116dc132": {
-   "ok": false,
-   "why": "Generic close-up of a printed circuit board; no Celestica branding or clear link to the story.",
-   "file": "Printed Circuit Board 9990.jpg",
-   "at": "2026-12-13T14:17:56+00:00"
-  },
   "0857035bbf1f20827831": {
    "ok": false,
    "why": "Generic panelized circuit boards, not tied to Celestica or its receivables story; stock stand-in.",
@@ -8999,6 +8987,18 @@
    "why": "Generic server rack in a server room; not OpenAI's own equipment or facility.",
    "file": "Server rack holes - IMG 3429.jpg",
    "at": "2026-12-25T12:14:02+00:00"
+  },
+  "40fff2eac8e9fd2678d2": {
+   "ok": true,
+   "why": "Low-angle view of the NYMEX office building in Battery Park City, the exchange's own headquarters.",
+   "file": "New York Mercantile Exchange 034.jpg",
+   "at": "2026-12-25T14:03:55+00:00"
+  },
+  "bdbea8422ebafe36b0aa": {
+   "ok": true,
+   "why": "The James Forrestal Building's facade with its name sign, the building the story names.",
+   "file": "James Forrestal Building (53839146837).jpg",
+   "at": "2026-12-25T14:04:12+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 24,
+   "calls": 26,
    "refused": 10,
    "error": 0
   }
