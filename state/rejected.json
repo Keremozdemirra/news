@@ -29,11 +29,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T06:34:21+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.skysports.com/nba/news/12040/13627154/nba-christmas-day-blockbuster-five-game-schedule-live-on-sky-sports-previewed-by-nicolas-batum": {
   "at": "2026-12-24T13:08:09+00:00",
   "n": 1,
@@ -231,6 +226,11 @@
  },
  "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb": {
   "at": "2026-12-25T05:52:50+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility": {
+  "at": "2026-12-25T07:37:48+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }

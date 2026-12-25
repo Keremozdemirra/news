@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d0bbb88cb123cfb15d5e": {
-   "ok": true,
-   "why": "Public Investment Fund Tower, the story's seller, stands central in Riyadh's KAFD skyline.",
-   "file": "Public Investment Fund Tower 20260128 1.jpg",
-   "at": "2026-12-13T09:43:16+00:00"
-  },
   "f39eb546935be01e2146": {
    "ok": false,
    "why": "Cemetery gravestones in Stanley; not shipping or ambassador, readers wouldn't see why it's there.",
@@ -8999,6 +8993,12 @@
    "why": "Bank of Japan's Matsumoto branch building, the institution's own premises, per file title",
    "file": "Bank of Japan(Matsumoto branch).jpg",
    "at": "2026-12-25T07:03:12+00:00"
+  },
+  "b1202e1587d01ad7bdbb": {
+   "ok": true,
+   "why": "Bank of Japan's own branch building (Matsumoto), a gray stone institutional facade.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-25T07:37:38+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 15,
+   "calls": 16,
    "refused": 7,
    "error": 0
   }
