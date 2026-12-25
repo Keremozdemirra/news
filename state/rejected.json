@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta": {
-  "at": "2026-12-24T16:33:49+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander": {
   "at": "2026-12-24T17:03:58+00:00",
   "n": 1,
@@ -166,6 +161,11 @@
  },
  "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop": {
   "at": "2026-12-25T16:23:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-packers-vs-bears-nfl-christmas-day-week-16/": {
+  "at": "2026-12-25T16:53:56+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
