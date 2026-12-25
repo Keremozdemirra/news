@@ -5,6 +5,7 @@
   "strong-story-held": "2026-12-21T21:15:52+00:00",
   "silent-ig-stories": "2026-12-25T09:04:36+00:00",
   "silent-fb-stories": "2026-12-25T11:44:07+00:00",
+  "live-verify-flaw": "2026-12-25T17:36:21+00:00",
   "live-verify-brake": "2026-12-25T17:06:01+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
  },
@@ -25,7 +26,8 @@
   "strong-story-held": "1 strong story is held and nothing on the story is out: 2026-12-23-1931-1 (10.4) 'DAZN explores sale, merger or IPO, sources say': figure states numbers the article does not: ['16'].",
   "silent-ig-stories": "No story went out on Instagram for 19 hours (last 24 Dec 23:00 UTC).",
   "silent-fb-stories": "No story went out on the Page for 8 hours (last 25 Dec 10:01 UTC).",
+  "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
-  "live-verify-unreadable": "52 platform copies could not be read back in 4 tries (e.g. 2026-12-21-data|og|2026-12-21-data); nothing was verified or deleted for them."
+  "live-verify-unreadable": "51 platform copies could not be read back in 4 tries (e.g. 2026-12-21-1530-4|youtube|None); nothing was verified or deleted for them."
  }
 }
