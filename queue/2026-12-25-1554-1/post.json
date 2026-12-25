@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-25-1554-1",
+ "batch": "2026-12-25-1554",
+ "n": 1,
+ "created": "2026-12-25T15:54:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+   "credit": "Photo: CCadio, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "CCadio",
+    "licence": "CC BY 4.0",
+    "file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+    "title": "Ray-Ban Meta Gen 1 smart glasses with charging case",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dutch court orders Meta to stop selling AI smart glasses\n\nMeta · Tech\n\nThe court found that Meta violates Europe's GDPR when it processes footage from the cameras. The order covers sales across the Netherlands and applies immediately.\n\nEarlier on BoardRead: BoardRead's 3rd report on Meta in seven days. On 23 Dec: Meta's smart glasses could be banned in the Netherlands over privacy.\n\nReported by The Decoder; The Verge.\nFull article and sources: boardread.news/s/2026-12-25-1554-1\n\nSend this on if you build wearables or handle EU privacy compliance.\n\n#meta #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+ ],
+ "links": [
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+  "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+ ],
+ "headlines": [
+  "Dutch court orders Meta to stop selling AI smart glasses"
+ ],
+ "share_for": "if you build wearables or handle EU privacy compliance",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+ "score": 8.484,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smart glasses",
+ "orgs": [
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "The judge said Meta failed to put safeguards in place to protect the privacy of other people.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The court found that Meta violates Europe's GDPR when it processes footage from the cameras. The order covers sales across the Netherlands and applies immediately.",
+ "supported": "82390f0f1f49",
+ "by_source": [],
+ "so_what": "Customers in the Netherlands can no longer buy Meta's AI smart glasses from the company.",
+ "sources": [
+  "The Decoder",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-24T12:34:55+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-25T14:43:05+00:00"
+  ]
+ ],
+ "consequence": "Customers in the Netherlands can no longer buy Meta's AI smart glasses from the company.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-1420-1/",
+  "ref": "2026-12-23-1420-1",
+  "text": "BoardRead's 3rd report on Meta in seven days. On 23 Dec: Meta's smart glasses could be banned in the Netherlands over privacy."
+ },
+ "source_urls": [
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+  "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+ ],
+ "credit": "Photo: CCadio, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-25"
+  }
+ ],
+ "photo_meta": {
+  "creator": "CCadio",
+  "licence": "CC BY 4.0",
+  "file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+  "title": "Ray-Ban Meta Gen 1 smart glasses with charging case",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-25T15:54:21+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-22T22:55:33+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-22T23:33:55+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-22T23:35:01+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T15:53:13+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T15:54:57+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in market value in 2026",
-   "claim": "H",
-   "text": "Lab equipment makers add $270bn in market value in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/bathla-founders-mount-bid-to-regain-control-of-failed-developer",
-   "headline": "Bathla founders bid to win back control of insolvent Sydney developer",
-   "claim": "H",
-   "text": "Administrators will meet the founders next month after the surprise proposal to retake the group, which collapsed into insolvency in August.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T07:55:29+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
    "headline": "European Commission read-out covers delegation trip to Israel",
@@ -3751,6 +3734,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T15:13:21+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "headline": "Dutch court orders Meta to stop selling AI smart glasses",
+   "claim": "C",
+   "text": "Dutch court orders Meta to stop selling smart glasses",
+   "why": "Cover drops 'AI', widening the order to all smart glasses.",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T15:53:13+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
+   "headline": "Clarence Munyai, South Africa's 200m record holder, dies aged 28",
+   "claim": "H",
+   "text": "Clarence Munyai, South Africa's 200m record holder, dies aged 28",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-25T15:54:57+00:00"
   }
  ]
 }

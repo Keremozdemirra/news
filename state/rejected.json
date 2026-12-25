@@ -19,21 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html": {
-  "at": "2026-12-24T15:34:15+00:00",
-  "n": 2,
-  "why": "x_post: points back 'They', does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop": {
-  "at": "2026-12-24T15:34:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances": {
-  "at": "2026-12-24T15:34:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/": {
   "at": "2026-12-24T15:57:58+00:00",
   "n": 2,
@@ -105,7 +90,7 @@
   "why": "repeats recent headline R50"
  },
  "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far": {
-  "at": "2026-12-25T08:48:39+00:00",
+  "at": "2026-12-25T15:54:57+00:00",
   "n": 1,
   "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
  },

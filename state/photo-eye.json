@@ -1,17 +1,5 @@
 {
  "cache": {
-  "207c172433434b83c3f9": {
-   "ok": true,
-   "why": "Google's own office building with visible Google sign, matching the story's company Google.",
-   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
-   "at": "2026-12-13T14:53:51+00:00"
-  },
-  "f111a14baa4467e69dfb": {
-   "ok": true,
-   "why": "Googleplex, Google's own headquarters building, matching the story's named company Google.",
-   "file": "Googleplex (4104387867).jpg",
-   "at": "2026-12-13T14:53:57+00:00"
-  },
   "b3cfa6c195565d835a7b": {
    "ok": false,
    "why": "T. rex skeleton with pink flamingos outside a building; a quirky landmark, not Mercor or the story's subject.",
@@ -8999,6 +8987,18 @@
    "why": "The Berlaymont building, the European Commission's headquarters, which is the institution named in the story.",
    "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
    "at": "2026-12-25T15:13:36+00:00"
+  },
+  "511eae10a5c04ef6c850": {
+   "ok": true,
+   "why": "Ray-Ban Meta smart glasses with case, the very product the court ordered Meta to stop selling.",
+   "file": "Ray-Ban Meta Gen 1 smart glasses with charging case.jpg",
+   "at": "2026-12-25T15:53:31+00:00"
+  },
+  "bc3c1b2bab1d54cae885": {
+   "ok": true,
+   "why": "Close portrait of a woman in an olive blazer; file title and categories indicate von der Leyen, the named subject.",
+   "file": "Ursel gut frisiert.jpg",
+   "at": "2026-12-25T15:54:02+00:00"
   }
  },
  "days": {
@@ -9078,7 +9078,7 @@
    "error": 0
   },
   "2026-12-25": {
-   "calls": 29,
+   "calls": 31,
    "refused": 11,
    "error": 0
   }
