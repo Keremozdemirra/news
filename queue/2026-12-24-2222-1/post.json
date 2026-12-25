@@ -104,5 +104,14 @@
  },
  "status": "web",
  "published": "2026-12-24T22:22:50+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "telegram": {
+   "id": "333",
+   "url": "https://t.me/boardread/333",
+   "at": "2026-12-25T09:01:06+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
