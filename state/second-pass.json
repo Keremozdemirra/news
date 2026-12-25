@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T03:43:19+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T03:44:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T04:18:29+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T22:37:05+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-25T22:38:10+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "headline": "FT forecast sees Bank of England raising rates in February, then pausing",
-   "claim": "H",
-   "text": "The FT's Monetary Policy Radar team built the December central-scenario forecast, which has the BoE holding after the February increase.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T08:36:41+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
-   "headline": "Malaysia's defense minister Khaled Nordin says he will resign on Dec 24",
-   "claim": "S2",
-   "text": "The directive applies to UMNO ministers and deputy ministers in the unity government.",
-   "why": "Sources say 'his party'; UMNO never named as directive issuer",
-   "verdict": "line dropped",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
   {
    "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
    "headline": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
@@ -3754,6 +3736,24 @@
    "why": "drops 'Sunday' timing qualifier present in headline",
    "verdict": "cover dropped",
    "at": "2026-12-25T21:29:49+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
+   "headline": "Bucks release Gary Trent Jr. after NBA cap circumvention penalties",
+   "claim": "C",
+   "text": "Bucks release Gary Trent Jr. after NBA penalties",
+   "why": "drops 'cap circumvention' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-25T22:38:10+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+   "headline": "NFL Week 16 injury report: Jeremiyah Love set to return",
+   "claim": "H",
+   "text": "Jeremiyah Love is expected back for Week 16, while Cleveland's defense deals with its own injuries as the team pushes for the playoffs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-25T22:38:10+00:00"
   }
  ]
 }

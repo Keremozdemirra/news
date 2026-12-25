@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-25-2238-1",
+ "batch": "2026-12-25-2238",
+ "n": 1,
+ "created": "2026-12-25T22:38:47+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NFL Week 16 injury report: Jeremiyah Love set to return\n\nNFL, Jeremiyah Love · Sport\n\nJeremiyah Love is expected back for Week 16, while Cleveland's defense deals with its own injuries as the team pushes for the playoffs. Teams are preparing for a full weekend of games after action on Christmas Eve and Christmas Day.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-25-2238-1\n\nSend this on if you follow Cleveland's playoff push.\n\n#nfl #love #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/"
+ ],
+ "headlines": [
+  "NFL Week 16 injury report: Jeremiyah Love set to return"
+ ],
+ "share_for": "if you follow Cleveland's playoff push",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.446,
+ "figure": "",
+ "company": "NFL",
+ "ticker": null,
+ "person": "Jeremiyah Love",
+ "person_role": "American NFL running back",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jeremiyah Love is expected back for Week 16, while Cleveland's defense deals with its own injuries as the team pushes for the playoffs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Teams are preparing for a full weekend of games after action on Christmas Eve and Christmas Day.",
+ "supported": "5f990796485c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-25T22:16:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-25T22:38:47+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T22:23:17+00:00",
-   "url": "https://www.techmeme.com/261223/p30#a261223p30",
-   "urls": [
-    "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261223/p30#a261223p30"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-23T22:23:17+00:00",
-   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-23T23:32:20+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
    "urls": [
@@ -67,8 +49,7 @@
    "urls": [
     "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-25T02:51:53+00:00",
