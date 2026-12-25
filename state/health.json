@@ -2,6 +2,8 @@
  "since": {
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "wf-audit": "2026-12-22T09:14:47+00:00",
+  "silent-ig-stories": "2026-12-25T22:43:27+00:00",
+  "silent-fb-stories": "2026-12-25T22:43:27+00:00",
   "live-verify-flaw": "2026-12-25T17:36:21+00:00",
   "live-verify-brake": "2026-12-25T17:06:01+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
@@ -18,6 +20,8 @@
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-30T10:30 UTC and returns to it when accepted.",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
+  "silent-ig-stories": "No story went out on Instagram for 2 hours (last 25 Dec 20:58 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 2 hours (last 25 Dec 20:59 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
   "live-verify-unreadable": "42 platform copies could not be read back in 4 tries (e.g. 2026-12-21-markets-b|og|2026-12-21-markets-b); nothing was verified or deleted for them."
