@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-26-0550-1",
+ "batch": "2026-12-26-0550",
+ "n": 1,
+ "created": "2026-12-26T05:50:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Navy warship is spotted off Cuba as fears of a US strike rise\n\nThe Hershel \"Woody\" Williams was seen off the Cuban coast while tensions between Washington and Havana rise. Rumors of potential US strikes are unsettling Cubans ahead of Christmas.\n\nReported by Al Jazeera; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-26-0550-1\n\n#usnavy #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/"
+ ],
+ "headlines": [
+  "US Navy warship is spotted off Cuba as fears of a US strike rise"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.086,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "USS Hershel Woody Williams",
+ "orgs": [
+  "US Navy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Hershel \"Woody\" Williams was seen off the Cuban coast while tensions between Washington and Havana rise.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rumors of potential US strikes are unsettling Cubans ahead of Christmas.",
+ "supported": "e51d2799faa1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-26T01:43:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-26T05:16:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T05:50:14+00:00",
+ "story": ""
+}

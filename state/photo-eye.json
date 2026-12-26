@@ -1,17 +1,5 @@
 {
  "cache": {
-  "26c2d466d35b543323da": {
-   "ok": true,
-   "why": "Victoria Memorial outside Buckingham Palace, the story's named place, with passersby in a plain daytime view",
-   "file": "Buckingham Palace in 2025.03.jpg",
-   "at": "2026-12-13T17:04:17+00:00"
-  },
-  "fca869b409f36ec8dac3": {
-   "ok": true,
-   "why": "Buckingham Palace facade and gates with visitors, the institution's own building named in the story",
-   "file": "Buckingham Palace in 2025.04.jpg",
-   "at": "2026-12-13T17:05:30+00:00"
-  },
   "4914ed2a76832a32d29c": {
    "ok": true,
    "why": "Arsenal's dressing room at Emirates Stadium, red shirts hanging under 'We Are The Arsenal' banner.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial view of Moda Center and Memorial Coliseum in Portland, the Trail Blazers' arena named in the story.",
    "file": "Moda Center and Memorial Coliseum from the air.jpg",
    "at": "2026-12-26T05:09:05+00:00"
+  },
+  "8841d7d05c4ad07cfcbc": {
+   "ok": false,
+   "why": "A 17th-century Hollar etching of hounds and hunting gear; an old archive print on current news.",
+   "file": "Titlepage with hounds and hunting equipment MET DP823978.jpg",
+   "at": "2026-12-26T05:49:29+00:00"
+  },
+  "a12b5d3b262a12442f12": {
+   "ok": false,
+   "why": "Old black-and-white postcard of fox hunters with hounds on a crag, archive scene on current news",
+   "file": "Fox Hunting With Hounds Newlands Valley Cumberland Real Photograph Postcard R4 (50580804558).jpg",
+   "at": "2026-12-26T05:49:34+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 4,
-   "refused": 0,
+   "calls": 6,
+   "refused": 2,
    "error": 0
   }
  }

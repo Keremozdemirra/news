@@ -10,14 +10,14 @@
   "person": "",
   "company": ""
  },
- "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-24T17:37:41+00:00",
-  "first": "2026-12-24T15:55:44+00:00",
-  "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
-  "why": "select: skip topic 'killed'",
+ "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia": {
+  "at": "2026-12-26T05:49:54+00:00",
+  "first": "2026-12-26T05:49:54+00:00",
+  "headline": "Missiles hit Kyiv after 48-hour Christmas ceasefire ends, mayor says",
+  "why": "skip topic",
   "newsrooms": 4,
-  "score": 9.31,
-  "dek": "",
+  "score": 10.54,
+  "dek": "Kyiv Mayor Vitali Klitschko urged residents to stay in shelters, and at least 11 people were reported injured.",
   "person": "",
   "company": ""
  }

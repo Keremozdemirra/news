@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T09:41:40+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T10:14:56+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T10:50:57+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,44 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T05:48:54+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T05:50:58+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
-   "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
-   "claim": "C",
-   "text": "Cathay Pacific cuts fuel surcharges about 18%",
-   "why": "Drops 'from January 1' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Russia strikes Kyiv and other cities a day before holiday truce",
-   "claim": "C",
-   "text": "Russia strikes Kyiv, other cities before holiday truce",
-   "why": "Drops 'a day' timing qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "headline": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
-   "claim": "C",
-   "text": "Senate Democrats ask GAO to probe US statistics",
-   "why": "Drops 'integrity' and 'under Trump' qualifiers.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "headline": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
-   "claim": "H",
-   "text": "Senate Democrats ask GAO to probe integrity of US statistics under Trump",
-   "why": "Headline drops 'some'; sources say only some Democrats asked.",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261223/p12#a261223p12",
    "headline": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
@@ -3756,6 +3721,41 @@
    "why": "drops 'NBA's first' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-26T05:08:55+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "headline": "Labour MPs fear government will miss its pledge to ban trail hunting",
+   "claim": "H",
+   "text": "Backbenchers think Andy Burnham sees a ban as a low priority and will pass no law before the election, as Boxing Day hunts meet.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T05:48:54+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas",
+   "headline": "New Zealand wildfire forces more than 600 people to evacuate on Christmas",
+   "claim": "H",
+   "text": "Strong winds and dry land drove the fire that sent over 600 people out on Christmas Day, and nearly 100 firefighters were deployed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T05:48:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+   "headline": "China plans to speed up rules on data for AI training",
+   "claim": "H",
+   "text": "State broadcaster CCTV said Beijing will hasten rules backing legally obtained data for AI training and inference.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T05:48:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "headline": "Wolves guard Donte DiVincenzo set to return eight months after Achilles tear",
+   "claim": "H",
+   "text": "Wolves guard Donte DiVincenzo set to return eight months after Achilles tear",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T05:50:58+00:00"
   }
  ]
 }
