@@ -199,14 +199,14 @@
    "dry": 0
   },
   "2026-12-26": {
-   "calls": 3,
+   "calls": 4,
    "pass": 1,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 0,
    "deterministic": 0,
-   "cost_usd": 0.0789,
-   "seconds": 23.0,
+   "cost_usd": 0.1054,
+   "seconds": 30.4,
    "dry": 0
   }
  },
@@ -3895,6 +3895,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0265,
    "seconds": 6.8
+  },
+  "b148f0a944e571ec893d6769": {
+   "key": "b148f0a944e571ec893d6769",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "wrong_subject",
+     "frame": "short frame3",
+     "detail": "The map labelled 'THE PLACE Meta' puts its dot in northern South America (Colombia), but the story is about a Dutch court order and Meta, so the place shown is wrong."
+    }
+   ],
+   "at": "2026-12-26T09:28:53+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0265,
+   "seconds": 7.4
   }
  }
 }
