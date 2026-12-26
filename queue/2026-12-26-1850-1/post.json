@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-26-1850-1",
+ "batch": "2026-12-26-1850",
+ "n": 1,
+ "created": "2026-12-26T18:51:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Sanford Stadium south view.jpg",
+   "credit": "Photo: BullDawg2021, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "BullDawg2021",
+    "licence": "CC BY 4.0",
+    "file": "Sanford Stadium south view.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sanford_Stadium_south_view.jpg",
+    "title": "Sanford Stadium south view",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Georgia safety Rasean Dinkins is arrested on speeding charges\n\nGeorgia, Rasean Dinkins · Sport\n\nStarting safety Rasean Dinkins was arrested Friday on misdemeanor speeding charges, according to online jail records. Dinkins was arrested ahead of Georgia's College Football Playoff quarterfinal game.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-26-1850-1\n\nSend this on if you follow Georgia football.\n\n#georgia #dinkins #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/georgia-safety-rasean-dinkins-arrested-speeding/",
+  "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges"
+ ],
+ "headlines": [
+  "Georgia safety Rasean Dinkins is arrested on speeding charges"
+ ],
+ "cover": "Georgia's Rasean Dinkins arrested on speeding charges",
+ "share_for": "if you follow Georgia football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Sanford Stadium south view.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Sanford Stadium south view.jpg",
+ "score": 8.139,
+ "figure": "",
+ "company": "Georgia",
+ "ticker": null,
+ "person": "Rasean Dinkins",
+ "person_role": "American college football safety, Georgia Bulldogs",
+ "image_query": "Sanford Stadium",
+ "orgs": [],
+ "venue": "Sanford Stadium",
+ "logo_names": [],
+ "dek": "Starting safety Rasean Dinkins was arrested Friday on misdemeanor speeding charges, according to online jail records.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Dinkins was arrested ahead of Georgia's College Football Playoff quarterfinal game. He is a sophomore defensive back. Dinkins has carved out a bigger role on the Georgia defense.",
+ "supported": "cc6e989b9b4e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-26T15:25:03+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-26T18:35:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
+  "https://www.cbssports.com/college-football/news/georgia-safety-rasean-dinkins-arrested-speeding/"
+ ],
+ "credit": "Photo: BullDawg2021, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Sanford Stadium south view.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "BullDawg2021",
+  "licence": "CC BY 4.0",
+  "file": "Sanford Stadium south view.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sanford_Stadium_south_view.jpg",
+  "title": "Sanford Stadium south view",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T18:51:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

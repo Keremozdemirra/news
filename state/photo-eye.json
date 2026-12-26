@@ -1,29 +1,5 @@
 {
  "cache": {
-  "3ed5dfcceda8c670e750": {
-   "ok": false,
-   "why": "Offshore oil platform in the North Sea, not Nigeria; wrong country for the story.",
-   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
-   "at": "2026-12-13T20:38:28+00:00"
-  },
-  "92e8816a239b9c98abc8": {
-   "ok": true,
-   "why": "US Treasury Building, the institution's own building, clearly shown with its colonnade.",
-   "file": "United States Treasury Building (2).jpg",
-   "at": "2026-12-13T20:38:36+00:00"
-  },
-  "c5856e098ce236844e8c": {
-   "ok": true,
-   "why": "Nvidia's own company sign at its Scott Blvd headquarters, clearly legible",
-   "file": "Nvidia sign.jpg",
-   "at": "2026-12-13T21:13:23+00:00"
-  },
-  "01078ce07118662aace9": {
-   "ok": true,
-   "why": "U.S. Capitol east front, the institution's own building; Congress is central to the story.",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-13T21:13:35+00:00"
-  },
   "297a6e07208840045a1a": {
    "ok": true,
    "why": "Official portrait of Andy Burnham, the named subject, in suit and glasses against grey backdrop.",
@@ -8999,6 +8975,30 @@
    "why": "Tottenham Hotspur Stadium home dressing room with shirts hung on display, the team's own ground",
    "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
    "at": "2026-12-26T18:12:27+00:00"
+  },
+  "2f2f28e5c0fd7d36389f": {
+   "ok": false,
+   "why": "Generic hand holding a Samsung phone with app icons; not a chatbot or medical context.",
+   "file": "Smartphone Use.jpg",
+   "at": "2026-12-26T18:48:42+00:00"
+  },
+  "b33d255c85b8dad435f1": {
+   "ok": false,
+   "why": "Three strangers looking at phones on a platform; generic stand-in, no chatbot or medical link.",
+   "file": "Smartphone use at railway station.jpg",
+   "at": "2026-12-26T18:48:47+00:00"
+  },
+  "c0d4af9b76f4dd617f1a": {
+   "ok": false,
+   "why": "Generic electronics store interior with shoppers; unrelated to AI chatbots or medical advice.",
+   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
+   "at": "2026-12-26T18:48:53+00:00"
+  },
+  "8174123262c00bed3cef": {
+   "ok": true,
+   "why": "Sanford Stadium, Georgia's home football ground, seen from the stands with the field.",
+   "file": "Sanford Stadium south view.jpg",
+   "at": "2026-12-26T18:50:48+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 22,
-   "refused": 7,
+   "calls": 26,
+   "refused": 10,
    "error": 0
   }
  }
