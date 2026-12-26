@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-packers-vs-bears-nfl-christmas-day-week-16/": {
-  "at": "2026-12-25T16:53:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/": {
   "at": "2026-12-25T17:28:00+00:00",
   "n": 1,
@@ -173,5 +168,10 @@
   "at": "2026-12-26T16:29:05+00:00",
   "n": 2,
   "why": "dek: numbers not in source ['30', '5'], x_post: numbers not in source ['30', '5'], does not fit its slot, not relevant t"
+ },
+ "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips": {
+  "at": "2026-12-26T17:03:01+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

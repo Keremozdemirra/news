@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-26-1702-1",
+ "batch": "2026-12-26-1702",
+ "n": 1,
+ "created": "2026-12-26T17:02:31+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Campaigners urge UK government to ban trail hunting\n\nReform UK MPs Nigel Farage and Robert Jenrick were among those at more than 100 Boxing Day hunts across the UK. Thousands gathered for the traditional hunts on a day described as one of the most important in the industry's calendar.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-1702-1\n\nSend this on if you follow UK rural policy or Reform UK.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
+ ],
+ "links": [
+  "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
+ ],
+ "headlines": [
+  "Campaigners urge UK government to ban trail hunting"
+ ],
+ "share_for": "if you follow UK rural policy or Reform UK",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.454,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "fox hunt hounds",
+ "orgs": [
+  "Reform UK"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Reform UK MPs Nigel Farage and Robert Jenrick were among those at more than 100 Boxing Day hunts across the UK.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Animal rights campaigners and MPs ask the government to keep its manifesto promise on a ban. Thousands gathered for the traditional hunts on a day described as one of the most important in the industry's calendar.",
+ "supported": "5700b252b1c8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T16:44:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "100",
+    "quote": "Call comes as more than 100 hunts took place across UK on …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T17:02:31+00:00",
+ "story": ""
+}
