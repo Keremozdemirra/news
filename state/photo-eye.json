@@ -1,11 +1,5 @@
 {
  "cache": {
-  "3ab6c69ed1868df241d0": {
-   "ok": true,
-   "why": "Arsenal dressing room at Emirates Stadium, shirts hanging under 'We are the Arsenal' banner",
-   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
-   "at": "2026-12-13T23:50:35+00:00"
-  },
   "c2e6e64655726404306b": {
    "ok": true,
    "why": "Candid portrait of man in cap and headphones, labelled as Mateta; foreground person only partial.",
@@ -8999,6 +8993,12 @@
    "why": "Portrait of Sheikh Hasina per file title, an older but correct photo of the named subject.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-26T21:42:23+00:00"
+  },
+  "b589d0b09a33b884acd6": {
+   "ok": true,
+   "why": "St James' Park, Newcastle United's ground, with the pitch and Newcastle United signage visible.",
+   "file": "St James' Park, 23 October 2012 (3).jpg",
+   "at": "2026-12-26T22:52:25+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 34,
+   "calls": 35,
    "refused": 15,
    "error": 0
   }

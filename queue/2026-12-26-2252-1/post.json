@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-26-2252-1",
+ "batch": "2026-12-26-2252",
+ "n": 1,
+ "created": "2026-12-26T22:52:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "John Egan's equalizer gives Hull City a 1-1 draw with Liverpool\n\nHull City, John Egan · Sport\n\nNewly promoted Hull City drew 1-1 on Boxing Day, with John Egan equalizing after Alexis Mac Allister headed Liverpool in front. Florian Wirtz was on Liverpool's bench.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-2252-1\n\nSend this on if you follow Hull City or Liverpool.\n\n#hullcity #johnegan #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers/"
+ ],
+ "links": [
+  "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers/",
+  "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
+ ],
+ "headlines": [
+  "John Egan's equalizer gives Hull City a 1-1 draw with Liverpool"
+ ],
+ "cover": "Egan equalizer gives Hull City 1-1 draw with Liverpool",
+ "share_for": "if you follow Hull City or Liverpool",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.524,
+ "figure": "1-1",
+ "company": "Hull City",
+ "ticker": null,
+ "person": "John Egan",
+ "person_role": "Irish defender, Hull City",
+ "image_query": "MKM Stadium",
+ "orgs": [],
+ "venue": "MKM Stadium",
+ "logo_names": [],
+ "dek": "Newly promoted Hull City drew 1-1 on Boxing Day, with John Egan equalizing after Alexis Mac Allister headed Liverpool in front.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Guardian called Egan's equalizer controversial. Florian Wirtz was on Liverpool's bench.",
+ "supported": "c0fad7fee4a7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T19:46:04+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-26T21:57:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers/",
+  "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T22:52:52+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

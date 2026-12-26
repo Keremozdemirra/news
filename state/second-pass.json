@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T00:44:06+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T00:45:09+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T22:52:13+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-   "headline": "Global private placement issuance hits a record $220 billion in 2026",
-   "claim": "H",
-   "text": "Global private placement issuance hits a record $220 billion in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T17:44:58+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261223/p27#a261223p27",
    "headline": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine",
@@ -3754,6 +3746,15 @@
    "why": "adds 'despite death sentence', which H lacks",
    "verdict": "cover dropped",
    "at": "2026-12-26T19:56:53+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+   "headline": "Dan Burn starts for Newcastle United against Manchester City",
+   "claim": "S1",
+   "text": "Matthias Jaissle said no risks are being taken in this period.",
+   "why": "Source says they don't want to take risks, not none are taken.",
+   "verdict": "line dropped",
+   "at": "2026-12-26T22:52:13+00:00"
   }
  ]
 }
