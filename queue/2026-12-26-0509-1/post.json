@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-26-0509-1",
+ "batch": "2026-12-26-0509",
+ "n": 1,
+ "created": "2026-12-26T05:09:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Moda Center and Memorial Coliseum from the air.jpg",
+   "credit": "Photo: Pete Forsyth, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Pete Forsyth",
+    "licence": "CC BY 3.0",
+    "file": "Moda Center and Memorial Coliseum from the air.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Moda_Center_and_Memorial_Coliseum_from_the_air.jpg",
+    "title": "Moda Center and Memorial Coliseum from the air",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release\n\nGary Trent Jr. · Sport\n\nGary Trent Jr. intends to sign a veteran minimum deal after the Bucks released him on Friday, sources told ESPN. Trent's time with the Bucks ends after NBA penalties for cap circumvention, CBS Sports reported.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-26-0509-1\n\nSend this on if you follow the Bucks or the Trail Blazers.\n\n#garytrentjr #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
+  "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
+ ],
+ "headlines": [
+  "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release"
+ ],
+ "share_for": "if you follow the Bucks or the Trail Blazers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Moda Center and Memorial Coliseum from the air.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Moda Center and Memorial Coliseum from the air.jpg",
+ "score": 7.977,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gary Trent Jr.",
+ "person_role": "American NBA guard, Milwaukee Bucks",
+ "image_query": "Moda Center",
+ "orgs": [],
+ "venue": "Moda Center",
+ "logo_names": [],
+ "dek": "Gary Trent Jr. intends to sign a veteran minimum deal after the Bucks released him on Friday, sources told ESPN.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trent's time with the Bucks ends after NBA penalties for cap circumvention, CBS Sports reported.",
+ "supported": "226425e0b193",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-25T22:26:24+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-26T03:55:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+  "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/"
+ ],
+ "credit": "Photo: Pete Forsyth, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Moda Center and Memorial Coliseum from the air.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Pete Forsyth",
+  "licence": "CC BY 3.0",
+  "file": "Moda Center and Memorial Coliseum from the air.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Moda_Center_and_Memorial_Coliseum_from_the_air.jpg",
+  "title": "Moda Center and Memorial Coliseum from the air",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T05:09:43+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T08:36:41+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T09:03:44+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T09:41:40+00:00",
    "checked": 8,
    "held": 2,
@@ -1199,53 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T05:07:37+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T05:08:55+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/",
-   "headline": "Nigeria holds talks with Niger and Chad over expelled Arab nomads",
-   "claim": "S3",
-   "text": "Authorities say Nigeria is in talks with Chad over relocating nearly 13,000 Arab migrants.",
-   "why": "source says 'possible relocation', copy drops 'possible'",
-   "verdict": "line dropped",
-   "at": "2026-12-23T10:50:57+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
-   "headline": "Democrats plan to fight Trump's Red Cross headquarters library plan",
-   "claim": "S1",
-   "text": "Democrats say they will use their congressional majority to stop the sale.",
-   "why": "source says 'plan to use', copy says 'will use'",
-   "verdict": "line dropped",
-   "at": "2026-12-23T10:50:57+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "headline": "Some Senate Democrats ask GAO to review jobs, census and other US data",
-   "claim": "H",
-   "text": "Some Senate Democrats ask GAO to review jobs, census and other US data",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T10:50:57+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
-   "headline": "Oracle's $300 billion OpenAI deal draws investor concern after 23% rally",
-   "claim": "H",
-   "text": "Shares climbed after earnings beat forecasts, yet the OpenAI partnership is drawing worry as the ChatGPT maker burns cash and growth lags.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T10:50:57+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261223/p12#a261223p12",
-   "headline": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
-   "claim": "C",
-   "text": "ODNI releases ruling that FBI broke surveillance rules",
-   "why": "Drops 'Section 702' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
    "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
@@ -3756,6 +3712,50 @@
    "text": "US warship spotted off Cuba",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T03:22:45+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+   "headline": "South Korea's Lee says work on nuclear-powered submarine starts soon",
+   "claim": "H",
+   "text": "South Korea's Lee says work on nuclear-powered submarine starts soon",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T05:07:37+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+   "headline": "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release",
+   "claim": "C",
+   "text": "Gary Trent Jr. plans to sign with Trail Blazers",
+   "why": "drops 'after Bucks release' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T05:08:55+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+   "headline": "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release",
+   "claim": "S2",
+   "text": "He would return to Portland.",
+   "why": "source says 'reportedly will return'; copy drops hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-26T05:08:55+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "headline": "Thunder beat Timberwolves on NBA's five-game Christmas slate",
+   "claim": "C",
+   "text": "Thunder beat Timberwolves on NBA Christmas slate",
+   "why": "drops 'five-game' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T05:08:55+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+   "headline": "Bronny James defends LeBron James in NBA's first father-son duel",
+   "claim": "C",
+   "text": "Bronny James defends LeBron James in father-son duel",
+   "why": "drops 'NBA's first' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T05:08:55+00:00"
   }
  ]
 }
