@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T04:19:18+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T04:59:10+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T05:34:00+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T00:17:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T00:18:38+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
-   "claim": "C",
-   "text": "Lab equipment makers add $270bn in 2026, FT says",
-   "why": "Drops 'analysis'; the $270bn is FT's own estimate",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/some-thais-went-voluntarily-fight-russia-foreign-minister-6733881",
-   "headline": "Thailand's foreign minister says some Thais went voluntarily to fight for Russia",
-   "claim": "H",
-   "text": "Thailand's foreign minister says some Thais went voluntarily to fight for Russia",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-   "headline": "European stocks rise for a fifth session as oil falls",
-   "claim": "H",
-   "text": "Travel and leisure shares led the gains as a drop in crude prices extended the rally.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
-   "claim": "H",
-   "text": "Lab equipment makers add $270bn in value in 2026, FT analysis says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
    "headline": "Akasa Air in talks to buy more than 200 Boeing jets",
@@ -3754,6 +3720,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-25T22:38:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
+   "headline": "UK bans unlicensed gambling firms from sports sponsorship",
+   "claim": "C",
+   "text": "UK bans unlicensed gambling firms from sports deals",
+   "why": "'sports deals' broader than H's 'sports sponsorship'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T00:17:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
+   "headline": "UK bans unlicensed gambling firms from sports sponsorship",
+   "claim": "H",
+   "text": "The ban takes effect in August and covers firms without a British license, part of ministers' push to shield customers from unregulated operators.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T00:17:42+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+   "headline": "Pochettino wants only warriors in Manchester United's January signings",
+   "claim": "C",
+   "text": "Pochettino wants only warriors at Manchester United",
+   "why": "Drops the January-signings scope the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T00:18:38+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+   "headline": "Pochettino wants only warriors in Manchester United's January signings",
+   "claim": "H",
+   "text": "Pochettino wants only warriors in Manchester United's January signings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T00:18:38+00:00"
   }
  ]
 }
