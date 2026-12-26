@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-1043-1",
+ "batch": "2026-12-26-1043",
+ "n": 1,
+ "created": "2026-12-26T10:43:28+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 30% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Schottenheimer says papers found by New Mexico were scout team cards\n\nDallas Cowboys, Brian Schottenheimer · Sport\n\nNew Mexico beat Liberty in the Frisco Bowl at the Cowboys' practice facility. New Mexico staff reportedly found the Cowboys' game plan for Sunday's game against the Jacksonville Jaguars, according to the Santa Fe New Mexican.\n\nReported by ESPN; The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-1043-1\n\nSend this on if you follow the Cowboys or the Jaguars.\n\n#dallascowboys #schottenheimer #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+  "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars"
+ ],
+ "headlines": [
+  "Schottenheimer says papers found by New Mexico were scout team cards"
+ ],
+ "cover": "Schottenheimer says papers found were scout team cards",
+ "share_for": "if you follow the Cowboys or the Jaguars",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.677,
+ "figure": "",
+ "company": "Dallas Cowboys",
+ "ticker": null,
+ "person": "Brian Schottenheimer",
+ "person_role": "American football coach, Dallas Cowboys head coach",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Cowboys coach Brian Schottenheimer says the packet left at the facility held scout team cards, contrary to earlier reports of a game plan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "New Mexico beat Liberty in the Frisco Bowl at the Cowboys' practice facility. New Mexico staff reportedly found the Cowboys' game plan for Sunday's game against the Jacksonville Jaguars, according to the Santa Fe New Mexican. Schottenheimer says of the episode, \"It clearly should not happen.\"",
+ "supported": "02ff509b315a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T05:33:57+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-26T07:26:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+  "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T10:43:28+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
