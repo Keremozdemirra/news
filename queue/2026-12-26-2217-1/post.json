@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-2217-1",
+ "batch": "2026-12-26-2217",
+ "n": 1,
+ "created": "2026-12-26T22:17:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel says it targeted Hezbollah's top commander in an air strike\n\nHezbollah, Bilal Abu Issa · World\n\nTwo Israeli officials say the strike came on Saturday and targeted Bilal Abu Issa, who took command of Hezbollah's military wing in November 2025. Whether Abu Issa died in the strike is unknown.\n\nReported by BBC; Axios.\nFull article and sources: boardread.news/s/2026-12-26-2217-1\n\n#hezbollah #issa #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Israel says it targeted Hezbollah's top commander in an air strike"
+ ],
+ "cover": "Israel says it targeted Hezbollah's top commander",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.066,
+ "figure": "",
+ "company": "Hezbollah",
+ "ticker": null,
+ "person": "Bilal Abu Issa",
+ "person_role": "Lebanese Hezbollah military wing commander",
+ "image_query": "",
+ "orgs": [
+  "Hezbollah",
+  "IDF"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two Israeli officials say the strike came on Saturday and targeted Bilal Abu Issa, who took command of Hezbollah's military wing in November 2025.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Whether Abu Issa died in the strike is unknown.",
+ "supported": "b4ee3cc82c41",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-26T21:05:49+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-26T21:38:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T22:17:33+00:00",
+ "story": ""
+}
