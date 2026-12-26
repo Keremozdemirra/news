@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-26-2142-1",
+ "batch": "2026-12-26-2142",
+ "n": 1,
+ "created": "2026-12-26T21:42:45+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Finland reports suspected new Russian plane violation near Porvoo\n\nFinland's defense ministry said it monitored the aircraft over the Gulf of Finland, days after Finland shot down a suspected missile. Finland's defense minister said the government takes the suspected territorial violation seriously and has opened an investigation.\n\nReported by Al Jazeera; The Japan Times; BBC.\nFull article and sources: boardread.news/s/2026-12-26-2142-1\n\nSend this on if you track NATO's eastern flank.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/"
+ ],
+ "headlines": [
+  "Finland reports suspected new Russian plane violation near Porvoo"
+ ],
+ "cover": "Finland reports new suspected Russian plane violation",
+ "share_for": "if you track NATO's eastern flank",
+ "categories": [
+  "funding"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.458,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gulf of Finland",
+ "orgs": [
+  "NATO"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Finland's defense ministry said it monitored the aircraft over the Gulf of Finland, days after Finland shot down a suspected missile.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Finland's defense minister said the government takes the suspected territorial violation seriously and has opened an investigation. Poland reported new Russian military airspace violations of its own.",
+ "supported": "c93b7ba1d3fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Japan Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-26T00:31:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-26T16:48:08+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-26T21:25:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T21:42:45+00:00",
+ "story": ""
+}

@@ -1,29 +1,5 @@
 {
  "cache": {
-  "4a39e29f109f0f9061fb": {
-   "ok": true,
-   "why": "Distant view of Anfield stadium, Liverpool's home ground, matching the story's team",
-   "file": "Anfield, Liverpool (12969114725).jpg",
-   "at": "2026-12-13T22:38:38+00:00"
-  },
-  "1997169b6f9a827830e1": {
-   "ok": true,
-   "why": "Formal portrait of a man in glasses and suit, titled as official portrait of Andy Burnham, the story's subject.",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
-   "at": "2026-12-13T23:12:48+00:00"
-  },
-  "5cebc8bd084da563aada": {
-   "ok": true,
-   "why": "Aerial view of a data center roof with cooling units, the very subject of the story.",
-   "file": "Data center roof.jpg",
-   "at": "2026-12-13T23:48:42+00:00"
-  },
-  "ab2b030a74cd274ba038": {
-   "ok": true,
-   "why": "Formal portrait of a suited man at a desk; file title identifies Anthony Albanese, the story's subject.",
-   "file": "Anthony Albanese portrait (re-crop).jpg",
-   "at": "2026-12-13T23:48:57+00:00"
-  },
   "3ab6c69ed1868df241d0": {
    "ok": true,
    "why": "Arsenal dressing room at Emirates Stadium, shirts hanging under 'We are the Arsenal' banner",
@@ -8999,6 +8975,30 @@
    "why": "Portrait of an older woman in a blue shawl and glasses, per file title Sheikh Hasina.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-26T19:57:01+00:00"
+  },
+  "066e3cd502df502dc97d": {
+   "ok": false,
+   "why": "Two people under an umbrella by a calm sea; generic scene, unrelated to aircraft or NATO.",
+   "file": "Gulf of Finland (29400836595).jpg",
+   "at": "2026-12-26T21:42:09+00:00"
+  },
+  "a62641577aa2574120da": {
+   "ok": false,
+   "why": "Russian nuclear cargo ship Sevmorput at sea, not an aircraft or the Finnish incident; generic stand-in.",
+   "file": "Sevmorput underway to Arkhangelsk Gulf of Finland Baltic Sea 25 February 2020.jpg",
+   "at": "2026-12-26T21:42:13+00:00"
+  },
+  "0a87bfc868dee9b4bd41": {
+   "ok": false,
+   "why": "Hydrofoil ferry and power plant cooling towers on the Gulf; not an aircraft or military story subject.",
+   "file": "Nuclear hydrofoil, Gulf of Finland (29321295031).jpg",
+   "at": "2026-12-26T21:42:16+00:00"
+  },
+  "a9600e8f4baa352d6741": {
+   "ok": true,
+   "why": "Portrait of Sheikh Hasina per file title, an older but correct photo of the named subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-26T21:42:23+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 30,
-   "refused": 12,
+   "calls": 34,
+   "refused": 15,
    "error": 0
   }
  }
