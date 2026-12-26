@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T12:01:35+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T12:33:15+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T13:15:08+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T08:17:06+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T08:17:52+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Russia strikes Kyiv and other cities a day before holiday truce",
-   "claim": "H",
-   "text": "Russia strikes Kyiv and other cities a day before holiday truce",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-   "headline": "European Commission pays more than €38 billion to six EU states",
-   "claim": "H",
-   "text": "European Commission pays more than €38 billion to six EU states",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Russia attacks Kyiv and other cities a day before Christmas truce",
-   "claim": "C",
-   "text": "Russia attacks Kyiv a day before Christmas truce",
-   "why": "drops 'and other cities' from headline scope",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T11:59:50+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
    "headline": "Senate Democrats ask GAO to review integrity of US statistics",
@@ -3757,6 +3732,31 @@
    "text": "Donte DiVincenzo set to return eight months after torn Achilles",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T07:43:11+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
+   "headline": "Indonesia denies plan to buy Russian-made S-400 systems from Türkiye",
+   "claim": "H",
+   "text": "Indonesia denies plan to buy Russian-made S-400 systems from Türkiye",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T08:17:06+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+   "headline": "Seven Premier League matches are on Boxing Day, starting with Villa v Leeds",
+   "claim": "H",
+   "text": "Seven Premier League matches are on Boxing Day, starting with Villa v Leeds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T08:17:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alisha Palmowski prepares for the Race of Champions after F1 Academy title",
+   "claim": "H",
+   "text": "Palmowski, who watched the event as a young fan, goes to Las Vegas after a route to the title that began in caravans.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T08:17:52+00:00"
   }
  ]
 }
