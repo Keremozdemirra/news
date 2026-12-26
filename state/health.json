@@ -31,7 +31,7 @@
   "silent-instagram": "Instagram has sent nothing for 12 hours (last at 25 Dec 14:12 UTC).",
   "silent-telegram": "Telegram has sent nothing for 9 hours (last at 25 Dec 17:13 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Ecuador landslides triggered by heavy rains kill 17 (4 newsrooms, dropped as: select: skip topic 'kill 17').",
-  "silent-ig-stories": "No story went out on Instagram for 15 hours (last 25 Dec 20:58 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 16 hours (last 25 Dec 20:58 UTC).",
   "silent-fb-stories": "No story went out on the Page for 2 hours (last 26 Dec 10:10 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
