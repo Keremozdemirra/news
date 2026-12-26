@@ -1078,5 +1078,118 @@
     }
    ]
   }
+ },
+ "2026-12-26-0323-1": {
+  "file": "2026-12-26-0604-trial-2026-12-26-0323-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-26T06:09:08+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.2,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.95,
+    "parts": {
+     "importance": 1.55,
+     "quotes": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.44,
+     0
+    ],
+    [
+     2.44,
+     4.77,
+     1
+    ],
+    [
+     4.77,
+     8.86,
+     5
+    ],
+    [
+     8.86,
+     12.16,
+     1
+    ],
+    [
+     12.16,
+     14.2,
+     6
+    ],
+    [
+     14.2,
+     17.2,
+     2
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:Member states would create one central financing system for the court",
+    "photo:pic1.jpg",
+    "card:The official says member states must act right now to protect the court",
+    "photo:pic2.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "ICC - The International Criminal Court - The Hague.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    }
+   ]
+  }
  }
 }

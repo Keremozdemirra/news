@@ -1,17 +1,5 @@
 {
  "cache": {
-  "4914ed2a76832a32d29c": {
-   "ok": true,
-   "why": "Arsenal's dressing room at Emirates Stadium, red shirts hanging under 'We Are The Arsenal' banner.",
-   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
-   "at": "2026-12-13T17:06:39+00:00"
-  },
-  "d007246242d236ce32f5": {
-   "ok": true,
-   "why": "Portrait of a smiling man in glasses and suit; file title names Mélenchon, the story's subject.",
-   "file": "Jean Luc Mélenchon en mai 2026- 55261894422 (cropped).jpg",
-   "at": "2026-12-13T17:34:50+00:00"
-  },
   "b5d96d2df2779eb44532": {
    "ok": false,
    "why": "Uniformed Israeli officer in beret; file title doesn't name him, so he can't be tied to the story.",
@@ -8999,6 +8987,18 @@
    "why": "Old black-and-white postcard of fox hunters with hounds on a crag, archive scene on current news",
    "file": "Fox Hunting With Hounds Newlands Valley Cumberland Real Photograph Postcard R4 (50580804558).jpg",
    "at": "2026-12-26T05:49:34+00:00"
+  },
+  "39d56dda5cd244d4d1b1": {
+   "ok": true,
+   "why": "International Criminal Court building and sign at The Hague, the institution the story is about",
+   "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
+   "at": "2026-12-26T06:05:24+00:00"
+  },
+  "028906a326b78088b856": {
+   "ok": true,
+   "why": "Panel conference with audience in ornate hall, file title says ICC 10th Anniversary event",
+   "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
+   "at": "2026-12-26T06:05:27+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 6,
+   "calls": 8,
    "refused": 2,
    "error": 0
   }

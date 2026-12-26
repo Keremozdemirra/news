@@ -4284,7 +4284,7 @@
    "permalink": "https://www.instagram.com/reel/DhM23RXM5ql/",
    "published": "2026-12-21T06:40:45+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T10:30:33+00:00"
+   "metrics_at": "2026-12-26T06:09:20+00:00"
   },
   {
    "id": "2026-12-21-0905-trial-2026-12-21-0746-3",
@@ -4356,7 +4356,7 @@
    "permalink": "https://www.instagram.com/reel/DhNHzcjuPqF/",
    "published": "2026-12-21T09:08:49+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T10:30:33+00:00"
+   "metrics_at": "2026-12-26T06:09:20+00:00"
   },
   {
    "id": "2026-12-21-1202-trial-2026-12-21-1124-5",
@@ -5283,7 +5283,7 @@
    "permalink": "https://www.instagram.com/reel/DhR8yS5TsKF/",
    "published": "2026-12-23T06:08:48+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T10:30:33+00:00"
+   "metrics_at": "2026-12-26T06:09:20+00:00"
   },
   {
    "id": "2026-12-23-1023-trial-2026-12-23-0500-2",
@@ -5957,7 +5957,85 @@
    "mode": "normal",
    "media_id": "18671551216033388",
    "permalink": "https://www.instagram.com/reel/DhY1Pa2hp2e/",
-   "published": "2026-12-25T22:17:34+00:00"
+   "published": "2026-12-25T22:17:34+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-26T06:09:20+00:00"
+  },
+  {
+   "id": "2026-12-26-0604-trial-2026-12-26-0323-1",
+   "post": "2026-12-26-0323-1",
+   "built": "2026-12-26T06:04:20+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.95,
+    "parts": {
+     "importance": 1.55,
+     "quotes": 1.0,
+     "audience": 2.4
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "ICC official urges states to build euro-based funding against US sanctions\n\nICC · Politics\n\nThe official wants court members to create a central, euro-based financing system for the International Criminal Court. The official says member states must act \"right now\" to protect the court.\n\nReported by The Japan Times.\nFull article and sources: boardread.news/s/2026-12-26-0323-1\nPhotos: Tony Webster, CC BY 2.0, via Wikimedia Commons, edited; Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\n#icc #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.2,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.2,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.44,
+      0
+     ],
+     [
+      2.44,
+      4.77,
+      1
+     ],
+     [
+      4.77,
+      8.86,
+      5
+     ],
+     [
+      8.86,
+      12.16,
+      1
+     ],
+     [
+      12.16,
+      14.2,
+      6
+     ],
+     [
+      14.2,
+      17.2,
+      2
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "card:Member states would create one central financing system for the court",
+     "photo:pic1.jpg",
+     "card:The official says member states must act right now to protect the court",
+     "photo:pic2.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-26T06:09:20+00:00",
+   "mode": "normal",
+   "media_id": "18119333660174339",
+   "permalink": "https://www.instagram.com/reel/DhZrPEAt761/",
+   "published": "2026-12-26T06:09:20+00:00"
   }
  ],
  "set_aside": {
@@ -6002,7 +6080,8 @@
   "2026-12-23-2144-1": "2026-12-24T06:03:13+00:00",
   "2026-12-23-2257-1": "2026-12-24T12:52:38+00:00",
   "2026-12-24-1849-1": "2026-12-24T18:56:26+00:00",
-  "2026-12-25-1554-1": "2026-12-25T16:05:28+00:00"
+  "2026-12-25-1554-1": "2026-12-25T16:05:28+00:00",
+  "2026-12-26-0132-1": "2026-12-26T06:04:20+00:00"
  },
  "pending": null,
  "refused": {
