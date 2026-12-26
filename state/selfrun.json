@@ -281,6 +281,12 @@
    "kind": "healed",
    "source": "watchdog",
    "what": "publish had not completed (25 min ago); started it"
+  },
+  {
+   "at": "2026-12-26T14:15:38+00:00",
+   "kind": "failed",
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   }
  ]
 }
