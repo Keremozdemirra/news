@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-26-person",
+ "kind": "story",
+ "created": "2026-12-26T13:41:31+00:00",
+ "publish_after": "2026-12-26T13:41:31+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "In the news: Kim Jong-un"
+ ],
+ "refs": [
+  "2026-12-26-0132-1"
+ ],
+ "photo_of": "2026-12-26-0132-1",
+ "qa": {
+  "key": "1eea4e0024eacfeb567d8026",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "unsupported_claim",
+    "frame": "story",
+    "detail": "The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong-un', there is no dek, and the report opening is empty, so the place and event are unsupported."
+   }
+  ],
+  "at": "2026-12-26T13:41:32+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0191,
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ },
+ "held": [
+  "qa gate: unsupported_claim: The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong-un', there is no dek, and the report opening is empty, so t"
+ ]
+}
