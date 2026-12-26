@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T18:56:37+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T19:30:37+00:00",
-   "checked": 10,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T19:32:49+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T15:53:19+00:00",
+   "checked": 4,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T15:54:31+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-   "headline": "European Commission pays out more than €38 billion to six countries",
-   "claim": "H",
-   "text": "The NextGenerationEU funds back reforms and investments in national recovery plans, and Greece and Poland are among the recipients.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10978576",
-   "headline": "Posco International agrees to buy Indonesian gas stakes for $120 million",
-   "claim": "S1",
-   "text": "Posco International takes full ownership of the companies that hold the participating interests in the blocks.",
-   "why": "source says agreed to acquire, pending conditions; copy says already owns",
-   "verdict": "line dropped",
-   "at": "2026-12-23T14:59:15+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
-   "headline": "US third-quarter GDP growth is unrevised at 4.3%",
-   "claim": "H",
-   "text": "US third-quarter GDP growth is unrevised at 4.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T14:59:15+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/london-court-judge-upholds-asset-freezing-order-against-radiant-world-6734411",
-   "headline": "London judge upholds asset freezing order against Radiant World",
-   "claim": "H",
-   "text": "London judge upholds asset freezing order against Radiant World",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T14:59:15+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/",
-   "headline": "Xerox shares more than double in four sessions as retail traders buy",
-   "claim": "H",
-   "text": "Xerox shares more than double in four sessions as retail traders buy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T14:59:15+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news/legal-business/article/court-fixes-december-24-ruling-on-nestoil-chairmans-bid-to-stop-prosecution/",
-   "headline": "Abuja court to rule December 24 on Nestoil chairman's bid to stop prosecution",
-   "claim": "C",
-   "text": "Abuja court to rule December 24 on Nestoil chairman",
-   "why": "drops 'bid to stop prosecution', the subject of the ruling",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T15:34:53+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
    "headline": "Altria, Japan Tobacco lift Imperial Brands bid to about £30 billion",
@@ -3752,6 +3701,57 @@
    "text": "Maldives reassures tourists on Christmas after US criticizes ban",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T15:19:29+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
+   "headline": "Israeli defense minister reportedly seeks probe of Netanyahu",
+   "claim": "C",
+   "text": "Israeli defense chief reportedly seeks Netanyahu probe",
+   "why": "Source says defence minister; 'chief' not stated",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
+   "headline": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
+   "claim": "C",
+   "text": "NDC accuses APC and Tinubu of weaponizing hunger",
+   "why": "drops 'for votes' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas",
+   "claim": "C",
+   "text": "Maldives reassures tourists after US criticizes ban",
+   "why": "adds US criticism not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
+   "headline": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
+   "claim": "H",
+   "text": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG approves funding package for its Australian business",
+   "claim": "H",
+   "text": "KPMG approves funding package for its Australian business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas",
+   "claim": "H",
+   "text": "Maldives reassures tourists on Christmas",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T15:53:19+00:00"
   }
  ]
 }
