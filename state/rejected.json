@@ -158,5 +158,20 @@
   "at": "2026-12-26T10:43:11+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": {
+  "at": "2026-12-26T11:17:34+00:00",
+  "n": 3,
+  "why": "repeats recent headline R73"
+ },
+ "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship": {
+  "at": "2026-12-26T11:18:30+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits": {
+  "at": "2026-12-26T11:18:30+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
