@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T17:47:10+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T18:21:17+00:00",
-   "checked": 8,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T18:23:30+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T14:47:04+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T14:48:10+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
-   "headline": "Canada advises Canadians to hold cash in case digital banking fails",
-   "claim": "H",
-   "text": "Ottawa's advice follows a rise in cyber incidents, and Prime Minister Mark Carney warns that attacks could disrupt daily life.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "headline": "Friend sets AI pendant price at $999 a month",
-   "claim": "H",
-   "text": "Friend now charges $999 a month for its AI pendant, which gains web browsing and shopping under a premium subscription redesign.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
   {
    "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
    "headline": "WHO calls for truces in eastern DR Congo to contain Ebola",
@@ -3753,6 +3735,23 @@
    "text": "Alisha Palmowski prepares for Race of Champions",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T14:19:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas after US criticism of ban",
+   "claim": "H",
+   "text": "Maldives reassures tourists on Christmas after US criticism of ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T14:47:04+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alisha Palmowski, F1 Academy champion, prepares for Race of Champions",
+   "claim": "H",
+   "text": "After taking the F1 Academy title, Palmowski will race in Las Vegas at an event she used to watch as a fan when she was young.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T14:48:10+00:00"
   }
  ]
 }

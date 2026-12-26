@@ -1,29 +1,5 @@
 {
  "cache": {
-  "625502618fc5ad0702e7": {
-   "ok": false,
-   "why": "Uniformed Israeli officer in beret; file title names no one, so identity as Eisenkot can't be confirmed.",
-   "file": "160804-D-PB383-018 (28695500081) (cropped).jpg",
-   "at": "2026-12-13T18:49:16+00:00"
-  },
-  "f296fcd17419889ac1c7": {
-   "ok": true,
-   "why": "Portrait of Donald Trump per file title, who is named in the story as meeting Eisenkot.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
-   "at": "2026-12-13T18:49:25+00:00"
-  },
-  "be732fc57da560be2d59": {
-   "ok": true,
-   "why": "Smiling uniformed man with Israeli flag; file title names Gadi Eizenkot, the story's subject.",
-   "file": "Gadi Eizenkot (2016).jpg",
-   "at": "2026-12-13T19:32:05+00:00"
-  },
-  "6e1d8395abba75717edd": {
-   "ok": true,
-   "why": "Close portrait of Donald Trump per file title, named in the headline as meeting host.",
-   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
-   "at": "2026-12-13T19:32:13+00:00"
-  },
   "0691c286db681fe04f78": {
    "ok": true,
    "why": "Single portrait of Donald Trump per file title, who is named in the story and is U.S. president.",
@@ -8999,6 +8975,30 @@
    "why": "Goldman Sachs's own headquarters tower at 200 West Street, seen from above.",
    "file": "200 West Street (Goldman Sachs Tower), Manhattan, seen from One World Observatory (24326787965).jpg",
    "at": "2026-12-26T14:18:36+00:00"
+  },
+  "16dd6156336051a01d85": {
+   "ok": false,
+   "why": "Office block of subsidiary National Indemnity, not Berkshire's own HQ; no visible Berkshire link, reads as generic.",
+   "file": "National Indemnity bldg from NW 1.jpg",
+   "at": "2026-12-26T14:47:17+00:00"
+  },
+  "640eb93c7f46881dcf11": {
+   "ok": false,
+   "why": "Generic office block, the National Indemnity subsidiary HQ, not Berkshire's own building; nothing links it to the story.",
+   "file": "National Indemnity bldg from SE 2.jpg",
+   "at": "2026-12-26T14:47:23+00:00"
+  },
+  "bd8284b5bbbe0a96fa95": {
+   "ok": false,
+   "why": "Generic office block with small National Indemnity sign, a subsidiary, not Berkshire Hathaway or Buffett.",
+   "file": "National Indemnity bldg from SW 1.jpg",
+   "at": "2026-12-26T14:47:28+00:00"
+  },
+  "cb240a7562e01ee2a4d0": {
+   "ok": true,
+   "why": "Close portrait of an elderly man in glasses and suit, titled as Warren Buffett, the story's subject.",
+   "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+   "at": "2026-12-26T14:47:32+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 16,
-   "refused": 4,
+   "calls": 20,
+   "refused": 7,
    "error": 0
   }
  }
