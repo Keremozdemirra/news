@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-26-0207-1",
+ "batch": "2026-12-26-0207",
+ "n": 1,
+ "created": "2026-12-26T02:07:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russia fires ballistic missiles at Kyiv\n\nKyiv Mayor Vitali Klitschko says a ballistic missile attack hit an infrastructure facility after the 48-hour ceasefire expired. US President Donald Trump brokered the two-day ceasefire, which began late Wednesday.\n\nReported by Bloomberg; The Japan Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-26-0207-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/"
+ ],
+ "headlines": [
+  "Russia fires ballistic missiles at Kyiv"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.908,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ballistic missile",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kyiv Mayor Vitali Klitschko says a ballistic missile attack hit an infrastructure facility after the 48-hour ceasefire expired.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "US President Donald Trump brokered the two-day ceasefire, which began late Wednesday. Large-scale attacks dropped markedly while it held.",
+ "supported": "e3925d910f1d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Japan Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-26T00:28:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-26T01:27:27+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-26T01:32:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 101,
+    "s": "48",
+    "quote": "… Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T02:07:32+00:00",
+ "story": ""
+}

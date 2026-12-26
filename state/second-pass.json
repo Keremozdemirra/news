@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T06:17:02+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T06:44:05+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T02:07:09+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
-   "headline": "Akasa Air in talks to buy more than 200 Boeing jets",
-   "claim": "H",
-   "text": "Akasa Air in talks to buy more than 200 Boeing jets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T09:03:44+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
-   "headline": "Thailand's Gen Z protests go quiet",
-   "claim": "C",
-   "text": "Thailand's Gen Z protests go quiet after prosecutions",
-   "why": "adds prosecutions as cause; H does not say so",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T09:41:40+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
    "headline": "Malaysia's Defense Minister Khaled Nordin says he will resign Thursday",
@@ -3755,6 +3738,24 @@
    "text": "Pochettino wants only warriors in Manchester United's January signings",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T00:18:38+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+   "headline": "Russia fires ballistic missiles at Kyiv",
+   "claim": "C",
+   "text": "Russia fires ballistic missiles at Kyiv after truce",
+   "why": "adds 'after truce', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T02:07:09+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+   "headline": "Japan raises its payments for hosting U.S. troops 57% to a record",
+   "claim": "S1",
+   "text": "The previous five-year deal was worth about 1.05 trillion yen, and the Straits Times puts the new payment at about $13 billion.",
+   "why": "source gives $13 billion flat; copy adds 'about'",
+   "verdict": "line dropped",
+   "at": "2026-12-26T02:07:09+00:00"
   }
  ]
 }
