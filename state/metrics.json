@@ -3481,17 +3481,17 @@
    "alarms": []
   },
   "2026-12-26": {
-   "attempted": 122,
-   "rejected": 66,
+   "attempted": 124,
+   "rejected": 67,
    "voice_rejected": 2,
-   "copied_cut": 25,
+   "copied_cut": 26,
    "rejected_by": {
-    "other": 63,
+    "other": 64,
     "voice_tells": 2,
     "fact_mismatch": 1
    },
    "models": {
-    "claude-sonnet-5-5": 122
+    "claude-sonnet-5-5": 124
    }
   }
  },
