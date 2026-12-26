@@ -3561,7 +3561,7 @@
    "alarms": []
   },
   "2026-12-26": {
-   "attempted": 135,
+   "attempted": 136,
    "rejected": 73,
    "voice_rejected": 4,
    "copied_cut": 31,
@@ -3571,7 +3571,7 @@
     "fact_mismatch": 1
    },
    "models": {
-    "claude-sonnet-5-5": 135
+    "claude-sonnet-5-5": 136
    }
   }
  },

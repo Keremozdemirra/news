@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-26-2331-1",
+ "batch": "2026-12-26-2331",
+ "n": 1,
+ "created": "2026-12-26T23:32:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Etihad Stadium (16459969588).jpg",
+   "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jonathan Palombo",
+    "licence": "CC BY 2.0",
+    "file": "Etihad Stadium (16459969588).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816459969588%29.jpg",
+    "title": "Etihad Stadium (16459969588)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Doku's curling goal gives Man City a 2-1 win over Newcastle\n\nManchester City, Jeremy Doku · Sport\n\nCity defeated Newcastle 2-1 to win back-to-back Premier League games for the first time since October. BBC Sport called the Donnarumma mistake another howler.\n\nEarlier on BoardRead: BoardRead's 5th report on Manchester City in seven days. On 23 Dec: Maresca has no regrets selling Trafford to Leeds for £45m.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-26-2331-1\n\nSend this on if you follow Manchester City or Newcastle United.\n\n#manchestercity #jeremydoku #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+  "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
+ ],
+ "headlines": [
+  "Doku's curling goal gives Man City a 2-1 win over Newcastle"
+ ],
+ "cover": "Doku goal gives Man City 2-1 win over Newcastle",
+ "share_for": "if you follow Manchester City or Newcastle United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Etihad Stadium (16459969588).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Etihad Stadium (16459969588).jpg",
+ "score": 8.025,
+ "figure": "2-1",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Jeremy Doku",
+ "person_role": "Belgian winger, Manchester City",
+ "image_query": "Etihad Stadium",
+ "orgs": [],
+ "venue": "Etihad Stadium",
+ "logo_names": [],
+ "dek": "Manchester City's Jeremy Doku cancelled out a Gianluigi Donnarumma error as City beat Newcastle United 2-1 in the Premier League.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "City defeated Newcastle 2-1 to win back-to-back Premier League games for the first time since October. BBC Sport called the Donnarumma mistake another howler.",
+ "supported": "2371f8cc27ee",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-26T18:05:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-26T22:37:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-1317-1/",
+  "ref": "2026-12-23-1317-1",
+  "text": "BoardRead's 5th report on Manchester City in seven days. On 23 Dec: Maresca has no regrets selling Trafford to Leeds for £45m."
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+  "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
+ ],
+ "credit": "Photo: Jonathan Palombo, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Etihad Stadium (16459969588).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jonathan Palombo",
+  "licence": "CC BY 2.0",
+  "file": "Etihad Stadium (16459969588).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium_%2816459969588%29.jpg",
+  "title": "Etihad Stadium (16459969588)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T23:32:07+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
