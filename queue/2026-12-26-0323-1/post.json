@@ -95,5 +95,24 @@
  },
  "status": "web",
  "published": "2026-12-26T03:23:32+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18003935171825686",
+   "url": "https://www.threads.com/@boardread/post/DhapTW1Bj2X",
+   "at": "2026-12-26T15:13:03+00:00",
+   "reply": {
+    "id": "17888566578529144"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "facebook": {
+   "id": "1193110029961912",
+   "url": "https://www.facebook.com/1508957942295455/videos/1193110029961912",
+   "at": "2026-12-26T15:14:03+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
