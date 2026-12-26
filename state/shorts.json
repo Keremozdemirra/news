@@ -1359,13 +1359,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: wrong_subject: The map labelled 'THE PLACE Meta' puts its dot in northern South America (Colombia), but the story is about Meta (a California company) and a Dutch court in the Netherlands.",
+ "build_error": "story: qa gate: wrong_subject: The 'THE PLACE Meta' map frame puts its dot in northern South America (around Colombia), but the story is about a Dutch court and sales in the Netherlands.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-25": {
-   "story": 3
+  "2026-12-26": {
+   "story": 1
   }
  },
  "gate_skipped": {
