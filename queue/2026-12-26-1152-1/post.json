@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-26-1152-1",
+ "batch": "2026-12-26-1152",
+ "n": 1,
+ "created": "2026-12-26T11:52:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SoftBank puts SB Energy IPO on hold\n\nSoftBank, Masayoshi Son · Business\n\nSoftBank shelves the listing as debt costs rise, leaving Masayoshi Son's US data center plan with a funding hurdle. SB Energy is the unit spearheading development of Son's $500 billion US data center bet.\n\nReported by Mint; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-26-1152-1\n\nSend this on if you invest in SoftBank or data center projects.\n\n#softbank #masayoshison #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+  "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+ ],
+ "headlines": [
+  "SoftBank puts SB Energy IPO on hold"
+ ],
+ "share_for": "if you invest in SoftBank or data center projects",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.63,
+ "figure": "",
+ "company": "SoftBank",
+ "ticker": null,
+ "person": "Masayoshi Son",
+ "person_role": "Japanese businessman, SoftBank Group founder",
+ "image_query": "data center",
+ "orgs": [
+  "SoftBank",
+  "SB Energy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "SoftBank shelves the listing as debt costs rise, leaving Masayoshi Son's US data center plan with a funding hurdle.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SB Energy is the unit spearheading development of Son's $500 billion US data center bet.",
+ "supported": "c1c4e44cc116",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-25T03:59:00+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-26T11:36:50+00:00"
+  ]
+ ],
+ "consequence": "Investors cannot buy SB Energy shares for now because SoftBank has put the listing on hold.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 56,
+    "s": "$500 billion",
+    "quote": "… SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
+  "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T11:52:47+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Masayoshi Son.jpg",
+  "kind": "person",
+  "why": [
+   "photo of Masayoshi Son, whom the cover headline does not name"
+  ],
+  "at": "2026-12-26T11:52:52+00:00"
+ }
+}

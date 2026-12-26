@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-26-1153-1",
+ "batch": "2026-12-26-1153",
+ "n": 1,
+ "created": "2026-12-26T11:53:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Facade of North Stand, Villa Park.jpg",
+   "credit": "Photo: Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ben Sutherland",
+    "licence": "CC BY 2.0",
+    "file": "Facade of North Stand, Villa Park.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Facade_of_North_Stand%2C_Villa_Park.jpg",
+    "title": "Facade of North Stand, Villa Park",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Aston Villa name XI for Premier League game with Leeds at Villa Park\n\nAston Villa · Sport\n\nLeeds start Calvert-Lewin in a game that kicks off at 12.30pm GMT at Villa Park. Leeds start Trafford, Justin, Elvedi, Muharemovic, Bogle, Gruev, Tanaka, Bard, Longstaff, Wilson and Calvert-Lewin.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-26-1153-1\n\nSend this on if you follow Aston Villa or Leeds.\n\n#astonvilla #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live"
+ ],
+ "links": [
+  "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+  "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live"
+ ],
+ "headlines": [
+  "Aston Villa name XI for Premier League game with Leeds at Villa Park"
+ ],
+ "cover": "Aston Villa name XI for Premier League game with Leeds",
+ "share_for": "if you follow Aston Villa or Leeds",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Facade of North Stand, Villa Park.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Facade of North Stand, Villa Park.jpg",
+ "score": 9.61,
+ "figure": "",
+ "company": "Aston Villa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Villa Park",
+ "orgs": [],
+ "venue": "Villa Park",
+ "logo_names": [],
+ "dek": "Leeds start Calvert-Lewin in a game that kicks off at 12.30pm GMT at Villa Park.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Aston Villa start Suzuki, Cash, Harwood-Bellis, Mings, Maatsen, Kamara, Barkley, McGinn, Buendia, Manzambi and Jackson. Leeds start Trafford, Justin, Elvedi, Muharemovic, Bogle, Gruev, Tanaka, Bard, Longstaff, Wilson and Calvert-Lewin.",
+ "supported": "16b99a54cc41",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-26T11:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-26T11:29:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+  "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604"
+ ],
+ "credit": "Photo: Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Facade of North Stand, Villa Park.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ben Sutherland",
+  "licence": "CC BY 2.0",
+  "file": "Facade of North Stand, Villa Park.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Facade_of_North_Stand%2C_Villa_Park.jpg",
+  "title": "Facade of North Stand, Villa Park",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T11:53:44+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

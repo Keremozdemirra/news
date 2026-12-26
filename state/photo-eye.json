@@ -1,17 +1,5 @@
 {
  "cache": {
-  "c0aacb3e7e549df23fb2": {
-   "ok": true,
-   "why": "Exterior of the Supreme Court of Israel building, an institution named in the story.",
-   "file": "PikiWiki Israel 44720 The Supreme Court building .jpg",
-   "at": "2026-12-13T17:46:03+00:00"
-  },
-  "813596e7da74f79a4399": {
-   "ok": true,
-   "why": "Aerial view of the Supreme Court of Israel building in Jerusalem, named in the story.",
-   "file": "Israel Supreme Court.jpg",
-   "at": "2026-12-13T17:46:10+00:00"
-  },
   "73bc150d695b1c8fa282": {
    "ok": true,
    "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags; the institution's own building",
@@ -8999,6 +8987,18 @@
    "why": "Exterior of the Melbourne Cricket Ground with floodlight tower, the story's venue.",
    "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 001.jpg",
    "at": "2026-12-26T09:32:37+00:00"
+  },
+  "71fd6fef27377dcc9d85": {
+   "ok": true,
+   "why": "Man in dark suit presenting on stage before curtain; file title identifies Masayoshi Son, named in story.",
+   "file": "Masayoshi Son.jpg",
+   "at": "2026-12-26T11:52:27+00:00"
+  },
+  "f5dcb4877539047cd8b5": {
+   "ok": true,
+   "why": "Aston Villa Football Club's Villa Park stand with club name, seen over a car park",
+   "file": "Facade of North Stand, Villa Park.jpg",
+   "at": "2026-12-26T11:53:29+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 10,
+   "calls": 12,
    "refused": 2,
    "error": 0
   }

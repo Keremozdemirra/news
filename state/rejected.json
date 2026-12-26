@@ -14,11 +14,6 @@
   "n": 1,
   "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
  },
- "https://www.lemonde.fr/en/opinion/article/2026/12/25/ai-ushers-in-a-new-era-that-will-bear-its-signature-but-2026-was-marked-by-warnings_6812632_23.html": {
-  "at": "2026-12-25T11:39:40+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way": {
   "at": "2026-12-25T12:14:07+00:00",
   "n": 2,
@@ -173,5 +168,10 @@
   "at": "2026-12-26T11:18:30+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage": {
+  "at": "2026-12-26T11:52:17+00:00",
+  "n": 2,
+  "why": "repeats recent headline R13"
  }
 }
