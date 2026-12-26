@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T10:52:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T11:24:44+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T11:59:50+00:00",
    "checked": 7,
    "held": 3,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T07:31:42+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T07:32:10+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261223/p12#a261223p12",
-   "headline": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
-   "claim": "H",
-   "text": "ODNI releases ruling that FBI broke Section 702 surveillance rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
    "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
@@ -3756,6 +3748,15 @@
    "text": "Wolves guard Donte DiVincenzo set to return eight months after Achilles tear",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T05:50:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+   "headline": "Wembanyama scores 41 as Spurs beat Knicks 93-91 on Christmas Day",
+   "claim": "S1",
+   "text": "The Knicks beat the Spurs in five games in June, often by completing comebacks late in games.",
+   "why": "source says comebacks repeatedly; copy adds 'late in games'",
+   "verdict": "line dropped",
+   "at": "2026-12-26T07:32:10+00:00"
   }
  ]
 }
