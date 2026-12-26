@@ -32,7 +32,7 @@
   "silent-bluesky": "Bluesky has sent nothing for 20 hours (last at 25 Dec 16:03 UTC).",
   "silent-telegram": "Telegram has sent nothing for 19 hours (last at 25 Dec 17:13 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Ebola deaths top 7,000 in DR Congo as violence hinders response (4 newsrooms, dropped as: select: skip topic 'deaths').",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 22:36 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 22:43 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-unreadable": "26 platform copies could not be read back in 4 tries (e.g. 2026-12-22-markets-b|og|2026-12-22-markets-b); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-26-person 'In the news: Kim Jong-un': unsupported_claim: The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong."
