@@ -199,14 +199,14 @@
    "dry": 0
   },
   "2026-12-26": {
-   "calls": 5,
+   "calls": 6,
    "pass": 1,
-   "fail": 4,
+   "fail": 5,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.1245,
-   "seconds": 37.1,
+   "cost_usd": 0.1513,
+   "seconds": 42.2,
    "dry": 0
   }
  },
@@ -3929,6 +3929,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0191,
    "seconds": 6.7
+  },
+  "1843287b334b1d04fa834949": {
+   "key": "1843287b334b1d04fa834949",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "video frame5",
+     "detail": "The sentence stops at \"many assassination\" and drops \"attempts\", so it reads as cut off and is incomplete."
+    }
+   ],
+   "at": "2026-12-26T21:57:42+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0268,
+   "seconds": 5.1
   }
  }
 }
