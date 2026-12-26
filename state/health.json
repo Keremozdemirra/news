@@ -3,6 +3,7 @@
   "trial-unavailable": "2026-12-08T22:26:45+00:00",
   "wf-audit": "2026-12-22T09:14:47+00:00",
   "silent-instagram": "2026-12-26T10:46:41+00:00",
+  "silent-bluesky": "2026-12-26T14:36:09+00:00",
   "silent-telegram": "2026-12-26T10:46:41+00:00",
   "silent-ig-stories": "2026-12-25T22:43:27+00:00",
   "silent-fb-stories": "2026-12-26T11:34:09+00:00",
@@ -31,13 +32,14 @@
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-30T10:30 UTC and returns to it when accepted.",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 14 hours (last at 25 Dec 14:12 UTC).",
+  "silent-bluesky": "Bluesky has sent nothing for 13 hours (last at 25 Dec 16:03 UTC).",
   "silent-telegram": "Telegram has sent nothing for 11 hours (last at 25 Dec 17:13 UTC).",
   "silent-ig-stories": "No story went out on Instagram for 18 hours (last 25 Dec 20:58 UTC).",
   "silent-fb-stories": "No story went out on the Page for 4 hours (last 26 Dec 10:10 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:33 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:36 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
-  "live-verify-unreadable": "32 platform copies could not be read back in 4 tries (e.g. 2026-12-22-board|og|2026-12-22-board); nothing was verified or deleted for them.",
+  "live-verify-unreadable": "31 platform copies could not be read back in 4 tries (e.g. 2026-12-22-0603-3|facebook|1734097581679464); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-26-person 'In the news: Kim Jong-un': unsupported_claim: The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong."
  }
 }
