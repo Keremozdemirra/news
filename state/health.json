@@ -20,6 +20,7 @@
   "live-verify-flaw",
   "live-verify-unreadable",
   "qa-gate-kept",
+  "silent-bluesky",
   "silent-fb-stories",
   "silent-ig-stories",
   "silent-instagram",
@@ -38,10 +39,10 @@
   "big-story-dropped": "Big story dropped and nothing on it is out: Ebola deaths top 7,000 in DR Congo as violence hinders response (4 newsrooms, dropped as: select: skip topic 'deaths').",
   "silent-ig-stories": "No story went out on Instagram for 18 hours (last 25 Dec 20:58 UTC).",
   "silent-fb-stories": "No story went out on the Page for 5 hours (last 26 Dec 10:10 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:53 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:06 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
-  "live-verify-unreadable": "31 platform copies could not be read back in 4 tries (e.g. 2026-12-22-0603-3|facebook|1734097581679464); nothing was verified or deleted for them.",
+  "live-verify-unreadable": "30 platform copies could not be read back in 4 tries (e.g. 2026-12-22-today|og|2026-12-22-today); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-26-person 'In the news: Kim Jong-un': unsupported_claim: The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong."
  }
 }
