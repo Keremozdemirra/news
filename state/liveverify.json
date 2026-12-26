@@ -1,88 +1,5 @@
 {
  "checked": {
-  "2026-12-21-2035-1|facebook|1508957942295455_122115192195564316": {
-   "post": "2026-12-21-2035-1",
-   "platform": "facebook",
-   "at": "2026-12-22T10:05:54+00:00",
-   "sent": "2026-12-22T10:02:02+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "facebook image 1",
-     "size": "720x900",
-     "bytes": 62620,
-     "phash_distance": 2,
-     "signals": {
-      "white": 0.023,
-      "bottom": 38.3,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-22-0746-2|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5ascrigcg2a": {
-   "post": "2026-12-22-0746-2",
-   "platform": "bluesky",
-   "at": "2026-12-22T10:05:54+00:00",
-   "sent": "2026-12-22T10:02:13+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "bluesky image 1",
-     "size": "1080x1350",
-     "bytes": 81962,
-     "phash_distance": 2,
-     "signals": {
-      "white": 0.026,
-      "bottom": 23.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-22-0336-2|telegram|305": {
-   "post": "2026-12-22-0336-2",
-   "platform": "telegram",
-   "at": "2026-12-22T10:05:54+00:00",
-   "sent": "2026-12-22T10:02:16+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 59087,
-     "phash_distance": 4,
-     "signals": {
-      "white": 0.019,
-      "bottom": 34.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-22-0336-2|og|2026-12-22-0336-2": {
-   "post": "2026-12-22-0336-2",
-   "platform": "og",
-   "at": "2026-12-22T11:35:46+00:00",
-   "sent": "2026-12-22T10:02:16+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-22-0603-3|threads|18293660494291561": {
    "post": "2026-12-22-0603-3",
    "platform": "threads",
@@ -3284,15 +3201,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-26T01:05:57+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-26T01:35:49+00:00",
    "looked": 0,
    "ok": 0,
@@ -3462,8 +3370,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-26T10:05:49+00:00",
+   "looked": 0,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-26T09:36:05+00:00"
+ "last_run": "2026-12-26T10:05:49+00:00"
 }
