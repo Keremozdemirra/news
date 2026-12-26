@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-26-0931-1",
+ "batch": "2026-12-26-0931",
+ "n": 1,
+ "created": "2026-12-26T09:32:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK bans unregulated gambling firms from Premier League sponsorship\n\nPremier League · Politics\n\nThe ban takes effect in August 2027 and bars these firms from kits, stadium branding and pitch-side adverts. The government crackdown closes a loophole that lets companies with no UK licence work with top-tier football clubs.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-0931-1\n\nSend this on if you work in football sponsorship or gambling.\n\n#premierleague #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+ ],
+ "links": [
+  "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+ ],
+ "headlines": [
+  "UK bans unregulated gambling firms from Premier League sponsorship"
+ ],
+ "cover": "UK bans unregulated gambling Premier League sponsors",
+ "share_for": "if you work in football sponsorship or gambling",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.416,
+ "figure": "",
+ "company": "Premier League",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "football stadium",
+ "orgs": [
+  "Premier League"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ban takes effect in August 2027 and bars these firms from kits, stadium branding and pitch-side adverts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The government crackdown closes a loophole that lets companies with no UK licence work with top-tier football clubs. Unregulated firms cannot hold naming rights for stadiums or training grounds either.",
+ "supported": "f4ae7cb3fba8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T09:00:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T09:32:05+00:00",
+ "story": ""
+}
