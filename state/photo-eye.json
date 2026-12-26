@@ -1,17 +1,5 @@
 {
  "cache": {
-  "41acea7aa71a93f56efa": {
-   "ok": true,
-   "why": "Portrait of a man in glasses, red tie, at a rally; file title names Mélenchon, the story's subject.",
-   "file": "Jean-Luc Mélenchon 2022 (cropped).jpg",
-   "at": "2026-12-13T17:03:18+00:00"
-  },
-  "2b1d252eaaca2cfebeb3": {
-   "ok": true,
-   "why": "Smiling older man in navy blazer and plaid shirt; file title identifies Lee Majors, the story's subject.",
-   "file": "Lee Majors (35394887774).jpg",
-   "at": "2026-12-13T17:03:27+00:00"
-  },
   "330321cac45026036a57": {
    "ok": false,
    "why": "Empty plaza with barriers and distant flags; palace not visible, subject a small strip.",
@@ -8999,6 +8987,18 @@
    "why": "Portrait of the story's named subject, per the file title: a man in dark jacket, close-up.",
    "file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
    "at": "2026-12-26T01:32:07+00:00"
+  },
+  "a6aa47ad44bbb8a9f24d": {
+   "ok": true,
+   "why": "Official International Criminal Court sign with logo, matching the story's institution.",
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "at": "2026-12-26T03:23:23+00:00"
+  },
+  "f0eb25dd434865d70967": {
+   "ok": true,
+   "why": "File title names LeBron James, shown in 2022 All-Star warm-up gear; the story's subject.",
+   "file": "LeBron James (51914947408).jpg",
+   "at": "2026-12-26T03:24:45+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 1,
+   "calls": 3,
    "refused": 0,
    "error": 0
   }

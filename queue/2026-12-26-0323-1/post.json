@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-26-0323-1",
+ "batch": "2026-12-26-0323",
+ "n": 1,
+ "created": "2026-12-26T03:23:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+    "title": "ICC - The International Criminal Court - The Hague",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ICC official urges states to build euro-based funding against US sanctions\n\nICC · Politics\n\nThe official wants court members to create a central, euro-based financing system for the International Criminal Court. The official says member states must act \"right now\" to protect the court.\n\nReported by The Japan Times.\nFull article and sources: boardread.news/s/2026-12-26-0323-1\n\n#icc #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/"
+ ],
+ "headlines": [
+  "ICC official urges states to build euro-based funding against US sanctions"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "score": 8.068,
+ "figure": "",
+ "company": "ICC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "International Criminal Court building",
+ "orgs": [
+  "ICC"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "The official wants court members to create a central, euro-based financing system for the International Criminal Court.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The official says member states must act \"right now\" to protect the court.",
+ "supported": "b84fb8f0e18a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-26T00:34:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "ICC - The International Criminal Court - The Hague.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+  "title": "ICC - The International Criminal Court - The Hague",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T03:23:32+00:00",
+ "story": ""
+}

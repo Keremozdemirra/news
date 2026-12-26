@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-26-0324-1",
+ "batch": "2026-12-26-0324",
+ "n": 1,
+ "created": "2026-12-26T03:24:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "LeBron James (51914947408).jpg",
+   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "file": "LeBron James (51914947408).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LeBron_James_%2851914947408%29.jpg",
+    "title": "LeBron James (51914947408)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "LeBron James scores 24 as 76ers beat son Bronny's Lakers 126-104\n\nPhiladelphia 76ers, LeBron James · Sport\n\nThe 76ers beat the Lakers 126-104 on Friday in the first NBA game where father and son LeBron and Bronny James faced each other. James added 12 rebounds and six assists, and missed a fourth-quarter fadeaway with Bronny defending.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-0324-1\n\n#lebronjames #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+ ],
+ "headlines": [
+  "LeBron James scores 24 as 76ers beat son Bronny's Lakers 126-104"
+ ],
+ "cover": "LeBron James scores 24 as 76ers beat Bronny's Lakers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "LeBron James (51914947408).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "LeBron James (51914947408).jpg",
+ "score": 8.276,
+ "figure": "126-104",
+ "company": "Philadelphia 76ers",
+ "ticker": null,
+ "person": "LeBron James",
+ "person_role": "American basketball player, Philadelphia 76ers forward",
+ "image_query": "Crypto.com Arena",
+ "orgs": [],
+ "venue": "Crypto.com Arena",
+ "logo_names": [],
+ "dek": "The 76ers beat the Lakers 126-104 on Friday in the first NBA game where father and son LeBron and Bronny James faced each other.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "James added 12 rebounds and six assists, and missed a fourth-quarter fadeaway with Bronny defending.",
+ "supported": "4588d03641f2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T01:58:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "24",
+    "quote": "… face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 57,
+    "s": "126",
+    "quote": "… scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "126",
+    "quote": "… scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 12,
+    "s": "12",
+    "quote": "James had 24 points, 12 rebounds and six assists as his Philadelphia …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "LeBron James (51914947408).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "LeBron James (51914947408).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:LeBron_James_%2851914947408%29.jpg",
+  "title": "LeBron James (51914947408)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T03:24:54+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

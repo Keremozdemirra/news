@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T07:20:17+00:00",
-   "checked": 9,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T07:21:09+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T07:55:29+00:00",
    "checked": 11,
    "held": 3,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T03:22:45+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T03:24:20+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "headline": "Kenya declares its Ebola outbreak over after 42 days",
-   "claim": "W",
-   "text": "Travelers and businesses in Kenya no longer face an active Ebola outbreak.",
-   "why": "Sources say Kenya is Ebola-free; nothing on travelers or businesses.",
-   "verdict": "line dropped",
-   "at": "2026-12-23T10:14:56+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
-   "headline": "Lab equipment stocks add $270bn on AI drug bet",
-   "claim": "H",
-   "text": "Lab equipment stocks add $270bn on AI drug bet",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T10:14:56+00:00"
-  },
   {
    "url": "https://businessday.ng/africa/article/nigeria-niger-chad-hold-talks-over-influx-of-mahamid-arabs/",
    "headline": "Nigeria holds talks with Niger and Chad over expelled Arab nomads",
@@ -3756,6 +3739,23 @@
    "text": "76ers rout Lakers 126-104",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T02:47:52+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
+   "headline": "ICC official urges states to build euro-based funding against US sanctions",
+   "claim": "C",
+   "text": "ICC official urges states to set up euro funding",
+   "why": "drops 'against US sanctions' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T03:22:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "headline": "US warship spotted off Cuba",
+   "claim": "H",
+   "text": "US warship spotted off Cuba",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T03:22:45+00:00"
   }
  ]
 }
