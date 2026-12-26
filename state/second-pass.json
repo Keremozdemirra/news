@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T16:01:21+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T16:34:24+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T16:35:13+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T12:27:33+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T12:29:37+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "headline": "Senate Democrats ask GAO to review US statistics",
-   "claim": "H",
-   "text": "Senate Democrats ask GAO to review US statistics",
-   "why": "source says some Senate Democrats, not all",
-   "at": "2026-12-23T12:33:15+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
-   "headline": "US courts could rule on AI training and copyright in 2027",
-   "claim": "H",
-   "text": "The Trump administration is backing AI companies as authors and news outlets press dozens of suits that put billions of dollars at stake.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T12:33:15+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
-   "headline": "Marina Mogilko says she would sell 5% of her earnings again, on new terms",
-   "claim": "C",
-   "text": "Marina Mogilko says she would sell 5% again",
-   "why": "drops 'on new terms' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T13:15:08+00:00"
-  },
   {
    "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
    "headline": "Hezbollah supporters block many Beirut roads in escalating protests",
@@ -3757,6 +3731,31 @@
    "text": "House members force record number of floor votes this Congress",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T11:52:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+   "headline": "Nexi says cyber incident hit about 42,000 transactions",
+   "claim": "W",
+   "text": "Nexi's clients receive a figure for how many transactions the breach touched.",
+   "why": "Sources do not say clients received the transaction count.",
+   "verdict": "line dropped",
+   "at": "2026-12-26T12:27:33+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "headline": "Rogue Republicans and Democrats force record number of House votes",
+   "claim": "H",
+   "text": "Rogue Republicans and Democrats force record number of House votes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T12:27:33+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/nba/news/12040/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104",
+   "headline": "LeBron James plays against his son Bronny in NBA game on Christmas Day",
+   "claim": "H",
+   "text": "LeBron James plays against his son Bronny in NBA game on Christmas Day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T12:29:37+00:00"
   }
  ]
 }

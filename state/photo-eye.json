@@ -1,23 +1,5 @@
 {
  "cache": {
-  "73bc150d695b1c8fa282": {
-   "ok": true,
-   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags; the institution's own building",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-13T18:12:46+00:00"
-  },
-  "c898ecab8ee63f3828d1": {
-   "ok": true,
-   "why": "Hampden Park pitch and stands, the named venue, with staff on the grass at an Olympic match.",
-   "file": "2012 Olympic Football - Hampden Park (1) (8136030837).jpg",
-   "at": "2026-12-13T18:14:02+00:00"
-  },
-  "943d4700c1632d5b1727": {
-   "ok": true,
-   "why": "Nvidia G80 GPU chip, the company's own product, relevant to story on AI chips.",
-   "file": "NVIDIA G80 GPU Core.jpg",
-   "at": "2026-12-13T18:48:46+00:00"
-  },
   "6f984b545402ba208b44": {
    "ok": true,
    "why": "Smiling man in jacket, a portrait titled Brad Smith - Microsoft, the person the story names.",
@@ -8999,6 +8981,24 @@
    "why": "Aston Villa Football Club's Villa Park stand with club name, seen over a car park",
    "file": "Facade of North Stand, Villa Park.jpg",
    "at": "2026-12-26T11:53:29+00:00"
+  },
+  "3d1363f40b9145ee75f0": {
+   "ok": false,
+   "why": "Ingenico payment terminal branded BCA (Indonesia), not Nexi; generic stand-in for a different company and country.",
+   "file": "Ingenico iCT250 payment terminal machine.jpg",
+   "at": "2026-12-26T12:27:43+00:00"
+  },
+  "4339fa3b676bf74071b6": {
+   "ok": false,
+   "why": "EasyPay payment kiosk in Gyumri, Armenia; unrelated to Nexi, an Italian payments group.",
+   "file": "Payment terminal in Gyumri.jpg",
+   "at": "2026-12-26T12:28:03+00:00"
+  },
+  "327968510b663aa85afb": {
+   "ok": true,
+   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
+   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+   "at": "2026-12-26T12:28:47+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 12,
-   "refused": 2,
+   "calls": 15,
+   "refused": 4,
    "error": 0
   }
  }

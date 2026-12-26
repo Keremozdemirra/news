@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-26-1228-1",
+ "batch": "2026-12-26-1228",
+ "n": 1,
+ "created": "2026-12-26T12:28:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 43% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nexi says cyber incident hit about 42,000 transactions\n\nNexi · Business\n\nThe Italian payments group says a limited number of transactions and customers were affected by the data breach. Nexi gave the count of about 42,000 affected transactions as it sought to reassure clients.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-26-1228-1\n\nSend this on if you accept payments through Nexi.\n\n#nexi #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+  "https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161"
+ ],
+ "headlines": [
+  "Nexi says cyber incident hit about 42,000 transactions"
+ ],
+ "share_for": "if you accept payments through Nexi",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.672,
+ "figure": "",
+ "company": "Nexi",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "payment terminal",
+ "orgs": [
+  "Nexi SpA"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nexi"
+ ],
+ "dek": "The Italian payments group says a limited number of transactions and customers were affected by the data breach.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nexi SpA disclosed the incident earlier this week. Nexi gave the count of about 42,000 affected transactions as it sought to reassure clients.",
+ "supported": "96a4f9dc52f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-25T16:34:33+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-26T09:10:18+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "42,000",
+    "quote": "Nexi Says Cyber Incident Affected About 42,000 Transactions.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 80,
+    "s": "42,000",
+    "quote": "Nexi Says Cyber Incident Affected About 42,000 Transactions.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+  "https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nexi",
+   "file": "Nexi Logo.svg",
+   "licence": "Public domain",
+   "creator": "Nexi Payments S.p.A.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nexi_Logo.svg",
+   "retrieved": "2026-12-26"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-26T12:28:38+00:00",
+ "story": ""
+}

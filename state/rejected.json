@@ -14,11 +14,6 @@
   "n": 1,
   "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
  },
- "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way": {
-  "at": "2026-12-25T12:14:07+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html": {
   "at": "2026-12-25T13:22:27+00:00",
   "n": 1,
@@ -173,5 +168,15 @@
   "at": "2026-12-26T11:52:17+00:00",
   "n": 2,
   "why": "repeats recent headline R13"
+ },
+ "https://www.straitstimes.com/asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it": {
+  "at": "2026-12-26T12:28:14+00:00",
+  "n": 3,
+  "why": "repeats recent headline R75"
+ },
+ "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-26T12:29:37+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

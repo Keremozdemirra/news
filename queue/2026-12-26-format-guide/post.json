@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-26-format-guide",
+ "kind": "data",
+ "format": "guide",
+ "batch": "2026-12-26-format-guide",
+ "n": 1,
+ "created": "2026-12-26T12:28:38+00:00",
+ "tier": "instagram",
+ "status": "held",
+ "publish_after": "2026-12-26T12:28:38+00:00",
+ "cards": [
+  "cover.jpg",
+  "step1.jpg",
+  "step2.jpg",
+  "step3.jpg",
+  "step4.jpg"
+ ],
+ "caption": "How to read a 10-K: where to look first\n\nA U.S. company's annual report is long. The SEC's own order of reading, in four stops.\n\n1. Start with Item 1, the business. It describes what the company sells, where it operates and who it competes with.\n2. Then Item 1A, the risk factors. Companies generally list their most significant risks in order of importance. Some apply to the whole economy, some only to the company.\n3. Read Item 7, where management explains the year. The management discussion lets managers tell the story in their own words: results, trends, and material changes against the prior period.\n4. Check Item 8, the audited statements. The income statement, balance sheet, cash flow statement and notes sit here, and an independent accountant audits them. Non-GAAP numbers, if shown, must be reconciled to GAAP.\n\nSource: U.S. Securities and Exchange Commission (Investor.gov). Dates and links:\nU.S. Securities and Exchange Commission (Investor.gov), How to Read a 10-K/10-Q, published 2021-01-25: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read\n\nEach statement was checked against the text of these sources. It explains how things work; it is not advice or a forecast.\n\nPhoto: ajay_suresh, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "How to read a 10-K: where to look first"
+ ],
+ "topic": "Guide",
+ "story": "",
+ "alts": [
+  "Guide: How to read a 10-K: where to look first.",
+  "Start with Item 1, the business. It describes what the company sells, where it operates and who it competes with.",
+  "Then Item 1A, the risk factors. Companies generally list their most significant risks in order of importance. Some apply to the whole economy, some only to the company.",
+  "Read Item 7, where management explains the year. The management discussion lets managers tell the story in their own words: results, trends, and material changes against the prior period.",
+  "Check Item 8, the audited statements. The income statement, balance sheet, cash flow statement and notes sit here, and an independent accountant audits them. Non-GAAP numbers, if shown, must be reconciled to GAAP."
+ ],
+ "format_sources": [
+  {
+   "publisher": "U.S. Securities and Exchange Commission (Investor.gov)",
+   "title": "How to Read a 10-K/10-Q",
+   "date": "2021-01-25",
+   "date_kind": "published",
+   "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read"
+  }
+ ],
+ "refs": [],
+ "held": [
+  "visual gate, step1 slide: empty band 19% of the canvas deep"
+ ]
+}
