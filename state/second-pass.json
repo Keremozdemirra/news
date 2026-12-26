@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T21:12:32+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T21:43:11+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T21:45:08+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T18:11:54+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T18:12:20+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
-   "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
-   "claim": "C",
-   "text": "Private equity backs seven of top 10 fertility networks",
-   "why": "drops 'report finds' attribution the headline keeps",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T17:44:58+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
    "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
@@ -3754,6 +3745,14 @@
    "text": "Centurion staff to remove boundary stakes after Root hurts shoulder",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T17:37:50+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "headline": "UK Boxing Day footfall is 11% lower, MRI Software says",
+   "claim": "H",
+   "text": "UK Boxing Day footfall is 11% lower, MRI Software says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T18:11:54+00:00"
   }
  ]
 }

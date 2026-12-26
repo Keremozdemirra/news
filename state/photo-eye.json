@@ -1,11 +1,5 @@
 {
  "cache": {
-  "2ab76f25b54688ec20fe": {
-   "ok": true,
-   "why": "Crowd at Gaza border fence with razor wire, matching the story's Gaza violence.",
-   "file": "Palestinians drag ripped down border fence in Gaza.jpg",
-   "at": "2026-12-13T20:02:59+00:00"
-  },
   "3ed5dfcceda8c670e750": {
    "ok": false,
    "why": "Offshore oil platform in the North Sea, not Nigeria; wrong country for the story.",
@@ -8999,6 +8993,12 @@
    "why": "Old Trafford stadium interior with stands and pitch, Manchester United's home ground",
    "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
    "at": "2026-12-26T15:20:20+00:00"
+  },
+  "b315830b7100a517a8a7": {
+   "ok": true,
+   "why": "Tottenham Hotspur Stadium home dressing room with shirts hung on display, the team's own ground",
+   "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-26T18:12:27+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 21,
+   "calls": 22,
    "refused": 7,
    "error": 0
   }
