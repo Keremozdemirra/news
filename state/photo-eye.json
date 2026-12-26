@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b5d96d2df2779eb44532": {
-   "ok": false,
-   "why": "Uniformed Israeli officer in beret; file title doesn't name him, so he can't be tied to the story.",
-   "file": "160804-D-PB383-018 (28695500081) (cropped).jpg",
-   "at": "2026-12-13T17:40:40+00:00"
-  },
   "8854e3eb5734e4a6f1c8": {
    "ok": true,
    "why": "Smiling man in Israeli army uniform before Israeli flag; file title names Gadi Eizenkot, the story's subject.",
@@ -8999,6 +8993,12 @@
    "why": "Panel conference with audience in ornate hall, file title says ICC 10th Anniversary event",
    "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
    "at": "2026-12-26T06:05:27+00:00"
+  },
+  "fb8f00dc04676c88c686": {
+   "ok": true,
+   "why": "Exterior of Lumen Field stadium in Seattle, the Seahawks' home ground named in the story",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-26T07:43:19+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 8,
+   "calls": 9,
    "refused": 2,
    "error": 0
   }

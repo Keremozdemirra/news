@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-26-0743-1",
+ "batch": "2026-12-26-0743",
+ "n": 1,
+ "created": "2026-12-26T07:43:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "credit": "Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Guilhem Vellut from Annecy, France",
+    "licence": "CC BY 2.0",
+    "file": "Lumen Field @ Seattle (6258750489).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lumen_Field_%40_Seattle_%286258750489%29.jpg",
+    "title": "Lumen Field @ Seattle (6258750489)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jaxon Smith-Njigba gets 121 yards and go-ahead TD against Trent McDuffie\n\nJaxon Smith-Njigba · Sport\n\nSeahawks wide receiver Jaxon Smith-Njigba produced 121 yards and the go-ahead touchdown against All-Pro cornerback Trent McDuffie. Smith-Njigba keeps pace for the single-season receiving record, and the game made more history for him.\n\nReported by ESPN.\nFull article and sources: boardread.news/s/2026-12-26-0743-1\n\nSend this on if you follow the Seahawks.\n\n#smithnjigba #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+ ],
+ "headlines": [
+  "Jaxon Smith-Njigba gets 121 yards and go-ahead TD against Trent McDuffie"
+ ],
+ "cover": "Smith-Njigba posts 121 yards and go-ahead TD",
+ "share_for": "if you follow the Seahawks",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Lumen Field @ Seattle (6258750489).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Lumen Field @ Seattle (6258750489).jpg",
+ "score": 7.46,
+ "figure": "121",
+ "company": "",
+ "ticker": null,
+ "person": "Jaxon Smith-Njigba",
+ "person_role": "American NFL wide receiver, Seattle Seahawks",
+ "image_query": "Lumen Field",
+ "orgs": [],
+ "venue": "Lumen Field",
+ "logo_names": [],
+ "dek": "Seahawks wide receiver Jaxon Smith-Njigba produced 121 yards and the go-ahead touchdown against All-Pro cornerback Trent McDuffie.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Smith-Njigba keeps pace for the single-season receiving record, and the game made more history for him.",
+ "supported": "36cb779e94d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-26T07:26:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 24,
+    "s": "121",
+    "quote": "… torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 51,
+    "s": "121",
+    "quote": "… torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+ ],
+ "credit": "Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lumen Field @ Seattle (6258750489).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Guilhem Vellut from Annecy, France",
+  "licence": "CC BY 2.0",
+  "file": "Lumen Field @ Seattle (6258750489).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lumen_Field_%40_Seattle_%286258750489%29.jpg",
+  "title": "Lumen Field @ Seattle (6258750489)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T07:43:37+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

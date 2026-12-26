@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T11:59:50+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T12:01:35+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T07:43:11+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
-   "headline": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
-   "claim": "H",
-   "text": "Cathay Pacific cuts fuel surcharges about 18% from January 1",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T11:24:44+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "headline": "Russia strikes Kyiv and other cities a day before holiday truce",
@@ -3757,6 +3749,14 @@
    "why": "source says comebacks repeatedly; copy adds 'late in games'",
    "verdict": "line dropped",
    "at": "2026-12-26T07:32:10+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "headline": "Donte DiVincenzo set to return eight months after torn Achilles",
+   "claim": "H",
+   "text": "Donte DiVincenzo set to return eight months after torn Achilles",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T07:43:11+00:00"
   }
  ]
 }
