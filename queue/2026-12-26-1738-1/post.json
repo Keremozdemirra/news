@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-26-1738-1",
+ "batch": "2026-12-26-1738",
+ "n": 1,
+ "created": "2026-12-26T17:38:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Celtic draw 1-1 with Motherwell on late Donovan goal\n\nCeltic, Colby Donovan · Sport\n\nColby Donovan scored as a substitute late on at home, but the result still left Rangers in control of the Scottish Premiership title race. Celtic played poorly at home, and the point they rescued gave the initiative in the title chase to Rangers.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-26-1738-1\n\nSend this on if you follow Celtic or Rangers.\n\n#celtic #donovan #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/celtic-vs-motherwell/report/558447"
+ ],
+ "links": [
+  "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
+  "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen"
+ ],
+ "headlines": [
+  "Celtic draw 1-1 with Motherwell on late Donovan goal"
+ ],
+ "share_for": "if you follow Celtic or Rangers",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.123,
+ "figure": "1-1",
+ "company": "Celtic",
+ "ticker": null,
+ "person": "Colby Donovan",
+ "person_role": "Celtic football player, substitute forward",
+ "image_query": "Celtic Park",
+ "orgs": [],
+ "venue": "Celtic Park",
+ "logo_names": [],
+ "dek": "Colby Donovan scored as a substitute late on at home, but the result still left Rangers in control of the Scottish Premiership title race.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Celtic played poorly at home, and the point they rescued gave the initiative in the title chase to Rangers.",
+ "supported": "8496eabea9e9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-26T17:08:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-26T17:19:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
+  "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-26T17:38:32+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

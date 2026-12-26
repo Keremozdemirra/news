@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T20:38:29+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T21:11:02+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T21:12:32+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T17:36:49+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T17:37:50+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Local authorities say Russian strikes kill at least 16 in Ukraine",
-   "claim": "H",
-   "text": "Local authorities say Russian strikes kill at least 16 in Ukraine",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T16:34:24+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
-   "headline": "U.S. third-quarter GDP growth stays at 4.3%, fastest in three years",
-   "claim": "H",
-   "text": "U.S. third-quarter GDP growth stays at 4.3%, fastest in three years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T16:34:24+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-   "headline": "Global private placement issuance hits record $220 billion",
-   "claim": "H",
-   "text": "Global private placement issuance hits record $220 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T16:34:24+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-   "headline": "Private placements hit a record $220 billion so far in 2026",
-   "claim": "H",
-   "text": "Private placements hit a record $220 billion so far in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T17:09:32+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
    "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
@@ -3752,6 +3720,40 @@
    "text": "Pochettino tells Manchester United players to ignore transfer rumors",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T17:03:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG funds its Australian business as audit scandal drives clients away",
+   "claim": "C",
+   "text": "KPMG funds Australian business as clients leave",
+   "why": "drops audit scandal as the cause of departures",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T17:36:49+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/oil-licensing-eyesan-advances-reforms-to-attract-investment/",
+   "headline": "Nigeria's upstream oil regulator pushes licensing reforms to draw investment",
+   "claim": "H",
+   "text": "Oritsemeyiwa Eyesan took over the Nigerian Upstream Petroleum Regulatory Commission almost a year ago and has set out changes to licensing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T17:36:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG funds its Australian business as audit scandal drives clients away",
+   "claim": "H",
+   "text": "KPMG funds its Australian business as audit scandal drives clients away",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T17:36:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+   "headline": "Centurion staff to remove boundary stakes after Root hurts shoulder",
+   "claim": "H",
+   "text": "Centurion staff to remove boundary stakes after Root hurts shoulder",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T17:37:50+00:00"
   }
  ]
 }
