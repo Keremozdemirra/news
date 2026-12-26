@@ -6,6 +6,7 @@
   "silent-telegram": "2026-12-26T10:46:41+00:00",
   "big-story-dropped": "2026-12-26T07:01:31+00:00",
   "silent-ig-stories": "2026-12-25T22:43:27+00:00",
+  "silent-fb-stories": "2026-12-26T11:34:09+00:00",
   "live-verify-flaw": "2026-12-25T17:36:21+00:00",
   "live-verify-brake": "2026-12-25T17:06:01+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
@@ -29,7 +30,8 @@
   "silent-instagram": "Instagram has sent nothing for 11 hours (last at 25 Dec 14:12 UTC).",
   "silent-telegram": "Telegram has sent nothing for 8 hours (last at 25 Dec 17:13 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Ecuador landslides triggered by heavy rains kill 17 (4 newsrooms, dropped as: select: skip topic 'kill 17').",
-  "silent-ig-stories": "No story went out on Instagram for 14 hours (last 25 Dec 20:58 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 15 hours (last 25 Dec 20:58 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 1 hours (last 26 Dec 10:10 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-brake": "The live check has taken 4 copies down in 24 hours and stopped acting: a fault in the check is likelier than that many bad posts. Read state/liveverify.json before it is let to continue.",
   "live-verify-unreadable": "35 platform copies could not be read back in 4 tries (e.g. 2026-12-22-0603-3|og|2026-12-22-0603-3); nothing was verified or deleted for them."
