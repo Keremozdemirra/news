@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-26-1920-1",
+ "batch": "2026-12-26-1920",
+ "n": 1,
+ "created": "2026-12-26T19:21:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ivory Coast court suspends largest opposition party's activities\n\nTidjane Thiam · Politics\n\nThe Democratic Party of Côte d'Ivoire is barred from political activity until it settles a dispute over who leads it, according to media reports on Friday. Former Credit Suisse chief executive Tidjane Thiam heads the party and its leadership team, whose activities the court ordered paused.\n\nEarlier on BoardRead: On 17 Dec: Ivorian court voids Tidjane Thiam's win.\n\nReported by Bloomberg; Africanews.\nFull article and sources: boardread.news/s/2026-12-26-1920-1\n\nSend this on if you follow Ivory Coast politics or invest there.\n\n#thiam #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
+  "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party"
+ ],
+ "headlines": [
+  "Ivory Coast court suspends largest opposition party's activities"
+ ],
+ "share_for": "if you follow Ivory Coast politics or invest there",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.401,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Tidjane Thiam",
+ "person_role": "Ivorian businessman, Democratic Party of Côte d'Ivoire leader, former Credit Suisse CEO",
+ "image_query": "Abidjan skyline",
+ "orgs": [
+  "Credit Suisse"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Democratic Party of Côte d'Ivoire is barred from political activity until it settles a dispute over who leads it, according to media reports on Friday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Former Credit Suisse chief executive Tidjane Thiam heads the party and its leadership team, whose activities the court ordered paused. The ruling is temporary, and Africanews says it is expected to last until the leadership row is resolved.",
+ "supported": "678e057a85e4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-25T19:42:11+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-26T17:37:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1814-2/",
+  "ref": "2026-12-17-1814-2",
+  "text": "On 17 Dec: Ivorian court voids Tidjane Thiam's win."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
+  "http://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "story": "",
+ "published": "2026-12-26T19:21:07+00:00",
+ "photo_dropped": {
+  "file": "Tidjane Thiam, 2015, London (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Tidjane Thiam, whom the cover headline does not name"
+  ],
+  "at": "2026-12-26T19:21:11+00:00"
+ }
+}

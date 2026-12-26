@@ -1,23 +1,5 @@
 {
  "cache": {
-  "297a6e07208840045a1a": {
-   "ok": true,
-   "why": "Official portrait of Andy Burnham, the named subject, in suit and glasses against grey backdrop.",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
-   "at": "2026-12-13T21:28:22+00:00"
-  },
-  "c3330dd98ce58788bf4e": {
-   "ok": true,
-   "why": "Samsung store storefront with signage in a shopping mall; company's own store",
-   "file": "GD 廣東 Guangdong 中山 Zhongshan 東區 Dong District 長江路 ChangJiang Road 孫文東路 SunWen Eest Road 富逸城 Top Park Shopping Mall shop Samsung Store September 2024 R12S 03.jpg",
-   "at": "2026-12-13T22:03:02+00:00"
-  },
-  "47f24c94debca4f3dbd3": {
-   "ok": true,
-   "why": "Wide view of Coventry Building Society Arena pitch and crowd at dusk, the match venue.",
-   "file": "Coventry Building Society Arena november 2025.jpg",
-   "at": "2026-12-13T22:03:37+00:00"
-  },
   "6e46bb3806dd614bce38": {
    "ok": false,
    "why": "Empty street beside a stadium wall and hoardings; no football, player or recognisable ground.",
@@ -8999,6 +8981,24 @@
    "why": "Sanford Stadium, Georgia's home football ground, seen from the stands with the field.",
    "file": "Sanford Stadium south view.jpg",
    "at": "2026-12-26T18:50:48+00:00"
+  },
+  "13925590c8e230a70386": {
+   "ok": false,
+   "why": "Generic night skyline of Abidjan across a lagoon; a stand-in, not the party or its leader.",
+   "file": "Abidjan Skyline - 1.jpg",
+   "at": "2026-12-26T19:19:56+00:00"
+  },
+  "21df1595d49bda6b4cce": {
+   "ok": false,
+   "why": "Generic night skyline of Abidjan across a lagoon; not tied to the court story.",
+   "file": "Abidjan Skyline - 2.jpg",
+   "at": "2026-12-26T19:19:59+00:00"
+  },
+  "f3e04a5a03d149163bcf": {
+   "ok": true,
+   "why": "Close portrait of a man in glasses and suit, titled as Tidjane Thiam, the named subject.",
+   "file": "Tidjane Thiam, 2015, London (cropped).jpg",
+   "at": "2026-12-26T19:20:20+00:00"
   }
  },
  "days": {
@@ -9083,8 +9083,8 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 26,
-   "refused": 10,
+   "calls": 29,
+   "refused": 12,
    "error": 0
   }
  }
