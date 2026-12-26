@@ -14,16 +14,6 @@
   "n": 1,
   "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
  },
- "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html": {
-  "at": "2026-12-25T13:22:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-on-bills-vs-broncos-rams-vs-seahawks-nfl-christmas-day/": {
-  "at": "2026-12-25T14:04:20+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": {
   "at": "2026-12-25T14:37:57+00:00",
   "n": 1,
@@ -178,5 +168,15 @@
   "at": "2026-12-26T12:29:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": {
+  "at": "2026-12-26T14:18:39+00:00",
+  "n": 2,
+  "why": "repeats recent headline R16"
+ },
+ "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/": {
+  "at": "2026-12-26T14:18:39+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

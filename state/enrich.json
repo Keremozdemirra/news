@@ -73,8 +73,7 @@
    "urls": [
     "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-26T10:06:34+00:00",
@@ -105,6 +104,15 @@
    "urls": [
     "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
     "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-26T14:16:28+00:00",
+   "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html"
    ],
    "facts": 0,
    "kept": []

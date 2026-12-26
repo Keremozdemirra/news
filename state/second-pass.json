@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T17:10:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T17:44:58+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T17:47:10+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,53 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T14:17:57+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T14:19:10+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-   "headline": "Maresca has no regrets selling Trafford to Leeds for £45m",
-   "claim": "H",
-   "text": "The City manager backed goalkeeper Donnarumma after his latest costly error against Hull, a 2-1 home loss on Saturday.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T13:16:59+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
-   "headline": "Canada advises residents to hold cash",
-   "claim": "H",
-   "text": "Canada advises residents to hold cash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T13:43:31+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-   "headline": "European Commission pays more than €38 billion to six EU members",
-   "claim": "H",
-   "text": "The money goes to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland for investments and reforms in their national recovery plans.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T13:43:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
-   "headline": "Brazil police disrupt network suspected of planning Lula inauguration violence",
-   "claim": "C",
-   "text": "Brazil police disrupt suspected Lula violence network",
-   "why": "Drops 'planning'; implies the violence already happened against Lula.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-6734376",
-   "headline": "Meta's smart glasses could be banned in the Netherlands over privacy",
-   "claim": "H",
-   "text": "A Dutch ban is possible after the privacy backlash, and Meta says its glasses already hide faces and bystander audio automatically.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
    "headline": "Canada advises Canadians to hold cash in case digital banking fails",
@@ -3755,6 +3711,48 @@
    "text": "Lawmakers force a record number of House floor votes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T13:06:57+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "headline": "Warren Buffett's estate now owns Berkshire shares with nearly 30% of votes",
+   "claim": "H",
+   "text": "Warren Buffett's estate now owns Berkshire shares with nearly 30% of votes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T14:17:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives says tourists can celebrate Christmas and New Year as usual",
+   "claim": "H",
+   "text": "Maldives says tourists can celebrate Christmas and New Year as usual",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T14:17:57+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
+   "headline": "Jafer Chohan goes to hospital",
+   "claim": "C",
+   "text": "Jafer Chohan goes to hospital after Sixers collision",
+   "why": "Adds 'after Sixers collision', which the headline does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T14:19:10+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
+   "headline": "Jafer Chohan goes to hospital",
+   "claim": "H",
+   "text": "The England spinner was taken for treatment after running into Sydney Sixers team-mate Lachlan Shaw in a game against Brisbane Heat.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T14:19:10+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alisha Palmowski prepares for Race of Champions",
+   "claim": "H",
+   "text": "Alisha Palmowski prepares for Race of Champions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T14:19:10+00:00"
   }
  ]
 }

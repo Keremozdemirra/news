@@ -1,11 +1,5 @@
 {
  "cache": {
-  "6f984b545402ba208b44": {
-   "ok": true,
-   "why": "Smiling man in jacket, a portrait titled Brad Smith - Microsoft, the person the story names.",
-   "file": "Brad Smith - Microsoft - 01.jpg",
-   "at": "2026-12-13T18:48:54+00:00"
-  },
   "625502618fc5ad0702e7": {
    "ok": false,
    "why": "Uniformed Israeli officer in beret; file title names no one, so identity as Eisenkot can't be confirmed.",
@@ -8999,6 +8993,12 @@
    "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
    "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
    "at": "2026-12-26T12:28:47+00:00"
+  },
+  "902c6c2848b66abf5a19": {
+   "ok": true,
+   "why": "Goldman Sachs's own headquarters tower at 200 West Street, seen from above.",
+   "file": "200 West Street (Goldman Sachs Tower), Manhattan, seen from One World Observatory (24326787965).jpg",
+   "at": "2026-12-26T14:18:36+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 15,
+   "calls": 16,
    "refused": 4,
    "error": 0
   }
