@@ -4436,7 +4436,7 @@
    "permalink": "https://www.instagram.com/reel/DhNb-2rB5Ue/",
    "published": "2026-12-21T12:05:09+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T14:44:16+00:00"
+   "metrics_at": "2026-12-26T20:23:11+00:00"
   },
   {
    "id": "2026-12-21-1431-trial-2026-12-21-1340-3",
@@ -4516,7 +4516,7 @@
    "permalink": "https://www.instagram.com/reel/DhNuFTkh1S0/",
    "published": "2026-12-21T14:42:37+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T19:10:15+00:00"
+   "metrics_at": "2026-12-26T20:23:11+00:00"
   },
   {
    "id": "2026-12-21-1722-trial-2026-12-21-1530-4",
@@ -5320,7 +5320,7 @@
    "permalink": "https://www.instagram.com/reel/DhSavtQBG7F/",
    "published": "2026-12-23T10:30:33+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-23T14:44:16+00:00"
+   "metrics_at": "2026-12-26T20:23:11+00:00"
   },
   {
    "id": "2026-12-23-1435-trial-2026-12-22-2142-2",
@@ -6035,7 +6035,88 @@
    "mode": "normal",
    "media_id": "18119333660174339",
    "permalink": "https://www.instagram.com/reel/DhZrPEAt761/",
-   "published": "2026-12-26T06:09:20+00:00"
+   "published": "2026-12-26T06:09:20+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-26T20:23:11+00:00"
+  },
+  {
+   "id": "2026-12-26-2022-trial-2026-12-24-1959-1",
+   "post": "2026-12-24-1959-1",
+   "built": "2026-12-26T20:22:26+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.51,
+    "parts": {
+     "importance": 2.54,
+     "breaking": 1.5,
+     "quotes": 1.0,
+     "complexity": 0.57,
+     "audience": 2.4,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 10,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Pentagon releases cyber strategy to embed contractors in attack operations\n\nPentagon · Politics\n\nThe plan calls for using digital weapons more aggressively in war and building closer ties with firms that do cyber work. Bloomberg says the strategy aims to draw on fast advances in artificial intelligence.\n\nReported by The New York Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-24-1959-1\nPhoto: dbking, CC BY 2.0, via Wikimedia Commons, edited. Archive photo from before this event. Voice: AI.\n\nSend this on if you work at a defense or cyber contractor.\n\n#pentagon #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 22.23,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 22.23,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.96,
+      0
+     ],
+     [
+      3.96,
+      7.78,
+      4
+     ],
+     [
+      7.78,
+      11.49,
+      0
+     ],
+     [
+      11.49,
+      15.17,
+      5
+     ],
+     [
+      15.17,
+      18.79,
+      0
+     ],
+     [
+      18.79,
+      22.23,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:It calls for using digital weapons more aggressively in war",
+     "photo:pic0.jpg",
+     "card:It also builds closer ties with firms that do cyber work",
+     "photo:pic0.jpg",
+     "card:Bloomberg says the strategy aims to draw on fast advances in artificial intelligence"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-26T20:23:11+00:00",
+   "mode": "normal",
+   "media_id": "18349753366272282",
+   "permalink": "https://www.instagram.com/reel/DhbM8-uNf22/",
+   "published": "2026-12-26T20:23:11+00:00"
   }
  ],
  "set_aside": {
