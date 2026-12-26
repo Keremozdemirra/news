@@ -22,23 +22,23 @@
   "company": ""
  },
  "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/": {
-  "at": "2026-12-26T15:51:58+00:00",
+  "at": "2026-12-26T16:26:21+00:00",
   "first": "2026-12-26T14:46:06+00:00",
   "headline": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
   "why": "select: skip topic 'deaths'",
   "newsrooms": 4,
-  "score": 9.41,
+  "score": 9.32,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people": {
-  "at": "2026-12-26T15:51:58+00:00",
+  "at": "2026-12-26T16:26:21+00:00",
   "first": "2026-12-26T15:51:58+00:00",
-  "headline": "Fire in Brazil retirement home kills 14 people",
-  "why": "select: skip topic 'kills 14'",
+  "headline": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+  "why": "select: skip topic 'kills at least 14'",
   "newsrooms": 4,
-  "score": 9.57,
+  "score": 9.48,
   "dek": "",
   "person": "",
   "company": ""

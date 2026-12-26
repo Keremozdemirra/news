@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T15:55:44+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-24T20:32:04+00:00",
    "url": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
    "urls": [

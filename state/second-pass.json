@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T19:32:49+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T20:05:55+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T20:08:33+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,84 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T16:28:21+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T16:29:03+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
-   "headline": "Altria, Japan Tobacco lift Imperial Brands bid to about £30 billion",
-   "claim": "H",
-   "text": "Altria, Japan Tobacco lift Imperial Brands bid to about £30 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T15:34:53+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
-   "headline": "US third-quarter GDP growth is unrevised at 4.3%",
-   "claim": "H",
-   "text": "US third-quarter GDP growth is unrevised at 4.3%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T15:34:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "headline": "Three MERS cases in northwest China kill one person",
-   "claim": "H",
-   "text": "Three MERS cases in northwest China kill one person",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T15:34:53+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news/legal-business/article/court-fixes-december-24-ruling-on-nestoil-chairmans-bid-to-stop-prosecution/",
-   "headline": "Abuja court to rule December 24 on Nestoil chairman's bid to stop prosecution",
-   "claim": "H",
-   "text": "Ernest Obiejesi, who chairs Nestoil, asked the Federal High Court to halt his prosecution, and a decision is set for Christmas Eve.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T15:34:53+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-   "headline": "Anthropic's new Claude models cost the same per token as predecessors",
-   "claim": "C",
-   "text": "Anthropic's new Claude models cost same per token",
-   "why": "drops 'as predecessors' comparison the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T15:59:53+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-   "headline": "Anthropic's new Claude models cost the same per token as predecessors",
-   "claim": "H",
-   "text": "Opus 5.6 and Sonnet 5.6 keep the prior price per token, and analysts are watching whether better models will raise paid usage.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T15:59:53+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-reports-unrevised-gdp-growth-of-43-in-third-quarter/",
-   "headline": "US third-quarter GDP growth holds at 4.3%, the fastest pace in three years",
-   "claim": "H",
-   "text": "US third-quarter GDP growth holds at 4.3%, the fastest pace in three years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T15:59:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "headline": "China investigates three MERS cases in the northwest, one fatal",
-   "claim": "H",
-   "text": "China investigates three MERS cases in the northwest, one fatal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T15:59:53+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqd00z9jk720o?at_medium=RSS&at_campaign=rss",
-   "headline": "Swansea's Marko Stamenic is out for up to eight weeks with ankle injury",
-   "claim": "H",
-   "text": "Swansea's Marko Stamenic is out for up to eight weeks with ankle injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T16:01:21+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
    "headline": "Local authorities say Russian strikes kill at least 16 in Ukraine",
@@ -3752,6 +3677,85 @@
    "text": "Maldives reassures tourists on Christmas",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-26T15:53:19+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
+   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
+   "claim": "C",
+   "text": "Defense minister reportedly urges Netanyahu probe",
+   "why": "drops 'criminal' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
+   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
+   "claim": "S1",
+   "text": "The account comes from the Times of Israel, which describes Netanyahu as a former prime minister.",
+   "why": "Source doesn't say Times of Israel describes Netanyahu as former PM",
+   "verdict": "line dropped",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
+   "headline": "Nigeria's NDC accuses APC and Tinubu over Calabar food stampede",
+   "claim": "S2",
+   "text": "The council ties the charge to the Calabar food stampede, which it calls a tragedy.",
+   "why": "Sources don't say council calls stampede a tragedy",
+   "verdict": "line dropped",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG approves funding for its Australian business as clients leave",
+   "claim": "C",
+   "text": "KPMG approves funding for its Australian business",
+   "why": "drops 'as clients leave' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
+   "claim": "C",
+   "text": "Maldives reassures tourists after US criticizes ban",
+   "why": "drops 'on Christmas' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
+   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
+   "claim": "H",
+   "text": "The call concerns an alleged attempt to order an attack on Iran just before the government changed hands, per the Times of Israel.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG approves funding for its Australian business as clients leave",
+   "claim": "H",
+   "text": "KPMG approves funding for its Australian business as clients leave",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
+   "claim": "H",
+   "text": "Maldives reassures tourists on Christmas after US criticizes ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T16:28:21+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+   "headline": "South Africa are bowled out for 247 on day one against England",
+   "claim": "H",
+   "text": "Temba Bavuma held the innings together with a half-century at Centurion, and Joe Root briefly worried England with an injury scare before recovering.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-26T16:29:03+00:00"
   }
  ]
 }

@@ -9,28 +9,13 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far": {
-  "at": "2026-12-25T15:54:57+00:00",
-  "n": 1,
-  "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
- },
  "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/": {
   "at": "2026-12-25T20:56:45+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html": {
-  "at": "2026-12-25T16:22:50+00:00",
-  "n": 4,
-  "why": "repeats recent headline R30"
- },
  "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents": {
   "at": "2026-12-26T07:43:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop": {
-  "at": "2026-12-25T16:23:57+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -178,5 +163,15 @@
   "at": "2026-12-26T15:54:49+00:00",
   "n": 2,
   "why": "does not fit its slot"
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html": {
+  "at": "2026-12-26T16:28:31+00:00",
+  "n": 4,
+  "why": "repeats recent headline R78"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live": {
+  "at": "2026-12-26T16:29:05+00:00",
+  "n": 2,
+  "why": "dek: numbers not in source ['30', '5'], x_post: numbers not in source ['30', '5'], does not fit its slot, not relevant t"
  }
 }
