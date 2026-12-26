@@ -14,35 +14,10 @@
   "n": 1,
   "why": "headline: 27 is provisional in the source and the copy does not say so, x_post: 27 is provisional in the source and the "
  },
- "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": {
-  "at": "2026-12-25T14:37:57+00:00",
-  "n": 1,
-  "why": "period: 16 is tied to year ['2025'] in the copy, ['2026', '2027'] in the source, does not fit its slot, not relevant to "
- },
- "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe": {
-  "at": "2026-12-25T14:37:57+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', not relevant to the audience"
- },
  "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/": {
   "at": "2026-12-25T20:56:45+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-packers-bears-bills-broncos-nfl-christmas-day/": {
-  "at": "2026-12-25T14:38:02+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.lemonde.fr/en/international/article/2026/12/25/powerful-winter-storm-sweeps-us-causes-holiday-travel-chaos_6812764_4.html": {
-  "at": "2026-12-25T15:13:50+00:00",
-  "n": 3,
-  "why": "repeats recent headline R17"
- },
- "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss": {
-  "at": "2026-12-25T15:13:50+00:00",
-  "n": 2,
-  "why": "same event as story 2"
  },
  "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html": {
   "at": "2026-12-25T16:22:50+00:00",
@@ -120,9 +95,9 @@
   "why": "repeats recent headline R10"
  },
  "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live": {
-  "at": "2026-12-26T08:52:13+00:00",
+  "at": "2026-12-26T15:20:21+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "report: drops the source's hedge ('EFL and Scottish Premiership The January transfer window is just days away now and Un"
  },
  "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile": {
   "at": "2026-12-26T10:07:14+00:00",
@@ -178,5 +153,25 @@
   "at": "2026-12-26T14:18:39+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-26T15:19:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R36"
+ },
+ "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html": {
+  "at": "2026-12-26T15:19:31+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/26/king-george-vi-chase-kempton-boxing-day-horse-racing-live": {
+  "at": "2026-12-26T15:20:21+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-bengals-colts-commanders-vikings-nfl-week-16/": {
+  "at": "2026-12-26T15:20:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

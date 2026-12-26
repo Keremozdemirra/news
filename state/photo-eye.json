@@ -1,11 +1,5 @@
 {
  "cache": {
-  "0691c286db681fe04f78": {
-   "ok": true,
-   "why": "Single portrait of Donald Trump per file title, who is named in the story and is U.S. president.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-13T19:32:25+00:00"
-  },
   "2ab76f25b54688ec20fe": {
    "ok": true,
    "why": "Crowd at Gaza border fence with razor wire, matching the story's Gaza violence.",
@@ -8999,6 +8993,12 @@
    "why": "Close portrait of an elderly man in glasses and suit, titled as Warren Buffett, the story's subject.",
    "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
    "at": "2026-12-26T14:47:32+00:00"
+  },
+  "f82aa754136b6c922cd4": {
+   "ok": true,
+   "why": "Old Trafford stadium interior with stands and pitch, Manchester United's home ground",
+   "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+   "at": "2026-12-26T15:20:20+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 20,
+   "calls": 21,
    "refused": 7,
    "error": 0
   }

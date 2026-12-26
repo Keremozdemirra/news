@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T18:23:30+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-23T18:54:11+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T18:56:37+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T15:19:29+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T15:20:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
-   "headline": "WHO calls for truces in eastern DR Congo to contain Ebola",
-   "claim": "H",
-   "text": "WHO calls for truces in eastern DR Congo to contain Ebola",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
-   "headline": "Brazil police disrupt network suspected of planning Lula inauguration violence",
-   "claim": "H",
-   "text": "Brazil police disrupt network suspected of planning Lula inauguration violence",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T14:19:29+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
    "headline": "European Commission pays out more than €38 billion to six countries",
@@ -3752,6 +3736,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-26T14:48:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
+   "headline": "KPMG signs off funding for Australian business hit by audit scandal",
+   "claim": "H",
+   "text": "KPMG signs off funding for Australian business hit by audit scandal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T15:19:29+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
+   "claim": "H",
+   "text": "Maldives reassures tourists on Christmas after US criticizes ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-26T15:19:29+00:00"
   }
  ]
 }

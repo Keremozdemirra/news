@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-26-1520-1",
+ "batch": "2026-12-26-1520",
+ "n": 1,
+ "created": "2026-12-26T15:20:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%283%29_%287677839366%29.jpg",
+    "title": "2012 Olympic Football - Old Trafford (3) (7677839366)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pochettino says Manchester United are working on January transfer plans\n\nManchester United, Mauricio Pochettino · Sport\n\nManchester United's Mauricio Pochettino spoke ahead of the Premier League match against Nottingham Forest. Pochettino gave the update on the club's January transfer window plans, saying, \"We are working on it.\"\n\nEarlier on BoardRead: On 21 Dec: Ollie Watkins rules out January move to Manchester United.\n\nReported by Sky Sports.\nFull article and sources: boardread.news/s/2026-12-26-1520-1\n\nSend this on if you follow Manchester United.\n\n#manchesterunited #pochettino #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it"
+ ],
+ "links": [
+  "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it"
+ ],
+ "headlines": [
+  "Pochettino says Manchester United are working on January transfer plans"
+ ],
+ "cover": "Pochettino says Man Utd are working on January plans",
+ "share_for": "if you follow Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+ "score": 7.337,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Mauricio Pochettino",
+ "person_role": "Argentine football manager",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "Manchester United's Mauricio Pochettino spoke ahead of the Premier League match against Nottingham Forest.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pochettino gave the update on the club's January transfer window plans, saying, \"We are working on it.\"",
+ "supported": "cd2c201b6296",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-26T14:18:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-21-2112-2/",
+  "ref": "2026-12-21-2112-2",
+  "text": "On 21 Dec: Ollie Watkins rules out January move to Manchester United."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%283%29_%287677839366%29.jpg",
+  "title": "2012 Olympic Football - Old Trafford (3) (7677839366)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T15:20:35+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
