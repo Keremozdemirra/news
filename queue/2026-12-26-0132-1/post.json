@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-26-0132-1",
+ "batch": "2026-12-26-0132",
+ "n": 1,
+ "created": "2026-12-26T01:32:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+   "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_%282019-04-25%29_03_%28cropped%29.jpg",
+    "title": "Kim Jong-un (2019-04-25) 03 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim Jong-un opens Samjiyon ski resort near China border\n\nKim Jong-un · World\n\nNorth Korean leader Kim Jong-un attended the opening with his family, state media said on Saturday. The state news agency said Kim described the resort as proof of the success of the ruling Workers' Party's revolutionary construction policy.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-26-0132-1\n\n#kimjongun #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+  "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-marks-ski-resort-opening-as-revolutionary-success"
+ ],
+ "headlines": [
+  "Kim Jong-un opens Samjiyon ski resort near China border"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+ "score": 8.166,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong-un",
+ "person_role": "North Korean leader, Workers' Party general secretary",
+ "image_query": "Samjiyon County",
+ "orgs": [
+  "KCNA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "North Korean leader Kim Jong-un attended the opening with his family, state media said on Saturday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kim praised the scenic Samjiyon site as an accomplishment of “a high level of qualification”. The state news agency said Kim described the resort as proof of the success of the ruling Workers' Party's revolutionary construction policy.",
+ "supported": "e89c61ec4711",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-25T23:25:34+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-26T01:30:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+  "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-marks-ski-resort-opening-as-revolutionary-success"
+ ],
+ "credit": "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Kim Jong-un (2019-04-25) 03 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_%282019-04-25%29_03_%28cropped%29.jpg",
+  "title": "Kim Jong-un (2019-04-25) 03 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-26T01:32:32+00:00",
+ "story": ""
+}
