@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-23T22:56:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-23T22:58:04+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-26T19:56:53+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
-   "headline": "Private equity backs seven of the 10 top US fertility networks, report finds",
-   "claim": "H",
-   "text": "Private equity backs seven of the 10 top US fertility networks, report finds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T17:44:58+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
    "headline": "Global private placement issuance hits a record $220 billion in 2026",
@@ -3753,6 +3745,15 @@
    "why": "Drops 'activities', so it says the party itself is suspended.",
    "verdict": "cover dropped",
    "at": "2026-12-26T19:19:50+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+   "headline": "Sheikh Hasina plans return to Bangladesh",
+   "claim": "C",
+   "text": "Hasina plans Bangladesh return despite death sentence",
+   "why": "adds 'despite death sentence', which H lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-26T19:56:53+00:00"
   }
  ]
 }

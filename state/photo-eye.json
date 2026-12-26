@@ -1,11 +1,5 @@
 {
  "cache": {
-  "6e46bb3806dd614bce38": {
-   "ok": false,
-   "why": "Empty street beside a stadium wall and hoardings; no football, player or recognisable ground.",
-   "file": "Anfield Road, Liverpool (12969738395).jpg",
-   "at": "2026-12-13T22:38:25+00:00"
-  },
   "4a39e29f109f0f9061fb": {
    "ok": true,
    "why": "Distant view of Anfield stadium, Liverpool's home ground, matching the story's team",
@@ -8999,6 +8993,12 @@
    "why": "Close portrait of a man in glasses and suit, titled as Tidjane Thiam, the named subject.",
    "file": "Tidjane Thiam, 2015, London (cropped).jpg",
    "at": "2026-12-26T19:20:20+00:00"
+  },
+  "8e55c505a2389e75aafb": {
+   "ok": true,
+   "why": "Portrait of an older woman in a blue shawl and glasses, per file title Sheikh Hasina.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-26T19:57:01+00:00"
   }
  },
  "days": {
@@ -9083,7 +9083,7 @@
    "error": 0
   },
   "2026-12-26": {
-   "calls": 29,
+   "calls": 30,
    "refused": 12,
    "error": 0
   }
