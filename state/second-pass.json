@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T03:33:38+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T04:08:10+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,25 +1193,15 @@
    "checked": 3,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T02:27:47+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
-   "headline": "Encompass Design India profit rises 83% to ₹9.3 crore in H1 FY27",
-   "claim": "H",
-   "text": "Encompass Design India profit rises 83% to ₹9.3 crore in H1 FY27",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:21:17+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-   "headline": "Cedric Doumbe charges at Jake Paul at heated weigh-in",
-   "claim": "H",
-   "text": "Cedric Doumbe charges at Jake Paul at heated weigh-in",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:23:30+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "headline": "Arteta wants to minimise every risk with Saka's return",
@@ -3754,6 +3738,22 @@
    "text": "Iranian budget official assumes zero oil revenue next year under US blockade",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T01:52:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers exploited a bug to take corporate cash",
+   "claim": "H",
+   "text": "Coinbase says hackers exploited a bug to take corporate cash",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T02:27:47+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+   "headline": "SK Hynix begins making HBM4E chips",
+   "claim": "H",
+   "text": "SK Hynix begins making HBM4E chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T02:27:47+00:00"
   }
  ]
 }

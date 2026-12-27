@@ -1,23 +1,5 @@
 {
  "cache": {
-  "dee9d2bb149e2be86012": {
-   "ok": true,
-   "why": "Formal portrait of a man in suit at desk; file title names Albanese, the story's subject.",
-   "file": "Anthony Albanese portrait (re-crop).jpg",
-   "at": "2026-12-14T00:28:28+00:00"
-  },
-  "e1300357a11cac9cb4be": {
-   "ok": true,
-   "why": "Woman in red dress being interviewed at Academy of Country Music Awards; file title identifies Lindsey Vonn.",
-   "file": "Lindsey Vonn April 2010 7.jpg",
-   "at": "2026-12-14T00:29:52+00:00"
-  },
-  "48c4042900cb0aeecb1a": {
-   "ok": true,
-   "why": "Official portrait of Ursula von der Leyen, named in the story, smiling before an EU flag.",
-   "file": "Official Portrait of Ursula von der Leyen (cropped) (2).jpg",
-   "at": "2026-12-14T01:02:50+00:00"
-  },
   "1c4f4137e44cb439dde8": {
    "ok": true,
    "why": "Exterior of a Bank of Japan branch building, the institution's own premises.",
@@ -8999,6 +8981,24 @@
    "why": "Aircraft wing over Suvarnabhumi airfield with the terminal in view; the named airport.",
    "file": "Suvarnabhumi Airport, Airfield, Aircraft, Thailand.jpg",
    "at": "2026-12-27T00:43:07+00:00"
+  },
+  "4fb71eb11fe852a96b74": {
+   "ok": false,
+   "why": "Highway, river and railway station view; generic infrastructure with no police or protest visible.",
+   "file": "Highway 20, Ayalon River and Tel Aviv HaShalom train station.jpg",
+   "at": "2026-12-27T02:27:55+00:00"
+  },
+  "d44b96c1bff903c74ce1": {
+   "ok": false,
+   "why": "Generic Tel Aviv-area skyline of high-rises; not police, protest, or the rally.",
+   "file": "Ayalon Highway, Tel Aviv (cropped new).jpg",
+   "at": "2026-12-27T02:27:58+00:00"
+  },
+  "3398b8ccf0f6bfa3774c": {
+   "ok": false,
+   "why": "Aerial Tel Aviv skyline and Ayalon highway; generic cityscape, no police or protest visible.",
+   "file": "Ayalon Highway, Tel Aviv.jpg",
+   "at": "2026-12-27T02:28:01+00:00"
   }
  },
  "days": {
@@ -9088,8 +9088,8 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 2,
-   "refused": 1,
+   "calls": 5,
+   "refused": 4,
    "error": 0
   }
  }
