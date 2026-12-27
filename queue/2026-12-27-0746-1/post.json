@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-27-0746-1",
+ "batch": "2026-12-27-0746",
+ "n": 1,
+ "created": "2026-12-27T07:47:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+   "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Subur Martiana / U.S. Embassy Jerusalem",
+    "licence": "CC BY 2.0",
+    "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_%28cropped%29.jpg",
+    "title": "Benjamin Netanyahu 2019 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Police say 31 officers hurt at pro-Netanyahu rally\n\nBenjamin Netanyahu · Politics\n\nPolice say 29 protesters were arrested at a rally where supporters of former Prime Minister Benjamin Netanyahu opposed Israel's new government. Some in the crowd chanted anti-Arab slogans.\n\nEarlier on BoardRead: On 21 Dec: Netanyahu says he ordered Iran strike before Eisenkot took office.\n\nReported by The New York Times; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-27-0746-1\n\n#netanyahu #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+  "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+ ],
+ "headlines": [
+  "Police say 31 officers hurt at pro-Netanyahu rally"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "score": 8.091,
+ "figure": "31",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, former prime minister of Israel",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Police say 29 protesters were arrested at a rally where supporters of former Prime Minister Benjamin Netanyahu opposed Israel's new government.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thousands of right-wing protesters rallied against Israel's new government and clashed with police, who say 31 officers were wounded. Some in the crowd chanted anti-Arab slogans. Netanyahu has called on his supporters to resist the government formed by his rivals.",
+ "supported": "9ce59f1e79b6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-27T01:12:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-27T07:17:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-21-1746-4/",
+  "ref": "2026-12-21-1746-4",
+  "text": "On 21 Dec: Netanyahu says he ordered Iran strike before Eisenkot took office."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 11,
+    "s": "29",
+    "quote": "… that 31 officers were wounded and 29 protesters had been arrested during …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 108,
+    "s": "31",
+    "quote": "Police said that 31 officers were wounded and 29 protesters had been …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+  "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/"
+ ],
+ "credit": "Photo: Subur Martiana / U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Benjamin Netanyahu 2019 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Subur Martiana / U.S. Embassy Jerusalem",
+  "licence": "CC BY 2.0",
+  "file": "Benjamin Netanyahu 2019 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_2019_%28cropped%29.jpg",
+  "title": "Benjamin Netanyahu 2019 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T07:47:11+00:00",
+ "story": ""
+}

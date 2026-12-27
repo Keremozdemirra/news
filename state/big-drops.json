@@ -1,15 +1,4 @@
 {
- "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html": {
-  "at": "2026-12-26T07:31:29+00:00",
-  "first": "2026-12-26T06:56:29+00:00",
-  "headline": "Ecuador landslides triggered by heavy rains kill 17",
-  "why": "select: skip topic 'kill 17'",
-  "newsrooms": 4,
-  "score": 9.45,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/": {
   "at": "2026-12-26T21:06:30+00:00",
   "first": "2026-12-26T14:46:06+00:00",
@@ -44,12 +33,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-27T07:11:30+00:00",
+  "at": "2026-12-27T07:46:14+00:00",
   "first": "2026-12-27T07:11:30+00:00",
   "headline": "Hezbollah's top military commander killed in Israeli air strike",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 10.58,
+  "score": 10.49,
   "dek": "",
   "person": "",
   "company": ""
