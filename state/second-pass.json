@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T07:51:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T08:23:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T08:24:30+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T07:12:14+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T07:12:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261223/p30#a261223p30",
-   "headline": "Cloudflare says calls to its attack response team are up 3,000%",
-   "claim": "H",
-   "text": "Hackers are turning to autonomous AI tools for attacks, and Chinese open-weight models power many of them, letting novice criminals run several raids.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T22:25:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "headline": "Trump signs first farm bill since 2018, delaying SNAP cuts",
-   "claim": "H",
-   "text": "Trump signs first farm bill since 2018, delaying SNAP cuts",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T22:25:13+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
-   "headline": "Nigerian appeal court upholds ruling voiding Atiku Abubakar's presidential bid",
-   "claim": "C",
-   "text": "Nigerian court upholds ruling voiding Atiku's bid",
-   "why": "drops 'appeal' and 'presidential' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T23:33:16+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/fe807a48-1524-4a34-ac26-5714e8651567?syn-25a6b1a6=1",
-   "headline": "Nigerian appeal court upholds ruling voiding Atiku Abubakar's presidential bid",
-   "claim": "H",
-   "text": "The court agreed Abubakar's party was improperly constituted, which leaves his campaign for the election in deeper disarray.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T23:33:16+00:00"
-  },
   {
    "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
    "headline": "Manfred says MLB has lost money seven straight years",
@@ -3753,6 +3718,39 @@
    "text": "Bears and Lions clinch NFL playoff spots",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T06:38:40+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/tantita-keeping-pipeline-losses-low-oil-production-high-to-boost-2027-revenue-stream/",
+   "headline": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
+   "claim": "C",
+   "text": "Tantita says low pipeline losses aid Nigeria revenue",
+   "why": "Drops '2027' qualifier, so revenue claim is broader than headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T07:12:14+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says a bug let hackers take corporate cash",
+   "claim": "H",
+   "text": "Coinbase says a bug let hackers take corporate cash",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T07:12:14+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life/article/tantita-keeping-pipeline-losses-low-oil-production-high-to-boost-2027-revenue-stream/",
+   "headline": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
+   "claim": "H",
+   "text": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T07:12:14+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Bears and Lions clinch NFL playoff berths",
+   "claim": "H",
+   "text": "Bears and Lions clinch NFL playoff berths",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T07:12:43+00:00"
   }
  ]
 }

@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-27T07:11:30+00:00",
+  "first": "2026-12-27T07:11:30+00:00",
+  "headline": "Hezbollah's top military commander killed in Israeli air strike",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 10.58,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
