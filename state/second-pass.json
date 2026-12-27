@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T11:28:19+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T11:29:21+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T12:04:09+00:00",
    "checked": 5,
    "held": 3,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T11:36:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T11:37:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
-   "headline": "Brazil police disrupt suspected plot of violence before Lula's inauguration",
-   "claim": "H",
-   "text": "Brazil police disrupt suspected plot of violence before Lula's inauguration",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T00:44:06+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-   "headline": "Bank of Japan releases services producer price index for November",
-   "claim": "H",
-   "text": "Bank of Japan releases services producer price index for November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T00:44:06+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136",
-   "headline": "Nissan shares rise most in two years on Toyota report",
-   "claim": "S2",
-   "text": "The talks concern cooperation on engines.",
-   "why": "source hedges talks as reportedly; copy states them as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-24T01:17:28+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "headline": "Bank of Japan releases November services producer price index",
@@ -3753,6 +3728,33 @@
    "why": "drops 'for president' from headline; vote type unspecified",
    "verdict": "cover dropped",
    "at": "2026-12-27T11:02:13+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+   "headline": "Serbia votes for president",
+   "claim": "H",
+   "text": "Student-backed candidate Radomir Saicic is the frontrunner, as deadly factory blasts disrupted the campaign before the vote.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T11:36:54+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
+   "headline": "Australia dismiss Conway late as New Zealand close day two on 109-3",
+   "claim": "C",
+   "text": "Australia dismiss Conway as New Zealand close on 109-3",
+   "why": "drops 'late' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T11:37:27+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
+   "headline": "Australia dismiss Conway late as New Zealand close day two on 109-3",
+   "claim": "H",
+   "text": "The tourists trail Australia by 119 runs after a day at the MCG that left the Boxing Day Test open, with Australia's bowlers fighting back.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T11:37:27+00:00"
   }
  ]
 }

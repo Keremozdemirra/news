@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-27-1137-1",
+ "batch": "2026-12-27-1137",
+ "n": 1,
+ "created": "2026-12-27T11:38:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia dismiss Conway late as New Zealand close day two on 109-3\n\nAustralia, Devon Conway · Sport\n\nThe tourists trail Australia by 119 runs after a day at the MCG that left the Boxing Day Test open, with Australia's bowlers fighting back. The Guardian's day-two report says Australia's bowlers fought back against New Zealand.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-27-1137-1\n\nSend this on if you follow Australia or New Zealand cricket.\n\n#australia #devonconway #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne"
+ ],
+ "links": [
+  "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
+  "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates"
+ ],
+ "headlines": [
+  "Australia dismiss Conway late as New Zealand close day two on 109-3"
+ ],
+ "share_for": "if you follow Australia or New Zealand cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.728,
+ "figure": "109-3",
+ "company": "Australia",
+ "ticker": null,
+ "person": "Devon Conway",
+ "person_role": "New Zealand cricketer, Test opening batter",
+ "image_query": "Melbourne Cricket Ground",
+ "orgs": [],
+ "venue": "Melbourne Cricket Ground",
+ "logo_names": [],
+ "dek": "The tourists trail Australia by 119 runs after a day at the MCG that left the Boxing Day Test open, with Australia's bowlers fighting back.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Guardian's day-two report says Australia's bowlers fought back against New Zealand.",
+ "supported": "39a7a9b985f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-27T07:37:51+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-27T08:44:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 62,
+    "s": "109",
+    "quote": "Tourists finish day on 109-3 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 32,
+    "s": "119",
+    "quote": "… a deficit of 119 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
+  "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T11:38:02+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 001.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'AUS Melbourne, Melbourne, Melbourne Cricket Ground 001.jpg' shows ['cricket'], not boxing"
+  ],
+  "at": "2026-12-27T11:38:14+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

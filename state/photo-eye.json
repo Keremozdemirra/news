@@ -1,17 +1,5 @@
 {
  "cache": {
-  "0a8635392437ac14a660": {
-   "ok": true,
-   "why": "Smiling man in navy suit and blue tie, file title identifies Donald Trump, the story's subject.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-14T03:25:29+00:00"
-  },
-  "a5567c089d4570b4bd16": {
-   "ok": false,
-   "why": "Seattle waterfront with ferry and port cranes; generic stand-in, not tied to a US-China trade story.",
-   "file": "Washington State Ferry with Port of Seattle cranes from Kerry Park, June 2026.jpg",
-   "at": "2026-12-14T03:25:34+00:00"
-  },
   "3ca6c1981135a51b4a43": {
    "ok": true,
    "why": "IndiGo A320 economy cabin with passengers; seat-back shows IndiGo branding and website, matching the airline.",
@@ -8999,6 +8987,18 @@
    "why": "Man at Big Ten media days podium with microphones; file title names Nick Marsh.",
    "file": "2025-0724 Nick Marsh.jpg",
    "at": "2026-12-27T08:57:35+00:00"
+  },
+  "5c1995330a4f25728988": {
+   "ok": true,
+   "why": "Exterior of the Melbourne Cricket Ground with floodlight tower, the story's venue.",
+   "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 001.jpg",
+   "at": "2026-12-27T11:37:44+00:00"
+  },
+  "9e73c73995ca3a22f076": {
+   "ok": true,
+   "why": "Exterior of the Melbourne Cricket Ground with a floodlight tower, the story's venue.",
+   "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 010.jpg",
+   "at": "2026-12-27T11:38:09+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 16,
+   "calls": 18,
    "refused": 9,
    "error": 0
   }
