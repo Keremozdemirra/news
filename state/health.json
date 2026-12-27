@@ -30,7 +30,7 @@
   "silent-bluesky": "Bluesky has sent nothing for 28 hours (last at 25 Dec 16:03 UTC).",
   "silent-telegram": "Telegram has sent nothing for 27 hours (last at 25 Dec 17:13 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Fire engulfs retirement home in Brazil, killing more than a dozen residents (4 newsrooms, dropped as: select: skip topic 'killing more than a').",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:48 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:53 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-unreadable": "20 platform copies could not be read back in 4 tries (e.g. 2026-12-23-data|og|2026-12-23-data); nothing was verified or deleted for them."
  }
