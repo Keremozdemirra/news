@@ -1,33 +1,8 @@
 {
- "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live": {
-  "at": "2026-12-26T15:20:21+00:00",
-  "n": 1,
-  "why": "report: drops the source's hedge ('EFL and Scottish Premiership The January transfer window is just days away now and Un"
- },
  "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": {
   "at": "2026-12-27T03:03:20+00:00",
   "n": 2,
   "why": "repeats recent headline R29"
- },
- "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-26T15:19:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R36"
- },
- "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html": {
-  "at": "2026-12-26T15:19:31+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/26/king-george-vi-chase-kempton-boxing-day-horse-racing-live": {
-  "at": "2026-12-26T15:20:21+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-bengals-colts-commanders-vikings-nfl-week-16/": {
-  "at": "2026-12-26T15:20:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613": {
   "at": "2026-12-26T15:54:49+00:00",
@@ -118,5 +93,15 @@
   "at": "2026-12-27T13:56:55+00:00",
   "n": 2,
   "why": "repeats recent headline R5"
+ },
+ "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363": {
+  "at": "2026-12-27T15:42:04+00:00",
+  "n": 2,
+  "why": "repeats recent headline R16"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/": {
+  "at": "2026-12-27T15:42:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

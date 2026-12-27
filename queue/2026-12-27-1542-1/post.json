@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-27-1542-1",
+ "batch": "2026-12-27-1542",
+ "n": 1,
+ "created": "2026-12-27T15:42:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "More than 4,000 people use Lovable to build iPhone apps\n\nLovable · AI\n\nApple still has to approve the apps, and Lovable, valued at $13.3 billion, has no approval rate to share yet. Lovable launched the tool on Dec. 17, and more than 4,000 people have used it to generate phone app builds since.\n\nReported by Fortune.\nFull article and sources: boardread.news/s/2026-12-27-1542-1\n\nSend this on if you build apps or hire developers.\n\n#lovable #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/"
+ ],
+ "headlines": [
+  "More than 4,000 people use Lovable to build iPhone apps"
+ ],
+ "share_for": "if you build apps or hire developers",
+ "categories": [
+  "business"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.189,
+ "figure": "",
+ "company": "Lovable",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Lovable",
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Apple still has to approve the apps, and Lovable, valued at $13.3 billion, has no approval rate to share yet.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lovable launched the tool on Dec. 17, and more than 4,000 people have used it to generate phone app builds since. The startup lets people who do not code build apps for the iPhone.",
+ "supported": "24e5d8ec1509",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-27T13:43:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "4,000",
+    "quote": "More than 4,000 people have used Lovable to generate phone app builds …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 60,
+    "s": "$13.3 billion",
+    "quote": "Lovable, valued at $13.3 billion, lets non-coders build iPhone apps.",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 52,
+    "s": "4,000",
+    "quote": "More than 4,000 people have used Lovable to generate phone app builds …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T15:42:31+00:00",
+ "story": ""
+}

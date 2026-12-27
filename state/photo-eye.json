@@ -1,11 +1,5 @@
 {
  "cache": {
-  "909933b0d0341f46b767": {
-   "ok": true,
-   "why": "Evergreen container ship on calm water in the Suez Canal, matching the story's subject",
-   "file": "Evergreen container ship in Suez Canal (4171874814).jpg",
-   "at": "2026-12-14T04:34:08+00:00"
-  },
   "13171178d2f6ad76acad": {
    "ok": false,
    "why": "Fisheye shot of a person working at server racks at Gemini South; generic data center, not Stanford.",
@@ -8999,6 +8993,12 @@
    "why": "Mercedes-Benz G-Class SUV in front of the Mercedes-Benz Museum, the company's own product and building.",
    "file": "Mercedes-Benz W463 G 350 BlueTEC 05 Mercedes-Benz Museum.jpg",
    "at": "2026-12-27T14:31:49+00:00"
+  },
+  "2d08f35cfb802999054d": {
+   "ok": true,
+   "why": "The United Trinity statue outside Old Trafford, Manchester United's own ground, clearly shown.",
+   "file": "Outside Old Trafford (51398555412).jpg",
+   "at": "2026-12-27T15:42:56+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 22,
+   "calls": 23,
    "refused": 12,
    "error": 0
   }
