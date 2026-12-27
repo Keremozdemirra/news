@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T18:13:39+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T18:48:54+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T18:50:49+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T19:22:46+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T19:24:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10979791",
-   "headline": "Bank of Korea union demands parliamentary probe of Sejong move",
-   "claim": "H",
-   "text": "Lawmakers have filed bills to ease or block the relocation, and the union kept protesting at its Seoul headquarters after a head-shaving rally.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T05:23:37+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Fortescue signs supply deal with China's state-backed iron ore buyer",
@@ -3754,6 +3745,14 @@
    "text": "US lawmakers warn against military action in Cuba",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T18:47:35+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+   "headline": "US lawmakers warn against military action on Cuba",
+   "claim": "H",
+   "text": "US lawmakers warn against military action on Cuba",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T19:22:46+00:00"
   }
  ]
 }
