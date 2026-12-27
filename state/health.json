@@ -20,6 +20,7 @@
   "silent-bluesky",
   "silent-ig-stories",
   "silent-instagram",
+  "silent-shorts",
   "silent-telegram",
   "trial-unavailable",
   "wf-audit"
@@ -34,7 +35,7 @@
   "big-story-dropped": "Big story dropped and nothing on it is out: At least 20 women killed in second Nigeria holiday stampede (4 newsrooms, dropped as: select: skip topic 'killed'); Fire engulfs retirement home in Brazil, killing more than a dozen residents (4 newsrooms, dropped as: select: skip topic 'killing more than a').",
   "silent-ig-stories": "No story went out on Instagram for 16 hours (last 26 Dec 22:31 UTC).",
   "silent-fb-stories": "No story went out on the Page for 4 hours (last 27 Dec 10:00 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:13 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:23 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-unreadable": "21 platform copies could not be read back in 4 tries (e.g. 2026-12-23-company|og|2026-12-23-company); nothing was verified or deleted for them."
  }
