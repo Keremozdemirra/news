@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T03:32:44+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T03:33:38+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,33 +1193,15 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T01:52:43+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
-   "headline": "UAE ends large investment in Trump-linked crypto stake",
-   "claim": "H",
-   "text": "UAE ends large investment in Trump-linked crypto stake",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:21:17+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "headline": "Argentina approves tax breaks for AI data center investment",
-   "claim": "H",
-   "text": "Argentina approves tax breaks for AI data center investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:21:17+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-   "headline": "Private placements reach a record $220 billion in 2026",
-   "claim": "H",
-   "text": "Private placements reach a record $220 billion in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:21:17+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
    "headline": "Encompass Design India profit rises 83% to ₹9.3 crore in H1 FY27",
@@ -3754,6 +3730,30 @@
    "text": "Iran's budget official assumes zero oil revenue next year under US blockade",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T01:17:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers used a bug to take corporate funds",
+   "claim": "H",
+   "text": "Coinbase says hackers used a bug to take corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T01:52:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+   "headline": "SK Hynix starts HBM4E output",
+   "claim": "H",
+   "text": "SK Hynix starts HBM4E output",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T01:52:43+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
+   "headline": "Iranian budget official assumes zero oil revenue next year under US blockade",
+   "claim": "H",
+   "text": "Iranian budget official assumes zero oil revenue next year under US blockade",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T01:52:43+00:00"
   }
  ]
 }
