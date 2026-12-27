@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-27-1847-1",
+ "batch": "2026-12-27-1847",
+ "n": 1,
+ "created": "2026-12-27T18:48:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Caricom offers to mediate between Cuba and the United States\n\nCaricom · World\n\nThe 15-country trade bloc, which includes Haiti and Jamaica, made the offer in a statement on Sunday. The Trump administration is stepping up a pressure campaign on the leadership of Cuba, prompting questions about a possible military intervention.\n\nReported by South China Morning Post; BBC.\nFull article and sources: boardread.news/s/2026-12-27-1847-1\n\nSend this on if you follow US policy on Cuba.\n\n#caricom #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate"
+ ],
+ "headlines": [
+  "Caricom offers to mediate between Cuba and the United States"
+ ],
+ "cover": "Caricom offers to mediate between Cuba and US",
+ "share_for": "if you follow US policy on Cuba",
+ "categories": [
+  "funding"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.499,
+ "figure": "",
+ "company": "Caricom",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Caricom Secretariat",
+ "orgs": [
+  "Caricom"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 15-country trade bloc, which includes Haiti and Jamaica, made the offer in a statement on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Trump administration is stepping up a pressure campaign on the leadership of Cuba, prompting questions about a possible military intervention.",
+ "supported": "41a5cedf87f0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-26T17:10:46+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-27T17:42:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "15",
+    "quote": "… – a group of 15 countries that includes Haiti and Jamaica …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+  "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T18:48:09+00:00",
+ "story": ""
+}

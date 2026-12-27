@@ -1,17 +1,5 @@
 {
  "cache": {
-  "232f391702b39ec44a75": {
-   "ok": false,
-   "why": "Enbridge pipeline marker at Straits of Mackinac, Michigan; story concerns Nigeria's PINL, a different company and country.",
-   "file": "Enbridge Line 5 Oil Pipeline at the Straits of Mackinac - Michigan.jpg",
-   "at": "2026-12-14T05:13:05+00:00"
-  },
-  "a9c0e18b5c9dfe74a31c": {
-   "ok": false,
-   "why": "Amateur close-up of white crystals in a grimy jar; no refinery, company or Nigeria link.",
-   "file": "Lithium hydroxide with carbonate growths.JPG",
-   "at": "2026-12-14T05:13:16+00:00"
-  },
   "3861bd2c958c0930c8a1": {
    "ok": false,
    "why": "Pink lithium carbonate pills stamped 223; a medication, not a lithium refinery or the named companies.",
@@ -8999,6 +8987,18 @@
    "why": "White House lit in rainbow colors for a 2015 same-sex marriage ruling; unrelated to the story.",
    "file": "White House rainbow for SCOTUS ruling on same-sex marriage.jpg",
    "at": "2026-12-27T18:13:36+00:00"
+  },
+  "726aafe78861378573ff": {
+   "ok": true,
+   "why": "Night view of Selhurst Park's Holmesdale Stand and pitch, the match venue named in the story.",
+   "file": "Holmesdale Stand, Selhurst Park.jpg",
+   "at": "2026-12-27T18:48:55+00:00"
+  },
+  "16942305ac2133c5c3a9": {
+   "ok": true,
+   "why": "Old Trafford pitch and stands with 'Old Trafford Manchester' sign, United's ground",
+   "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+   "at": "2026-12-27T18:49:03+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 27,
+   "calls": 29,
    "refused": 13,
    "error": 0
   }

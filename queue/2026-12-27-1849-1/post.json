@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-27-1849-1",
+ "batch": "2026-12-27-1849",
+ "n": 1,
+ "created": "2026-12-27T18:49:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Holmesdale Stand, Selhurst Park.jpg",
+   "credit": "Photo: Matt Churchill, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Matt Churchill",
+    "licence": "CC BY 2.0",
+    "file": "Holmesdale Stand, Selhurst Park.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Holmesdale_Stand%2C_Selhurst_Park.jpg",
+    "title": "Holmesdale Stand, Selhurst Park",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal can restore a six-point lead over Manchester City against Palace\n\nArsenal · Sport\n\nA win in the 7pm GMT game would put Arsenal six points ahead of their closest challenger, Manchester City. Manchester United completed a 2-0 win over Nottingham Forest at Old Trafford before the kick-off.\n\nEarlier on BoardRead: On 18 Dec: Arteta backs Pochettino to keep Manchester United up.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-27-1849-1\n\nSend this on if you follow Arsenal or Manchester City.\n\n#arsenal #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
+ ],
+ "links": [
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+  "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
+ ],
+ "headlines": [
+  "Arsenal can restore a six-point lead over Manchester City against Palace"
+ ],
+ "cover": "Arsenal can restore six-point lead over Man City",
+ "share_for": "if you follow Arsenal or Manchester City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Holmesdale Stand, Selhurst Park.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Holmesdale Stand, Selhurst Park.jpg",
+ "score": 9.626,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Selhurst Park",
+ "orgs": [],
+ "venue": "Selhurst Park",
+ "logo_names": [],
+ "dek": "A win in the 7pm GMT game would put Arsenal six points ahead of their closest challenger, Manchester City.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Crystal Palace start the game at the bottom of the Premier League. Manchester United completed a 2-0 win over Nottingham Forest at Old Trafford before the kick-off.",
+ "supported": "c2bdd340d73c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-27T17:15:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-27T18:30:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-18-1608-1/",
+  "ref": "2026-12-18-1608-1",
+  "text": "On 18 Dec: Arteta backs Pochettino to keep Manchester United up."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606"
+ ],
+ "credit": "Photo: Matt Churchill, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Holmesdale Stand, Selhurst Park.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Matt Churchill",
+  "licence": "CC BY 2.0",
+  "file": "Holmesdale Stand, Selhurst Park.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Holmesdale_Stand%2C_Selhurst_Park.jpg",
+  "title": "Holmesdale Stand, Selhurst Park",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T18:49:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
