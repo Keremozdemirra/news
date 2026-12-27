@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T10:54:07+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T10:54:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T11:28:19+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T11:02:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T11:02:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-   "headline": "Former West Brom goalkeeper Russell Hoult dies aged 54",
-   "claim": "H",
-   "text": "Former West Brom goalkeeper Russell Hoult dies aged 54",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T00:07:43+00:00"
-  },
   {
    "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
    "headline": "Brazil police disrupt suspected plot of violence before Lula's inauguration",
@@ -3752,6 +3744,15 @@
    "text": "Commanders win to keep NFC East title hopes alive",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T10:27:12+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+   "headline": "Serbia votes for president with Saicic seen as frontrunner",
+   "claim": "C",
+   "text": "Serbia votes with Saicic seen as frontrunner",
+   "why": "drops 'for president' from headline; vote type unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T11:02:13+00:00"
   }
  ]
 }

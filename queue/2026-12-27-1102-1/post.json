@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-27-1102-1",
+ "batch": "2026-12-27-1102",
+ "n": 1,
+ "created": "2026-12-27T11:03:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 31% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Commanders win to keep NFC East title hopes alive\n\nWashington Commanders · Sport\n\nThe Washington Commanders secure a victory that keeps both their play-off hopes and their NFC East title hopes alive. The Cincinnati Bengals win and move close to confirming a post-season place.\n\nReported by BBC Sport; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-27-1102-1\n\nSend this on if you follow the NFL play-off race.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+ ],
+ "headlines": [
+  "Commanders win to keep NFC East title hopes alive"
+ ],
+ "share_for": "if you follow the NFL play-off race",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.122,
+ "figure": "",
+ "company": "Washington Commanders",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Northwest Stadium",
+ "orgs": [],
+ "venue": "Northwest Stadium",
+ "logo_names": [],
+ "dek": "The Washington Commanders secure a victory that keeps both their play-off hopes and their NFC East title hopes alive.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Cincinnati Bengals win and move close to confirming a post-season place.",
+ "supported": "22288225f29d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-27T04:11:47+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-27T10:44:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T11:03:06+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
