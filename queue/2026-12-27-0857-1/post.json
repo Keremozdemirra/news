@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-27-0857-1",
+ "batch": "2026-12-27-0857",
+ "n": 1,
+ "created": "2026-12-27T08:58:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Indiana's Nick Marsh declares for the 2027 NFL draft\n\nNick Marsh · Sport\n\nMarsh announced the move on social media Saturday, after a season that earned him second-team All-Big Ten honors. Marsh joined the Hoosiers from Michigan State as a transfer last offseason.\n\nReported by ESPN.\nFull article and sources: boardread.news/s/2026-12-27-0857-1\n\nSend this on if you follow Indiana football or the NFL draft.\n\n#nickmarsh #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft"
+ ],
+ "links": [
+  "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft"
+ ],
+ "headlines": [
+  "Indiana's Nick Marsh declares for the 2027 NFL draft"
+ ],
+ "share_for": "if you follow Indiana football or the NFL draft",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2025-0724 Nick Marsh.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "2025-0724 Nick Marsh.jpg",
+ "score": 8.335,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nick Marsh",
+ "person_role": "American college football wide receiver, Indiana Hoosiers",
+ "image_query": "Memorial Stadium (Bloomington, Indiana)",
+ "orgs": [],
+ "venue": "Memorial Stadium (Bloomington, Indiana)",
+ "logo_names": [],
+ "dek": "Marsh announced the move on social media Saturday, after a season that earned him second-team All-Big Ten honors.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Marsh joined the Hoosiers from Michigan State as a transfer last offseason.",
+ "supported": "66a5142a109c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-27T07:55:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft"
+ ],
+ "credit": "Photo: Bobak Ha'Eri, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "2025-0724 Nick Marsh.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Bobak Ha'Eri",
+  "licence": "CC BY 3.0",
+  "file": "2025-0724 Nick Marsh.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2025-0724_Nick_Marsh.jpg",
+  "title": "2025-0724 Nick Marsh",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T08:58:01+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

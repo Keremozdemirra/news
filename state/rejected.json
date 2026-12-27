@@ -110,9 +110,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
-  "at": "2026-12-27T02:28:02+00:00",
+  "at": "2026-12-27T08:57:10+00:00",
   "n": 2,
-  "why": "repeats recent headline R8"
+  "why": "repeats recent headline R15"
  },
  "https://www.straitstimes.com/asia/south-asia/indian-border-traders-fear-disruption-from-hasinas-promised-return": {
   "at": "2026-12-27T03:38:10+00:00",
@@ -133,5 +133,15 @@
   "at": "2026-12-27T08:21:49+00:00",
   "n": 2,
   "why": "repeats recent headline R5"
+ },
+ "https://www.scmp.com/opinion/world-opinion/article/3379021/chinese-car-ban-us-protectionism-disguised-national-security": {
+  "at": "2026-12-27T08:57:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern": {
+  "at": "2026-12-27T08:57:43+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

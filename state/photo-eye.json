@@ -1,11 +1,5 @@
 {
  "cache": {
-  "fb3c6c02b5dcbe421f3b": {
-   "ok": false,
-   "why": "Marine One helicopter on White House lawn; generic stand-in, not Grenell or the counsel's office.",
-   "file": "Marine One on the South Lawn of the White House.jpg",
-   "at": "2026-12-14T03:24:43+00:00"
-  },
   "0a8635392437ac14a660": {
    "ok": true,
    "why": "Smiling man in navy suit and blue tie, file title identifies Donald Trump, the story's subject.",
@@ -8999,6 +8993,12 @@
    "why": "Portrait of the story's named subject per file title, with Israeli flag, suits headline.",
    "file": "Benjamin Netanyahu 2019 (cropped).jpg",
    "at": "2026-12-27T07:46:45+00:00"
+  },
+  "f5e229a58d1d48c6a0bd": {
+   "ok": true,
+   "why": "Man at Big Ten media days podium with microphones; file title names Nick Marsh.",
+   "file": "2025-0724 Nick Marsh.jpg",
+   "at": "2026-12-27T08:57:35+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 15,
+   "calls": 16,
    "refused": 9,
    "error": 0
   }
