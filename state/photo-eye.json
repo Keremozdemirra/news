@@ -1,17 +1,5 @@
 {
  "cache": {
-  "78ced1c57adfd9b07e27": {
-   "ok": true,
-   "why": "East front of the U.S. Capitol, the Congress building named in the story",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-14T05:12:42+00:00"
-  },
-  "3d467908d7e703039f1d": {
-   "ok": false,
-   "why": "Trans-Alaska Pipeline before snowy mountains; a different country than Nigeria's pipeline story.",
-   "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
-   "at": "2026-12-14T05:12:59+00:00"
-  },
   "232f391702b39ec44a75": {
    "ok": false,
    "why": "Enbridge pipeline marker at Straits of Mackinac, Michigan; story concerns Nigeria's PINL, a different company and country.",
@@ -8999,6 +8987,18 @@
    "why": "Vodafone's own Innovation Campus entrance with Vodafone logos and signage visible.",
    "file": "Vodafone Innovation Campus, Málaga 2026.jpg",
    "at": "2026-12-27T17:37:01+00:00"
+  },
+  "5fd12cb9151e83540575": {
+   "ok": true,
+   "why": "Red Eurocopter AS350 helicopter in flight over Nepal's Himalayas, matching the story's aircraft type and country.",
+   "file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+   "at": "2026-12-27T18:12:44+00:00"
+  },
+  "930ea591a34de626bb58": {
+   "ok": false,
+   "why": "White House lit in rainbow colors for a 2015 same-sex marriage ruling; unrelated to the story.",
+   "file": "White House rainbow for SCOTUS ruling on same-sex marriage.jpg",
+   "at": "2026-12-27T18:13:36+00:00"
   }
  },
  "days": {
@@ -9088,8 +9088,8 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 25,
-   "refused": 12,
+   "calls": 27,
+   "refused": 13,
    "error": 0
   }
  }

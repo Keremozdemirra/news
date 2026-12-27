@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T17:03:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T17:38:48+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T17:39:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T18:12:31+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T18:14:08+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html",
-   "headline": "Naveen Jindal bids at least €200 million for bankrupt Romanian steel mill",
-   "claim": "H",
-   "text": "Naveen Jindal bids at least €200 million for bankrupt Romanian steel mill",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T04:08:10+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "headline": "Iraola says Bayern links to Ngumoha do not worry him",
-   "claim": "H",
-   "text": "The Liverpool coach says Rio Ngumoha is in a good spot at Anfield, so the Bayern Munich talk leaves him calm.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T04:09:54+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/china-says-us-violated-wto-obligations-in-annual-compliance-report",
    "headline": "China says the US violated its WTO obligations in yearly report",
@@ -3755,6 +3738,22 @@
    "text": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T16:31:13+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "headline": "Ebola kills more than 7,000 in DR Congo",
+   "claim": "H",
+   "text": "Ebola kills more than 7,000 in DR Congo",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T18:12:31+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+   "headline": "South Africa apologize after Aiden Markram's bat hits England fan",
+   "claim": "H",
+   "text": "South Africa apologize after Aiden Markram's bat hits England fan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T18:14:08+00:00"
   }
  ]
 }
