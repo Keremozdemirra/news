@@ -1758,13 +1758,13 @@
   "2026-12-27-1737-1|facebook|4662150987377348": {
    "post": "2026-12-27-1737-1",
    "platform": "facebook",
-   "at": "2026-12-27T19:35:43+00:00",
+   "at": "2026-12-27T20:05:42+00:00",
    "sent": "2026-12-27T18:22:20+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aou3"
+   "status": "unverified",
+   "tries": 4,
+   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYgC"
   },
   "2026-12-27-1737-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5oalzvubt2v": {
    "post": "2026-12-27-1737-1",
@@ -1857,15 +1857,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-27T10:35:41+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-27T11:06:02+00:00",
    "looked": 0,
@@ -2036,8 +2027,17 @@
    "unreadable": 2,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-27T20:05:42+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-27T19:35:43+00:00"
+ "last_run": "2026-12-27T20:05:42+00:00"
 }
