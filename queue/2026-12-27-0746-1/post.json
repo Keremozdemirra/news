@@ -142,13 +142,33 @@
    "format": "link"
   },
   "threads": {
-   "id": "18122219866826397",
-   "url": "https://www.threads.com/@boardread/post/DhdM9GGm2FK",
-   "at": "2026-12-27T15:03:05+00:00",
+   "id": "18113410940251455",
+   "url": "https://www.threads.com/@boardread/post/DhdQ1_ykSXS",
+   "at": "2026-12-27T15:37:04+00:00",
    "format": "photo",
    "reply": {
-    "id": "18163485430540572"
+    "id": "18112390442260554"
    }
+  }
+ },
+ "live_verify": {
+  "replaced": {
+   "threads": [
+    {
+     "id": "18122219866826397",
+     "url": "https://www.threads.com/@boardread/post/DhdM9GGm2FK",
+     "at": "2026-12-27T15:03:05+00:00",
+     "format": "photo",
+     "reply": {
+      "id": "18163485430540572"
+     },
+     "removed": "2026-12-27T15:35:44+00:00",
+     "removal": "unconfirmed"
+    }
+   ]
+  },
+  "resent": {
+   "threads": 1
   }
  }
 }
