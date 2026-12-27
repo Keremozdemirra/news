@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-27-0303-1",
+ "batch": "2026-12-27-0303",
+ "n": 1,
+ "created": "2026-12-27T03:03:38+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SK hynix starts mass output of 32GB HBM4E memory chip\n\nSK hynix · Tech\n\nThe eight-layer chip holds 32 gigabytes and moves data at 16 gigabits per second or more per pin, SK hynix said Sunday. SK hynix and domestic rival Samsung Electronics compete to supply makers of artificial intelligence accelerators.\n\nReported by The Korea Herald; CNA; The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-27-0303-1\n\nSend this on if you buy AI chips or compete with SK hynix.\n\n#skhynix #semiconductors #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10980844"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+  "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+  "https://www.koreaherald.com/article/10980844",
+  "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies"
+ ],
+ "headlines": [
+  "SK hynix starts mass output of 32GB HBM4E memory chip"
+ ],
+ "share_for": "if you buy AI chips or compete with SK hynix",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.644,
+ "figure": "32GB",
+ "company": "SK hynix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "HBM memory chip",
+ "orgs": [
+  "SK hynix",
+  "Samsung Electronics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The eight-layer chip holds 32 gigabytes and moves data at 16 gigabits per second or more per pin, SK hynix said Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SK hynix says no chip of this kind had entered mass production before. Production began ahead of schedule. SK hynix and domestic rival Samsung Electronics compete to supply makers of artificial intelligence accelerators. Both companies are major suppliers of components for AI data centers.",
+ "supported": "7d0e021d6a9c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "CNA",
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-27T00:12:14+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-27T01:23:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-27T02:16:55+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-27T11:33:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 27,
+    "s": "32",
+    "quote": "… offers a capacity of 32 gigabytes …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10980844",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "16",
+    "quote": "… with data transfer rates of at least 16 gigabits per second …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10980844",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10980844",
+  "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+  "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+  "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T03:03:38+00:00",
+ "story": ""
+}

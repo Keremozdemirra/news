@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T02:51:53+00:00",
-   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
-   "urls": [
-    "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
-    "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-25T11:36:56+00:00",
    "url": "https://www.businessinsider.com/jensen-huang",
    "urls": [

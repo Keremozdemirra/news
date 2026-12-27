@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T04:08:10+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T04:09:54+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,34 +1193,15 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T03:03:08+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "headline": "Arteta wants to minimise every risk with Saka's return",
-   "claim": "H",
-   "text": "Arteta wants to minimise every risk with Saka's return",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:23:30+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
-   "headline": "Nico O'Reilly agrees Man City contract extension",
-   "claim": "H",
-   "text": "He is the first City player to sign a new deal since the club were found to have broken over 100 league financial rules.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T18:23:30+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-11798051334966.html",
-   "headline": "Sports streamer DAZN explores a sale, sources say",
-   "claim": "H",
-   "text": "Sports streamer DAZN explores a sale, sources say",
-   "why": "Dek implies DAZN is not weighing a sale; sources say it is.",
-   "at": "2026-12-23T18:54:11+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
    "headline": "Trump set to sign farm bill that delays SNAP cuts",
@@ -3754,6 +3729,32 @@
    "text": "SK Hynix begins making HBM4E chips",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T02:27:47+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+   "headline": "Cuba's leader says the island will not surrender to US aggression",
+   "claim": "C",
+   "text": "Cuba's leader says island will not surrender to US",
+   "why": "drops 'aggression' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T03:03:08+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says a bug let hackers take corporate funds",
+   "claim": "H",
+   "text": "Coinbase says a bug let hackers take corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T03:03:08+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+   "headline": "Cuba's leader says the island will not surrender to US aggression",
+   "claim": "H",
+   "text": "Miguel Díaz-Canel spoke as Trump warned of possible military action, and US lawmakers increasingly urge him against it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T03:03:08+00:00"
   }
  ]
 }
