@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T05:57:49+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T06:33:22+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T06:34:21+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T05:22:06+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T05:22:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261223/p29#a261223p29",
-   "headline": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say",
-   "claim": "C",
-   "text": "Palo Alto buys Terra for about $550M, sources say",
-   "why": "drops 'agrees to', implying the purchase is complete.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T20:05:55+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261223/p29#a261223p29",
-   "headline": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say",
-   "claim": "S1",
-   "text": "Palo Alto Networks said the purchase lets organizations fix vulnerabilities before attackers using AI can exploit them.",
-   "why": "source says 'will help', copy states it as settled fact.",
-   "verdict": "line dropped",
-   "at": "2026-12-23T20:05:55+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
    "headline": "Judge scrutinizes KKR's $250 million settlement over merger filings",
@@ -3756,6 +3738,23 @@
    "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T04:47:08+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers used a bug to withdraw corporate funds",
+   "claim": "C",
+   "text": "Coinbase says hackers used bug to withdraw funds",
+   "why": "drops 'corporate', broadening which funds were withdrawn",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T05:22:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers used a bug to withdraw corporate funds",
+   "claim": "H",
+   "text": "Coinbase says hackers used a bug to withdraw corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T05:22:06+00:00"
   }
  ]
 }
