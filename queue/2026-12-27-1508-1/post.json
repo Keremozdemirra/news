@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-27-1508-1",
+ "batch": "2026-12-27-1508",
+ "n": 1,
+ "created": "2026-12-27T15:08:12+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Global real house prices fall for 16 straight quarters\n\nReal prices worldwide have dropped quarter after quarter, the longest losing run since 2008. Italy's nominal house prices fell 2% from 2010 to 2025, while prices across the EU rose 61%.\n\nReported by Euronews; Financial Times.\nFull article and sources: boardread.news/s/2026-12-27-1508-1\n\nSend this on if you own property or lend against it.\n\n#housing #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years"
+ ],
+ "links": [
+  "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+  "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Global real house prices fall for 16 straight quarters"
+ ],
+ "share_for": "if you own property or lend against it",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.145,
+ "figure": "16",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "residential houses",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Real prices worldwide have dropped quarter after quarter, the longest losing run since 2008.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Italy's nominal house prices fell 2% from 2010 to 2025, while prices across the EU rose 61%.",
+ "supported": "3db5983c7f75",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-26T14:00:09+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-27T14:58:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "16",
+    "quote": "Real global house prices have fallen for 16 consecutive quarters …",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 34,
+    "s": "2%",
+    "quote": "From 2010 to 2025 …",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 88,
+    "s": "61%",
+    "quote": "… versus a 61% rise in the EU.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+  "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T15:08:12+00:00",
+ "story": ""
+}

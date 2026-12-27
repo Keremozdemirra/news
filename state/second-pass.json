@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T13:46:13+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T14:17:49+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T15:07:51+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-   "headline": "Bank of Japan reports November services producer price index",
-   "claim": "H",
-   "text": "Bank of Japan reports November services producer price index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T01:46:11+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/south-asia/nepal-counts-human-cost-of-un-peacekeeping-after-israel-strike",
-   "headline": "Safety of Nepal's UN peacekeepers questioned",
-   "claim": "C",
-   "text": "Nepal UN troops' safety questioned after Israel strike",
-   "why": "adds 'after Israel strike', which headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T02:17:20+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "headline": "Bank of Japan reports November services producer price index",
@@ -3755,6 +3738,23 @@
    "why": "drops the 'if she returns' condition from the headline",
    "verdict": "cover dropped",
    "at": "2026-12-27T12:47:17+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+   "headline": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
+   "claim": "C",
+   "text": "Lovable draws more than 4,000 users since launch",
+   "why": "drops 'for phone app builds'; source counts only app-build generations",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T15:07:51+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+   "headline": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
+   "claim": "H",
+   "text": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T15:07:51+00:00"
   }
  ]
 }
