@@ -1,11 +1,5 @@
 {
  "cache": {
-  "3861bd2c958c0930c8a1": {
-   "ok": false,
-   "why": "Pink lithium carbonate pills stamped 223; a medication, not a lithium refinery or the named companies.",
-   "file": "Lithium carbonate ER 300 mg.jpg",
-   "at": "2026-12-14T05:13:20+00:00"
-  },
   "749e20f4e3c5b9535c44": {
    "ok": false,
    "why": "Two Chinese-labelled reagent jars, lithium carbonate and nickel nitrate; generic lab stock, not a refinery or the named firms.",
@@ -8999,6 +8993,12 @@
    "why": "Old Trafford pitch and stands with 'Old Trafford Manchester' sign, United's ground",
    "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
    "at": "2026-12-27T18:49:03+00:00"
+  },
+  "36dbfe87b4759b55dd08": {
+   "ok": true,
+   "why": "Electron microscope image of Ebola virus, the very subject of the outbreak story.",
+   "file": "Ebola virus (2).jpg",
+   "at": "2026-12-27T19:58:51+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 29,
+   "calls": 30,
    "refused": 13,
    "error": 0
   }

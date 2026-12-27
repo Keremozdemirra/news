@@ -55,24 +55,24 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon": {
-  "at": "2026-12-27T19:21:35+00:00",
+  "at": "2026-12-27T19:58:09+00:00",
   "first": "2026-12-27T17:01:18+00:00",
   "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
   "why": "select: skip topic '21 die'",
   "newsrooms": 6,
-  "score": 10.22,
+  "score": 10.13,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss": {
-  "at": "2026-12-27T19:23:13+00:00",
+  "at": "2026-12-27T19:58:53+00:00",
   "first": "2026-12-27T18:13:39+00:00",
-  "headline": "Helicopter crash in eastern Nepal kills all four on board",
+  "headline": "Helicopter crash in eastern Nepal kills all four aboard",
   "why": "skip topic",
   "newsrooms": 4,
-  "score": 9.42,
-  "dek": "Police said the pilot, a technician and two passengers died when the helicopter crashed on Sunday.",
+  "score": 9.33,
+  "dek": "The dead were the pilot, a technician and two passengers on a Simrik Air flight from Kathmandu to a Dolakha hydropower plant.",
   "person": "",
   "company": "Simrik Air"
  }
