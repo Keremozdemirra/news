@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T11:36:56+00:00",
-   "url": "https://www.businessinsider.com/jensen-huang",
-   "urls": [
-    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
-    "https://www.businessinsider.com/jensen-huang"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-25T11:36:56+00:00",
-   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-25T12:46:43+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
    "urls": [
@@ -62,8 +44,7 @@
     "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
     "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-26T14:16:28+00:00",

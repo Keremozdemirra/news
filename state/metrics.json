@@ -3610,16 +3610,16 @@
    "alarms": []
   },
   "2026-12-27": {
-   "attempted": 62,
-   "rejected": 38,
+   "attempted": 65,
+   "rejected": 40,
    "voice_rejected": 0,
-   "copied_cut": 17,
+   "copied_cut": 18,
    "rejected_by": {
-    "other": 34,
+    "other": 36,
     "headline_copy": 4
    },
    "models": {
-    "claude-sonnet-5-5": 62
+    "claude-sonnet-5-5": 65
    }
   }
  },
