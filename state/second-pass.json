@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T22:58:11+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T22:58:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T23:32:53+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T23:46:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T23:47:27+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-   "headline": "South Korean students protest chief justice's impeachment",
-   "claim": "H",
-   "text": "About 5,000 students, by organizers' count, marched from Sinchon across the Han River to parliament as the president's approval fell.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T08:23:17+00:00"
-  },
-  {
-   "url": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire",
-   "headline": "John Peers plans to retire",
-   "claim": "H",
-   "text": "The Paris Olympics doubles gold medalist will end his career after the Australian Open, where he will try once more to add to four Slam titles.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T08:31:24+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10980044",
    "headline": "Goldman Sachs to buy 81.5% of Tmap Mobility for 600 billion won ($449 million)",
@@ -3753,6 +3735,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-27T23:13:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+   "headline": "Cricket South Africa apologizes",
+   "claim": "H",
+   "text": "Cricket South Africa said sorry to an England fan hit on the shoulder when Aiden Markram's bat bounced off a fence into the stand.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T23:47:27+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
+   "headline": "Jets beat Patriots 34-0",
+   "claim": "H",
+   "text": "Jets beat Patriots 34-0",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T23:47:27+00:00"
   }
  ]
 }
