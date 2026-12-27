@@ -1359,13 +1359,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "story: qa gate: wrong_subject: The map labelled 'THE PLACE Meta' puts its dot in northern South America (Colombia), but the story is about a Dutch court order and Meta, so the place shown is wrong.",
+ "build_error": "story: cut_text: The text card begins mid-sentence with \"Period, and Vodafone is the latest to suffer one\", so the opening words are missing (the sentence is evidently \"...over the festive period, and...\").; cut_text: The caption over the photo stops mid-sentence at \"Attacks on major British businesses hav",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-12-26": {
-   "story": 3
+  "2026-12-27": {
+   "story": 1
   }
  },
  "gate_skipped": {

@@ -210,14 +210,14 @@
    "dry": 0
   },
   "2026-12-27": {
-   "calls": 1,
+   "calls": 2,
    "pass": 1,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0281,
-   "seconds": 5.3,
+   "cost_usd": 0.0547,
+   "seconds": 10.4,
    "dry": 0
   }
  },
@@ -3968,6 +3968,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0281,
    "seconds": 5.3
+  },
+  "ad330e73809f47e0198d448f": {
+   "key": "ad330e73809f47e0198d448f",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "short frame6",
+     "detail": "The text card begins mid-sentence with \"Period, and Vodafone is the latest to suffer one\", so the opening words are missing (the sentence is evidently \"...over the festive period, and...\")."
+    },
+    {
+     "code": "cut_text",
+     "frame": "short frame5",
+     "detail": "The caption over the photo stops mid-sentence at \"Attacks on major British businesses have\", leaving the thought unfinished."
+    }
+   ],
+   "at": "2026-12-27T17:49:49+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0266,
+   "seconds": 5.1
   }
  }
 }
