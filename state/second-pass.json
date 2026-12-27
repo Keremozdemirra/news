@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T14:53:01+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T14:53:44+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T15:33:58+00:00",
    "checked": 4,
    "held": 3,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T16:16:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T16:17:44+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-   "headline": "Bank of Japan reports November services producer price index",
-   "claim": "H",
-   "text": "Bank of Japan reports November services producer price index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T02:17:20+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "headline": "Bank of Japan reports its services producer price index for November",
@@ -3755,6 +3747,14 @@
    "text": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T15:07:51+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
+   "claim": "H",
+   "text": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T16:17:44+00:00"
   }
  ]
 }

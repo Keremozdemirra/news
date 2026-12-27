@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R29"
  },
- "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613": {
-  "at": "2026-12-26T15:54:49+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
  "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html": {
   "at": "2026-12-26T16:28:31+00:00",
   "n": 4,
@@ -101,6 +96,11 @@
  },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/": {
   "at": "2026-12-27T15:42:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/malik-washington-qb-transfer-portal-maryland/": {
+  "at": "2026-12-27T16:17:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
