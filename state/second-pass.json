@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T05:24:40+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T05:57:49+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,25 +1193,15 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T04:47:08+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
-   "headline": "Chile's mining regulator orders Anglo American mine shut until safety fixes",
-   "claim": "H",
-   "text": "Chile's mining regulator orders Anglo American mine shut until safety fixes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T19:30:37+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "headline": "Argentina approves tax breaks to attract AI data center investment",
-   "claim": "H",
-   "text": "Argentina approves tax breaks to attract AI data center investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T19:30:37+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261223/p29#a261223p29",
    "headline": "Palo Alto Networks agrees to buy Terra Security for about $550M, sources say",
@@ -3755,6 +3739,23 @@
    "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T04:12:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "claim": "C",
+   "text": "China's industrial profits rise 14.8% in 11 months",
+   "why": "drops 'first' and '2026' from the period",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T04:47:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "claim": "H",
+   "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T04:47:08+00:00"
   }
  ]
 }
