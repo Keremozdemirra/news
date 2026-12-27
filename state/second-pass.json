@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T19:24:21+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T19:58:59+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T20:00:19+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T20:27:40+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T20:28:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10979791",
-   "headline": "Bank of Korea union wants South Korea's National Assembly to probe move",
-   "claim": "C",
-   "text": "Bank of Korea union wants probe of Sejong move",
-   "why": "Adds 'Sejong' and drops 'National Assembly' from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T05:57:49+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Fortescue signs supply deal with China's state-backed iron ore buyer",
@@ -3752,6 +3743,15 @@
    "text": "South Africa apologizes to England fan struck by Markram's thrown bat",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T19:59:17+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+   "headline": "Simrik Air helicopter crashes in eastern Nepal, killing all four aboard",
+   "claim": "H",
+   "text": "The flight left Kathmandu for a hydropower plant in Dolakha district, and the dead were the pilot, a technician and two passengers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T20:27:40+00:00"
   }
  ]
 }
