@@ -14,11 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/": {
-  "at": "2026-12-26T03:57:14+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals": {
   "at": "2026-12-26T05:09:29+00:00",
   "n": 1,
@@ -153,5 +148,10 @@
   "at": "2026-12-27T03:38:10+00:00",
   "n": 2,
   "why": "repeats recent headline R6"
+ },
+ "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056": {
+  "at": "2026-12-27T04:12:12+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
