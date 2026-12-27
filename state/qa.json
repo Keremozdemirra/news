@@ -210,14 +210,14 @@
    "dry": 0
   },
   "2026-12-27": {
-   "calls": 6,
+   "calls": 7,
    "pass": 4,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1553,
-   "seconds": 34.5,
+   "cost_usd": 0.183,
+   "seconds": 41.4,
    "dry": 0
   }
  },
@@ -4040,6 +4040,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0306,
    "seconds": 9.0
+  },
+  "33255a8b45dabe921e51122c": {
+   "key": "33255a8b45dabe921e51122c",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "text_on_face",
+     "frame": "short frame1",
+     "detail": "The headline lines 'Trump says he' and 'won't sign China' sit over the lower face, across the mouth and chin, instead of below it on the fade."
+    }
+   ],
+   "at": "2026-12-27T23:08:22+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0277,
+   "seconds": 6.9
   }
  }
 }
