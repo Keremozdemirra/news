@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-27-2202-1",
+ "batch": "2026-12-27-2202",
+ "n": 1,
+ "created": "2026-12-27T22:03:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says Cuba is building more drones and missiles\n\nDonald Trump · Politics\n\nPresident Donald Trump said in a 20-minute call with a Fox News correspondent on Sunday, \"We have a chance to free Cuba.\" Cuban President Miguel Díaz-Canel says his country will not surrender.\n\nEarlier on BoardRead: BoardRead's 15th report on Donald Trump in seven days. On 24 Dec: Trump says he will sign chip export controls bill despite misgivings.\n\nReported by The Guardian; NPR; The New York Times.\nFull article and sources: boardread.news/s/2026-12-27-2202-1\n\nSend this on if you track US policy on Cuba.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+  "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+  "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+ ],
+ "headlines": [
+  "Trump says Cuba is building more drones and missiles"
+ ],
+ "share_for": "if you track US policy on Cuba",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.962,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th US president",
+ "image_query": "Havana skyline",
+ "orgs": [
+  "Fox News"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Donald Trump said in a 20-minute call with a Fox News correspondent on Sunday, \"We have a chance to free Cuba.\"",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US military is conducting exercises near Cuba. Cuban President Miguel Díaz-Canel says his country will not surrender.",
+ "supported": "bfcdddeb892f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "NPR",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-27T19:52:14+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-27T21:12:10+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-27T21:29:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-24-1849-1/",
+  "ref": "2026-12-24-1849-1",
+  "text": "BoardRead's 15th report on Donald Trump in seven days. On 24 Dec: Trump says he will sign chip export controls bill despite misgivings."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 33,
+    "s": "20",
+    "quote": "… during a 20-minute conversation …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+  "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+  "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T22:03:20+00:00",
+ "story": "",
+ "qa": {
+  "key": "3b4fc16334749ae26693d567",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-27T22:03:55+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0212,
+  "attempts": 1,
+  "dry": false
+ }
+}

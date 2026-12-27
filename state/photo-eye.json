@@ -1,11 +1,5 @@
 {
  "cache": {
-  "749e20f4e3c5b9535c44": {
-   "ok": false,
-   "why": "Two Chinese-labelled reagent jars, lithium carbonate and nickel nitrate; generic lab stock, not a refinery or the named firms.",
-   "file": "Lithium carbonate and Nickel(II) nitrate.jpg",
-   "at": "2026-12-14T05:13:24+00:00"
-  },
   "da98132757b45f440cfb": {
    "ok": true,
    "why": "Portrait of the named person, Dario Amodei, per file title: smiling man, glasses, navy suit.",
@@ -8999,6 +8993,12 @@
    "why": "Electron microscope image of Ebola virus, the very subject of the outbreak story.",
    "file": "Ebola virus (2).jpg",
    "at": "2026-12-27T19:58:51+00:00"
+  },
+  "f4b1ae520c4bf6437e03": {
+   "ok": true,
+   "why": "Official portrait of Donald Trump, the named subject of the story, in a suit with flag pin.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-27T22:02:55+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 30,
+   "calls": 31,
    "refused": 13,
    "error": 0
   }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T21:09:07+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T21:13:09+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T21:43:23+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T22:02:38+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T22:03:53+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
-   "claim": "W",
-   "text": "Fortescue shareholders no longer face the year-end deadline the miner set out in October.",
-   "why": "Sources never mention shareholders; the consequence is inferred.",
-   "verdict": "line dropped",
-   "at": "2026-12-24T06:33:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
-   "claim": "C",
-   "text": "Fortescue strikes iron ore supply deal with China",
-   "why": "Drops 'state buyer' qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T06:33:22+00:00"
-  },
-  {
-   "url": "https://businessday.ng/technology/article/nigerias-telecoms-revenue-surges-40-to-n10-72trn-in-2025-on-tariff-hike-ussd-billing-reforms/",
-   "headline": "Nigeria's telecoms revenue rises 40% to N10.72 trillion in 2025",
-   "claim": "C",
-   "text": "Nigeria's telecoms revenue rises 40% to N10.72 trillion",
-   "why": "Drops 'in 2025' period qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T06:33:22+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/fortescue-strikes-deal-to-end-iron-ore-standoff-with-china-20261224-p61ope.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Fortescue strikes iron ore supply deal with China's state buyer",
-   "claim": "H",
-   "text": "Fortescue strikes iron ore supply deal with China's state buyer",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T06:33:22+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
-   "headline": "Kimi Antonelli becomes youngest Formula 1 world champion",
-   "claim": "H",
-   "text": "Kimi Antonelli becomes youngest Formula 1 world champion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T06:34:21+00:00"
-  },
   {
    "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
    "headline": "Kimi Antonelli becomes youngest Formula 1 world champion with Mercedes",
@@ -3752,6 +3709,49 @@
    "text": "DR Congo Ebola deaths pass 7,000 of nearly 14,000 cases",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T21:27:22+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "headline": "Trump says Cuba is building more drones and missiles",
+   "claim": "S1",
+   "text": "Fox correspondent Trey Yingst, reporting from Tel Aviv, said Trump called the drones and missiles a direct threat to the United States and is not happy about them.",
+   "why": "source hedges 'reportedly'; attribution to Yingst not in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-27T22:02:38+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
+   "headline": "Japan's life insurers rework products to win household savings",
+   "claim": "C",
+   "text": "Japan life insurers rework products to win savings",
+   "why": "drops 'household' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T22:02:38+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
+   "headline": "Japan's life insurers rework products to win household savings",
+   "claim": "H",
+   "text": "Japan's life insurers rework products to win household savings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T22:02:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "headline": "DR Congo Ebola deaths pass 7,000 among nearly 14,000 confirmed cases",
+   "claim": "H",
+   "text": "Officials say the toll reached over half of the confirmed cases, while violence in North Kivu province limits care and surveillance.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T22:02:38+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
+   "headline": "Jets beat Patriots 34-0 in NFL game",
+   "claim": "H",
+   "text": "Jets beat Patriots 34-0 in NFL game",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T22:03:53+00:00"
   }
  ]
 }
