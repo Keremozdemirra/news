@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T10:12:57+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T10:13:21+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T10:54:07+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T10:26:35+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T10:27:12+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-   "headline": "Bank of Japan releases November services producer price index",
-   "claim": "H",
-   "text": "Bank of Japan releases November services producer price index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T00:07:20+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
    "headline": "Former West Brom goalkeeper Russell Hoult dies aged 54",
@@ -3752,6 +3744,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-27T08:21:46+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Commanders win to keep NFC East title hopes alive",
+   "claim": "H",
+   "text": "Commanders win to keep NFC East title hopes alive",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T10:27:12+00:00"
   }
  ]
 }
