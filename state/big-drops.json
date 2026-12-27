@@ -1,15 +1,4 @@
 {
- "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/": {
-  "at": "2026-12-26T21:06:30+00:00",
-  "first": "2026-12-26T14:46:06+00:00",
-  "headline": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-  "why": "select: skip topic 'deaths'",
-  "newsrooms": 4,
-  "score": 8.71,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": {
   "at": "2026-12-27T06:36:20+00:00",
   "first": "2026-12-27T06:01:27+00:00",
@@ -66,14 +55,25 @@
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss": {
-  "at": "2026-12-27T20:55:33+00:00",
+  "at": "2026-12-27T21:27:49+00:00",
   "first": "2026-12-27T18:13:39+00:00",
-  "headline": "Helicopter crash in eastern Nepal kills all four aboard",
+  "headline": "Simrik Air helicopter crashes in eastern Nepal, killing all four aboard",
   "why": "skip topic",
   "newsrooms": 4,
-  "score": 9.19,
-  "dek": "Police say the pilot, a technician and two passengers died when the Simrik Air helicopter went down on Sunday.",
+  "score": 9.12,
+  "dek": "Police say the pilot, a technician and two passengers died in the crash on Sunday.",
   "person": "",
   "company": "Simrik Air"
+ },
+ "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html": {
+  "at": "2026-12-27T21:26:33+00:00",
+  "first": "2026-12-27T21:26:33+00:00",
+  "headline": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+  "why": "select: skip topic 'Killed'",
+  "newsrooms": 6,
+  "score": 10.56,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
