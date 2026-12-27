@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-27-1431-1",
+ "batch": "2026-12-27-1431",
+ "n": 1,
+ "created": "2026-12-27T14:32:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mercedes-Benz CEO says the company's export model has to change\n\nMercedes-Benz, Ola Källenius · Business\n\nKällenius, who spoke with Welt recently, put it plainly: \"We have to adapt.\" Welt is a German newspaper and a sister company of Business Insider.\n\nReported by Business Insider; Mint.\nFull article and sources: boardread.news/s/2026-12-27-1431-1\n\nSend this on if you work in the auto industry.\n\n#mercedesbenz #kallenius #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/mercedes-benz-ceo-ola-kallenius-interview-business-model-auto-industry-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/mercedes-benz-ceo-ola-kallenius-interview-business-model-auto-industry-2026-12",
+  "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html"
+ ],
+ "headlines": [
+  "Mercedes-Benz CEO says the company's export model has to change"
+ ],
+ "share_for": "if you work in the auto industry",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.144,
+ "figure": "",
+ "company": "Mercedes-Benz",
+ "ticker": null,
+ "person": "Ola Källenius",
+ "person_role": "Swedish businessman, Mercedes-Benz Group CEO",
+ "image_query": "Mercedes-Benz car",
+ "orgs": [
+  "Mercedes",
+  "Mercedes-Benz",
+  "Welt"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mercedes-Benz CEO Ola Källenius cites growing competition in China and fluctuating US trade policy for the change.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Källenius, who spoke with Welt recently, put it plainly: \"We have to adapt.\" Welt is a German newspaper and a sister company of Business Insider.",
+ "supported": "8467f3e3f482",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-26T20:44:49+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-27T14:21:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/mercedes-benz-ceo-ola-kallenius-interview-business-model-auto-industry-2026-12",
+  "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T14:32:02+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Mercedes-Benz W463 G 350 BlueTEC 05 Mercedes-Benz Museum.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Mercedes-Benz W463 G 350 BlueTEC 05 Mercedes-Benz Museum.jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-27T14:32:07+00:00"
+ }
+}

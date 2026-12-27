@@ -1,11 +1,5 @@
 {
  "cache": {
-  "def2777eab7babc52091": {
-   "ok": false,
-   "why": "Container port with cranes and ship; file title says Vancouver, not the Suez Canal.",
-   "file": "Vancouver Container Port (11436902093).jpg",
-   "at": "2026-12-14T04:34:05+00:00"
-  },
   "909933b0d0341f46b767": {
    "ok": true,
    "why": "Evergreen container ship on calm water in the Suez Canal, matching the story's subject",
@@ -8999,6 +8993,12 @@
    "why": "Generic aerial cityscape of Belgrade rooftops and buildings; no election, candidate, or voting subject.",
    "file": "2025-07-25 View of Belgrade 3.jpg",
    "at": "2026-12-27T12:47:55+00:00"
+  },
+  "3d41aa936b49485b45ee": {
+   "ok": true,
+   "why": "Mercedes-Benz G-Class SUV in front of the Mercedes-Benz Museum, the company's own product and building.",
+   "file": "Mercedes-Benz W463 G 350 BlueTEC 05 Mercedes-Benz Museum.jpg",
+   "at": "2026-12-27T14:31:49+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 21,
+   "calls": 22,
    "refused": 12,
    "error": 0
   }
