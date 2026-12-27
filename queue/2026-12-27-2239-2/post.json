@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-27-2239-2",
+ "batch": "2026-12-27-2239",
+ "n": 2,
+ "created": "2026-12-27T22:40:01+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says he won't sign China chip bill but will let it become law\n\nDonald Trump · Politics\n\nPresident Donald Trump said Sunday he will let the chip export bill become law without his signature, days after saying he would sign. Trump argued that the United States already has the legal authority to protect advanced chips.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 27 Dec: Trump says he will seek a ban on remittances to Somalia.\n\nReported by South China Morning Post; Axios; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-27-2239-2\n\nSend this on if you sell advanced chips or work with China.\n\n#donaldtrump #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+  "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+  "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "https://www.techmeme.com/261227/p12#a261227p12"
+ ],
+ "headlines": [
+  "Trump says he won't sign China chip bill but will let it become law"
+ ],
+ "cover": "Trump says he'll let China chip bill become law",
+ "share_for": "if you sell advanced chips or work with China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 8.931,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th US president",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "President Donald Trump said Sunday he will let the chip export bill become law without his signature, days after saying he would sign.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump said in a social media statement that the bill is unnecessary and would seriously harm relations with China. Trump argued that the United States already has the legal authority to protect advanced chips.",
+ "supported": "490cd4579abf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Axios",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-27T21:49:17+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-27T22:04:26+00:00"
+  ],
+  [
+   "PBS",
+   "2026-12-27T22:11:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-27-1923-1/",
+  "ref": "2026-12-27-1923-1",
+  "text": "BoardRead's 16th report on Donald Trump in seven days. On 27 Dec: Trump says he will seek a ban on remittances to Somalia."
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+  "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T22:40:01+00:00",
+ "story": "",
+ "qa": {
+  "key": "6b3073deefbcc50442f5c9a0",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-27T22:40:37+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0209,
+  "attempts": 1,
+  "dry": false
+ }
+}

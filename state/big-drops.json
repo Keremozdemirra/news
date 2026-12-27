@@ -55,13 +55,13 @@
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss": {
-  "at": "2026-12-27T22:02:59+00:00",
+  "at": "2026-12-27T22:39:42+00:00",
   "first": "2026-12-27T18:13:39+00:00",
-  "headline": "Helicopter crash in eastern Nepal kills all four aboard",
+  "headline": "Helicopter crash in eastern Nepal kills four",
   "why": "skip topic",
   "newsrooms": 4,
-  "score": 9.04,
-  "dek": "Police say the dead include the pilot, a technician and two passengers on a Simrik Air flight.",
+  "score": 8.96,
+  "dek": "All four aboard died, including the pilot, when a Simrik Air helicopter crashed on Sunday, police said.",
   "person": "",
   "company": "Simrik Air"
  },
@@ -77,12 +77,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-27T22:01:26+00:00",
+  "at": "2026-12-27T22:36:49+00:00",
   "first": "2026-12-27T22:01:26+00:00",
   "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
   "why": "select: skip topic 'killed'",
   "newsrooms": 6,
-  "score": 10.6,
+  "score": 10.5,
   "dek": "",
   "person": "",
   "company": ""

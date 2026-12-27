@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T21:43:23+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T21:43:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T22:22:22+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T22:38:49+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T22:40:30+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
-   "headline": "Kimi Antonelli becomes youngest Formula 1 world champion with Mercedes",
-   "claim": "H",
-   "text": "Kimi Antonelli becomes youngest Formula 1 world champion with Mercedes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T07:07:37+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/24/abu-dhabis-irh-to-invest-125bn-in-energy-unit-of-indias-essar-group/",
-   "headline": "Abu Dhabi's IRH to put $1.25 billion into Essar Group's energy arm",
-   "claim": "H",
-   "text": "Abu Dhabi's IRH is committing $1.25 billion to Essar's energy business as the Indian group rebuilds after losing its steel and refinery assets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T07:49:14+00:00"
-  },
   {
    "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
    "headline": "Kimi Antonelli becomes youngest Formula 1 world champion",
@@ -3752,6 +3735,23 @@
    "text": "Jets beat Patriots 34-0 in NFL game",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T22:03:53+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
+   "headline": "Japan's life insurers revamp products to compete for household savings",
+   "claim": "C",
+   "text": "Japan's life insurers revamp products to win savings",
+   "why": "adds 'win', which the headline's 'compete' does not claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T22:38:49+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "headline": "Ebola death toll in DR Congo tops 7,000 out of nearly 14,000 cases",
+   "claim": "H",
+   "text": "Ebola death toll in DR Congo tops 7,000 out of nearly 14,000 cases",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T22:38:49+00:00"
   }
  ]
 }

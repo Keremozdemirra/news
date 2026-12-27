@@ -1,41 +1,5 @@
 {
  "cache": {
-  "da98132757b45f440cfb": {
-   "ok": true,
-   "why": "Portrait of the named person, Dario Amodei, per file title: smiling man, glasses, navy suit.",
-   "file": "Dario Amodei in 2023 (cropped).jpg",
-   "at": "2026-12-14T05:13:38+00:00"
-  },
-  "cb376111c7e0d2e2bc6a": {
-   "ok": true,
-   "why": "345 Park Avenue tower, Blackstone's New York headquarters, shot from street level.",
-   "file": "345 Park Avenue (55283843769).jpg",
-   "at": "2026-12-14T05:23:56+00:00"
-  },
-  "809619d892bf32619063": {
-   "ok": false,
-   "why": "Offshore oil platform, but the file title identifies it as a North Sea platform, not Nigeria's.",
-   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
-   "at": "2026-12-14T05:24:19+00:00"
-  },
-  "6344091988b52da7a682": {
-   "ok": true,
-   "why": "Portrait of a man in glasses and navy suit, file titled as Dario Amodei, the CEO named in story",
-   "file": "Dario Amodei in 2023 (cropped).jpg",
-   "at": "2026-12-14T05:24:26+00:00"
-  },
-  "bb1219380981f71fb1f7": {
-   "ok": true,
-   "why": "Portrait of a man in glasses and navy suit; file title identifies Dario Amodei, the story's subject",
-   "file": "Dario Amodei in 2023 (cropped).jpg",
-   "at": "2026-12-14T05:53:55+00:00"
-  },
-  "5989ead0ba25dded6039": {
-   "ok": true,
-   "why": "Aerial view of Microsoft's West Campus, the company's own buildings, named in the story.",
-   "file": "Aerial Microsoft West Campus August 2009.jpg",
-   "at": "2026-12-14T06:14:58+00:00"
-  },
   "9203c6b0f055c245b0a6": {
    "ok": true,
    "why": "Microsoft's own campus building, per the file title, in snow; Microsoft is named in the story.",
@@ -8999,6 +8963,42 @@
    "why": "Official portrait of Donald Trump, the named subject of the story, in a suit with flag pin.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-27T22:02:55+00:00"
+  },
+  "227597833392f2f20015": {
+   "ok": false,
+   "why": "Abandoned former data center in Lelystad; generic stand-in building, unrelated to AI debt swaps.",
+   "file": "Former data center in Lelystad, 2026-12-21, 3.jpeg",
+   "at": "2026-12-27T22:38:59+00:00"
+  },
+  "8a57d4f13ff7a76ce9a2": {
+   "ok": false,
+   "why": "Generic abandoned office building behind a fence in Lelystad; not tied to AI debt or credit swaps.",
+   "file": "Former data center in Lelystad, 2026-12-21, 2.jpeg",
+   "at": "2026-12-27T22:39:05+00:00"
+  },
+  "667ea6f0d71470e4b798": {
+   "ok": false,
+   "why": "Generic abandoned office-style building in Lelystad; no clear tie to AI debt or credit swaps.",
+   "file": "Former data center in Lelystad, 2026-12-21, 4.jpeg",
+   "at": "2026-12-27T22:39:10+00:00"
+  },
+  "c8241cce4ac821fc21c2": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building, not a photograph; a rendering on current news.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2026-12-27T22:39:30+00:00"
+  },
+  "da5294e98066ed2708ed": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump, the named subject, per file title, in suit and tie.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-27T22:39:40+00:00"
+  },
+  "ff8b3b239dd95c07e40c": {
+   "ok": true,
+   "why": "Press-conference portrait of a darts player in PDC-style shirt; file title names Beau Greaves.",
+   "file": "Beau Greaves in 2026.jpg",
+   "at": "2026-12-27T22:40:35+00:00"
   }
  },
  "days": {
@@ -9088,8 +9088,8 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 31,
-   "refused": 13,
+   "calls": 37,
+   "refused": 17,
    "error": 0
   }
  }

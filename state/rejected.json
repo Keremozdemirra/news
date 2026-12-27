@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R29"
  },
- "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206": {
-  "at": "2026-12-26T21:42:24+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
   "at": "2026-12-27T08:57:10+00:00",
   "n": 2,
@@ -147,6 +142,16 @@
  "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/": {
   "at": "2026-12-27T21:28:14+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
+  "at": "2026-12-27T22:39:41+00:00",
+  "n": 2,
+  "why": "same event as story 2"
+ },
+ "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions": {
+  "at": "2026-12-27T22:40:36+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

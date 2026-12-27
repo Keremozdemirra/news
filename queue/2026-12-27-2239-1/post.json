@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-27-2239-1",
+ "batch": "2026-12-27-2239",
+ "n": 1,
+ "created": "2026-12-27T22:39:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cost to insure AI debt against default hits a record\n\nThe price of credit default swaps on AI debt has climbed all year, with new highs in recent weeks.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-27-2239-1\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Cost to insure AI debt against default hits a record"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.039,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The price of credit default swaps on AI debt has climbed all year, with new highs in recent weeks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5be5cac8735c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-27T17:00:00+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-27T19:28:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T22:39:48+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
