@@ -29,12 +29,12 @@
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-30T10:30 UTC and returns to it when accepted.",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/51302299538)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 24 hours (last at 25 Dec 14:12 UTC).",
-  "silent-bluesky": "Bluesky has sent nothing for 22 hours (last at 25 Dec 16:03 UTC).",
+  "silent-bluesky": "Bluesky has sent nothing for 23 hours (last at 25 Dec 16:03 UTC).",
   "silent-telegram": "Telegram has sent nothing for 21 hours (last at 25 Dec 17:13 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Hezbollah's top military commander killed in Israeli air strike (4 newsrooms, dropped as: select: skip topic 'killed'); At least 20 women killed in second Nigeria holiday stampede (4 newsrooms, dropped as: select: skip topic 'killed').",
   "silent-ig-stories": "No story went out on Instagram for 12 hours (last 26 Dec 22:31 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
-  "live-verify-unreadable": "24 platform copies could not be read back in 4 tries (e.g. 2026-12-23-number-sofar|og|2026-12-23-number-sofar); nothing was verified or deleted for them.",
+  "live-verify-unreadable": "23 platform copies could not be read back in 4 tries (e.g. 2026-12-23-format-explainer|og|2026-12-23-format-explainer); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 1 post off social in the last 24 hours (web only): 2026-12-26-person 'In the news: Kim Jong-un': unsupported_claim: The frame says Kim Jong-un 'opens Samjiyon ski resort near China border', but the headline is only 'In the news: Kim Jong."
  }
 }
