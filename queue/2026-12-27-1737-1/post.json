@@ -205,6 +205,30 @@
    "at": "2026-12-27T18:01:06+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18085518572753862",
+   "url": "https://www.threads.com/@boardread/post/DhdjwOxBDTs",
+   "at": "2026-12-27T18:22:14+00:00",
+   "reply": {
+    "id": "18119678717175669"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "facebook": {
+   "id": "4662150987377348",
+   "url": "https://www.facebook.com/1508957942295455/videos/4662150987377348",
+   "at": "2026-12-27T18:22:20+00:00",
+   "video": true,
+   "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5oalzvubt2v",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5oalzvubt2v",
+   "at": "2026-12-27T18:22:33+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
