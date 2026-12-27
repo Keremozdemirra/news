@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T07:07:37+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T07:49:14+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T07:51:01+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,45 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T06:37:20+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T06:38:40+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "headline": "Argentina offers tax breaks to draw AI data center investment",
-   "claim": "H",
-   "text": "President Milei wants to lift the economy before next year's elections, while critics warn the data centers could strain water and energy supplies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T20:05:55+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Russian strikes kill at least 16 in Ukraine, local authorities say",
-   "claim": "C",
-   "text": "Russian strikes kill at least 16, authorities say",
-   "why": "drops 'local' from authorities; copy broadens the attribution",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T20:37:49+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/",
-   "headline": "US and China extend Busan trade truce by six months",
-   "claim": "W",
-   "text": "Companies trading between the US and China keep the Busan terms in place until July.",
-   "why": "Sources never mention companies or trading; subject is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-23T21:43:11+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "headline": "Trump signs first farm bill since 2018, delaying SNAP cuts",
-   "claim": "C",
-   "text": "Trump signs farm bill, delaying SNAP cuts",
-   "why": "drops 'first farm bill since 2018' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T22:25:13+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261223/p30#a261223p30",
    "headline": "Cloudflare says calls to its attack response team are up 3,000%",
@@ -3755,6 +3719,40 @@
    "text": "Bears and Lions clinch NFL playoff spots",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T06:02:42+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
+   "headline": "China gets final Zidanku silk manuscript volume back from the US",
+   "claim": "S1",
+   "text": "China's National Cultural Heritage Administration announced the handover on Saturday, closing an effort that ran about 80 years.",
+   "why": "source says 80-year effort; announcement covered first volume",
+   "verdict": "line dropped",
+   "at": "2026-12-27T06:37:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+   "headline": "Caixin says an AI-powered hack hit",
+   "claim": "C",
+   "text": "Caixin says AI hack hit over 50 Chinese payment firms",
+   "why": "adds 'over 50 Chinese payment firms', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T06:37:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers used a bug to take corporate funds",
+   "claim": "H",
+   "text": "Coinbase says hackers used a bug to take corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T06:37:20+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Bears and Lions clinch NFL playoff spots",
+   "claim": "H",
+   "text": "Bears and Lions clinch NFL playoff spots",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T06:38:40+00:00"
   }
  ]
 }

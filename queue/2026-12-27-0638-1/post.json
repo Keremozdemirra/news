@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-27-0638-1",
+ "batch": "2026-12-27-0638",
+ "n": 1,
+ "created": "2026-12-27T06:38:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Caixin says an AI-powered hack hit\n\nCaixin · Tech\n\nMore than 50 Chinese payment firms were hit by the attack, according to the Caixin report. One of the affected companies lost millions of yuan, which is hundreds of thousands of dollars.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-27-0638-1\n\nSend this on if you work in Chinese payments.\n\n#caixin #cybersecurity #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+  "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+ ],
+ "headlines": [
+  "Caixin says an AI-powered hack hit"
+ ],
+ "share_for": "if you work in Chinese payments",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.084,
+ "figure": "",
+ "company": "Caixin",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "payment terminal",
+ "orgs": [
+  "Caixin"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Caixin"
+ ],
+ "dek": "More than 50 Chinese payment firms were hit by the attack, according to the Caixin report.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "One of the affected companies lost millions of yuan, which is hundreds of thousands of dollars.",
+ "supported": "54bb99bc278b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-27T05:35:44+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-27T06:05:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 10,
+    "s": "50",
+    "quote": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Caixin",
+   "file": "Caixin logo.svg",
+   "licence": "Public domain",
+   "creator": "Caixin Media",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caixin_logo.svg",
+   "retrieved": "2026-12-27"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-27T06:38:15+00:00",
+ "story": ""
+}
