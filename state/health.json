@@ -30,7 +30,7 @@
   "strong-story-held": "1 strong story is held and nothing on the story is out: 2026-12-27-1703-1 (10.3) 'Google DeepMind adds dedicated cryptanalysis safeguards for Gemini': site page held back: empty body.",
   "silent-ig-stories": "No story went out on Instagram for 4 hours (last 27 Dec 15:45 UTC).",
   "silent-fb-stories": "No story went out on the Page for 4 hours (last 27 Dec 15:45 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 20:05 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 20:12 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-unreadable": "20 platform copies could not be read back in 4 tries (e.g. 2026-12-23-2111-3|youtube|None); nothing was verified or deleted for them."
  }
