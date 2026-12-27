@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Vodafone says a December 22 cyberattack hit fewer than 25,000 customers\n\nVodafone (NASDAQ: VOD) · Business\n\nThe attack reached its customer records systems, and Vodafone puts the number of affected customers at fewer than 25,000, The Guardian reported. Cybercriminals stepped up attacks on major British businesses over the festive period, and Vodafone is the latest to suffer one.\n\nReported by TechCrunch; The Guardian; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-27-1737-1\n\nSend this on if you use Vodafone in the UK.\n\n#vodafone #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "caption": "Vodafone says a December 22 cyberattack hit fewer than 25,000 customers\n\nVodafone (NASDAQ: VOD) · Business\n\nThe attack reached its customer records systems, and Vodafone puts the number of affected customers at fewer than 25,000, The Guardian reported. Cybercriminals stepped up attacks on major British businesses over the festive period, and Vodafone is the latest to suffer one.\n\nReported by TechCrunch; The Guardian; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-27-1737-1\nPhoto: Wikiuka, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you use Vodafone in the UK.\n\n#vodafone #cybersecurity #business\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
@@ -163,7 +163,7 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-27T17:40:14+00:00",
  "story": "",
  "qa": {
@@ -177,5 +177,25 @@
   "attempts": 1,
   "dry": false
  },
- "issue": 142
+ "issue": 142,
+ "photo_truth": {
+  "at": "2026-12-27T17:41:03+00:00",
+  "files": {
+   "Vodafone Innovation Campus, Málaga 2026.jpg": {
+    "file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Wikiuka",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Wikiuka, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "d4a7b4c739086acf75638e5c940047f00154af75",
+    "checked_at": "2026-12-27T17:41:03+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-27T17:41:03+00:00",
+ "published": "2026-12-27T17:42:50+00:00",
+ "media_id": "18133309120907860",
+ "permalink": "https://www.instagram.com/p/DhdfTzgHfgj/"
 }
