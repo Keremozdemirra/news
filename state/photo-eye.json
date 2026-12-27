@@ -1,23 +1,5 @@
 {
  "cache": {
-  "3ca6c1981135a51b4a43": {
-   "ok": true,
-   "why": "IndiGo A320 economy cabin with passengers; seat-back shows IndiGo branding and website, matching the airline.",
-   "file": "IndiGo A320 Interior.jpg",
-   "at": "2026-12-14T03:58:12+00:00"
-  },
-  "f4a639377a3ef230441f": {
-   "ok": false,
-   "why": "Friendly Express supermarket building in Trinidad, not Woolworths or Australia; wrong company and country.",
-   "file": "Friendly Express Supermarket El Socorro Main Road San Juan, Trinidad.jpg",
-   "at": "2026-12-14T04:33:40+00:00"
-  },
-  "c45a6d23786c534382b0": {
-   "ok": false,
-   "why": "Weathered facade of a derelict building in Alexandria; not canal traffic or shipping, reader wouldn't see relevance.",
-   "file": "Suez Canal Bank Building in Alexandria 05.jpg",
-   "at": "2026-12-14T04:33:58+00:00"
-  },
   "def2777eab7babc52091": {
    "ok": false,
    "why": "Container port with cranes and ship; file title says Vancouver, not the Suez Canal.",
@@ -8999,6 +8981,24 @@
    "why": "Exterior of the Melbourne Cricket Ground with a floodlight tower, the story's venue.",
    "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 010.jpg",
    "at": "2026-12-27T11:38:09+00:00"
+  },
+  "1ebfbd11c8860a2b1ede": {
+   "ok": false,
+   "why": "Generic cityscape of Belgrade rooftops and a street; no voting, candidate or election subject.",
+   "file": "2025-07-25 View of Belgrade 2.jpg",
+   "at": "2026-12-27T12:47:38+00:00"
+  },
+  "fdfbd1ec920e228d98cb": {
+   "ok": false,
+   "why": "Generic Belgrade cityscape with rooftops and a church; no election, voters or candidate shown.",
+   "file": "2025-07-25 View of Belgrade 5.jpg",
+   "at": "2026-12-27T12:47:46+00:00"
+  },
+  "8c399333314c142de75c": {
+   "ok": false,
+   "why": "Generic aerial cityscape of Belgrade rooftops and buildings; no election, candidate, or voting subject.",
+   "file": "2025-07-25 View of Belgrade 3.jpg",
+   "at": "2026-12-27T12:47:55+00:00"
   }
  },
  "days": {
@@ -9088,8 +9088,8 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 18,
-   "refused": 9,
+   "calls": 21,
+   "refused": 12,
    "error": 0
   }
  }

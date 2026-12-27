@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T12:37:59+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T12:38:46+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T13:08:03+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T12:47:17+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T12:48:17+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "headline": "Victoria's Wilson government cancels ban on gas appliances in homes",
-   "claim": "H",
-   "text": "The Coalition will require every new home to be able to connect to gas, while experts say that leaves the shortage unsolved and bills higher.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T01:46:11+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "headline": "Bank of Japan reports November services producer price index",
@@ -3755,6 +3746,15 @@
    "text": "Fossil museum director sues government over $4,266 tariff on robot dinosaurs",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T12:12:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-return-prosecutor-6738281",
+   "headline": "Bangladesh prosecutor says Hasina faces arrest if she returns",
+   "claim": "C",
+   "text": "Bangladesh prosecutor says Hasina faces arrest",
+   "why": "drops the 'if she returns' condition from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T12:47:17+00:00"
   }
  ]
 }
