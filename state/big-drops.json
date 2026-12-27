@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/": {
+  "at": "2026-12-27T08:21:08+00:00",
+  "first": "2026-12-27T08:21:08+00:00",
+  "headline": "At least 20 women killed in second Nigeria holiday stampede",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 9.61,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
