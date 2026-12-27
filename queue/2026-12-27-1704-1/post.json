@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-27-1704-1",
+ "batch": "2026-12-27-1704",
+ "n": 1,
+ "created": "2026-12-27T17:04:14+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "João Pedro scores three\n\nChelsea, João Pedro · Sport\n\nThe goals were his sixth, seventh and eighth of the season. A couple of minutes after the third, he went down injured and received medical treatment.\n\nEarlier on BoardRead: BoardRead's 4th report on Chelsea in seven days. On 22 Dec: Chelsea re-sign Sam Kerr from Gotham FC on a three-and-a-half-year deal.\n\nReported by The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-27-1704-1\n\nSend this on if you follow Chelsea.\n\n#chelsea #joaopedro #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+ ],
+ "headlines": [
+  "João Pedro scores three"
+ ],
+ "share_for": "if you follow Chelsea",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.025,
+ "figure": "",
+ "company": "Chelsea",
+ "ticker": null,
+ "person": "João Pedro",
+ "person_role": "Brazilian footballer, Chelsea forward",
+ "image_query": "Coventry Building Society Arena",
+ "orgs": [],
+ "venue": "Coventry Building Society Arena",
+ "logo_names": [],
+ "dek": "João Pedro scored his hat-trick on his return to the starting lineup after two months on the sidelines.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The goals were his sixth, seventh and eighth of the season. A couple of minutes after the third, he went down injured and received medical treatment.",
+ "supported": "4af737448a00",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-27T16:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-27T16:07:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-1729-1/",
+  "ref": "2026-12-22-1729-1",
+  "text": "BoardRead's 4th report on Chelsea in seven days. On 22 Dec: Chelsea re-sign Sam Kerr from Gotham FC on a three-and-a-half-year deal."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "held": [
+  "credited source shares nothing with the headline: www.theguardian.com/coventry-chelsea-premier-league-match-report",
+  "credited source shares nothing with the headline: www.skysports.com/coventry-city-vs-chelsea"
+ ]
+}

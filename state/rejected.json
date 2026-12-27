@@ -4,21 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R29"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html": {
-  "at": "2026-12-26T16:28:31+00:00",
-  "n": 4,
-  "why": "repeats recent headline R78"
- },
- "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live": {
-  "at": "2026-12-26T16:29:05+00:00",
-  "n": 2,
-  "why": "dek: numbers not in source ['30', '5'], x_post: numbers not in source ['30', '5'], does not fit its slot, not relevant t"
- },
- "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips": {
-  "at": "2026-12-26T17:03:01+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206": {
   "at": "2026-12-26T21:42:24+00:00",
   "n": 1,
@@ -101,6 +86,16 @@
  },
  "https://www.cbssports.com/college-football/news/malik-washington-qb-transfer-portal-maryland/": {
   "at": "2026-12-27T16:17:44+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss": {
+  "at": "2026-12-27T17:02:46+00:00",
+  "n": 2,
+  "why": "repeats recent headline R18"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-steelers-panthers-49ers-chiefs-nfl-week-16/": {
+  "at": "2026-12-27T17:03:54+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

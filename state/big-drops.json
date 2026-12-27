@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people": {
-  "at": "2026-12-26T16:26:21+00:00",
-  "first": "2026-12-26T15:51:58+00:00",
-  "headline": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-  "why": "select: skip topic 'kills at least 14'",
-  "newsrooms": 4,
-  "score": 9.48,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": {
   "at": "2026-12-27T06:36:20+00:00",
   "first": "2026-12-27T06:01:27+00:00",
@@ -61,6 +50,17 @@
   "why": "select: skip topic 'killing more than a'",
   "newsrooms": 4,
   "score": 9.3,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon": {
+  "at": "2026-12-27T17:01:18+00:00",
+  "first": "2026-12-27T17:01:18+00:00",
+  "headline": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 5,
+  "score": 10.13,
   "dek": "",
   "person": "",
   "company": ""

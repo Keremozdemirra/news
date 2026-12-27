@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-27-1703-1",
+ "batch": "2026-12-27-1703",
+ "n": 1,
+ "created": "2026-12-27T17:03:06+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google DeepMind adds dedicated cryptanalysis safeguards for Gemini\n\nGoogle DeepMind's blog describes dedicated cryptanalysis safeguards for its Gemini model.\n\nReported by Google DeepMind Blog.\nFull article and sources: boardread.news/s/2026-12-27-1703-1\n\nSend this on if you build on Gemini.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ ],
+ "links": [
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ ],
+ "headlines": [
+  "Google DeepMind adds dedicated cryptanalysis safeguards for Gemini"
+ ],
+ "share_for": "if you build on Gemini",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.33,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Google DeepMind's blog describes dedicated cryptanalysis safeguards for its Gemini model.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d81efac1560a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog"
+ ],
+ "coverage": [
+  [
+   "Google DeepMind Blog",
+   "2026-12-27T14:50:31+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-27T15:01:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

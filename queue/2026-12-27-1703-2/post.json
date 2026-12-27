@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-27-1703-2",
+ "batch": "2026-12-27-1703",
+ "n": 2,
+ "created": "2026-12-27T17:03:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Paris department store BHV closes for good after 170 years\n\nBHV · Business\n\nThe store opened in 1856 and shuts its doors on Sunday, December 27, after years of difficulties. Current and former employees plan a gathering outside at closing time as a final tribute.\n\nReported by BBC; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-27-1703-2\n\nSend this on if you work in department-store retail.\n\n#bhv #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "https://www.lemonde.fr/en/france/article/2026/12/27/paris-s-historic-bhv-department-store-shuts-for-good_6814018_7.html"
+ ],
+ "headlines": [
+  "Paris department store BHV closes for good after 170 years"
+ ],
+ "share_for": "if you work in department-store retail",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.03,
+ "figure": "170",
+ "company": "BHV",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "BHV Marais department store",
+ "orgs": [
+  "BHV"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The store opened in 1856 and shuts its doors on Sunday, December 27, after years of difficulties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Recent takeover bids for BHV failed, and the store drew no buyer. Current and former employees plan a gathering outside at closing time as a final tribute.",
+ "supported": "fa775b5ae3ed",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-27T11:30:51+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-27T16:09:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "170",
+    "quote": "Historic Paris BHV department store closes after 170 years.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 20,
+    "s": "1856",
+    "quote": "… which opened in 1856 …",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "https://www.lemonde.fr/en/france/article/2026/12/27/paris-s-historic-bhv-department-store-shuts-for-good_6814018_7.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T17:03:16+00:00",
+ "story": ""
+}
