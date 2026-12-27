@@ -1,23 +1,5 @@
 {
  "cache": {
-  "3e7775c0bb584af717b2": {
-   "ok": true,
-   "why": "Microsoft's own campus building (Building 17 entrance), glass and brick facade with steps, per file title.",
-   "file": "Microsoft building 17 front door.jpg",
-   "at": "2026-12-14T06:15:17+00:00"
-  },
-  "55b7e19813780827872c": {
-   "ok": true,
-   "why": "Studio portrait of a smiling woman; file title names Ursula von der Leyen, the story's subject.",
-   "file": "Ursula von der Leyen 2024.jpg",
-   "at": "2026-12-14T06:19:49+00:00"
-  },
-  "f9c5455e603abe14ea96": {
-   "ok": true,
-   "why": "Official portrait of Ursula von der Leyen, named in story, smiling before EU flag",
-   "file": "Official Portrait of Ursula von der Leyen.jpg",
-   "at": "2026-12-14T06:19:56+00:00"
-  },
   "1042f40e14007bcaf53a": {
    "ok": true,
    "why": "Official portrait of Ursula von der Leyen, the named subject, per the file title.",
@@ -8999,6 +8981,24 @@
    "why": "Marine One presidential helicopter on the White House South Lawn, matching the story's president and place.",
    "file": "Marine One on the South Lawn of the White House.jpg",
    "at": "2026-12-27T22:54:19+00:00"
+  },
+  "6f59ae02430b653f2faa": {
+   "ok": true,
+   "why": "Darts player in PDC-branded jersey at a press backdrop; file title identifies Beau Greaves.",
+   "file": "Beau Greaves in 2026.jpg",
+   "at": "2026-12-27T23:13:12+00:00"
+  },
+  "20d4994f723ba0833969": {
+   "ok": true,
+   "why": "Seating plan sign of Selhurst Park, Palace's ground, where the match was played.",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-27T23:13:20+00:00"
+  },
+  "2c628708c83032275198": {
+   "ok": true,
+   "why": "Smiling man in navy suit wearing a medal; file title names Tiger Woods, the story's subject.",
+   "file": "2025 Tiger Woods (cropped).jpg",
+   "at": "2026-12-27T23:13:35+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 38,
+   "calls": 41,
    "refused": 17,
    "error": 0
   }
