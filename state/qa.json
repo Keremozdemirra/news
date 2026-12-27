@@ -210,14 +210,14 @@
    "dry": 0
   },
   "2026-12-27": {
-   "calls": 5,
+   "calls": 6,
    "pass": 4,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1247,
-   "seconds": 25.5,
+   "cost_usd": 0.1553,
+   "seconds": 34.5,
    "dry": 0
   }
  },
@@ -4023,6 +4023,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0209,
    "seconds": 4.1
+  },
+  "c0ebdb20d083deae8c5bc5d0": {
+   "key": "c0ebdb20d083deae8c5bc5d0",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "text_on_face",
+     "frame": "short frame1",
+     "detail": "The headline lines 'Trump says he' and 'won't sign China' start around the mouth and run across the lower face and chin, as the same crop in frame 6 shows."
+    }
+   ],
+   "at": "2026-12-27T22:58:37+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0306,
+   "seconds": 9.0
   }
  }
 }

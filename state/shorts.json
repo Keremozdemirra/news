@@ -1359,13 +1359,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-27-2202-1: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "story: qa gate: text_on_face: The headline lines 'Trump says he' and 'won't sign China' start around the mouth and run across the lower face and chin, as the same crop in frame 6 shows.",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-27": {
-   "story": 1
+   "story": 2
   }
  },
  "gate_skipped": {

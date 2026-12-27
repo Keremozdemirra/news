@@ -1,11 +1,5 @@
 {
  "cache": {
-  "9203c6b0f055c245b0a6": {
-   "ok": true,
-   "why": "Microsoft's own campus building, per the file title, in snow; Microsoft is named in the story.",
-   "file": "Microsoft campus, ice and slush.jpg",
-   "at": "2026-12-14T06:15:10+00:00"
-  },
   "3e7775c0bb584af717b2": {
    "ok": true,
    "why": "Microsoft's own campus building (Building 17 entrance), glass and brick facade with steps, per file title.",
@@ -8999,6 +8993,12 @@
    "why": "Press-conference portrait of a darts player in PDC-style shirt; file title names Beau Greaves.",
    "file": "Beau Greaves in 2026.jpg",
    "at": "2026-12-27T22:40:35+00:00"
+  },
+  "320439b177944e040690": {
+   "ok": true,
+   "why": "Marine One presidential helicopter on the White House South Lawn, matching the story's president and place.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2026-12-27T22:54:19+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 37,
+   "calls": 38,
    "refused": 17,
    "error": 0
   }
