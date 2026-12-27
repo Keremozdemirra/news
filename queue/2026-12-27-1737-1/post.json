@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-27-1737-1",
+ "batch": "2026-12-27-1737",
+ "n": 1,
+ "created": "2026-12-27T17:38:10+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+   "credit": "Photo: Wikiuka, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Wikiuka",
+    "licence": "CC BY 4.0",
+    "file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vodafone_Innovation_Campus%2C_M%C3%A1laga_2026.jpg",
+    "title": "Vodafone Innovation Campus, Málaga 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vodafone says a December 22 cyberattack hit fewer than 25,000 customers\n\nVodafone (NASDAQ: VOD) · Business\n\nThe attack reached its customer records systems, and Vodafone puts the number of affected customers at fewer than 25,000, The Guardian reported. Cybercriminals stepped up attacks on major British businesses over the festive period, and Vodafone is the latest to suffer one.\n\nReported by TechCrunch; The Guardian; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-27-1737-1\n\nSend this on if you use Vodafone in the UK.\n\n#vodafone #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+  "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431",
+  "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack"
+ ],
+ "headlines": [
+  "Vodafone says a December 22 cyberattack hit fewer than 25,000 customers"
+ ],
+ "cover": "Vodafone says attack hit fewer than 25,000 customers",
+ "share_for": "if you use Vodafone in the UK",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+ "score": 9.122,
+ "figure": "",
+ "company": "Vodafone",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "VOD"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Vodafone store",
+ "orgs": [
+  "Vodafone"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Vodafone"
+ ],
+ "dek": "The mobile carrier says the breach compromised limited information about some customers and reached limited parts of its systems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The attack reached its customer records systems, and Vodafone puts the number of affected customers at fewer than 25,000, The Guardian reported. Cybercriminals stepped up attacks on major British businesses over the festive period, and Vodafone is the latest to suffer one.",
+ "supported": "6e512b257df7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "The Guardian",
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-27T15:18:24+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-27T17:18:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "25,000",
+    "quote": "… be hit but says fewer than 25,000 customers affected by 22 December …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 114,
+    "s": "25,000",
+    "quote": "… be hit but says fewer than 25,000 customers affected by 22 December …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+  "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431",
+  "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack"
+ ],
+ "credit": "Photo: Wikiuka, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+ "logo_meta": [
+  {
+   "name": "Vodafone",
+   "file": "Vodafone logo 2017.svg",
+   "licence": "Public domain",
+   "creator": "Vodafone Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vodafone_logo_2017.svg",
+   "retrieved": "2026-12-27"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Wikiuka",
+  "licence": "CC BY 4.0",
+  "file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vodafone_Innovation_Campus%2C_M%C3%A1laga_2026.jpg",
+  "title": "Vodafone Innovation Campus, Málaga 2026",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Vodafone says a December 22 cyberattack hit fewer than 25,000 customers",
+  "photo_file": "Vodafone Innovation Campus, Málaga 2026.jpg",
+  "credit": "Photo: Wikiuka, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-27T17:40:14+00:00",
+ "story": "",
+ "qa": {
+  "key": "3b70840163981f7f1c013e4b",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-27T17:38:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0281,
+  "attempts": 1,
+  "dry": false
+ }
+}

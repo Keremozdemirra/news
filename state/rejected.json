@@ -98,5 +98,15 @@
   "at": "2026-12-27T17:03:54+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack": {
+  "at": "2026-12-27T17:37:13+00:00",
+  "n": 2,
+  "why": "same event as story 0"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live": {
+  "at": "2026-12-27T17:38:21+00:00",
+  "n": 1,
+  "why": "linkedin_post: stock verb 'casts doubt', does not fit its slot, not relevant to the audience"
  }
 }
