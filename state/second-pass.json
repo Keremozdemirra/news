@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T02:17:20+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T02:53:08+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T00:42:40+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "headline": "Arteta wants to minimise every risk",
-   "claim": "H",
-   "text": "Arteta wants to minimise every risk",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T17:47:10+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "headline": "Russian strikes kill at least 16 in Ukraine, local authorities say",
-   "claim": "C",
-   "text": "Russian strikes kill at least 16, authorities say",
-   "why": "drops 'local' from 'local authorities'; attribution broadens",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T18:21:17+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
    "headline": "Report finds private equity fertility clinics give some unnecessary tests",
@@ -3754,6 +3737,23 @@
    "text": "Thailand sets $108 billion tourism revenue goal for 2027",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T00:07:30+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers used a bug to take corporate funds",
+   "claim": "H",
+   "text": "Coinbase says hackers used a bug to take corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T00:42:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thailand-aims-to-cut-airport-waits-and-lift-tourism-revenue-to-108-billion-in-2027",
+   "headline": "Thailand targets $108 billion tourism revenue for 2027",
+   "claim": "H",
+   "text": "Suvarnabhumi airport is handling about 100,000 arriving passengers a day in peak season, and the plan aims to shorten waits there.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T00:42:40+00:00"
   }
  ]
 }
