@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-27-0602-1",
+ "batch": "2026-12-27-0602",
+ "n": 1,
+ "created": "2026-12-27T06:03:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Anfield Road, Liverpool (12969738395).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
+    "title": "Anfield Road, Liverpool (12969738395)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iraola says referee made many mistakes before Hull's equalizer\n\nLiverpool, Andoni Iraola · Sport\n\nLiverpool manager Andoni Iraola says referee Darren England made repeated errors before Hull City's equalizer in the draw. Joe Gomez was forced to leave the field in the incident that came before the goal.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-27-0602-1\n\nSend this on if you follow Liverpool.\n\n#liverpool #iraola #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win"
+ ],
+ "headlines": [
+  "Iraola says referee made many mistakes before Hull's equalizer"
+ ],
+ "cover": "Iraola says referee made many mistakes before Hull goal",
+ "share_for": "if you follow Liverpool",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "score": 7.015,
+ "figure": "",
+ "company": "Liverpool",
+ "ticker": null,
+ "person": "Andoni Iraola",
+ "person_role": "Spanish football manager, Liverpool head coach",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Liverpool manager Andoni Iraola says referee Darren England made repeated errors before Hull City's equalizer in the draw.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Joe Gomez was forced to leave the field in the incident that came before the goal. Hull City scored the equalizer after that incident, and the match finished as a draw.",
+ "supported": "8586ccd3f586",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-26T20:35:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-26T21:16:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Anfield Road, Liverpool (12969738395).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
+  "title": "Anfield Road, Liverpool (12969738395)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T06:03:06+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

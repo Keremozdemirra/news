@@ -1,29 +1,5 @@
 {
  "cache": {
-  "5bd98f9627a3f32212f7": {
-   "ok": false,
-   "why": "Portrait of Pam Bondi, a US official; story is about Bondi Beach, Australia, so only the name matches.",
-   "file": "Pam Bondi official photo (cropped).jpg",
-   "at": "2026-12-14T01:38:18+00:00"
-  },
-  "eaa4d3161a7f1f5f4dec": {
-   "ok": true,
-   "why": "Smiling woman with dark wavy hair in black top; file title identifies her as Nithya Raman",
-   "file": "Nithya Raman, 2022.jpg",
-   "at": "2026-12-14T01:38:45+00:00"
-  },
-  "57dceb119b14d3c558dc": {
-   "ok": true,
-   "why": "Acrisure Stadium, the Steelers' home ground, with sign visible, named in the story.",
-   "file": "Acrisure Stadium with Fort Pitt Bridge in foreground, Pittsburgh, 2024-05-27.jpg",
-   "at": "2026-12-14T01:40:04+00:00"
-  },
-  "d4dc5293a307b186a4d4": {
-   "ok": false,
-   "why": "Architectural rendering of a White House ballroom building; not Grenell, and a rendering on current news.",
-   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
-   "at": "2026-12-14T02:13:06+00:00"
-  },
   "23941054796961589ca6": {
    "ok": true,
    "why": "The White House north side, the institution named in the story, with lawn and trees.",
@@ -8999,6 +8975,30 @@
    "why": "Hill Dickinson Stadium exterior with sign, Everton's ground where the match was played",
    "file": "Hill Dickinson Stadium (east face).jpg",
    "at": "2026-12-27T03:39:05+00:00"
+  },
+  "ef527d05b75c41389073": {
+   "ok": false,
+   "why": "Satellite view of the 2010 Deepwater Horizon spill in the Gulf of Mexico, not Hormuz.",
+   "file": "Deepwater Horizon oil spill - May 24, 2010 - with locator.jpg",
+   "at": "2026-12-27T06:01:54+00:00"
+  },
+  "9fdce39acbc0fd2f73a7": {
+   "ok": false,
+   "why": "Deepwater Horizon spill in the Gulf of Mexico, not the Strait of Hormuz.",
+   "file": "Deepwater Horizon Oil Spill Site.jpg",
+   "at": "2026-12-27T06:01:57+00:00"
+  },
+  "55bb8afbc0b6b41b8c4c": {
+   "ok": false,
+   "why": "Satellite view of 2010 Deepwater Horizon spill in Gulf of Mexico, not Strait of Hormuz",
+   "file": "Deepwater Horizon oil spill - May 24, 2010.jpg",
+   "at": "2026-12-27T06:02:00+00:00"
+  },
+  "19ad44fe8f945f962ca6": {
+   "ok": true,
+   "why": "Street beside Anfield stadium, Liverpool's home ground, matching the story's team.",
+   "file": "Anfield Road, Liverpool (12969738395).jpg",
+   "at": "2026-12-27T06:02:51+00:00"
   }
  },
  "days": {
@@ -9088,8 +9088,8 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 7,
-   "refused": 4,
+   "calls": 11,
+   "refused": 7,
    "error": 0
   }
  }

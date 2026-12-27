@@ -1,15 +1,4 @@
 {
- "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia": {
-  "at": "2026-12-26T05:49:54+00:00",
-  "first": "2026-12-26T05:49:54+00:00",
-  "headline": "Missiles hit Kyiv after 48-hour Christmas ceasefire ends, mayor says",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 10.54,
-  "dek": "Kyiv Mayor Vitali Klitschko urged residents to stay in shelters, and at least 11 people were reported injured.",
-  "person": "",
-  "company": ""
- },
  "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html": {
   "at": "2026-12-26T07:31:29+00:00",
   "first": "2026-12-26T06:56:29+00:00",
@@ -39,6 +28,17 @@
   "why": "select: skip topic 'kills at least 14'",
   "newsrooms": 4,
   "score": 9.48,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": {
+  "at": "2026-12-27T06:01:27+00:00",
+  "first": "2026-12-27T06:01:27+00:00",
+  "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 10.59,
   "dek": "",
   "person": "",
   "company": ""

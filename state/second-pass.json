@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T06:34:21+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T07:07:08+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T07:07:37+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T06:01:50+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T06:02:42+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
-   "headline": "Judge scrutinizes KKR's $250 million settlement over merger filings",
-   "claim": "C",
-   "text": "Judge scrutinizes KKR's $250 million merger settlement",
-   "why": "'merger settlement' misstates subject; source says settlement over merger filings.",
-   "verdict": "cover dropped",
-   "at": "2026-12-23T20:05:55+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
-   "headline": "Judge scrutinizes KKR's $250 million settlement over merger filings",
-   "claim": "H",
-   "text": "Judge scrutinizes KKR's $250 million settlement over merger filings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T20:05:55+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
    "headline": "Argentina offers tax breaks to draw AI data center investment",
@@ -3755,6 +3738,23 @@
    "text": "Coinbase says hackers used a bug to withdraw corporate funds",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-27T05:22:06+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "headline": "Hormuz attacks cause oil spills described as catastrophic",
+   "claim": "H",
+   "text": "Pollution settling on the seabed after the attacks in the Strait of Hormuz puts the food chain and commercial fish stocks at risk.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T06:01:50+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "headline": "Bears and Lions clinch NFL playoff spots",
+   "claim": "H",
+   "text": "Bears and Lions clinch NFL playoff spots",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T06:02:42+00:00"
   }
  ]
 }
