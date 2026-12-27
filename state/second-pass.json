@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T01:46:11+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T02:17:20+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T00:07:30+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261223/p27#a261223p27",
-   "headline": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine",
-   "claim": "H",
-   "text": "Much of the drone traffic ran through retail terminals, while the contract allows only military ones.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T17:44:58+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
-   "headline": "Encompass Design India H1 FY27 profit",
-   "claim": "H",
-   "text": "Encompass Design India H1 FY27 profit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T17:44:58+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "headline": "Arteta wants to minimise every risk",
@@ -3755,6 +3738,22 @@
    "why": "Source says they don't want to take risks, not none are taken.",
    "verdict": "line dropped",
    "at": "2026-12-26T22:52:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says a bug let hackers take corporate funds",
+   "claim": "H",
+   "text": "Coinbase says a bug let hackers take corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T00:07:30+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thailand-aims-to-cut-airport-waits-and-lift-tourism-revenue-to-108-billion-in-2027",
+   "headline": "Thailand sets $108 billion tourism revenue goal for 2027",
+   "claim": "H",
+   "text": "Thailand sets $108 billion tourism revenue goal for 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T00:07:30+00:00"
   }
  ]
 }
