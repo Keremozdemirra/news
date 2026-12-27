@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-27-0338-1",
+ "batch": "2026-12-27-0338",
+ "n": 1,
+ "created": "2026-12-27T03:38:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Electrolux says card details of 18,000 online shoppers may be exposed\n\nElectrolux · Business\n\nMalicious code on five Australian websites since 1 September may have compromised cards of approximately 18,000 customers. Electrolux found the malicious script on Christmas Day and shut its e-commerce operations after a potential breach.\n\nReported by The Guardian; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-27-0338-1\n\nSend this on if you bought from Electrolux's Australian websites.\n\n#electrolux #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+  "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+ ],
+ "headlines": [
+  "Electrolux says card details of 18,000 online shoppers may be exposed"
+ ],
+ "share_for": "if you bought from Electrolux's Australian websites",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.907,
+ "figure": "",
+ "company": "Electrolux",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Electrolux appliance",
+ "orgs": [
+  "Electrolux"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Malicious code on five Australian websites since 1 September may have compromised cards of approximately 18,000 customers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Electrolux found the malicious script on Christmas Day and shut its e-commerce operations after a potential breach.",
+ "supported": "9b22ac8c44f1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-27T01:41:29+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-27T01:57:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "18,000",
+    "quote": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "18,000",
+    "quote": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+  "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-27T03:38:29+00:00",
+ "story": ""
+}

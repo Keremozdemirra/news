@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-27-0339-1",
+ "batch": "2026-12-27-0339",
+ "n": 1,
+ "created": "2026-12-27T03:39:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Hill Dickinson Stadium (east face).jpg",
+   "credit": "Photo: Dgp4004, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dgp4004",
+    "licence": "CC0",
+    "file": "Hill Dickinson Stadium (east face).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_%28east_face%29.jpg",
+    "title": "Hill Dickinson Stadium (east face)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sunderland beat Everton 2-0 away and move four points clear of relegation zone\n\nSunderland, David Moyes · Sport\n\nThe game was Moyes' 600th in charge of Everton. Some Everton supporters joined Sunderland fans in chanting \"sacked in the morning\" at Moyes, who oversaw Sunderland's relegation from the Premier League in 2017.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-27-0339-1\n\nSend this on if you follow Everton or Sunderland.\n\n#sunderland #davidmoyes #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+ ],
+ "headlines": [
+  "Sunderland beat Everton 2-0 away and move four points clear of relegation zone"
+ ],
+ "cover": "Sunderland beat Everton 2-0, four clear of relegation",
+ "share_for": "if you follow Everton or Sunderland",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Hill Dickinson Stadium (east face).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Hill Dickinson Stadium (east face).jpg",
+ "score": 7.444,
+ "figure": "2-0",
+ "company": "Sunderland",
+ "ticker": null,
+ "person": "David Moyes",
+ "person_role": "Scottish football manager, Everton",
+ "image_query": "Hill Dickinson Stadium",
+ "orgs": [],
+ "venue": "Hill Dickinson Stadium",
+ "logo_names": [],
+ "dek": "Nilson Angulo and Noah Sadiki scored one in each half as Everton manager David Moyes lost a third straight league game.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The game was Moyes' 600th in charge of Everton. Some Everton supporters joined Sunderland fans in chanting \"sacked in the morning\" at Moyes, who oversaw Sunderland's relegation from the Premier League in 2017.",
+ "supported": "21666283db62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-26T17:11:51+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-26T22:37:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report"
+ ],
+ "credit": "Photo: Dgp4004, CC0, via Wikimedia Commons",
+ "credit_file": "Hill Dickinson Stadium (east face).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dgp4004",
+  "licence": "CC0",
+  "file": "Hill Dickinson Stadium (east face).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_%28east_face%29.jpg",
+  "title": "Hill Dickinson Stadium (east face)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-27T03:39:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

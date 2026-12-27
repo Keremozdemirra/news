@@ -1,17 +1,5 @@
 {
  "cache": {
-  "1c4f4137e44cb439dde8": {
-   "ok": true,
-   "why": "Exterior of a Bank of Japan branch building, the institution's own premises.",
-   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
-   "at": "2026-12-14T01:03:04+00:00"
-  },
-  "344118e3c913311f68e5": {
-   "ok": true,
-   "why": "Headshot of an older man, file title identifies him as Paul Martin, the story's subject.",
-   "file": "Paul Martin in 2011 crop (headshot).jpg",
-   "at": "2026-12-14T01:38:01+00:00"
-  },
   "5bd98f9627a3f32212f7": {
    "ok": false,
    "why": "Portrait of Pam Bondi, a US official; story is about Bondi Beach, Australia, so only the name matches.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial Tel Aviv skyline and Ayalon highway; generic cityscape, no police or protest visible.",
    "file": "Ayalon Highway, Tel Aviv.jpg",
    "at": "2026-12-27T02:28:01+00:00"
+  },
+  "3a214f7cb2b2c19320b1": {
+   "ok": true,
+   "why": "Bunnings Warehouse store with its signage, seen across a roundabout and road.",
+   "file": "Bunnings Warehouse Darwin.jpg",
+   "at": "2026-12-27T03:38:09+00:00"
+  },
+  "8791250c1c9c28fe77ca": {
+   "ok": true,
+   "why": "Hill Dickinson Stadium exterior with sign, Everton's ground where the match was played",
+   "file": "Hill Dickinson Stadium (east face).jpg",
+   "at": "2026-12-27T03:39:05+00:00"
   }
  },
  "days": {
@@ -9088,7 +9088,7 @@
    "error": 0
   },
   "2026-12-27": {
-   "calls": 5,
+   "calls": 7,
    "refused": 4,
    "error": 0
   }

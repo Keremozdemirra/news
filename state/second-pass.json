@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-24T04:09:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-24T04:48:30+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-24T05:23:37+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T03:37:49+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-27T03:38:57+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-   "headline": "Trump set to sign farm bill that delays SNAP cuts",
-   "claim": "H",
-   "text": "Trump set to sign farm bill that delays SNAP cuts",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:54:11+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "headline": "Palo Alto Networks says it will buy Terra Security",
-   "claim": "H",
-   "text": "Palo Alto Networks plans to buy Terra Security so organizations can patch flaws before attackers using AI exploit them.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T18:54:11+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "headline": "Argentina approves tax incentives for AI data center investment",
-   "claim": "H",
-   "text": "Argentina approves tax incentives for AI data center investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:54:11+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/",
-   "headline": "Egypt's poverty rate rises to 36.6% in 2023/2024 from 33.5%",
-   "claim": "H",
-   "text": "Egypt's poverty rate rises to 36.6% in 2023/2024 from 33.5%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-23T18:54:11+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-   "headline": "Security separates Jake Paul and Cedric Doumbe at Dubai weigh-in",
-   "claim": "H",
-   "text": "Doumbe rushed at Paul and the two shoved each other before their Christmas Eve cruiserweight fight in Dubai.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-23T18:56:37+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "headline": "Arteta wants to minimize every risk with Saka's return",
@@ -3755,6 +3713,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-27T03:03:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+   "headline": "Electrolux says card details of 18,000 online shoppers may be exposed",
+   "claim": "C",
+   "text": "Electrolux says 18,000 customers' cards may be exposed",
+   "why": "drops 'online' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T03:37:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "claim": "C",
+   "text": "China industrial profits rise 14.8% in first 11 months",
+   "why": "drops '2026' period from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-27T03:37:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+   "headline": "Coinbase says hackers exploited a bug to steal corporate funds",
+   "claim": "H",
+   "text": "Coinbase says hackers exploited a bug to steal corporate funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T03:37:49+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+   "headline": "Bunnings warns all online customers their data may have been accessed",
+   "claim": "H",
+   "text": "Bunnings emailed every customer who shopped online after a breach found earlier this month, which suggests it may be bigger than first believed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-27T03:37:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "claim": "H",
+   "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-27T03:37:49+00:00"
   }
  ]
 }
