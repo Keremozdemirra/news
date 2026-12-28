@@ -75,6 +75,16 @@ class Metadata(unittest.TestCase):
         self.assertLessEqual(len(SH.description(p, CREDIT).encode("utf-8")), 5000)
 
 
+class RateDate(unittest.TestCase):
+    def test_a_rate_not_yet_in_force_is_not_called_unchanged(self):
+        from datetime import date
+        m = {"dfr": {"value": 2.75, "since": "2026-12-23"}, "series": {}}
+        row = lambda day: next(r for r in desk._close_rows(m, day)[2] if r[0] == "ECB deposit rate")
+        self.assertEqual(row(date(2026, 12, 18))[2:], ("set", "from 23 Dec"))
+        self.assertEqual(row(date(2026, 12, 23))[2:], ("set", "today"))
+        self.assertEqual(row(date(2026, 12, 28))[2:], ("unchanged", "since 23 Dec"))
+
+
 class TitleGate(unittest.TestCase):
     """2026-11-30: a named subject and what happened, 31 to 58 characters, cut at a word; the claim when it fits."""
 
