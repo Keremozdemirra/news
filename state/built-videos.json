@@ -569,5 +569,105 @@
     }
    ]
   }
+ },
+ "2026-12-28-0023-2": {
+  "file": "2026-12-28-0853-trial-2026-12-28-0023-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-28T08:56:58+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.99,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 0.75,
+    "parts": {
+     "importance": 1.65,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: EXECUTOR, Public domain, via Wikimedia Commons"
+   ],
+   "credit": "Photo: EXECUTOR, Public domain, via Wikimedia Commons",
+   "beats": [
+    [
+     0.0,
+     3.6,
+     0
+    ],
+    [
+     3.6,
+     7.63,
+     4
+    ],
+    [
+     7.63,
+     10.68,
+     0
+    ],
+    [
+     10.68,
+     13.75,
+     5
+    ],
+    [
+     13.75,
+     16.99,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "card:That's the call for 2027",
+    "photo:pic0.jpg",
+    "card:Easing upward pressure on bond yields",
+    "card:Is also expected to help drive those gains"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Tokyo Stock Exchange.JPG",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Tokyo Stock Exchange.JPG",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }

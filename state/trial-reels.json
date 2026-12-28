@@ -4922,7 +4922,7 @@
    "permalink": "https://www.instagram.com/reel/DhP5tQEB0LH/",
    "published": "2026-12-22T11:03:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T22:38:32+00:00"
+   "metrics_at": "2026-12-28T08:57:09+00:00"
   },
   {
    "id": "2026-12-22-1317-trial-2026-12-22-0746-2",
@@ -5640,7 +5640,7 @@
    "permalink": "https://www.instagram.com/reel/DhU5lAUp5pz/",
    "published": "2026-12-24T09:38:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T20:10:57+00:00"
+   "metrics_at": "2026-12-28T08:57:09+00:00"
   },
   {
    "id": "2026-12-24-2006-trial-2026-12-24-1959-1",
@@ -5721,7 +5721,7 @@
    "permalink": "https://www.instagram.com/reel/DhWB-LmhDBC/",
    "published": "2026-12-24T20:10:57+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T22:38:32+00:00"
+   "metrics_at": "2026-12-28T08:57:09+00:00"
   },
   {
    "id": "2026-12-24-2233-trial-2026-12-24-2222-1",
@@ -6276,7 +6276,79 @@
    "mode": "normal",
    "media_id": "18461796265125269",
    "permalink": "https://www.instagram.com/reel/Dhe1BVcBBO2/",
-   "published": "2026-12-28T06:11:01+00:00"
+   "published": "2026-12-28T06:11:01+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-28T08:57:09+00:00"
+  },
+  {
+   "id": "2026-12-28-0853-trial-2026-12-28-0023-2",
+   "post": "2026-12-28-0023-2",
+   "built": "2026-12-28T08:53:15+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 0.75,
+    "parts": {
+     "importance": 1.65,
+     "audience": 1.6,
+     "pictures": -2.5
+    },
+    "threshold": 7.5,
+    "left": 11,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Japan stocks expected to rise again in 2027 on policy support\n\nBloomberg expects the rally to reach beyond a small group of artificial intelligence-linked shares. Easing upward pressure on bond yields is expected to help drive the gains.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-0023-2\nPhoto: EXECUTOR, Public domain, via Wikimedia Commons. Archive photo from before this event. Voice: AI.\n\nSend this on if you invest in Japanese stocks.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+   "seconds": 16.99,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 16.99,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.6,
+      0
+     ],
+     [
+      3.6,
+      7.63,
+      4
+     ],
+     [
+      7.63,
+      10.68,
+      0
+     ],
+     [
+      10.68,
+      13.75,
+      5
+     ],
+     [
+      13.75,
+      16.99,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:That's the call for 2027",
+     "photo:pic0.jpg",
+     "card:Easing upward pressure on bond yields",
+     "card:Is also expected to help drive those gains"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-28T08:57:09+00:00",
+   "mode": "normal",
+   "media_id": "17954565939376490",
+   "permalink": "https://www.instagram.com/reel/DhfICP4CarT/",
+   "published": "2026-12-28T08:57:09+00:00"
   }
  ],
  "set_aside": {
