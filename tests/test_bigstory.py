@@ -1,11 +1,12 @@
 """A story of the day's size reaches every channel (aidaily/bigstory.py). 28 Dec 2026: the US strike on Cuba, 10.9 and four newsrooms
 in eight minutes, went to the website only: no Instagram slot had begun, the picture search found nothing, a type card is sent nowhere."""
 import json
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
-from aidaily import bigstory, covers, desk, entities, liveness, metaguard, photoeye, platforms, shorts, trialreel as TR
+from aidaily import autoshort, bigstory, covers, desk, entities, footage, newsshort, liveness, metaguard, photoeye, platforms, shorts, trialreel as TR
 from test_desk import Tmp, story
 from test_platforms import Env, post
 from test_trialreel import Env as TrialEnv, at
@@ -101,16 +102,20 @@ class Pictures(On):
             self.assertEqual((row["photo_file"], row["photo_kind"]), ("T.jpg", "person"))
 
 
-class TextChannels(On):
-    def test_a_big_story_without_a_picture_goes_to_the_text_channels_only(self):
+class Channels(On):
+    def test_a_big_story_without_a_picture_is_offered_to_no_channel(self):
+        """Owner, 2 Dec 2026: no post without a visual. It stays on the site and the health check names it (class Alarm)."""
         self.stored(bare())
-        sent = []
-        with mock.patch.object(desk, "cross_post", side_effect=lambda p, path, f=None, names=None: sent.extend(names)):
+        with mock.patch.object(desk, "cross_post") as cross:
             desk.web_social()
-        self.assertEqual(sorted(sent), sorted(desk.WEB_SOCIAL))
-        self.assertFalse(desk.social_allowed(bare()))                                   # Instagram, Facebook and video still refuse it
-        self.assertFalse(desk.text_only(bare(score=9)))
-        self.assertFalse(desk.text_only(bare(topic="Sport", score=10.9)))               # any other block still holds
+        self.assertEqual(cross.call_count, 0)
+        row = bare()
+        with mock.patch.object(desk, "note_blocked") as blocked:
+            desk.cross_post(row, Path("post.json"), names=list(platforms.NAMES))
+        self.assertEqual((blocked.call_count, row.get("platforms")), (1, None))
+        self.assertFalse(desk.social_allowed(bare()))
+        with mock.patch.object(metaguard, "ig_over_cap", return_value=False), mock.patch.object(desk, "feed_room", return_value=1):
+            self.assertEqual(desk.fill_feed_slot(), "")
 
     def test_no_slot_lane_or_daily_count_keeps_it_off_but_the_same_story_twice_does(self):
         with mock.patch.dict(desk.CONFIG, {"platform_daily_max": {"threads": 0}, "platform_topics": {"threads": ["Tech"]}}):
@@ -180,6 +185,30 @@ class TrialReels(TrialEnv):
         with on(), mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), \
                 mock.patch.object(desk, "growth", return_value=False):
             self.assertEqual(TR.candidates(TR._state(), at(12))[0]["id"], "big-1")
+
+
+class NoEmptyOpening(On):
+    """A big story stays a Short and trial Reel candidate without a card picture: the build finds its own, or makes nothing."""
+
+    def refused(self, pictures, build):
+        with mock.patch.object(autoshort.shutil, "which", return_value="/usr/bin/ffmpeg"), \
+                mock.patch.object(autoshort, "script_for", return_value=["Trump says the strike is over.", "Cuba has not answered."]), \
+                mock.patch.object(autoshort, "gather", return_value=pictures), \
+                mock.patch.object(autoshort, "clip_with_sound", return_value=(None, None)), \
+                mock.patch.object(footage, "main_people", return_value=["Donald Trump"]), \
+                mock.patch.object(autoshort, "portrait_of", return_value="Somebody Else"), \
+                mock.patch.object(TR, "caption_for", return_value="c"), mock.patch.object(newsshort, "build") as render:
+            with self.assertRaisesRegex(shorts.PostRefused, "no picture of the story"):
+                build()
+        self.assertEqual(render.call_count, 0)
+
+    def test_neither_is_made_with_no_picture_or_on_the_plain_ground(self):
+        portrait = {"kind": "person", "name": "Somebody Else.jpg", "who": "Somebody Else", "path": "x.jpg"}
+        for pictures in ([], [portrait]):     # none found; only another person's face, which would open on a plain ground
+            out = Path(tempfile.mkdtemp()) / "x.mp4"
+            self.refused(pictures, lambda: autoshort.build(bare(), out, fetch=False, narrate=False))
+            self.refused(pictures, lambda: TR.build(out=out, post=bare(), narrate=False))
+            self.assertFalse(out.exists())
 
 
 class Alarm(On):

@@ -1199,7 +1199,8 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         pics = checked_pictures(post, gather(post, tmp, fetch, texts=sentences), tmp)
-        if not pics:
+        # a story whose card has no picture never opens on the plain ground either (owner, 2 Dec 2026: no post without a visual)
+        if not pics or (pics[0].get("kind") == "ground" and any(b.startswith("no visual:") for b in desk.social_blocks(post))):
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
         plan, silent_path, silent_spec = {}, False, None
         if speak_fn is not None or sound is not None:

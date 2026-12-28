@@ -4044,15 +4044,6 @@ def _big_rows():
     return [(p, path) for p, path in posts() if bigstory.is_big(p)]
 
 
-def text_only(post):
-    """A big story whose only fault is that its card has no picture: the text channels (WEB_SOCIAL) take the designed card."""
-    if not bigstory.has_place(post):
-        return False
-    blocks = list(social_blocks(post))
-    from . import qa as QA
-    return bool(blocks) and all(b.startswith("no visual:") for b in blocks) and not QA.block(post)
-
-
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -5061,13 +5052,10 @@ def cross_post(post, path, factories=None, names=None):
     A stored result means done for good. A marker without a result means a send may have gone out, so a person
     looks; it is never retried here, which is what keeps a platform from showing the post twice."""
     from . import platforms
-    names = names or platforms.NAMES
     if not social_allowed(post):
-        names = [n for n in names if n in WEB_SOCIAL] if text_only(post) else []
-        if not names:
-            note_blocked(post, "cross-post")
-            return
-    for name in names:
+        note_blocked(post, "cross-post")
+        return
+    for name in names or platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name):
             continue
         slot = post.setdefault("platforms", {}).get(name, {})
@@ -5285,7 +5273,7 @@ def web_social(factories=None):
     if not names:
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST
-           and (social_allowed(p) or text_only(p))]
+           and social_allowed(p)]
     # a fresh story kept off every platform says why in the log (its page held back, its words, its topic), not only that it is missing
     for p, _ in posts():
         if (p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and (_stamp(p.get("published", "")) or cut) > cut
