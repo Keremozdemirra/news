@@ -1,11 +1,5 @@
 {
  "cache": {
-  "8b9c38106e1ce61002f4": {
-   "ok": true,
-   "why": "The Berlaymont building in Brussels, the European Commission's headquarters, with EU flags.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-14T11:32:24+00:00"
-  },
   "df25a5bc3536ffe9f425": {
    "ok": true,
    "why": "A Walmart sign on a pole, the company named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "New York Stock Exchange entrance with flag; story is about defense companies, not the exchange itself.",
    "file": "New York Stock Exchange Entrance.jpg",
    "at": "2026-12-28T17:28:28+00:00"
+  },
+  "8358088f1b30b9d1d660": {
+   "ok": true,
+   "why": "Official portrait of a suited man, file title identifies Vladimir Putin, the named subject.",
+   "file": "Vladimir Putin - 2012.jpg",
+   "at": "2026-12-28T18:34:34+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 50,
+   "calls": 51,
    "refused": 23,
    "error": 0
   }

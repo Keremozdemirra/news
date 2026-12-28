@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-28-1835-1",
+ "batch": "2026-12-28-1835",
+ "n": 1,
+ "created": "2026-12-28T18:35:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vladimir Putin - 2012.jpg",
+   "credit": "Photo: Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Russian Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Vladimir Putin - 2012.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_-_2012.jpg",
+    "title": "Vladimir Putin - 2012",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Putin admits a Russian cruise missile strayed into Finland\n\nVladimir Putin · World\n\nRussian President Vladimir Putin says a technical malfunction sent the cruise missile, shot down in Finland, into the country's airspace. The projectile entered Finland on December 23 and went deep into NATO territory.\n\nEarlier on BoardRead: On 14 Dec: Putin tells G20 by video that the Ukraine war is not an invasion.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-1835-1\n\n#putin #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+  "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Putin admits a Russian cruise missile strayed into Finland"
+ ],
+ "cover": "Putin admits Russian missile strayed into Finland",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Vladimir Putin - 2012.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vladimir Putin - 2012.jpg",
+ "score": 8.021,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Vladimir Putin",
+ "person_role": "Russian president",
+ "image_query": "cruise missile",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Russian President Vladimir Putin says a technical malfunction sent the cruise missile, shot down in Finland, into the country's airspace.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The projectile entered Finland on December 23 and went deep into NATO territory. The FT says it was supposedly bound for Ukraine.",
+ "supported": "891c7d271d93",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T15:23:45+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-28T17:37:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-14-1924-5/",
+  "ref": "2026-12-14-1924-5",
+  "text": "On 14 Dec: Putin tells G20 by video that the Ukraine war is not an invasion."
+ },
+ "source_urls": [
+  "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault"
+ ],
+ "credit": "Photo: Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Vladimir Putin - 2012.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Russian Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Vladimir Putin - 2012.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_-_2012.jpg",
+  "title": "Vladimir Putin - 2012",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T18:35:27+00:00",
+ "story": ""
+}

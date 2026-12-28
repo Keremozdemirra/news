@@ -1,19 +1,4 @@
 {
- "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack": {
-  "at": "2026-12-27T17:37:13+00:00",
-  "n": 2,
-  "why": "same event as story 0"
- },
- "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live": {
-  "at": "2026-12-27T17:38:21+00:00",
-  "n": 1,
-  "why": "linkedin_post: stock verb 'casts doubt', does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-for-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/": {
-  "at": "2026-12-27T18:14:08+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences": {
   "at": "2026-12-27T18:47:51+00:00",
   "n": 2,
@@ -328,5 +313,30 @@
   "at": "2026-12-28T17:28:52+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml": {
+  "at": "2026-12-28T18:35:10+00:00",
+  "n": 5,
+  "why": "repeats recent headline R16"
+ },
+ "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html": {
+  "at": "2026-12-28T18:35:10+00:00",
+  "n": 2,
+  "why": "does not fit its slot"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": {
+  "at": "2026-12-28T18:35:10+00:00",
+  "n": 1,
+  "why": "headline: two stories in one (two actions joined by \"and\": 'AI agents on AWS'), does not fit its slot, not relevant to t"
+ },
+ "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/": {
+  "at": "2026-12-28T18:36:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/": {
+  "at": "2026-12-28T18:36:09+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
