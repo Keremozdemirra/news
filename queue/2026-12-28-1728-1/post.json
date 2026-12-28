@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-28-1728-1",
+ "batch": "2026-12-28-1728",
+ "n": 1,
+ "created": "2026-12-28T17:28:35+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US markets dip as defense stocks outperform\n\nLockheed Martin, Northrop Grumman and RTX see slight gains as the broader market drops. Geopolitical tensions and the Cuba military strike accompany the drop, Al Jazeera reports.\n\nReported by Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-28-1728-1\n\nSend this on if you hold US stocks or defense shares.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+ ],
+ "headlines": [
+  "US markets dip as defense stocks outperform"
+ ],
+ "share_for": "if you hold US stocks or defense shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.161,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [
+  "Lockheed Martin",
+  "Northrop Grumman",
+  "RTX"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lockheed Martin, Northrop Grumman and RTX see slight gains as the broader market drops.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Geopolitical tensions and the Cuba military strike accompany the drop, Al Jazeera reports.",
+ "supported": "06aca52be02c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-28T16:35:06+00:00"
+  ]
+ ],
+ "consequence": "Investors in defense contractors see gains while holders of the wider US market see losses.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T17:28:35+00:00",
+ "story": ""
+}

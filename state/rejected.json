@@ -1,14 +1,4 @@
 {
- "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss": {
-  "at": "2026-12-27T17:02:46+00:00",
-  "n": 2,
-  "why": "repeats recent headline R18"
- },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-steelers-panthers-49ers-chiefs-nfl-week-16/": {
-  "at": "2026-12-27T17:03:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack": {
   "at": "2026-12-27T17:37:13+00:00",
   "n": 2,
@@ -260,9 +250,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
-  "at": "2026-12-28T15:38:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R29"
+  "at": "2026-12-28T17:28:29+00:00",
+  "n": 5,
+  "why": "repeats recent headline R32"
  },
  "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action": {
   "at": "2026-12-28T16:13:58+00:00",
@@ -318,5 +308,25 @@
   "at": "2026-12-28T16:48:30+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+  "at": "2026-12-28T17:28:29+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss": {
+  "at": "2026-12-28T17:28:29+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/darian-mensah-miami-return-2027-season-nfl-draft-nil-payday/": {
+  "at": "2026-12-28T17:28:52+00:00",
+  "n": 1,
+  "why": "headline: drops the source's hedge ('Will Darian Mensah return to Miami? Why looming NIL payday may keep star QB with Ca"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-giants-vs-lions-nfl-week-16-monday-night-football/": {
+  "at": "2026-12-28T17:28:52+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
