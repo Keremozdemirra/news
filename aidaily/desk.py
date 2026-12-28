@@ -2090,7 +2090,7 @@ def audit(post):
 PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
 
 
-def swap_photo(post, path, chosen=None, more=None):
+def swap_photo(post, path, chosen=None, more=None, refused=None):
     """True when the post's refused photo was replaced: covers.cover_photo (the picker's own rules: wire and handout files, edited
     composites, namesakes, other faces, licences, relevance) finds another picture of the story's subject, never the refused file;
     the post with that picture passes the whole audit; its card images are drawn again with it (restyle.redraw). The post is
@@ -2101,31 +2101,42 @@ def swap_photo(post, path, chosen=None, more=None):
     from . import covers, photometa, restyle
     img = MEDIA / post["id"]
     old = post.get("photo_file", "")
-    if not old or (post.get("layout") or "photo") in restyle.NOT_REDRAWABLE:
+
+    def no(why, passing=False):
+        """Says why, and tells the caller whether another run could know better (`passing`)."""
+        print(f"{post.get('id')}: picture not swapped: {why}")
+        if refused is not None:
+            refused.append((why, passing))
         return False
+
+    if not old or (post.get("layout") or "photo") in restyle.NOT_REDRAWABLE:
+        return no(f"layout {post.get('layout')!r} cannot be drawn from the record" if old else "the record names no photo")
     ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
            "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
            "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
     try:
         found = chosen or covers.cover_photo(ask, avoid={old})
     except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
-        print(f"{post['id']}: no other photo: {str(e)[:120]}")
-        return False
+        return no(f"the search failed: {str(e)[:120]}", True)
     if not found or found[2] == old:
-        return False
+        return no("no other picture of its subject")
     ph, credit, file_, kind = found
     meta = photometa.build(file_, credit)
     if not meta or not credit:
-        return False
+        return no(f"{file_!r} has no creator and licence to record")
     trial = json.loads(json.dumps(post))
     trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta, photos=[])
-    for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried"):
+    for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried", "photo_truth"):
         trial.pop(k, None)
     trial.update(more or {})
     if ask.get("_leader"):
         trial["leader"] = ask["_leader"]
-    if audit(trial):
-        return False
+    # Commons read for the new file, as at the build (photometa.seal): a live run's audit refuses a picture nobody checked
+    photometa.seal(trial)
+    if photometa.live() and file_ not in (trial.get("photo_truth") or {}).get("files", {}):
+        return no(f"Commons did not answer for {file_!r}", True)
+    if problems := audit(trial):
+        return no(f"audit of the post with {file_!r}: {'; '.join(problems)[:300]}")
     kept = (img / "photo.jpg").read_bytes() if (img / "photo.jpg").exists() else None
     try:
         R.thumb(Path(ph), img / "photo.jpg", PHOTO_MAX, quality=92)
@@ -2134,13 +2145,16 @@ def swap_photo(post, path, chosen=None, more=None):
         if not ok and "logos are not in the cache" in why:
             trial.update(logo_names=[], logo_meta=[])
             ok, why = RS.redraw(trial, path)
+        passing = False
     except Exception as e:  # noqa: BLE001
-        ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
-    if not ok or audit(trial):
+        ok, why, passing = False, f"{type(e).__name__}: {str(e)[:120]}", True
+    if ok:
+        photometa.seal(trial, img)   # the drawn photo.jpg's own hash, and the meta of the photos the redraw put on the record
+        why = "; ".join(audit(trial))[:300]
+    if not ok or why:
         if kept is not None:
             (img / "photo.jpg").write_bytes(kept)
-        print(f"{post['id']}: the other photo {file_!r} was not used ({why or 'audit'})")
-        return False
+        return no(f"the other photo {file_!r} was not used ({why or 'audit'})", passing)
     trial["render_version"] = R.T.RENDER_VERSION
     trial["photo_swapped"] = {"was": old, "now": file_, "at": now().isoformat(timespec="seconds")}
     post.clear()
@@ -2173,15 +2187,21 @@ def redo_pictures():
             photo = E.CACHE / E.cache_name(row["file"])
             E.CACHE.mkdir(parents=True, exist_ok=True)
             E.download_photo(photo, info, row["file"])
-            swapped = swap_photo(post, path, chosen=(photo, credit, row["file"], row["kind"]), more=row.get("set"))
-        except Exception as e:  # noqa: BLE001
+            refused = []
+            swapped = swap_photo(post, path, chosen=(photo, credit, row["file"], row["kind"]), more=row.get("set"), refused=refused)
+            passing = any(p for _, p in refused)
+        except ValueError as e:  # the licence check
+            print(f"{pid}: picture not redone: {str(e)[:120]}")
+            swapped, passing = False, False
+        except Exception as e:  # noqa: BLE001  a busy host or a lost connection: the next run asks again
             print(f"{pid}: picture not redone: {type(e).__name__}: {str(e)[:120]}")
-            swapped = False
-        row["tries"] = row.get("tries", 0) + 1
+            swapped, passing = False, True
+        if not passing:
+            row["tries"] = row.get("tries", 0) + 1
         if swapped:
             _save(path, post)
             done.append(pid)
-        if swapped or row["tries"] >= 3:
+        if swapped or row.get("tries", 0) >= 3:
             rows.pop(pid)
     if todo.exists():
         _save(todo, rows)
