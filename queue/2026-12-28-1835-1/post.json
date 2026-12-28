@@ -63,13 +63,15 @@
  "dek": "Russian President Vladimir Putin says a technical malfunction sent the cruise missile, shot down in Finland, into the country's airspace.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
- "body": "The projectile entered Finland on December 23 and went deep into NATO territory. The FT says it was supposedly bound for Ukraine.",
+ "body": "The projectile entered Finland on December 23 and went deep into NATO territory. The FT says it was supposedly bound for Ukraine. Putin telephoned Finland's President Alexander Stubb on Monday, and Stubb says Putin apologised.",
  "supported": "891c7d271d93",
  "by_source": [],
  "so_what": "",
  "sources": [
   "Financial Times",
-  "Bloomberg"
+  "Bloomberg",
+  "CBC News",
+  "Yle"
  ],
  "coverage": [
   [
@@ -92,7 +94,9 @@
  },
  "source_urls": [
   "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-  "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault"
+  "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+  "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+  "https://yle.fi/a/74-20263911"
  ],
  "credit": "Photo: Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Vladimir Putin - 2012.jpg",

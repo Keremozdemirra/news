@@ -228,5 +228,21 @@
    "refute": "Looked for a later report that lowers or withdraws the count: Reuters as carried by The Straits Times and Investing.com (27 Dec) and China Daily (28 Dec) surfaced none.",
    "at": "2026-12-28T23:23:12+00:00"
   }
+ },
+ {
+  "id": "2026-12-28-1835-1",
+  "time": "2026-12-28T23:24:30+00:00",
+  "wrong": "The article left out that Putin telephoned Finland's president about the missile and, as the president says, apologised.",
+  "right": "Putin telephoned Finland's President Alexander Stubb on Monday, and Stubb says Putin apologised.",
+  "checked": {
+   "sources": [
+    "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+    "https://yle.fi/a/74-20263911",
+    "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+   ],
+   "latest": "CBC News and Yle, 28 Dec 2026: President Stubb says Putin telephoned him and apologised. The Finnish President's office reports the call and the technical malfunction. Read on 29 Dec 2026.",
+   "refute": "Looked for an apology in the Finnish President's statement and for a denial: the statement reports the call and the malfunction and does not use the word, so the article attributes it to Stubb.",
+   "at": "2026-12-28T23:24:30+00:00"
+  }
  }
 ]
