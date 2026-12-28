@@ -111,6 +111,7 @@ NAME = "BoardRead"
 TAGLINE = "BoardRead: business and world news"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
+OG_SIDE = 600  # the widest a face photo stands beside the headline
 PER = 20  # articles on one listing page
 # Order of the section bar and of the blocks on the front page.
 TOPICS = {
@@ -1102,8 +1103,16 @@ def card_html(p, photo=None):
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 500, 600, 800))
     m = PHOTOS.get(p.get("id"), {})
     dims = m.get("dim") or (focus.jpeg_size(photo) if photo else None) or (960, 640)
-    img = ""
-    if photo:
+    img = side = ""
+    # a face never goes full bleed here: the 1.91:1 window and the headline over it cut heads off (Gates and Putin, 28 Dec 2026).
+    # The photo stands beside the headline at its full height, so only its sides can be trimmed
+    if photo and m.get("face"):
+        col = min(OG_SIDE, round(OG_H * dims[0] / dims[1]))
+        pos = focus.object_position(m.get("focus") or focus.PRIOR_PORTRAIT, dims, col / OG_H)
+        img = f'<img class="side" src="file://{photo}" style="width:{col}px;object-position:{pos}">'
+        size = 72 if len(head) <= 40 else 62 if len(head) <= 60 else 52 if len(head) <= 85 else 44 if len(head) <= 110 else 38
+        side = f"h1{{right:{col + 40}px}}.u{{right:auto;left:56px}}.fade,.top{{display:none}}"
+    elif photo:
         pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, dims, OG_W / OG_H)
         k = max(OG_W / dims[0], OG_H / dims[1])
         if k <= 1.6:
@@ -1123,7 +1132,8 @@ def card_html(p, photo=None):
 .mark{{position:absolute;left:56px;top:40px;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK};text-shadow:0 2px 12px rgba(0,0,0,.45)}}
 h1{{position:absolute;left:56px;right:56px;bottom:72px;font:800 {size}px/1.04 {T.SANS};letter-spacing:{T.HEAD_TRACK};text-wrap:balance;max-height:{OG_H - 190}px;
 display:flex;align-items:flex-end}}
-.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}</style>
+.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}
+.side{{position:absolute;right:0;top:0;height:100%;object-fit:cover}}{side}</style>
 <body>{img}<div class="fade"></div><div class="top"></div><div class="mark">boardread.</div><h1><span>{T.t(head)}</span></h1><div class="u">boardread.news</div></body>"""
 
 
