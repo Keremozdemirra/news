@@ -3890,6 +3890,118 @@ def photo_less_text(post):
 
 VISUAL_KINDS = ("person", "company", "place", "venue", "name", "object")
 
+# A story the site carries without a picture is asked about again on later runs: Commons answers "too busy" for a minute at
+# a time, and a picture that did not come then comes an hour later (28 Dec 2026: the strike on Cuba had none all day).
+LATE_AFTER_HOURS = (0, 1, 3, 9, 24)   # the wait before the first to the fifth try
+LATE_DAYS = 3                          # older stories have left the front page
+LATE_PER_RUN = 6                       # stories asked about in one run, the biggest first
+BIG_LATE_HOURS = 6                     # a big story's late picture still takes it to the channels this long after it was written
+
+
+def _picture_less(p):
+    """True for a story on the site with no picture there (site.shows_photo, or no photo.jpg beside it)."""
+    from . import site
+    return not (p.get("photo_file") and (MEDIA / p["id"] / "photo.jpg").exists() and site.shows_photo(p))
+
+
+def late_pictures(t=None):
+    """Gives the website a picture for recent stories still without one, and returns their ids. The same picker and rules as
+    at build time (covers.cover_photo), then the whole audit again. Only the page changes, except for a big story still
+    waiting for its picture (_card_from_late_picture): every other card, tier and record of what was sent stays, so
+    card_photo_less still keeps the post out of every feed it was out of."""
+    from . import covers, entities, photometa, site
+    t = t or now()
+    done = []
+    with entities.keep_answers(STATE / "pictures.json") as answers, entities.photo_clock():
+        tries = answers.setdefault("tries", {})
+        cut = (t - timedelta(days=LATE_DAYS)).isoformat()
+        rows = [(p, path) for p, path in posts()
+                if not p.get("kind") and p.get("status") in ("web", "published") and p.get("published", "") > cut and _picture_less(p)]
+        ids = {p["id"] for p, _ in rows}
+        for gone in [i for i in tries if i not in ids]:
+            del tries[gone]
+        asked = 0
+        for post, path in sorted(rows, key=lambda r: (-(r[0].get("score") or 0), r[0]["id"])):
+            n, last = tries.get(post["id"], (0, ""))
+            if asked >= LATE_PER_RUN or entities.search_over():
+                break
+            if n >= len(LATE_AFTER_HOURS) or (last and datetime.fromisoformat(last) + timedelta(hours=LATE_AFTER_HOURS[n]) > t):
+                continue
+            asked += 1
+            try:
+                got = _late_picture(post, covers, photometa, site)
+            except Exception as e:  # noqa: BLE001  one story's failed lookup never stops the others
+                print(f"{post['id']}: late picture: {type(e).__name__}: {str(e)[:120]}")
+                got = False
+            if got:
+                _card_from_late_picture(post, path, t)
+                _save(path, post)
+                done.append(post["id"])
+                tries.pop(post["id"], None)
+            elif not entities.search_over():   # a try cut short by the clock is no try
+                tries[post["id"]] = [n + 1, t.isoformat(timespec="seconds")]
+    return done
+
+
+def _card_from_late_picture(post, path, t):
+    """A big story without a picture is sent nowhere (bigstory.py). When the picture comes late, its card is drawn again with
+    it and the post waits on the site as a new one: the usual send steps, the QA judge and every gate decide. Once; a post
+    that was sent anywhere, or is older than BIG_LATE_HOURS, only gets the website picture. True when the card was drawn."""
+    from . import restyle
+    born = _stamp(post.get("created", ""))
+    if not (born and t - born <= timedelta(hours=BIG_LATE_HOURS) and bigstory.is_big(post) and post.get("status") == "web"
+            and post.get("tier") == "web" and card_photo_less(post)
+            and not any(post.get(k) for k in ("late_card", "platforms", "media_id", "permalink", "attempted"))):
+        return False
+    trial = json.loads(json.dumps(post))
+    trial.update(layout="photo", photos=[{"file": post["photo_file"], "credit": post["credit"], "name": "", "meta": post.get("photo_meta") or {}}],
+                 render_version=R.T.RENDER_VERSION, gate_version=gate_version(), late_card=t.isoformat(timespec="seconds"))
+    trial.pop("qa", None)   # new images: the judge looks again
+    if found := audit(trial):
+        print(f"{post['id']}: big story, no card with its late picture: {str(found[0])[:120]}")
+        return False
+    try:
+        ok, why = restyle.redraw(trial, path)
+    except Exception as e:  # noqa: BLE001  the website keeps its picture either way
+        ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
+    if not ok:
+        print(f"{post['id']}: big story, the card with the late picture was not drawn: {why}")
+        return False
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: big story, card drawn with its late picture; it may go out now")
+    return True
+
+
+def _late_picture(post, covers, photometa, site):
+    ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""),
+           "person": post.get("person", ""), "person_role": post.get("person_role", ""), "venue": post.get("venue", ""),
+           "topic": post.get("topic", ""), "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
+    found = covers.cover_photo(ask, avoid=set(recent_photos(skip=post["id"])) | {(post.get("photo_dropped") or {}).get("file", "")})
+    if not found:
+        return False
+    src, credit, file_, kind = found
+    meta = photometa.build(file_, credit)
+    if not meta:
+        return False
+    trial = json.loads(json.dumps(post))
+    trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_,
+                 photo_meta=meta, visual="photo", photo_late=now().isoformat(timespec="seconds"))
+    if ask.get("_leader"):
+        trial["leader"] = ask["_leader"]
+    if not site.shows_photo(trial):   # the page would not draw it: the title names nothing of the story
+        return False
+    before = {str(x) for x in audit(post)}
+    if new := [x for x in audit(trial) if str(x) not in before]:
+        print(f"{post['id']}: late picture {file_!r} refused: {str(new[0])[:120]}")
+        return False
+    (MEDIA / post["id"]).mkdir(parents=True, exist_ok=True)
+    R.thumb(Path(src), MEDIA / post["id"] / "photo.jpg", PHOTO_MAX, quality=92)
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: picture added later: {file_!r}")
+    return True
+
 
 def visual_of(post, search=False):
     """How a post shows its story: "photo" (the subject, its company, its venue, or a vetted view of a place it names),
