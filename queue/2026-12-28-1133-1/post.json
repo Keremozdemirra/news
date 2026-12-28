@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-28-1133-1",
+ "batch": "2026-12-28-1133",
+ "n": 1,
+ "created": "2026-12-28T11:33:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bing Crosby tops US album chart for first time in 69 years\n\nBing Crosby · Culture\n\nCrosby's compilation Ultimate Christmas, released in 2024 with 28 of his holiday songs, reaches No. 1 on the Billboard 200. Crosby last topped the US album chart in January 1958 with Merry Christmas, a compilation first released in 1945.\n\nReported by The Guardian; Variety.\nFull article and sources: boardread.news/s/2026-12-28-1133-1\n\n#bingcrosby #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record"
+ ],
+ "links": [
+  "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/",
+  "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record"
+ ],
+ "headlines": [
+  "Bing Crosby tops US album chart for first time in 69 years"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.126,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Bing Crosby",
+ "person_role": "American singer and actor",
+ "image_query": "vinyl record",
+ "orgs": [
+  "Billboard"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Crosby's compilation Ultimate Christmas, released in 2024 with 28 of his holiday songs, reaches No. 1 on the Billboard 200.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Crosby last topped the US album chart in January 1958 with Merry Christmas, a compilation first released in 1945. Ultimate Christmas climbed one place to No. 1, replacing Olivia Rodrigo at the top. Crosby died in 1977 at age 74.",
+ "supported": "bf506cda6f5f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-28T03:19:46+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-28T11:15:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 50,
+    "s": "69",
+    "quote": "… No 1 album for first time in 69 years, breaking chart record.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "28",
+    "quote": "… packaging up 28 of his festive classics …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 119,
+    "s": "200",
+    "quote": "No holiday album had topped the Billboard 200 chart in a decade …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 225,
+    "s": "74",
+    "quote": "… who died aged 74 in 1977 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+  "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T11:33:37+00:00",
+ "story": ""
+}
