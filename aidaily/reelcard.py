@@ -413,8 +413,14 @@ def _label(story):
     return " \u00b7 ".join(t for t in ("Breaking" if T.breaking(story) else "", topic, who) if t)
 
 
-def _col(name, body):
+MARK_CLEAR = 24                                 # added air when the wordmark stands under the words, so it is not read as their last line
+
+
+def _col(name, body, story=None):
     top, bottom, anchor = GEO[name]["box"]
+    mark = (story or {}).get("_mark")
+    if mark and anchor == "end" and mark[2] > H // 2:
+        bottom -= MARK_CLEAR
     just = {"end": "flex-end", "start": "flex-start"}.get(anchor, "center")
     return (f'<div class="col fd" data-col style="left:{LEFT}px;width:{RIGHT - LEFT}px;top:{top}px;height:{bottom - top}px;justify-content:{just};padding-bottom:14px">{body}</div>')
 
@@ -437,7 +443,7 @@ def overlay(story, name="lower"):
     name = LEGACY.get(name, name)
     img, logo_credit = logo(story, name)
     body = (f'<div class="fdtop c-meta" data-text>{T.e(_label(story))}</div>' + _headline(story))
-    return _page(_fade(name, story.get("_face", False)) + _mark(story) + img + _col(name, body) + _foot(story, logo_credit))
+    return _page(_fade(name, story.get("_face", False)) + _mark(story) + img + _col(name, body, story) + _foot(story, logo_credit))
 
 
 def layer(story, name, part):
@@ -452,7 +458,7 @@ def layer(story, name, part):
     elif part in ("meta", "head"):
         hide = ' style="visibility:hidden"' if part == "head" else ""
         label = f'<div class="fdtop c-meta" data-text{hide}>{T.e(_label(story))}</div>'
-        inner = _col(name, label + _headline(story, hidden=part == "meta"))
+        inner = _col(name, label + _headline(story, hidden=part == "meta"), story)
     elif part == "fact":
         big, line = fact(story)
         n = len(line)
@@ -461,7 +467,7 @@ def layer(story, name, part):
         top_px = (84 if n <= 45 else 72 if n <= 90 else 60) - (10 if big else 0)
         text = (f'<div data-text data-fill data-even data-max="{top_px}" data-lines="{6 if big else 7}" style="font-size:{top_px}px;font-weight:700;'
                 f'line-height:1.1;letter-spacing:-0.02em;text-wrap:balance;color:#fff">{T.t(line)}</div>')
-        inner = _col(name, figure + text)
+        inner = _col(name, figure + text, story)
     elif part == "end":
         # the end frame is the picture under a darker fade with the site set large: no flat frame, no plate
         inner = ('<div style="position:absolute;inset:0;background:rgba(0,0,0,.62)"></div>'
