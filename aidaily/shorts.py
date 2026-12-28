@@ -561,6 +561,57 @@ def _only_no_visual(post):
     return all(r.startswith("no visual:") for r in desk.social_blocks(post)) and not (q.get("verdict") == "fail" and q.get("final"))
 
 
+def has_subject(post):
+    """True when the story names something a licensed picture can be of: a person, a company, a venue or a place in the headline."""
+    from . import entities as E
+    return bool(post.get("person") or post.get("company") or post.get("venue") or E.PLACES.search(post["headlines"][0]))
+
+
+HOME = {"us", "u.s", "u.s.", "usa", "united states", "america"}  # in most headlines, so it says nothing about which story this is
+
+
+def _places(post):
+    from . import entities as E
+    return {m.group(0).lower() for m in E.PLACES.finditer(post["headlines"][0])} - HOME
+
+
+# words too common in headlines to show that two of them tell the same event
+COMMON = {"about", "after", "against", "amid", "before", "could", "from", "government", "minister", "over", "president", "report",
+          "says", "their", "they", "trump", "which", "will", "with", "would", "first", "more", "than", "year", "years"}
+# a cyber-attack is not one of these, and neither is the word "missile" alone
+BLOODY = re.compile(r"\b(?:(?<!cyber[- ])attack\w*|strikes? on|air ?strikes?|bomb\w*|invad\w*|invasion|war|killed|kills|dies|dead|death)\b", re.I)
+
+
+def _words(post, but):
+    return {w for w in re.findall(r"[a-z][a-z'-]{3,}", post["headlines"][0].lower()) if w not in COMMON and w not in but}
+
+
+def same_event(post, newer):
+    """True when the newer story tells what became of this one. A person or a place alone is not enough: Trump, China or Israel have
+    several unrelated stories a day. The same person or the same place needs a second shared sign (a shared place, two words of the
+    headline), or the newer story is an attack, war or death at that place."""
+    a, b = _places(post), _places(newer)
+    shared, person = a & b, bool(post.get("person") and newer.get("person") == post.get("person"))
+    if not (shared or person):
+        return False
+    named = {w for name in [*a, *b, (post.get("person") or "").lower()] for w in name.split()}
+    words = len(_words(post, named) & _words(newer, named)) >= 2
+    if person and (shared or words):
+        return True
+    return bool(shared) and (len(shared) > 1 or words or bool(BLOODY.search(newer["headlines"][0])))
+
+
+def overtaken(post):
+    """The newer, higher-scored story on the site that tells what became of this one, or None. 28 Dec 2026: a Short built before the
+    strike on Cuba went out two hours after the site reported it, saying the US "is conducting exercises near Cuba"."""
+    when = post.get("published") or ""
+    for q, _ in desk.posts():
+        if (q.get("status") in ("published", "web") and q.get("headlines") and not q.get("kind") and q.get("id") != post.get("id")
+                and (q.get("published") or "") > when and (q.get("score") or 0) > (post.get("score") or 0) and same_event(post, q)):
+            return q
+    return None
+
+
 MISSING_REPORT = "copy check: no report under the dek"
 
 
@@ -603,14 +654,16 @@ def candidates():
         from . import videodesk
         desk_clip = videodesk.pick(p)
         on_desk = bool(desk_clip)
-        big = bigstory.has_place(p)  # it stays a candidate without a card photo: the build finds its own pictures
+        # A card without a picture does not decide the Short: the build finds its own licensed pictures and makes none without one. Until
+        # 28 Dec 2026 such a story was dropped here, and on 26 and 27 Dec nearly every story was (SoftBank, Russia's missiles on Kyiv).
+        own_search = bigstory.has_place(p) or (_only_no_visual(p) and has_subject(p))
 
         def drop(why, p=p, on_desk=on_desk):
             # a story the video desk holds footage of never leaves the Short lane without saying why (15 Dec 2026)
             if on_desk:
                 print(f"shorts: {p['id']} has its own clip but is no candidate: {why}")
         if not desk.video_allowed(p):
-            eligible = _desk_candidate(p, desk_clip) or (p if big and _only_no_visual(p) else None)
+            eligible = _desk_candidate(p, desk_clip) or (p if own_search and _only_no_visual(p) else None)
             if not eligible:
                 drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
                 continue
@@ -631,12 +684,12 @@ def candidates():
         if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
             drop(f"published {p.get('published')}, older than the window")
             continue
-        if not facts(p) or not (on_desk or big or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
+        if not facts(p) or not (on_desk or own_search or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
             drop("no facts to tell")
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
-        if not on_desk and not big and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
+        if not on_desk and not own_search and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
             continue
         # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
         # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
@@ -646,6 +699,10 @@ def candidates():
         # (a preference since 2026-11-30, not a filter: see the reordering below)
         # E063: a Short should say what the story means for someone (the checked so_what line). It ranks first below;
         # without one a story can still be the Short, since YouTube's cadence comes first (2026-11-30)
+        newer = overtaken(p)
+        if newer:
+            print(f"shorts: {p['id']} is overtaken by {newer['id']}: {newer['headlines'][0][:80]}")
+            continue
         rows.append(p)
     # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
     from . import videodesk
@@ -670,8 +727,83 @@ def candidates():
     top = [p for p in rows[:FOOTAGE_POOL] if p not in confirmed]
     with_clip = confirmed + [p for p in top if event_clip(p)]
     rows = with_clip + [p for p in top if p not in with_clip] + [p for p in rows[FOOTAGE_POOL:] if p not in confirmed]
-    # a big story just in goes first, whatever the order above (owner, 11 Dec 2026)
-    return [p for p in rows if urgent(p)] + [p for p in rows if not urgent(p)]
+    # a big story just in goes first, whatever the order above (owner, 11 Dec 2026); then footage of the story, then power news
+    return sorted(rows, key=rank)
+
+
+def rank(post):
+    """The order of preference among stories that may all be a Short: urgent, with footage of its own event, then power, war, government and
+    security before company and product news. An order only: nothing is dropped and no check changes."""
+    from . import videodesk
+    # footage stays above the grade (owner, 13 Dec 2026): a confirmed desk clip, or footage of the event this run already found
+    return (not urgent(post), not (videodesk.pick(post) or _CLIPS.get(post["id"])), grade(post), tier(post), grade(post) > 0 and not known(post), -(post.get("score") or 0), -newsrooms(post))
+
+
+# YouTube Studio, 30 Nov to 27 Dec 2026: 15 of the channel's 17 Shorts above 1,000 views were about leaders, wars, governments or state
+# security (2 about Nvidia); product and company items mostly stopped under 420. 46% of viewers are 65 or older. The topic alone does
+# not count: a budget, an appointment or a hearing is Politics too, and loses to company news.
+WAR = re.compile(r"\b(?:wars?|air ?strikes?|strikes? on|strikes (?!(?:a |an )?(?:[\w-]+ )?(?:deal|agreement|pact|partnership))|missiles?|drones?|"
+                 r"troops|invad\w*|invasion|ceasefire|coup|attack\w*|bomb\w*|killed|shot down|warship\w*|nuclear|cyber ?attack\w*|hack\w*|"
+                 r"spy|spies|espionage|coup|ousted|assassinat\w*|protest\w*|riots?|clash\w*|rall(?:y|ies) (?:over|against)|"
+                 r"(?:president|prime minister) (?:resigns|quits|steps down)|(?:resigns|quits|steps down) as (?:president|prime minister))\b", re.I)
+ACTION = re.compile(r"\b(?:threaten\w*|warns?|orders?|resign\w*|quits?|steps? down|ousted|arrest\w*|detain\w*|indict\w*|charged|"
+                    r"sanction\w*|expel\w*|seiz\w*|veto\w*|tariffs?|fined|fines|signs? (?:[\w-]+ ){0,4}(?:bill|law|order)|fires|fired|impeach\w*|will run|to run for|runs? for|"
+                    r"cuts? (?:diplomatic )?ties|breaks? off|blocks?|deport\w*|bans )\b", re.I)
+# who an older American viewer knows at once (83.5% of the audience is 45 or older, 40.6% in the US): a foreign regulator or a
+# distant government's rule is not that
+KNOWN = re.compile(r"\b(?:Trump|Vance|US|U\.S\.|America\w*|White House|Pentagon|Congress|Senate|Supreme Court|Appeals court|Justice Department|"
+                   r"FBI|CIA|Fed|Putin|Russia\w*|Kremlin|Xi|China|Chinese|Iran\w*|Israel\w*|Netanyahu|Ukrain\w*|Zelensk\w*|North Korea\w*|"
+                   r"Kim Jong Un|NATO|EU|Pope|Cuba\w*|Canada\w*|Carney|Mexico)\b")
+
+
+AMERICAN = re.compile(r"\b(?:Trump|Vance|US|U\.S\.|America\w*|White House|Congress|Senate|Pentagon|Supreme Court|Appeals court|"
+                      r"Justice Department|FBI|Fed)\b")
+# what an older American viewer has money of their own in; the programmes count by their name, taxes, tariffs and prices with a US action
+PROGRAMMES = re.compile(r"\b(?:SNAP|food stamps|Social Security|Medicare|Medicaid|Trump Accounts?)\b")
+MONEY_AT_HOME = re.compile(r"\b(?:tax(?:es)?|tariffs?|prices?)\b", re.I)
+WARLIKE = re.compile(r"\b(?:missiles?|drones?|troops|warship\w*|strikes? (?!(?:a |an )?(?:[\w-]+ )?(?:deal|agreement|pact|partnership)))", re.I)
+
+
+def stake(post):
+    head_ = post["headlines"][0]
+    return bool(PROGRAMMES.search(head_) or (MONEY_AT_HOME.search(head_) and AMERICAN.search(head_) and ACTION.search(head_)))
+
+
+def tier(post):
+    """Inside the first grade: war and attacks, then the viewer's own money, then other US action, then a rule or act abroad."""
+    head_ = post["headlines"][0]
+    if grade(post):
+        return 0
+    if BLOODY.search(head_) or WARLIKE.search(head_):
+        return 0
+    if stake(post):
+        return 1
+    return 2 if AMERICAN.search(head_) else 3
+
+
+def known(post):
+    from . import people
+    head_ = post["headlines"][0]
+    listed = {n for sides in people.GROUPS.values() for names in sides.values() for n in names}
+    return bool(KNOWN.search(head_)) or (post.get("person") or "") in listed or any(n.split()[-1] in head_ for n in listed)
+
+
+PROCEDURE = re.compile(r"\b(?:budgets?|appoint\w*|nominat\w*|names? (?:\w+ ){0,3}(?:cardinals?|envoy|ambassador|chief|head|director)|"
+                       r"new cardinals|hearings?|testif\w*|confirmation|committee|bill advances|advances? .{0,30}bill|stopgap|start date|"
+                       r"sets? (?:\w+ ){0,3}(?:date|start)|into force|consultation|reviews? rules?)\b", re.I)
+
+
+def grade(post):
+    """0: a war or attack, or a leader or government doing something concrete to someone. 2: procedure, budgets, appointments and
+    hearings without conflict. 1: everything else, company and product news among it."""
+    head_ = post["headlines"][0]
+    if WAR.search(head_) or stake(post) or (known(post) and ACTION.search(head_)):
+        return 0
+    return 2 if PROCEDURE.search(head_) else 1
+
+
+def newsrooms(post):
+    return len({row[0] for row in post.get("coverage") or []})
 
 
 FOOTAGE_POOL = 6  # each look is several source searches; six keeps a run under about two minutes
@@ -852,7 +984,7 @@ def plan_jobs(st=None):
     day = f"{desk.now():%Y-%m-%d}"
     avail = {}
     from . import narration
-    cands = sorted(narration.ready_first(candidates()), key=lambda p: not bigstory.has_place(p))
+    cands = sorted(narration.ready_first(candidates()), key=lambda p: (not bigstory.has_place(p), rank(p)))
     if cands:
         from . import autoshort
         print("shorts: next stories: " + ", ".join(f"{p['id']}{' (footage)' if autoshort.footage_known(p['id']) else ''}" for p in cands[:4]))
@@ -884,11 +1016,14 @@ def plan_jobs(st=None):
         job = replay.plan(st)
         if job:
             jobs.insert(0, job)
-    if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story"):
+    big = cands[0] if cands and bigstory.has_place(cands[0]) else None  # the day's biggest story is made first of all
+    if cands and not any(j.get("post") and (not big or j["post"] is big) for j in jobs) and not structure_blocked(st, "story"):
         # the single-story Short of the top candidate: autoshort (the newsshort look) finds its own pictures and sets the story aside when it
         # finds none, so no old-look structure has to approve it. (Until 8 Dec 2026 this needed a breaking score, and since every structure of the
         # old look wanted a photo and facts the posts no longer carry, no Short went out from 14:56 to 22:00 UTC.)
         jobs.append({"structure": "story", "key": cands[0]["id"], "post": cands[0]})
+    if big:  # ahead of the Checked and chart Shorts, which otherwise go first
+        jobs.sort(key=lambda j: j.get("post") is not big)
     return jobs
 
 
@@ -1282,6 +1417,9 @@ def run(http=_http, render=build):
                     post["series"] = SF2.SERIES.get(info.get("structure", ""), "")  # tagged on YouTube (E123)
                     if not short_title(post):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
+                    newer = overtaken(post)  # looked at again: a build takes minutes, and a prepared video may be hours old
+                    if newer:
+                        raise PostRefused(f"overtaken by {newer['id']}: {newer['headlines'][0][:80]}")
                 break
             except autoshort_novoice() as e:
                 print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")

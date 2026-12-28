@@ -335,7 +335,7 @@ def probe_due(st, now):
 def send(client=None, now=None):
     """Publish the pending Reel: as a trial Reel in trial mode, as a normal Reel in normal mode, and as a trial probe when the weekly probe is due.
     A refusal of trial_params comes at container creation, before anything is published, so the same video goes out at once as a normal Reel
-    (one Reel, one count). Returns the media id or None. Never retried."""
+    (one Reel, one count). Returns the media id or None. Only a failed container is tried once more (_reel)."""
     from .instagram import Client, TrialRefused
     now = now or desk.now()
     st = _state()
@@ -355,6 +355,15 @@ def send(client=None, now=None):
             st["pending"] = None
             _save(st)
             return None
+    from . import shorts
+    story = next((p for p, _ in desk.posts() if p.get("id") == rec.get("post")), None)
+    newer = story and shorts.overtaken(story)  # the video may be hours old: a newer, bigger story can make it wrong
+    if newer:
+        print(f"trial: {rec['post']}: overtaken by {newer['id']}, not posted")
+        st.setdefault("set_aside", {})[rec["post"]] = now.isoformat(timespec="seconds")
+        st["pending"] = None
+        _save(st)
+        return None
     client = client or Client()
     rec["attempted"] = now.isoformat(timespec="seconds")
     st["reels"].append(rec)
@@ -368,7 +377,7 @@ def send(client=None, now=None):
         if mode(st) == "trial" or probe_due(st, now):
             probing = mode(st) == "normal"
             try:
-                media, link = client.reel(url, rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True, **label)
+                media, link = _reel(client, url, rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True, **label)
                 rec.update(mode="trial", strategy=STRATEGY, graduated=None)
                 if probing:
                     print("trial: Meta accepted trial_params again; the lane is back in trial mode")
@@ -386,7 +395,7 @@ def send(client=None, now=None):
                     print(f"trial: Meta refused trial_params ({str(e)[:160]}); trial unavailable, the lane posts normal Reels and tries trial again in {PROBE_DAYS} days")
                 _save(st)
         if media is None:
-            media, link = client.reel(url, rec["caption"], share_to_feed=True, trial="", **label)
+            media, link = _reel(client, url, rec["caption"], share_to_feed=True, trial="", **label)
             rec["mode"] = "normal"
         refused = getattr(client, "ai_label_refused", "")
         if refused and isinstance(refused, str):
@@ -408,6 +417,18 @@ def send(client=None, now=None):
 
 
 CARD_HOURS = 20  # a story card lives 24 hours: one posted this recently is still up, and the Reel's card would show it twice
+
+
+def _reel(client, *args, **kw):
+    """client.reel, once more when Meta's video container failed: nothing was published, and the next container usually works."""
+    from .instagram import IGError, VideoRejected
+    try:
+        return client.reel(*args, **kw)
+    except IGError as e:
+        if not (isinstance(e, VideoRejected) or re.match(r"container \S+: (?:ERROR|EXPIRED)", str(e))):
+            raise
+        print(f"trial: {str(e)[:120]}; tried once more")
+        return client.reel(*args, **kw)
 
 
 def context_card(client, st, rec, now):

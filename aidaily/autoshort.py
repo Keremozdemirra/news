@@ -831,11 +831,6 @@ def card_candidates(sentences, post):
         point = re.split(r"[,;:]| \u2014 | - ", sent)[0].strip().rstrip(".")
         point = _short(point)
         out.append((i, "keypoint", point, ""))
-    for i, sent in enumerate(sentences):  # a long line gets a second key point: what follows its first clause
-        parts = re.split(r"[,;:]| \u2014 | - ", sent, maxsplit=1)
-        rest_ = parts[1].strip().rstrip(".") if len(parts) > 1 else ""
-        if i and len(sent.split()) >= 14 and 4 <= len(rest_.split()) and len(rest_) <= 90:
-            out.append((i, "keypoint", _short(rest_[0].upper() + rest_[1:]), ""))
     return out
 
 
@@ -1013,10 +1008,12 @@ def map_for(post, sentences):
         """The whole name or its beginning ("Meta" of "Meta Platforms"), but a country stays one ("Iran" beside "Iran Air")."""
         nm = nm.lower()
         return nm in own or not E.PLACES.fullmatch(nm) and any(o.startswith(nm + " ") for o in own)
+    # only a place the headline names: a map of China stood in a Fed story whose dek compared the two (28 Dec 2026)
+    headline = {n.lower() for n in E.headline_names(post["headlines"][0])} if post.get("headlines") else None
     seen = set()
     for i, line in enumerate(sentences):
         for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
-            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or is_own(nm) or of_an_institution(nm, line) or "reported the story" in line:
+            if (headline is not None and nm.lower() not in headline) or nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or is_own(nm) or of_an_institution(nm, line) or "reported the story" in line:
                 continue
             seen.add(nm)
             got = place_coords(nm)
