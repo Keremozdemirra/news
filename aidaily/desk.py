@@ -6378,8 +6378,11 @@ def reaudit_held(t=None, dry=False):
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
     done, ready = [], []
     for p, path in rows:
-        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published") \
-                or p.get("unrendered"):  # nothing was drawn for it: the post needs a new story, not a new verdict
+        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published"):
+            continue
+        # nothing was drawn for an unrendered post, so it can never be sent; its page can still be built once the rule that
+        # stopped it has changed (2026-12-28-0025-1 stayed "empty body" after the fix that lets its page through)
+        if p.get("unrendered") and site_holds(p):
             continue
         born = _stamp(p.get("created", ""))
         if not born or born < t - timedelta(hours=reaudit_hours(p)):
@@ -6397,13 +6400,13 @@ def reaudit_held(t=None, dry=False):
         try:
             photometa.refresh_truth(p, MEDIA / p["id"])
             before = audit(p)
-            problems = without_photo(p, path, before, dry=dry)
+            problems = without_photo(p, path, before, images=not p.get("unrendered"), dry=dry)
             _step_ok(f"re-audit post {p.get('id')}")
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
             record_failure(f"re-audit post {p.get('id')}", e)  # per post: see _cross_post
             continue
-        if problems and _redraw_pending(p, before):
+        if problems and not p.get("unrendered") and _redraw_pending(p, before):
             continue
         if not problems:
             # The audit trusts the writer's source check (`supported`) for a headline figure the page does not repeat. A card held
@@ -6430,7 +6433,7 @@ def reaudit_held(t=None, dry=False):
         if any(_same_coverage(row, o) for o in seen):
             continue  # another post carries this story: it stays held, without using a try
         p["reaudits"] = p.get("reaudits", 0) + 1
-        tier = "web" if card_photo_less(p) and not p.get("video") else p.get("tier") or "instagram"   # no picture: the site alone
+        tier = "web" if p.get("unrendered") or card_photo_less(p) and not p.get("video") else p.get("tier") or "instagram"   # no picture: the site alone
         late = born < fresh
         if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
                                     or (p.get("score") or 0) < ig_floor()):
@@ -6439,6 +6442,8 @@ def reaudit_held(t=None, dry=False):
         if late:
             p["released_late"] = True
         p.pop("held", None)
+        if p.get("unrendered"):
+            p["visual"] = "none"  # its picture was never looked at on a drawn card
         if tier == "web":
             # the site dates a page by `published`: a story released past its day keeps the time it was written
             p.update(status="web", published=(born if born < t - timedelta(hours=24) else t).isoformat(timespec="seconds"))
