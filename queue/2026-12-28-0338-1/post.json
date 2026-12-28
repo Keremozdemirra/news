@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-28-0338-1",
+ "batch": "2026-12-28-0338",
+ "n": 1,
+ "created": "2026-12-28T03:38:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's factory output edges up in November\n\nJapanese manufacturers made small gains in November, which Bloomberg described as some resilience. The gains came despite uncertainty over the global AI boom and tensions in the Middle East.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-0338-1\n\nSend this on if you sell to Japan or follow its rates.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
+  "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/"
+ ],
+ "headlines": [
+  "Japan's factory output edges up in November"
+ ],
+ "share_for": "if you sell to Japan or follow its rates",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.082,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Japanese economist, Bank of Japan governor",
+ "image_query": "Japanese factory floor",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [],
+ "dek": "Japanese manufacturers made small gains in November, which Bloomberg described as some resilience.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The gains came despite uncertainty over the global AI boom and tensions in the Middle East.",
+ "supported": "f1cf81c1b179",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-27T23:55:54+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-28T03:04:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/",
+  "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T03:38:18+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Bank of Japan(Matsumoto branch).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Bank of Japan(Matsumoto branch).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-28T03:38:40+00:00"
+ }
+}

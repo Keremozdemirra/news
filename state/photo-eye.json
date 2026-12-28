@@ -1,29 +1,5 @@
 {
  "cache": {
-  "853535bf2e6ee91fa57a": {
-   "ok": true,
-   "why": "Ramada Plaza Jeju Hotel, now Maison Glad Jeju, the hotel in the story.",
-   "file": "Ramada Plaza Jeju Hotel.JPG",
-   "at": "2026-12-14T07:16:06+00:00"
-  },
-  "c874d372a743b1bb09da": {
-   "ok": true,
-   "why": "ASML's own headquarters tower in Veldhoven, the company named in the story.",
-   "file": "ASML headquarters Veldhoven.jpg",
-   "at": "2026-12-14T07:16:12+00:00"
-  },
-  "7b0eeae45b41deb5e579": {
-   "ok": false,
-   "why": "Generic Dar es Salaam harbour skyline with boat wake; no bank building, sign or branding visible.",
-   "file": "Dar es Salaam, Tanzania (51554820591).jpg",
-   "at": "2026-12-14T07:16:22+00:00"
-  },
-  "cfce38ea0708f09ebf17": {
-   "ok": true,
-   "why": "Interior of the Australian Securities Exchange with ASX signage and boards, the institution's own building.",
-   "file": "Australian Securities Exchange entrance (cropped).jpg",
-   "at": "2026-12-14T07:16:30+00:00"
-  },
   "49f63aab4d29bba9c976": {
    "ok": false,
    "why": "Generic Seoul skyline across the Han River; no connection to Han Jun-ho or the story.",
@@ -8999,6 +8975,30 @@
    "why": "Bank of Japan's own Matsumoto branch building, exterior with entrance canopy, clearly visible.",
    "file": "Bank of Japan(Matsumoto branch).jpg",
    "at": "2026-12-28T01:52:19+00:00"
+  },
+  "0a4f30ffc1543c25cc35": {
+   "ok": true,
+   "why": "Bank of Japan Matsumoto branch building, the institution's own building, plain but correct.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-28T03:38:02+00:00"
+  },
+  "df7a510a47452c3103c4": {
+   "ok": false,
+   "why": "Generic stone office building; Kobe branch, no visible signage tying it to the Bank of Japan story.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-28T03:38:24+00:00"
+  },
+  "7b068c8b0da2cb13bdc9": {
+   "ok": false,
+   "why": "Building entrance with azalea beds and pavement; no visible Bank of Japan sign, reads as generic.",
+   "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+   "at": "2026-12-28T03:38:29+00:00"
+  },
+  "a3d7f61f55ade255a97e": {
+   "ok": false,
+   "why": "Bank of Japan Oita Branch, a regional branch building, not the central bank; plain, cluttered street view.",
+   "file": "Bank of Japan Oita Branch.jpg",
+   "at": "2026-12-28T03:38:34+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 13,
-   "refused": 6,
+   "calls": 17,
+   "refused": 9,
    "error": 0
   }
  }

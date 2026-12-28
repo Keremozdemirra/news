@@ -1,18 +1,8 @@
 {
- "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": {
-  "at": "2026-12-27T03:03:20+00:00",
-  "n": 2,
-  "why": "repeats recent headline R29"
- },
  "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
   "at": "2026-12-27T08:57:10+00:00",
   "n": 2,
   "why": "repeats recent headline R15"
- },
- "https://www.straitstimes.com/asia/south-asia/indian-border-traders-fear-disruption-from-hasinas-promised-return": {
-  "at": "2026-12-27T03:38:10+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
  },
  "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056": {
   "at": "2026-12-27T04:12:12+00:00",
@@ -140,7 +130,7 @@
   "why": "does not fit its slot"
  },
  "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/": {
-  "at": "2026-12-27T21:28:14+00:00",
+  "at": "2026-12-28T03:38:46+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },

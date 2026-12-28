@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T03:27:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T03:29:32+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T04:04:07+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T03:37:52+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T03:38:46+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-   "headline": "Google turns to AI chips for sales growth",
-   "claim": "H",
-   "text": "Google turns to AI chips for sales growth",
-   "why": "sources say bets on AI chips; not that they drive sales growth",
-   "at": "2026-12-24T12:37:59+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-   "headline": "US sanctions a privately owned Cuban company for the first time",
-   "claim": "H",
-   "text": "US sanctions a privately owned Cuban company for the first time",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T12:37:59+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "headline": "Fleetwood receive a transfer ban",
-   "claim": "C",
-   "text": "Fleetwood receive transfer ban over late meal payment",
-   "why": "adds the cause, which the headline does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T12:38:46+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-   "headline": "Fleetwood receive a transfer ban",
-   "claim": "H",
-   "text": "Fleetwood receive a transfer ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T12:38:46+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
    "headline": "US sanctions a privately owned Cuban company for first time",
@@ -3754,6 +3721,41 @@
    "text": "Weak project preparation hurts Nigerian states' bid for foreign investment",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T03:02:34+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
+   "claim": "W",
+   "text": "Companies in Hong Kong's IPO queue deal with regulators who aim to tighten oversight of listings.",
+   "why": "queued-company consequence not stated in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-28T03:37:52+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
+   "claim": "C",
+   "text": "Hong Kong IPO proceeds rise 57% year on year",
+   "why": "drops 'in first 11 months of 2026' period",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T03:37:52+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
+   "claim": "H",
+   "text": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T03:37:52+00:00"
+  },
+  {
+   "url": "https://businessday.ng/business-economy/article/weak-project-readiness-investor-concerns-undermine-states-bid-to-attract-fdi/",
+   "headline": "Weak project readiness hinders states' bid for foreign investment",
+   "claim": "H",
+   "text": "Regulatory uncertainty and worries about legal protection for investors weigh on state governments' efforts to draw foreign direct investment.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T03:37:52+00:00"
   }
  ]
 }
