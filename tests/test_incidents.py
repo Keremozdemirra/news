@@ -31,5 +31,24 @@ class Incident(unittest.TestCase):
             self.assertEqual(made["score"], want, (rooms, score))
 
 
+class Rupture(unittest.TestCase):
+    def test_a_break_counts_even_between_states_in_conflict(self):
+        for h in ("Cuba cuts diplomatic ties with the US after airstrike on Havana", "Iran severs relations with Israel",
+                  "Sudan breaks off diplomatic relations with Ethiopia", "Argentina expels Chile's ambassador",
+                  "Colombia suspends ties with Venezuela", "Mali closes its embassy in Algeria"):
+            self.assertTrue(incidents.rupture(h), h)
+        made = {"headline": "Cuba cuts diplomatic ties with the US after airstrike on Havana", "score": 8.133}
+        self.assertTrue(incidents.lift(made, 2, 8.8))
+
+    def test_talk_routine_moves_and_looking_back_are_not_a_break(self):
+        for h in ("Cuba may cut diplomatic ties with the US", "Mexico considers breaking relations with Ecuador",
+                  "Peru threatens to sever ties with Mexico", "Sudan recalls envoy to Ethiopia",
+                  "Morocco appoints its first ambassador to Israel", "Poland expels a Russian diplomat",
+                  "Russian embassy demands release of journalist held by ICE", "DayOne cuts ties with Megaspeed's Malaysian unit",
+                  "Ten years since Qatar and Egypt cut relations", "US closes embassy in Ukraine for the day over strike warning",
+                  "France reopens its consulate in Libya", "China cuts trade ties with Japan"):
+            self.assertFalse(incidents.rupture(h), h)
+
+
 if __name__ == "__main__":
     unittest.main()
