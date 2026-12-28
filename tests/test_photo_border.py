@@ -1,5 +1,6 @@
 """A 4 px near-white strip on top of "3 49 David Bedingham.jpg" stood on its card as a white line (28 December)."""
 import unittest
+from unittest import mock
 
 from aidaily import border
 
@@ -12,6 +13,19 @@ def picture(at):
 
 def busy(x, y):
     return 40 + (x * 7 + y * 13) % 90
+
+
+class Mounted(unittest.TestCase):
+    def framed(self, at):
+        with mock.patch.object(border.focus, "jpeg_size", return_value=(W, H)), \
+                mock.patch.object(border.focus, "_decode", return_value=picture(at)):
+            return border.framed("x.jpg")
+
+    def test_a_poster_in_a_white_mount_is_refused(self):
+        self.assertTrue(self.framed(lambda x, y: busy(x, y) if 15 < x < W - 15 and 10 < y < H - 30 else 252))
+
+    def test_a_portrait_cut_out_on_white_is_not_a_mount(self):
+        self.assertFalse(self.framed(lambda x, y: busy(x, y) if 60 < x < 140 and y > 30 else 252))
 
 
 class Edges(unittest.TestCase):

@@ -18,17 +18,23 @@ class Age(unittest.TestCase):
                 mock.patch.object(E, "photo_ok", return_value=(True, "c")), mock.patch.object(E, "derivative_blocked", return_value=False), \
                 mock.patch.object(E, "look_ahead"), mock.patch.object(E, "download_photo"), mock.patch.object(E, "_fetched", create=False,
                                                                                                              side_effect=lambda i, c, f: (f, c, f)), \
-                mock.patch.object(E, "_strongest", side_effect=lambda passed: (passed[0][2], passed[0][1], passed[0][2])):
+                mock.patch.object(E.border, "framed", side_effect=lambda p: "poster" in str(p)), \
+                mock.patch.object(E, "_strongest", side_effect=lambda passed: (passed[-1][2], passed[-1][1], passed[-1][2]) if passed else (None, "", "")):
             return E.fresh_photo([("Mikel Arteta", True, role)], set())[2]
 
-    def test_a_present_role_never_takes_a_picture_from_ten_years_ago(self):
-        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 15}), "")
+    def test_a_footballer_is_never_shown_ten_years_younger(self):
+        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 11}), "")
 
-    def test_a_picture_of_the_last_years_goes_before_an_earlier_one(self):
-        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 6, "Mikel Arteta b.jpg": NOW - 1}), "Mikel Arteta b.jpg")
+    def test_outside_sport_an_old_face_is_the_last_choice_to_fifteen_years(self):
+        role = "chief executive of Microsoft"
+        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 13}, role), "Mikel Arteta a.jpg")
+        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 16}, role), "")
+        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 13, "Mikel Arteta b.jpg": NOW - 9}, role), "Mikel Arteta b.jpg")
 
-    def test_an_earlier_one_stands_when_nothing_newer_passes(self):
-        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 6}), "Mikel Arteta a.jpg")
+    def test_up_to_seven_years_is_one_group(self):
+        # the stand-in for _strongest takes the last of the group it is given
+        self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 1, "Mikel Arteta b.jpg": NOW - 6,
+                                    "Mikel Arteta c.jpg": NOW - 9}), "Mikel Arteta b.jpg")
 
     def test_a_later_year_in_the_title_beats_a_wrong_camera_clock(self):
         name = f"Mikel Arteta {NOW}.jpg"
@@ -39,6 +45,15 @@ class Age(unittest.TestCase):
 
     def test_a_former_holder_is_shown_as_then(self):
         self.assertEqual(self.pick({"Mikel Arteta a.jpg": NOW - 15}, "former Arsenal captain"), "Mikel Arteta a.jpg")
+
+
+class Official(unittest.TestCase):
+    def test_an_official_portrait_stands_before_a_candid_that_scores_a_little_higher(self):
+        scores = {"Ursel gut frisiert.jpg": 0.96, "Official Portrait of Ursula von der Leyen.jpg": 0.88}
+        with mock.patch.object(E, "_fetched", side_effect=lambda i, c, f: (f, c, f)), mock.patch.object(E.border, "framed", return_value=False), \
+                mock.patch("aidaily.focus.visual_score", side_effect=lambda p: scores[p]):
+            got = E._strongest([(None, "c", f) for f in scores])
+        self.assertEqual(got[2], "Official Portrait of Ursula von der Leyen.jpg")
 
 
 if __name__ == "__main__":

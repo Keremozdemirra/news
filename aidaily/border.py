@@ -9,6 +9,7 @@ from . import focus
 MOST = 0.03        # a border is at most this share of the side; a longer run of one colour is sky, a wall or the night
 SAME = 24          # how far a pixel may sit from its line's middle and still be that colour
 STEP = 40          # how much lighter or darker the picture beside the border has to be
+MARGIN = 0.02      # a light margin this deep on both sides and the foot is a mount
 
 
 def _line(px):
@@ -45,6 +46,26 @@ def edges(raw, w, h):
     row = lambda y: raw[y * w * 3:(y + 1) * w * 3]
     col = lambda x: b"".join(raw[(y * w + x) * 3:(y * w + x) * 3 + 3] for y in range(h))
     return (_depth(col, w), _depth(row, h), _depth(lambda i: col(w - 1 - i), w), _depth(lambda i: row(h - 1 - i), h))
+
+
+def framed(path):
+    """A picture mounted in a plain light margin down both sides and along the foot: a poster, a print or a stamp, lettering
+    and all. The top is not asked: trim() may have cut a thin mount there (the Eisenkot poster, 29 December)."""
+    size = focus.jpeg_size(path)
+    raw = size and focus._decode(path, *size)
+    if not raw:
+        return False
+    w, h = size
+    row = lambda y: raw[y * w * 3:(y + 1) * w * 3]
+    col = lambda x: b"".join(raw[(y * w + x) * 3:(y * w + x) * 3 + 3] for y in range(h))
+
+    def plain(line):
+        mid, one = _line(line)
+        return one and mid >= 205
+
+    sides = [(col, i) for i in (*range(0, int(w * MARGIN), 4), *range(w - 1, w - 1 - int(w * MARGIN), -4))]
+    foot = [(row, i) for i in range(h - 1, h - 1 - int(h * MARGIN / 2), -4)]   # thinner: lettering sits close above
+    return all(plain(line(i)) for line, i in sides + foot)
 
 
 def trim(path):
