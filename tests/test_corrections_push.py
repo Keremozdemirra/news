@@ -71,12 +71,17 @@ class Telegram:
 
 
 class Facebook:
-    def __init__(self):
-        self.sent = []
+    def __init__(self, message="Old words.\n\nSources: https://old.example/\nPhoto: someone, CC BY 4.0.", refuse=None):
+        self.sent, self.text, self.refuse = [], message, refuse
 
-    def comment(self, post_id, text):
-        self.sent.append((post_id, text))
-        return {"id": "c9"}
+    def message(self, post_id):
+        return self.text
+
+    def edit(self, post_id, message):
+        if self.refuse:
+            raise P.PlatformError(self.refuse)
+        self.sent.append((post_id, message))
+        self.text = message
 
 
 class IG:
@@ -121,7 +126,12 @@ class Push(unittest.TestCase):
         method, params = self.fakes["telegram"].calls[0]
         self.assertEqual((method, params["text"], params["reply_parameters"]), ("sendMessage", want, {"message_id": 42}))
         self.assertEqual(self.fakes["instagram"].calls[0], ("POST", "179/comments", {"message": want}))
-        self.assertEqual(self.fakes["facebook"].sent, [("page_77", want)])
+        pid, edited = self.fakes["facebook"].sent[0]
+        self.assertEqual(pid, "page_77")
+        self.assertTrue(edited.startswith(POST["headlines"][0]))
+        self.assertIn("Sources: https://old.example/\nPhoto: someone, CC BY 4.0.\n", edited)  # the credit of the picture stays
+        self.assertTrue(edited.split("\n")[-1].startswith("Corrected on "))
+        self.assertIn(" ".join(FIX["wrong"].split()), edited.split("\n")[-1])
         # the correction's own wording (free text) reaches no channel
         sent = json.dumps([rec, self.fakes["threads"].sent, self.fakes["facebook"].sent, self.fakes["telegram"].calls, self.fakes["instagram"].calls])
         self.assertNotIn("4.4 percent", sent)
@@ -258,6 +268,43 @@ class Gate(unittest.TestCase):
             self.assertEqual(M.main(["corrections", "approve", self.k, "--by", "manager"]), 0)
             self.assertIn("only a draft whose text is the fixed template", pr.call_args_list[-1][0][0])
             self.assertEqual(M.main(["corrections", "approve", "nope"]), 1)
+
+
+class FacebookEdit(unittest.TestCase):
+    setUp = Push.setUp
+    go = Push.go
+
+    def facebook(self, fake, **slot):
+        post = json.loads(self.post_path.read_text())
+        post["platforms"]["facebook"].update(slot.pop("platform", {}))
+        if slot:
+            post["corrections"] = {cp.key(FIX): {"facebook": slot}}
+        self.post_path.write_text(json.dumps(post))
+        with mock.patch("builtins.print"):
+            out = self.go(dict(self.fakes, facebook=fake))
+        return [o for _, c, o in out if c == "facebook"], json.loads(self.post_path.read_text())["corrections"][cp.key(FIX)]["facebook"]
+
+    def test_a_refused_edit_or_a_video_is_listed_for_the_owner_once_and_fails_nothing(self):
+        for kw in ({"fake": Facebook(refuse="facebook POST page_77: HTTP 403: (#200) insufficient")},
+                   {"fake": Facebook(), "platform": {"url": "https://www.facebook.com/1/videos/2"}}):
+            self.setUp()
+            fake = kw.pop("fake")
+            out, slot = self.facebook(fake, **kw)
+            self.assertEqual(out, ["needs the owner"])
+            self.assertIn("owner", slot)
+            self.assertEqual(len(json.loads(self.state.read_text())["needs_owner"]), 1)
+            out, _ = self.facebook(fake)
+            self.assertEqual(out, [])
+
+    def test_tries_spent_on_the_refused_comment_do_not_stop_the_edit(self):
+        out, slot = self.facebook(Facebook(), error="facebook POST comments: HTTP 403: x", tries=cp.MAX_TRIES)
+        self.assertEqual((out, slot["mode"]), (["sent"], "edit"))
+
+    def test_an_edit_already_there_is_not_made_twice(self):
+        line = cp.notes(POST, [FIX])[0]
+        fake = Facebook(message=f"Words.\n\nSources: x\n{line}")
+        out, slot = self.facebook(fake)
+        self.assertEqual((out, fake.sent, slot["found"]), (["sent"], [], True))
 
 
 if __name__ == "__main__":

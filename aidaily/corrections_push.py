@@ -5,7 +5,9 @@ corrections.json is the record; this puts one fixed line where the readers of th
 
   Bluesky    a reply under the original post
   Threads    a reply under the original post (the same reply call the desk's first-comment line uses)
-  Facebook   a comment from the Page under the Page post (the Page token, Facebook.comment)
+  Facebook   the post's own text is edited: the corrected words, and a last line "Corrected on <date>: <what was wrong>"
+             from corrections.json (no second post, no comment; a comment needs a right the token lacks). A video, or an
+             edit Facebook refuses for want of rights, is listed once under "needs_owner" in the state file
   Telegram   a reply message under the channel message (the caption is no longer edited: that put free text in it)
   Instagram  the Graph API cannot edit a published caption (a media object accepts comment_enabled only), so the line
              goes as a comment from the account under the post, the one place the API allows
@@ -34,6 +36,7 @@ from . import platforms as P
 # there after the 30 Nov correction. tests/test_corrections_push.py fails when a platform has no channel.
 CHANNELS = ("bluesky", "threads", "facebook", "telegram", "instagram")
 MAX_TRIES = 5
+NOTE = "Corrected on {date}: {wrong}"
 STATE = "corrections-push.json"
 
 
@@ -201,11 +204,44 @@ def _threads(client, post, text):
     return client.reply(slot["id"], text)
 
 
-def _facebook(client, post, text):
+class NeedsOwner(Exception):
+    """Only the owner can correct this copy: not tried again, and no run fails for it."""
+
+
+def notes(post, rows):
+    """The "Corrected on" lines of this post, oldest first."""
+    out = []
+    for c in sorted((c for c in rows if c.get("id") == post["id"] and c.get("wrong") and not c.get("withdrawn")),
+                    key=lambda c: c.get("time", "")):
+        t = desk._stamp(c.get("time", ""))
+        if t:
+            out.append(NOTE.format(date=f"{t.day} {t:%B %Y}", wrong=" ".join(c["wrong"].split())))
+    return out
+
+
+def _facebook(client, post, lines):
     slot = (post.get("platforms") or {}).get("facebook") or {}
     if not slot.get("id") or slot.get("removed"):
         return None
-    return client.comment(str(slot["id"]), text)
+    if "/videos/" in (slot.get("url") or ""):
+        raise NeedsOwner("a video: Meta's Video reference documents no update of its text")
+    pid = str(slot["id"])
+    now_there = client.message(pid)
+    if lines and all(x in now_there for x in lines):
+        return {"id": pid, "mode": "edit", "found": True}
+    fresh = (P.facebook_link_text if slot.get("format") == "link" else P.facebook_text)(post)
+    head, mark, tail = fresh.partition("\nSources:")
+    # the address, credit and AI line stay as they went out: the credit belongs to the picture on the post
+    at = now_there.find("Sources:")
+    kept = now_there[at:] if at >= 0 else (mark + tail).strip()
+    kept = "\n".join(x for x in kept.split("\n") if not x.startswith("Corrected on ")).rstrip()
+    try:
+        client.edit(pid, "\n".join([head.rstrip(), "", kept, *lines]))
+    except P.PlatformError as e:
+        if "HTTP 403" in str(e) or "(#200)" in str(e):
+            raise NeedsOwner(f"Facebook refused the edit: {str(e)[:200]}") from None
+        raise
+    return {"id": pid, "mode": "edit"}
 
 
 def _telegram(client, post, text):
@@ -240,6 +276,7 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
         desk._save(sp, state)
     since = desk._stamp(state["since"])
     todo = pending(since, corrections_path)
+    rows = [c for c in desk._load(corrections_path or desk.HERE / "corrections.json", []) if isinstance(c, dict)]
     results, clients, gated = [], {}, []
     for post, path, c in todo:
         if (state.get("rejected") or {}).get(key(c)):
@@ -254,7 +291,9 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
         texts = ((state.get("drafts") or {}).get(key(c)) or {}).get("channels") or {}
         for ch in CHANNELS:
             slot = done.get(ch, {})
-            if slot.get("at") or slot.get("skipped") or slot.get("tries", 0) >= MAX_TRIES:
+            # tries spent on the comment the token may not write do not count against the edit
+            spent = 0 if ch == "facebook" and "facebook POST comments" in slot.get("error", "") else slot.get("tries", 0)
+            if slot.get("at") or slot.get("skipped") or slot.get("owner") or spent >= MAX_TRIES:
                 continue
             try:
                 if ch not in clients:
@@ -264,17 +303,23 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
                     text = reply_text(post)  # a draft saved with the old wording goes out as the current line
                 if text != reply_text(post):  # the last guard: nothing but the template ever reaches a channel
                     raise ValueError("refused: the text is not the fixed correction template")
-                got = SEND[ch](clients[ch], post, text)
+                got = SEND[ch](clients[ch], post, notes(post, rows) if ch == "facebook" else text)
                 if got is None:
                     done[ch] = {"skipped": "no copy of the post there"}
                     results.append((post["id"], ch, "skipped"))
                 else:
                     done[ch] = {**got, "at": now.isoformat(timespec="seconds")}
                     results.append((post["id"], ch, "sent"))
+            except NeedsOwner as e:
+                done[ch] = {"owner": str(e)}
+                state.setdefault("needs_owner", {})[f"{key(c)} {ch}"] = {
+                    "post": post["id"], "url": ((post.get("platforms") or {}).get(ch) or {}).get("url", ""), "why": str(e)}
+                print(f"::warning::{post['id']}: the {ch} copy needs the owner: {e}")
+                results.append((post["id"], ch, "needs the owner"))
             except Exception as e:  # noqa: BLE001  one channel's refusal never stops the others; the next run tries again
                 # a missing secret is the owner's to fix, not a failed try: it is asked again every run
                 missing = isinstance(e, P.Missing) or "must be set" in str(e)
-                tries = slot.get("tries", 0) + (0 if missing else 1)
+                tries = spent + (0 if missing else 1)
                 done[ch] = {"error": str(e)[:300], "tries": tries}
                 results.append((post["id"], ch, f"failed: {str(e)[:120]}"))
             desk._save(path, post)  # after every channel: a crash later must not repeat what is already out
