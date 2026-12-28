@@ -20,6 +20,7 @@ import tempfile
 import unicodedata
 import os
 import re
+from collections import Counter
 import urllib.parse
 import zlib
 from datetime import date, datetime, timedelta, timezone
@@ -441,9 +442,31 @@ def _recent_posts(days):
             and datetime.fromisoformat(p["created"]) > cut]
 
 
+UNBUILT_TRIES = 2  # posts of one link that were never built before the link itself is refused
+
+
+def repeat_rows(days):
+    """The links and headlines a new story is compared with. A post whose page was never built (unrendered: no body, or a
+    headline its own report does not carry) reached no reader, so its words block nothing: the story is written once more in a
+    later run, and another newsroom's report of the event may take its place (28 Dec 2026: 15 such posts in a week, up to
+    10.4, each barring every later report of its story). After UNBUILT_TRIES of them that one link is refused."""
+    rows = _recent_posts(days)
+    failed = Counter(u for p in rows if p.get("unrendered") for u in set(p.get("urls") or []))
+    out = []
+    for p in rows:
+        for i, u in enumerate(p.get("urls", [])):
+            if not p.get("unrendered"):
+                out.append({"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i],
+                            "created": p.get("created")})
+            elif failed[u] >= UNBUILT_TRIES:
+                out.append({"url": u, "links": [], "headline": "", "created": p.get("created")})
+    return out
+
+
 def recent_headlines(days=None, limit=80):
     """Headlines posted in the repeat window, newest first: the copy call marks a story that repeats one."""
-    rows = sorted(_recent_posts(days or CONFIG["repeat_window_days"]), key=lambda p: p.get("created", ""), reverse=True)
+    rows = sorted((p for p in _recent_posts(days or CONFIG["repeat_window_days"]) if not p.get("unrendered")),
+                  key=lambda p: p.get("created", ""), reverse=True)
     out = []
     for p in rows:
         if p.get("status") in ("vetoed", "deleted", "held", "expired", "failed") or p.get("kind"):
@@ -533,9 +556,7 @@ def pick(manifest, stories, weights):
     """Cards in rank order, minus repeats and topics the brand does not post about; a learned weight can
     lift a category a few places, never to the top on its own."""
     by_url = {s["url"]: s for s in stories}
-    recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
-              for p in _recent_posts(CONFIG["repeat_window_days"])
-              for i, u in enumerate(p.get("urls", []))]
+    recent = repeat_rows(CONFIG["repeat_window_days"])
     cut = now() - timedelta(hours=GRAVE_HOURS)
     lately = [{"headline": p["headlines"][0], "dek": p.get("dek") or ""} for p, _ in posts() if p.get("headlines") and not p.get("kind")
               and p.get("status") in ("queued", "published", "web") and (_stamp(p.get("created", "")) or cut) > cut]
@@ -3545,8 +3566,7 @@ def select(stories, lane="news"):
     bar = CONFIG.get("sport_min_score", site_min_score()) if sport else site_min_score()
     limit = min(CONFIG.get("sport_per_run", 4), sport_room()) if sport else CONFIG["max_per_run"]
     cut = now() - timedelta(hours=CONFIG["max_age_hours"])
-    recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
-              for p in _recent_posts(CONFIG["repeat_window_days"]) for i, u in enumerate(p.get("urls", []))]
+    recent = repeat_rows(CONFIG["repeat_window_days"])
     out, screened = [], []
     for s in stories:
         try:
@@ -4462,6 +4482,8 @@ def queue(day_dir, batch=None, render=True):
         if site_why:
             problems = [f"site page held back: {w}" for w in site_why]
             post["unrendered"] = True  # no card, detail slide or footage was drawn: reaudit_held cannot queue it as it is
+            print(f"held, nothing built ({'; '.join(site_why)}): {m['headline'][:80]}. A later run may write it once more, "
+                  "from this link or another newsroom's")
         else:
             problems = without_photo(post, out / "post.json", audit(post), images=draw)
         if blocked and not site_why:
