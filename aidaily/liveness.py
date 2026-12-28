@@ -11,7 +11,7 @@ the window's end stays named through the night (30 Nov 2026 22:42 the issue clos
 import re
 from datetime import datetime, timedelta, timezone
 
-from . import desk, selfrun
+from . import bigstory, desk, selfrun
 
 DAY = (8, 22)               # hours of the UTC day when every feed platform is expected to send
 STORY_FROM = 9              # stories are expected from this hour (the first slot is 06:15, then 08:30, 09:30)
@@ -416,6 +416,27 @@ def instagram_insights_refused(t):
              "account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.")]
 
 
+BIG_WEB_MINUTES = 30  # two publish runs and a spacing gap
+
+
+def big_web_only(rows, t):
+    """[(key, message)] for a big story (bigstory.is_big) that is on the website and on no channel after BIG_WEB_MINUTES."""
+    cut, since = (t - timedelta(minutes=BIG_WEB_MINUTES)).isoformat(), (t - timedelta(hours=24)).isoformat()
+
+    def sent(p):
+        return bool(p.get("media_id") or any((s or {}).get("id") for s in (p.get("platforms") or {}).values()))
+
+    out = [p for p in rows if p.get("status") == "web" and p.get("headlines") and since < (p.get("created") or "") < cut
+           and bigstory.is_big(p) and not sent(p)]
+    gone = [p for p in rows if sent(p) and not p.get("kind") and p.get("headlines")]
+    out = [p for p in out if not any(set(p.get("urls") or []) & set(q.get("urls") or []) for q in gone)]
+    if not out:
+        return []
+    return [("big-story-web-only", "A big story is on the website and on no channel: "
+             + "; ".join(f"{p['id']} ({p.get('score'):.1f}) {p['headlines'][0][:70]!r}: "
+                         f"{'; '.join(desk.social_blocks(p)) or p.get('web_reason') or 'no send yet'}"[:220] for p in out[:3]) + ".")]
+
+
 HELD_STRONG_MINUTES = 70  # two daily runs (they start at :06 and :36)
 
 
@@ -497,5 +518,5 @@ def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + selfrun.problems(t) + meta_blocked(t)
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + big_web_only(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + selfrun.problems(t) + meta_blocked(t)
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t) + live_verify(rows, t) + qa_alarms(rows, t) + photo_eye_alarms(t))

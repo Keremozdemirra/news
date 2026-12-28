@@ -15,6 +15,10 @@ An Instagram account for the business, markets, politics, tech and AI news a con
 
 GitHub may start a scheduled run up to half an hour late.
 
+## Big stories
+
+A story scoring 10.5 or more that four newsrooms reported within 30 minutes (`desk.json` `big_story`, at most two a day; about nine a month) has a place kept for it. It takes Instagram without waiting for a slot, up to Meta's limit, and reaches the other channels, the Short and the trial Reel without their slots, daily counts, lanes or subject caps. When the usual picture search finds nothing, it takes a licensed picture of the person it names, then of a place it names; with neither, it stays on the website and is sent nowhere. Spacing between sends, blocks, fact checks, the QA gate and licence rules are unchanged. The health check says so if one is still on the website alone after 30 minutes.
+
 ## Stopping it
 
 - One post: comment `veto 2` on its run's issue (or `veto 1, 3`, or `veto all`). Only the repository owner's comments count.

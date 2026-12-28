@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import copy, github, leaders, photometa, provenance, rank, redact
+from . import bigstory, copy, github, leaders, photometa, provenance, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -3958,12 +3958,7 @@ def ensure_visual(m, s, fetch=True):
             found = None
         if found:
             s.pop("_no_photo", None)
-            path, credit, file_, kind = found
-            # the earlier pick's description goes with the earlier photo (audit 2026-12-02: a bulk carrier's alt under a steel mill)
-            m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind,
-                     photo_alt="", photo_alt_file=file_)
-            a = s.setdefault("_assets", {})
-            a.update(photo=m["photo"], file=file_, credit=credit, kind=kind, alt="")
+            _take_photo(m, s, found)
             return "photo+"
     # last before type alone: a vetted scene the article's own subject or place matched (feedlayouts.photo_fit
     # "high"), which the card shows; a scene picked only by topic is not shown and does not count
@@ -3974,6 +3969,13 @@ def ensure_visual(m, s, fetch=True):
             return "scene"
     except Exception:  # noqa: BLE001
         pass
+    # a big story (bigstory.py): the person it names, then a place it names, before it is left without a picture
+    if fetch and bigstory.is_big({"score": _row_score((m, s)), "coverage": s.get("timeline")}):
+        found = bigstory.picture(s, look["headlines"][0], avoid=recent)
+        if found:
+            s.pop("_no_photo", None)
+            _take_photo(m, s, found)
+            return "photo+"
     # Kerem, 2026-11-29: "if the news is very important it can occasionally go without a visual": a story at the
     # top of the scale, and at most visual_exempt_daily of them a day (Facebook and the Shorts take only what
     # Instagram published, so the one cap holds for all three)
@@ -3981,6 +3983,16 @@ def ensure_visual(m, s, fetch=True):
         _EXEMPT_BATCH.append(m.get("url"))
         return "exempt"
     return "none"
+
+
+def _take_photo(m, s, found):
+    """The picture a second search found, on the story's card and record."""
+    path, credit, file_, kind = found
+    # the earlier pick's description goes with the earlier photo (audit 2026-12-02: a bulk carrier's alt under a steel mill)
+    m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind,
+             photo_alt="", photo_alt_file=file_)
+    a = s.setdefault("_assets", {})
+    a.update(photo=m["photo"], file=file_, credit=credit, kind=kind, alt="")
 
 
 _EXEMPT_BATCH = []  # exemptions granted in this run, before their posts are written
@@ -4022,6 +4034,16 @@ def slot_room_urls(ranked, ig_room):
                                   and rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")) >= waiting][:ig_room]}
 
 
+def ig_has_api_room(pending=0):
+    """Meta's own limit, which no story passes: the API publishes of 24 hours (feed, stories, Reels; metaguard.ig_over_cap)."""
+    from . import metaguard
+    return not metaguard.ig_over_cap() and published_last_24h() + pending < CONFIG["api_daily_limit"]
+
+
+def _big_rows():
+    return [(p, path) for p, path in posts() if bigstory.is_big(p)]
+
+
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -4037,7 +4059,8 @@ def queue(day_dir, batch=None, render=True):
     # one feed or carousel post per Instagram slot (feed_room); Reels and stories fill the rest of the cap
     ig_room = min(ig_room, feed_room(news=True))
     if ig_room == 0:
-        print(f"Instagram's 24-hour publishing limit is in reach ({pending} queued); new stories go to the web tier")
+        print(f"no Instagram feed slot is open now ({published_last_24h()} published in 24 hours, {pending} queued, cap {daily_cap()}); "
+              "new stories go to the web tier")
     day_dir = Path(day_dir)
     manifest = _load(day_dir / "pack" / "manifest.json", [])
     # finish keeps the checked copy in digest.json "final"; chosen.json is the pre-copy list
@@ -4076,26 +4099,29 @@ def queue(day_dir, batch=None, render=True):
         probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
                  "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
                  "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
-                 "created": now().isoformat(timespec="seconds")}
+                 "created": now().isoformat(timespec="seconds"), "coverage": s.get("timeline") or []}
         site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent
         blocked = social_block(probe)
         draw = render and not site_why
-        web = m["url"] not in room_urls or bool(blocked)
-        if blocked and m["url"] in room_urls:
+        # a big story has its place on Instagram with or without a slot, short of Meta's limit
+        place = bigstory.has_place(probe) and ig_has_api_room(pending)
+        web = (m["url"] not in room_urls and not place) or bool(blocked)
+        if blocked and (m["url"] in room_urls or place):
             print(f"{m['headline'][:60]}: web tier, not Instagram: {blocked}")
         if not web and m.get("_visual") in ("none", "exempt"):
             # no photo of the story and no footage: it runs on the site (owner, 2 Dec 2026: no post without a visual)
             print(f"no visual: {m['headline'][:60]} goes to the web tier")
             web = True
-        capped = not web and event_crowded(m, s)
+        # its event counts against a big story only when another big post already told it
+        capped = not web and (event_crowded(m, s, cap=1, rows=_big_rows()) if place else event_crowded(m, s))
         if capped:
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
             web = True
         slot_before = slot   # given back when the cover turns out to show no picture and the post leaves the social queue
-        if not web and (took := subject_over_cap({"company": s.get("company"), "person": s.get("person"), "score": m.get("score", 0)}, "instagram")):
+        if not web and not place and (took := subject_over_cap({"company": s.get("company"), "person": s.get("person"), "score": m.get("score", 0)}, "instagram")):
             print(f"{m['headline'][:60]}: web tier, not Instagram: its subject already has {len(took)} feed posts in 24 hours ({', '.join(took)})")
             web = True
-        if not web:
+        if not web and not place:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
             if slot:
@@ -4262,7 +4288,7 @@ def queue(day_dir, batch=None, render=True):
         if web:
             post.update(status="web", published=now().isoformat(timespec="seconds"), story="")
         else:
-            post.update(status="queued", publish_after=slot.isoformat(timespec="seconds"),
+            post.update(status="queued", publish_after=(earliest if place else slot).isoformat(timespec="seconds"),
                         story="story.jpg" if draw and CONFIG.get("stories") else "")
         if site_why:
             problems = [f"site page held back: {w}" for w in site_why]
@@ -4280,7 +4306,7 @@ def queue(day_dir, batch=None, render=True):
         _save(out / "post.json", post)
         made.append(out / "post.json")
         print(f"web {out.name}: {m['headline'][:60]}" if web
-              else f"queued {out.name}: {m['headline'][:60]} at {slot:%H:%M} UTC")
+              else f"queued {out.name}: {m['headline'][:60]} at {(earliest if place else slot):%H:%M} UTC")
     if not made:
         print("no new story passed the checks")
     return made
@@ -4639,13 +4665,14 @@ def platform_skip(post, name):
     from . import platforms
     if name != "bluesky" and not post.get("kind") and int(post.get("render_version") or R.T.RENDER_VERSION) < R.T.SENDABLE_RENDER:
         return "its card is from an older look"   # whatever path offers it; Bluesky's image is the site's share card, always current
-    if not topic_allowed(post, name) and not lane_fallback(post, name):
+    big = bigstory.has_place(post)  # no lane, slot, daily count or same-subject cap; the same story twice is still refused
+    if not big and not topic_allowed(post, name) and not lane_fallback(post, name):
         return f"{post.get('topic') or 'no topic'} is outside {name}'s lane"
     from . import europe
     held = europe.hold(post, name)
     if held:
         return held
-    if platform_room(name) == 0:
+    if not big and platform_room(name) == 0:
         return f"{name} is between its slots" if not slot_open(name) else f"{name} has had its {CONFIG['platform_daily_max'][name]} posts in the last 24 hours"
     other = story_sent_to(post, name)
     if other:
@@ -4653,10 +4680,10 @@ def platform_skip(post, name):
     floor = (CONFIG.get("platform_min_score") or {}).get(name)
     if floor is not None and (post.get("score") or 0) < floor:
         return f"below {name}'s score floor {floor}"
-    other = subject_sent_to(post, name)
+    other = "" if big else subject_sent_to(post, name)
     if other:
         return f"{name} posted about the same subject in the last {CONFIG['subject_repeat_hours'][name]} hours ({other})"
-    others = subject_over_cap(post, name)
+    others = [] if big else subject_over_cap(post, name)
     if others:
         return f"{name} took {len(others)} posts about the same subject in the last 24 hours ({', '.join(others)})"
     if name == "bluesky" and bluesky_link_cards_full() and photo_less_text(post) and not platforms.video_for(post, name):
@@ -5237,14 +5264,16 @@ def web_social(factories=None):
     keep every post from going out twice. Returns how many sends were offered."""
     from . import insights, platforms
     names = [n for n in WEB_SOCIAL if CONFIG.get("platforms", {}).get(n)]
-    if CONFIG.get("platforms", {}).get("facebook") and facebook_needs_web():
+    cut = now() - timedelta(hours=publish_age_hours())
+    big = [p for p, _ in posts() if p.get("status") == "web" and (_stamp(p.get("published", "")) or cut) > cut and bigstory.has_place(p)]
+    if CONFIG.get("platforms", {}).get("facebook") and (facebook_needs_web() or any(social_allowed(p) for p in big)):
         names.append("facebook")
     # a platform that just took a post (lead, mirror or web) waits out its own spacing
-    names = [n for n in names if _lead_slot(n) <= now() and platform_room(n) != 0 and not platform_cooldown(n)]
+    names = [n for n in names if _lead_slot(n) <= now() and (platform_room(n) != 0 or big) and not platform_cooldown(n)]
     if not names:
         return 0
-    web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
-    cut = now() - timedelta(hours=publish_age_hours())
+    web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST
+           and social_allowed(p)]
     # a fresh story kept off every platform says why in the log (its page held back, its words, its topic), not only that it is missing
     for p, _ in posts():
         if (p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and (_stamp(p.get("published", "")) or cut) > cut
@@ -5262,7 +5291,8 @@ def web_social(factories=None):
         ready = [(p, path) for p, path in web
                  if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
                  and not _slot_done(p, name) and not platform_skip(p, name)
-                 and not (name == "facebook" and platforms.facebook_skip(p))
+                 and (name in WEB_SOCIAL or social_allowed(p))
+                 and not (name == "facebook" and (platforms.facebook_skip(p) or not (facebook_needs_web() or bigstory.has_place(p))))
                  # Telegram, Threads and Facebook carry the post's own card.jpg; a card drawn before the current cover system is the old look
                  # (2026-12-08-2000-2, render 5, went to Telegram at 21:00 in the serif plate). Bluesky's image is the site's share card,
                  # drawn by every site build in the current system.
@@ -5270,11 +5300,11 @@ def web_social(factories=None):
         # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
         # except a breaking story
         if quiet and name in WEB_PLATFORMS:
-            ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"]]
+            ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"] or bigstory.has_place(p)]
         if not ready:
             continue
         # a photo card first, a typographic cover when no photo story is ready; the score decides within each
-        post, path = min(ready, key=lambda r: (card_photo_less(r[0]), -(r[0].get("score") or 0), r[0].get("published", "")))
+        post, path = min(ready, key=lambda r: (not bigstory.has_place(r[0]), card_photo_less(r[0]), -(r[0].get("score") or 0), r[0].get("published", "")))
         cross_post(post, path, factories, names=[name])
         sent += 1
     return sent
@@ -5395,11 +5425,11 @@ def mirror_social(factories=None):
     for name in platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name) or platform_cooldown(name) or _lead_slot(name) > now():
             continue
-        if platform_room(name) == 0:
+        if platform_room(name) == 0 and not any(bigstory.has_place(p) for p, _ in rows):
             continue
         # a capped platform takes the best story first, so its few slots carry the day's strongest posts
         order = sorted(rows, key=lambda r: -(r[0].get("score") or 0)) if platform_room(name) is not None else rows
-        for post, path in order:
+        for post, path in sorted(order, key=lambda r: not bigstory.has_place(r[0])):
             if platform_skip(post, name):
                 continue
             if _slot_done(post, name) or (post.get("platforms") or {}).get(name, {}).get("check_error"):
@@ -5443,7 +5473,7 @@ def _lead_eligible(post, name):
         return False
     # the learned quiet hours are about Threads and Bluesky; a breaking story is never held
     if (name in WEB_PLATFORMS and now().hour in set(insights.learned_value("quiet_hours", []))
-            and (post.get("score") or 0) < CONFIG["breaking_score"]):
+            and (post.get("score") or 0) < CONFIG["breaking_score"] and not bigstory.has_place(post)):
         return False
     return True
 
@@ -5536,7 +5566,7 @@ def rotate(due):
     sent = [p for p in _ig_feed() if p.get("status") == "published"]
     last = ig_format(sent[-1]) if sent else None
     first = due[feed[0]][0]
-    if last is None or first.get("score", 0) >= CONFIG.get("breaking_score", 99) or ig_format(first) != last:
+    if last is None or bigstory.has_place(first) or first.get("score", 0) >= CONFIG.get("breaking_score", 99) or ig_format(first) != last:
         return due
     pick = next((i for i in feed if ig_format(due[i][0]) != last), None)
     if pick is None:
@@ -5844,20 +5874,23 @@ def feed_fill_candidates(strict_subject=True, rows=None):
     out = []
     rows = posts() if rows is None else rows
     for p, path in rows:
+        big = bigstory.has_place(p)
         if not (p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
                 and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
                 and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
                 # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
                 # had the headline over the PM's mouth
                 and (p.get("gate_version", 0) >= gate_version() or _redrawable(p))
-                and (not _card_photo(p) or p.get("photo_kind") in ("person", "company") or _place_named(p)
+                and (not _card_photo(p) or p.get("photo_kind") in ("person", "company") or _place_named(p) or (big and p.get("photo_file"))
                      if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
                 and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
                 # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
                 # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
                 and (int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER or _redrawable(p))):
             continue
-        if event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows):
+        crowded = (event_crowded({"headline": p["headlines"][0]}, p, cap=1, rows=[r for r in rows if bigstory.is_big(r[0])]) if big
+                   else event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows))
+        if crowded:
             continue
         out.append((p, path))
     return out
@@ -5870,16 +5903,25 @@ def fill_feed_slot(dry=False, strict_subject=True):
     anything goes out. Returns its id or "".
     strict_subject=False (recover.py, Instagram silent for its alarm limit): any photo kind will do, a stock scene
     included; the photo itself, social_allowed, the score, the repeat rule and audit() (credit and licence) still hold."""
-    if paused() or cooldown_until() or feed_room(news=True) < 1:
+    if paused() or cooldown_until():
         return ""
-    if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
+    queued = [p for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story"]
+    closed = bool(queued) or feed_room(news=True) < 1
+    # a big story waiting on the site does not wait for a slot, only for Meta's limit and another big post ahead of it
+    big = [] if any(bigstory.is_big(p) for p in queued) or not ig_has_api_room(len(queued)) else \
+        [(p, path) for p, path in posts() if p.get("status") == "web" and bigstory.has_place(p)]
+    if closed and not big:
         return ""
     rows = feed_fill_candidates(strict_subject)
+    if closed:
+        rows = [r for r in rows if bigstory.has_place(r[0])]
     # the publish job starts with no media/ folder, and _redrawable needs the post's card.jpg there: every pre-render-6 post was then "not
     # redrawable", the slot found no candidate and stayed empty (publish 21:50 UTC 8 Dec: "no candidate passed the photo, licence and audit
     # gates"). The media branch is pulled once, only when the slot would otherwise stay empty.
     if not rows and os.environ.get("DESK_PUBLISH") == "1" and not (MEDIA.exists() and any(MEDIA.iterdir())) and ensure_media():
         rows = feed_fill_candidates(strict_subject)
+        if closed:
+            rows = [r for r in rows if bigstory.has_place(r[0])]
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
@@ -5888,7 +5930,7 @@ def fill_feed_slot(dry=False, strict_subject=True):
     # on 2 Dec 2026 a 13-hour-old story with "1 Dec" on its card stood first in line for the 12:00 slot. The late one
     # still takes the slot when nothing fresh is there (a strong story wrongly held is not lost).
     fresh_from = now() - timedelta(hours=publish_age_hours())
-    post, path = max(rows, key=lambda r: ((_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
+    post, path = max(rows, key=lambda r: (bigstory.has_place(r[0]), (_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
                                            r[0].get("published", "")))
     if dry:
         return post["id"]
@@ -6332,7 +6374,8 @@ def _publish(client, dry):
             if p["id"] not in named and not social_allowed(p):
                 named.add(p["id"])
                 note_blocked(p, "Instagram")
-        return sorted(((p, path) for p, path in rows if social_allowed(p)), key=lambda r: r[0]["publish_after"])
+        return sorted(((p, path) for p, path in rows if social_allowed(p)),
+                      key=lambda r: (not bigstory.has_place(r[0]), r[0]["publish_after"]))
 
     def rotated():
         return rotate(due_posts())
@@ -6467,7 +6510,7 @@ def _publish(client, dry):
                 _save(path, post)
             print(f"{post['id']}: score {post.get('score')} is under Instagram's floor {ig_floor()}, stays on the site")
             continue
-        if published_last_24h() >= daily_cap():
+        if published_last_24h() >= daily_cap() and not (bigstory.has_place(post) and published_last_24h() < CONFIG["api_daily_limit"]):
             print("daily post cap reached; waiting")
             return 0
         from . import metaguard

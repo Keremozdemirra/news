@@ -24,7 +24,7 @@ import shutil
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import desk
+from . import bigstory, desk
 from . import qa, videogate
 
 STRATEGY = "SS_PERFORMANCE"
@@ -188,7 +188,7 @@ def candidates(st, now):
         on_desk = bool(videodesk.pick(p))
         if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not p.get("headlines"):
             continue
-        if not desk.video_allowed(p) and not (on_desk and shorts._only_no_visual(p)):
+        if not desk.video_allowed(p) and not ((on_desk or bigstory.has_place(p)) and shorts._only_no_visual(p)):
             if on_desk:
                 print(f"trial: {p['id']} has its own clip but is no candidate: not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
             continue
@@ -208,7 +208,8 @@ def candidates(st, now):
     def moving(p):
         have = autoshort.shared(p["id"])
         return autoshort.footage_known(p["id"]) or bool(have and autoshort.footage_seconds(have[1]))
-    return [p for p in out + rest if moving(p)] + [p for p in out if not moving(p)] + [p for p in rest if not moving(p)]
+    order = [p for p in out + rest if moving(p)] + [p for p in out if not moving(p)] + [p for p in rest if not moving(p)]
+    return sorted(order, key=lambda p: not bigstory.has_place(p))
 
 
 def caption_for(post):
