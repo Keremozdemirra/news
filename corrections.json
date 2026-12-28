@@ -110,6 +110,21 @@
   }
  },
  {
+  "id": "2026-12-09-1501-2",
+  "time": "2026-12-28T20:52:55+00:00",
+  "wrong": "The article said the senator had been absent from \"the trial\" without saying which trial.",
+  "right": "The senator has been absent from Vice President Sara Duterte's impeachment trial since going on medical leave in August.",
+  "checked": {
+   "sources": [
+    "https://www.straitstimes.com/asia/se-asia/philippine-court-orders-senators-arrest-ahead-of-duterte-impeachment-verdict",
+    "https://www.dzrh.com.ph/post/legarda-extends-medical-leave-until-sept-2"
+   ],
+   "latest": "The Straits Times, 9 Dec 2026, read on 28 Dec 2026: Legarda has been absent from the impeachment trial since August, when she went on medical leave.",
+   "refute": "Looked for a different trial or a later return: DZRH (25 Aug 2026) reports the same leave from 3 Aug from Vice President Sara Duterte's trial; search results to 16 Dec 2026 showed no return.",
+   "at": "2026-12-28T20:52:55+00:00"
+  }
+ },
+ {
   "id": "2026-12-17-data",
   "time": "2026-12-28T14:15:00+00:00",
   "wrong": "The card gave the ECB deposit rate as 2.75%, \"unchanged since 23 Dec\".",

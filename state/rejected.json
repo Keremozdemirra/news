@@ -1,23 +1,8 @@
 {
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-chiefs-cowboys-jaguars-nfl-week-16/": {
-  "at": "2026-12-27T19:59:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://mexiconewsdaily.com/el-jalapeno/el-jalapeno-mexico-india-trade-talks/": {
-  "at": "2026-12-27T20:27:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement": {
   "at": "2026-12-28T12:45:12+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton": {
-  "at": "2026-12-27T20:56:01+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
  },
  "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/": {
   "at": "2026-12-28T03:38:46+00:00",
@@ -180,7 +165,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player": {
-  "at": "2026-12-28T13:53:51+00:00",
+  "at": "2026-12-28T20:27:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -348,5 +333,25 @@
   "at": "2026-12-28T19:52:06+00:00",
   "n": 4,
   "why": "repeats recent headline R34"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference": {
+  "at": "2026-12-28T20:27:26+00:00",
+  "n": 3,
+  "why": "repeats recent headline R35"
+ },
+ "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/": {
+  "at": "2026-12-28T20:27:26+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
+  "at": "2026-12-28T21:04:12+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/28/trump-struggles-to-clarify-his-cuba-strategy-doesn-t-rule-out-additional-strikes_6814975_4.html": {
+  "at": "2026-12-28T21:04:12+00:00",
+  "n": 1,
+  "why": "repeats recent headline R18"
  }
 }

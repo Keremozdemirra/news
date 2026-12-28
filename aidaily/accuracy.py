@@ -6,6 +6,7 @@ The writer is a model; these checks are code. Each is one question a copy editor
              the same certainty. The FAA headline "bad router installation caused the ground stop" stood on a hearing where
              the cause was "suspected" (2026-12-01-2011-1). A hedge the source makes ("suspected", "may", "appears",
              "alleged", "is set to") is carried over, never dropped.
+  question   A headline does not state as said what the story or a source puts as a question ("questioned whether").
   poll       A poll story names the pollster, the scenario and the field dates when its source has them. "Lisnard passes
              Melenchon" held only if every centrist and conservative rival dropped out (2026-12-01-1915-2).
   event      When the sources' lead fact is a death, an arrest or a resignation, the headline or the dek says so. The
@@ -453,9 +454,28 @@ def fragment_problems(post_or_copy):
 # ---------------------------------------------------------------------------------------------------------------
 # entry points
 
+# A question somebody asks is no statement: "Nadella says AI may not leave humanity better off" stood over a dek that said he "questioned
+# whether" it will (2026-12-28-0755-1)
+QUESTIONED = re.compile(r"\b(?:question(?:s|ed|ing)?|ask(?:s|ed|ing)?|wonder(?:s|ed|ing)?|doubt(?:s|ed|ing)?)\b[^.?!]{0,40}?\bwhether\b", re.I)
+STATED = re.compile(r"\b(?:says?|said|warns?|warned|argues?|argued|believes?)\b", re.I)
+ASKED = re.compile(r"\?|\b(?:whether|asks?|asked|questions?|questioned|wonders?|wondered|doubts?|doubted)\b", re.I)
+
+
+def question_problems(story, copy):
+    """A headline that states as said what the dek, the report or a source puts as a question."""
+    head = (copy.get("headline") or "").strip()
+    if not STATED.search(head) or ASKED.search(head):
+        return []
+    mine = _content(head)
+    for s in [s for _, s in _copy_sentences(copy)[1:] + source_sentences(story)]:
+        if QUESTIONED.search(s) and len(mine & _content(s)) >= HEDGE_SHARED:
+            return [f"headline: states as said what is put as a question ({s[:90]!r}): {head[:80]!r}"]
+    return []
+
+
 def writer_problems(story, copy):
-    """What copy.verify adds for a story at write time (sources at hand): cause and hedge, poll, event."""
-    return cause_problems(story, copy) + poll_problems(story, copy) + event_problems(story, copy)
+    """What copy.verify adds for a story at write time (sources at hand): cause and hedge, question, poll, event."""
+    return cause_problems(story, copy) + question_problems(story, copy) + poll_problems(story, copy) + event_problems(story, copy)
 
 
 AUDIT_UNRELATED_MIN = 2   # unrelated credited pages before the audit holds a stored post

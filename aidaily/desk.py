@@ -4758,8 +4758,9 @@ def platform_pause(name, error, auth=False):
 
 
 def facebook_floor_hours():
-    """The UTC hours the Page's daily posts become due, one per post (desk.json facebook_floor_hours, 1 Dec 2026: [10, 15],
-    so the two do not go out 100 minutes apart). The older single facebook_floor_hour with facebook_daily_min posts counts
+    """The UTC hours the Page's daily posts become due, one per post (desk.json facebook_floor_hours: [12, 17], two hours so
+    the two do not go out 100 minutes apart; [10, 15] until 28 Dec 2026 put 13 of 29 Page posts at 10:00 UTC, 05:00
+    in New York). The older single facebook_floor_hour with facebook_daily_min posts counts
     as that hour repeated, for a desk.json that still has it."""
     hours = CONFIG.get("facebook_floor_hours")
     if hours:
