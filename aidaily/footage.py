@@ -110,6 +110,206 @@ GENERIC = {"nasa", "noaa", "us", "u.s", "u.s.", "usa", "eu", "uk", "un", "white 
            "switzerland", "swiss", "austria", "portugal", "hungary", "romania", "czech", "african", "asian", "arab", "gulf", "middle east"}
 
 
+_OFFICE = (r"(?:president|vice[- ]president|prime minister|premier|chancellor|minister|secretary|commissioner|senator|sen\.|rep\.|governor|gov\.|"
+           r"mayor|king|queen|prince|princess|pope|judge|justice|general|gen\.|admiral|ambassador|chief executive|ceo|chair(?:man|woman)?|"
+           r"director|speaker|leader|taoiseach|dr\.|mr\.|mrs\.|ms\.)")
+_PARTICLES = {"von", "van", "der", "den", "de", "del", "della", "da", "di", "do", "dos", "bin", "ibn", "al", "el", "la", "le"}
+_NOT_SUBJECT = {"western", "eastern", "northern", "southern", "west", "east", "north", "south", "american", "european"}
+
+
+def not_possessive(text):
+    """"Zelenskyy's meeting" and "Rollins' visit" without the possessive, for comparing names; a name's own apostrophe (O'Neill) stays."""
+    return re.sub(r"(?<=\w)['\u2019]s\b|(?<=s)['\u2019](?!\w)", "", text or "")
+
+
+def names_person(person, text):
+    """Does the text name this person, in any usual spelling? The full name, or the family name with its particles ("von der Leyen") straight
+    after an office ("Commissioner Kubilius"). A bare surname, and a surname after somebody else's first name, is anybody who shares it."""
+    from . import entities as E
+    from . import people
+    text = " ".join(people.surname_key(w) for w in re.findall(r"[\w'-]+|\.", not_possessive(E._fold(text))))
+    plain = " ".join(text.replace(".", " ").split())
+    for name in [person or "", *people.ALSO.get(person or "", [])]:
+        parts = [people.surname_key(w) for w in E._fold(name).replace(".", " ").split()]
+        if len(parts) < 2:
+            continue
+        rest = r"\s+".join(re.escape(w) for w in parts[1:])
+        if re.search(rf"(?<!\w){re.escape(parts[0])}(?:\s+\w+)?\s+{rest}(?!\w)", plain):
+            return True
+        k = next((i for i, w in enumerate(parts[1:], 1) if w in _PARTICLES), len(parts) - 1)
+        last = r"\s+".join(re.escape(w) for w in parts[k:])
+        if re.search(rf"(?<!\w){_OFFICE.replace(chr(92) + '.', '')}\s+{last}(?!\w)", plain):
+            return True
+    return False
+
+
+def known_people():
+    from . import people
+    return [n for sides in people.GROUPS.values() for names in sides.values() for n in names]
+
+
+# what is only called after a person or belongs to them: "Trump Tower", "Trump's veto", "Trump-linked"
+_THEIR_THING = (r"(?:['\u2019](?:s\b|(?!\w))|-(?:linked|era|backed|branded|appointed|owned)| (?:administration|government|cabinet|era|white house|officials?|aides?|"
+                r"allies|tariffs?|tower|library|organi[sz]ation|family|golf|hotel|foundation|media|projects?|accounts?)\b)")
+_LEAD = {"former", "ex", "late", "acting", "interim", "deputy", "vice", "prime", "first", "chief", "foreign", "finance", "interior", "attorney", "the", "new"}
+_CROWNED = {"king", "queen", "prince", "princess", "pope"}
+
+
+def _full_names(head):
+    """The full names a headline may hold, for Wikidata to settle. A run of capitalised words is cut at an office and the words around it, so
+    "Former Canadian Prime Minister Paul Martin" gives Paul Martin; a longer run also gives its last two words ("Comedian Paul Martin")."""
+    office = re.compile(rf"{_OFFICE}$", re.I)
+    runs, cur = [], []
+    for raw in re.sub(r"(?<=\w)['\u2019]s\b|(?<=s)['\u2019](?!\w)", ",", head).split():
+        w = re.sub(r"^(?:ex|former)-", "", raw.strip("\"\u201c\u201d\u2018\u2019'()[],;:!?"), flags=re.I)
+        bare = w.rstrip(".").lower()
+        name = bool(re.match(r"[^\W\d_a-z]", w)) or (cur and bare in _PARTICLES)
+        cut = bare in _LEAD or (bool(office.match(w)) or bool(office.match(bare))) and bare not in _CROWNED
+        if name and not cut:
+            cur.append(w)
+        if (not name or cut or raw[-1:] in ",;:!?") and cur:
+            runs.append(cur)
+            cur = []
+    out = []
+    for run in runs + [cur]:
+        while run and run[-1].lower() in _PARTICLES:
+            run = run[:-1]
+        solid = [i for i, w in enumerate(run) if w.lower() not in _PARTICLES or w[0].isupper()]
+        for pick in ([run] if 2 <= len(solid) <= 3 else []) + ([run[-2:]] if len(run) > 2 else []):
+            if all(len(w.rstrip(".")) > 1 and not w.isupper() for w in (pick[0], pick[-1])):
+                out.append(" ".join(pick))
+    return out
+
+
+def main_people(post):
+    """Whom the story is about: its person field; without one, the well-known people its headline names, by surname too ("Modi opens ..."),
+    and a full name in it that Wikidata knows as a person. "Trump administration" is an office and no person."""
+    from . import entities as E
+    main = (post.get("person") or "").strip()
+    if main:
+        return [main]
+    head = post["headlines"][0]
+    known = _known_themselves(head)
+    have, found = {E._fold(n).lower() for n in known}, []
+    for n in _full_names(head):
+        if E._fold(n).lower() not in have and not any(f.endswith(n) for f in found) and not E.PLACES.search(n.lower()) and E.is_human(n):
+            found.append(n)
+    return known + found
+
+
+_ALONE = set("trump macron starmer merz modi carney erdogan meloni sheinbaum takaichi leyen zelensky vance rubio bessent lutnick hegseth kushner "
+             "witkoff noem gabbard leavitt lagarde nabiullina powell altman nadella pichai zuckerberg musk bezos hassabis dimon newsom desantis "
+             "pritzker hochul whitmer frederiksen georgieva".split())
+
+
+def _headline_known(head):
+    """{name: [where a mention ends]} of the well-known people a headline names: by full name, or by a surname that
+    means one person in the news (_ALONE). "Johnson" and "Bondi" (the beach) need the first name, and "Starmind" is not Starmer."""
+    from . import entities as E
+    from . import people
+    key = lambda w: people.surname_key(E._fold(w))  # noqa: E731
+    everybody, out = known_people(), {}
+    for m in re.finditer(r"[^\W\d_][\w]*", head):
+        w = key(m.group(0))
+        if not m.group(0)[0].isupper():
+            continue
+        before = [key(x) for x in re.findall(r"[^\W\d_][\w]*", head[:m.start()])[-3:]]
+        for n in everybody:
+            if w != key(n.split()[-1]):
+                continue
+            given = key(n.split()[0])
+            alone = w in _ALONE
+            if given in before or (alone and not E.namesake(n.split()[0], n.split()[-1], head, name_words=n.split())):
+                out.setdefault(n, []).append(m.end())
+        if m.group(0) == "Xi" and "Xi Jinping" not in out:
+            out["Xi Jinping"] = [m.end()]
+        if m.group(0) == "Lula":
+            out["Luiz In\u00e1cio Lula da Silva"] = [m.end()]
+    return out
+
+
+def _known_themselves(text):
+    """The well-known people a text names, without those only a thing is called after ("the Trump tariffs")."""
+    return [n for n, spans in _headline_known(text).items() if any(not re.match(_THEIR_THING, text[end:], re.I) for end in spans)]
+
+
+def people_of(post):
+    """Everybody the story is about or its headline names, the story's own people first."""
+    main = main_people(post)
+    return main + [n for n in _headline_known(post["headlines"][0]) if n not in main]
+
+
+def _somebody_else(mine, text):
+    """A well-known person the text names, by full name or an unmistakable surname, who is not one of `mine`; else ""."""
+    alone = _known_themselves(text)
+    return next((n for n in known_people() if n not in mine and (n in alone or names_person(n, text))), "")
+
+
+def names_subject(post, text, countries=True):
+    """Does the text name an organisation, a place or a thing of the story? A country in the headline's first word counts ("India builds ...")."""
+    from . import entities as E
+    first = post["headlines"][0].split()[0].strip(",:'\u2019")
+    first = re.sub(r"['\u2019]s$", "", first)
+    names = [post.get("venue") or "", *(post.get("orgs") or []), *subjects(post)] + [first] * bool(E.PLACES.fullmatch(first.lower()))
+    out = {n.lower() for n in people_of(post)} | {w.lower() for n in people_of(post) for w in n.split()}
+    return any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text, 0 if len(n) <= 4 else re.I)
+               for n in names if n and n.lower() not in _NOT_SUBJECT and n.lower() not in out and (countries or not E.PLACES.fullmatch(n.lower())))
+
+
+_DEFENCE = re.compile(r"\b(?:military|army|navy|naval|air force|marines?|troops?|soldiers?|missiles?|drills?|defen[cs]e|nato|war|strikes?|drones?|"
+                      r"warships?|pentagon|weapons?|arms|forces|jets?)\b", re.I)
+
+
+def stands_for(post, text, aliases=None, military=False):
+    """(ok, why): may a clip whose own words are `text` stand for this story? The one check every clip passes, whatever found it
+    (28 Dec 2026: three rules on three paths each let a wrong face through). A story about a person needs that person named; any other
+    story an organisation or place of it. A clip that names a well-known person and nobody of the story is somebody else's news.
+    `aliases`: an account's own post shows the account, so the account must be the story's person or be named by the story. A country
+    is no such name: "Canada" let Mark Carney's tribute open the Short on Paul Martin's death (14 Dec 2026).
+    `military`: an armed forces clip names countries of every exercise and visit; under a story that is not about defence they prove nothing."""
+    from . import entities as E
+    main, mine = main_people(post), people_of(post)
+    countries = not military or bool(_DEFENCE.search(post["headlines"][0]))
+    if aliases is not None:
+        own = [a for a in aliases if not E.PLACES.fullmatch(a.lower())] if main else aliases
+        if not names_account(post, own):
+            return False, "the account is not the story's own subject"
+        if any(re.search(rf"(?<!\w){re.escape(a)}(?!\w)", n, re.I) for a in own for n in main):
+            # the person's own account speaks in the first person ("We will build 500,000 homes"): it must be about the story
+            shared = words(post["headlines"][0]) - words(" ".join([*aliases, *main])) - _PARTICLES
+            if names_subject(post, text) or any(names_person(n, text) for n in mine) or len(shared & words(text)) >= 2:
+                return True, "the person's own account on the story's subject"
+            return False, "the person's own account on something else"
+    other = _somebody_else(mine, text)
+    if main:
+        if not any(names_person(n, text) for n in main):
+            return False, f"does not name {main[0]}"
+        # the person with somebody else, and nothing more of the story: von der Leyen welcoming Zelenskyy is not her visit to Belgrade
+        if other and not names_subject(post, text, countries) and not any(names_person(n, text) for n in mine if n not in main):
+            return False, f"shows {main[0]} with {other}, nothing else of the story"
+        return True, f"names {main[0]}"
+    if any(names_person(n, text) for n in mine):
+        return True, "names a person of the headline"
+    if other:
+        return False, f"names {other}, nobody of the story"
+    return (True, "names a subject of the story") if names_subject(post, text, countries) else (False, "names no subject of the story")
+
+
+def clip_stands_for(post, c):
+    """stands_for of a clip in the library's or the desk's shape. The recording the story was written from (its link is the clip's page)
+    needs no such words, unless they name a well-known person and nobody of the story."""
+    from .videodesk import told_from
+    text = c.get("said") or f"{c.get('title') or c.get('alt') or ''} {_strip(c.get('desc') or '')}"
+    if told_from(c, post.get("urls"))[0]:
+        mine = people_of(post)
+        other = _somebody_else(mine, text)
+        if not other or any(names_person(n, text) for n in mine):
+            return True, "the story's own recording"
+        return False, f"the story's own recording, but it names {other}, nobody of the story"
+    return stands_for(post, text, (c.get("aliases") or []) if c.get("source") in ("bluesky", "telegram", "kremlin") else None,
+                      military=c.get("source") == "dvids")
+
+
 def relevance(post, title, desc):
     """(ok, why). The named subject must be in the clip's title, and at least two of the headline's
     other key words in its title or description: 'SpaceX' alone matches every Crew launch, which is not the story."""
@@ -127,7 +327,8 @@ def relevance(post, title, desc):
             subs = [post["person"]]
     if not subs:
         return False, "no named subject of the story appears in the clip's title"
-    head_words = words(post["headlines"][0]) - words(" ".join(subjects(post)))
+    # the particles and parts of the subject's own name are no further evidence: "von" and "der" beside "Leyen" (17 Dec 2026)
+    head_words = words(post["headlines"][0]) - words(" ".join(subjects(post) + people_of(post))) - _PARTICLES
     hits = sorted(head_words & words(f"{title} {desc}"))
     if len(hits) < 2:
         return False, f"subject {subs[0]!r} matches but only {len(hits)} other headline word(s) do ({hits})"
@@ -608,6 +809,9 @@ def match(post, now=None, sources=("dvids", "ecav", "kremlin", "bluesky", "teleg
                     why = "; ".join(bad)
                 else:
                     ok, r = own_relevance(post, c) if c.get("own") else relevance(post, c["title"], _strip(c["desc"]))
+                    if ok:
+                        ok, r2 = clip_stands_for(post, c)
+                        r = r if ok else r2
                     if not ok:
                         why = r
                     else:

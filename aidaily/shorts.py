@@ -358,56 +358,23 @@ def _clean(s):
     return re.sub(r"[<>]", "", s or "").strip()
 
 
-TITLE_TARGET = 50  # characters: the whole title shows under a Short on a phone; the news, never a teaser
-TITLE_RANGE = (24, 80)  # the title gate: a named subject and what happened. The top is a whole headline's length: until 10 Dec 2026
-# it was 50 and "US Senate rejects bid" was all the cut left, so every Short of 9 Dec was built for eight minutes and then refused
-CUT_MIN = 31  # a title made by cutting a longer headline keeps at least this much
-COVER_MAX = 56  # the card's own short headline, a whole sentence, may run a little past the target
-COMMA = re.compile(r",\s|;\s")
-CLAUSE = re.compile(r"\s(?:as|after|amid|while|despite|with|over|following|ahead of|before)\s", re.I)
-PHRASE = re.compile(r"\s(?:to|in|for|on|at|by|from|into|against)\s", re.I)
-
-
-def _drops_first_name(short, whole):
-    """True when the short form leaves "Trump" where the headline says "Judd Trump": the title would name someone else."""
-    m = re.search(r"\b([A-Z][a-z]+) Trump\b", whole)
-    return bool(m) and m.group(1) not in ("Donald", "President") and "Trump" in short and m.group(0) not in short
+TITLE_RANGE = (24, 100)  # the title gate; the top is YouTube's own limit (support.google.com/youtube/answer/57407)
 
 
 def title(post):
-    """The headline when it fits TITLE_TARGET; else the card's short headline (a whole sentence); else the main clause before a
-    trailing "as ...", "after ...", ", ..."; else the whole headline. Cut at a word only when even that is too long: a cut left
-    "AI attacks hit at least 17 states' unemployment" on YouTube (10 Dec 2026)."""
-    t = whole = _clean(post["headlines"][0])
-    if len(t) <= TITLE_TARGET:
-        return t
-    short = _clean(post.get("cover"))
-    if short and len(short) <= COVER_MAX and not title_problems(short, whole) and not _drops_first_name(short, whole):
-        return short
-    # an aside between two commas goes first: "Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli
-    # strike" keeps its verb as "Hamas says Izzeldeen al-Hayya survived Israeli strike"
-    m = re.search(r",\s[^,]{3,40},\s", t)
-    if m:
-        t = (t[:m.start()] + " " + t[m.end():]).strip()
-        if len(t) <= COVER_MAX:
-            return t
-    for pattern in (COMMA, CLAUSE):
-        cuts = [m.start() for m in pattern.finditer(t) if CUT_MIN <= m.start() <= TITLE_TARGET
-                and not re.search(r"\b(?:years?|months?|weeks?|days?|hours?)$", t[:m.start()])]  # "... pill seven years" (after a ruling)
-        if cuts:
-            return t[:max(cuts)].rstrip(",;: ")
-    if len(whole) <= TITLE_RANGE[1]:
-        return whole
-    # then a comma ("..., this time with bacteria" must not leave ", this time"), a linking word, a phrase
-    for pattern in (COMMA, CLAUSE, PHRASE):
-        cuts = [m.start() for m in pattern.finditer(t) if 20 <= m.start() <= TITLE_TARGET]
-        if cuts:
-            return t[:max(cuts)].rstrip(",;: ")
-    cut = t[:TITLE_TARGET + 1].rsplit(" ", 1)[0].rstrip(",;:")  # at a word, never mid-word, no ellipsis (E065)
-    # a demonym cut from its noun reads broken ("survived Israeli"): it goes with the noun
-    if re.search(r"\s[A-Z][a-z]+(?:i|ian|ese|ish|an)$", cut):
-        cut = cut.rsplit(" ", 1)[0]
-    return cut
+    """The whole headline, never shortened: it is the sentence that was checked against the sources. Every rule for a safe cut had a gap:
+    "Netanyahu says he ordered Iran strike before Eisenkot took office" went up without its last four words (21 Dec 2026), and a list
+    of source words misses "Pentagon officials told CNN". Of 1,126 headlines of Nov and Dec 2026 two pass 80 characters, none 100."""
+    return post["headlines"][0].strip()
+
+
+def final_title(t):
+    """The title as it is sent. One YouTube would refuse is held, not repaired: a cut or a dropped sign changes what it says
+    ("inflation <2%" would read "inflation 2%")."""
+    t = (t or "").strip()
+    if len(t) > TITLE_MAX or re.search("[<>]", t):
+        raise ValueError(f"title held: {len(t)} characters" + (", < or > in it" if re.search("[<>]", t) else ""))
+    return t
 
 
 def title_problems(t, source=""):
@@ -416,6 +383,8 @@ def title_problems(t, source=""):
     out = []
     if not TITLE_RANGE[0] <= len(t) <= TITLE_RANGE[1]:
         out.append(f"title has {len(t)} characters, not {TITLE_RANGE[0]}-{TITLE_RANGE[1]}")
+    if re.search("[<>]", t):
+        out.append("title has < or >, which YouTube refuses")
     if t.endswith(("…", "...")) or re.search(r"\b(?:and|or|of|to|the|a|an|in|on|for|with|by|as|at|from|than)$", t, re.I):
         out.append("title is cut mid-phrase")
     from . import spoken
@@ -436,13 +405,10 @@ ACRONYMS = {"USA", "CEO", "CFO", "IPO", "GDP", "ECB", "IMF", "NATO", "OPEC", "SE
             "UEFA", "BMW", "SAP", "LVMH", "UAW", "OPM", "ESG", "CBAM", "API", "GPU", "CPU", "EV", "EVS", "LNG", "AGM", "ETF"}
 
 
-def short_title(post, claim=""):
-    """The claim on frame 0 when it passes the title gate (E067: the title repeats it), else the shortened headline,
-    else "" (the Short is not made)."""
-    for t in (_clean(claim), title(post)):
-        if t and not title_problems(t, post["headlines"][0]):
-            return t
-    return ""
+def short_title(post):
+    """The headline when it passes the title gate, else "" (the Short is not made)."""
+    t = title(post)
+    return "" if title_problems(t, post["headlines"][0]) else t
 
 
 def hashtags(post):
@@ -493,11 +459,11 @@ def _fit_description(text):
 AI_LINE = "Written by AI from the sources listed."
 
 
-def metadata(post, credit, claim="", narrated=False):
+def metadata(post, credit, narrated=False):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": final_title(title(post)), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
                         "tags": tags(post), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -531,7 +497,7 @@ def _status():
 
 def _resource(title_, lines):
     text = _fit_description("\n".join(lines).strip())
-    return {"snippet": {"title": _clean(title_)[:TITLE_MAX], "description": text, "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": final_title(title_), "description": text, "categoryId": NEWS_CATEGORY,
                         "tags": ["business news", "news", "markets"], "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -552,7 +518,7 @@ def metadata_job(job, credit=""):
         lines = [f"Full stories and sources: {home_url()}", ""]
         for i, p in enumerate(job["posts"][:3], start=1):
             lines += [f"{i}. {_clean(p['headlines'][0])}", f"   Reported by {outlets_line(p)}. {desk.story_url(p['id'], 'youtube')}"]
-        return _resource(f"{title_}: {_clean(job['posts'][0]['headlines'][0])}", lines + ["", "#Shorts #BusinessNews #Markets"])
+        return _resource(f"{title_}: {title(job['posts'][0])}", lines + ["", "#Shorts #BusinessNews #Markets"])
     if job["structure"] == "data":
         from . import shortforms as SF
         title_, caption, src, _ = SF.data_timeline(job["m"], job["series"], job["why"])
@@ -562,7 +528,7 @@ def metadata_job(job, credit=""):
     if job["structure"] == "replay":
         from . import replay
         return replay.metadata(job, credit)
-    return metadata(job["post"], credit, job.get("claim", ""), bool(job.get("narrated")))
+    return metadata(job["post"], credit, bool(job.get("narrated")))
 
 
 # choice
@@ -620,6 +586,7 @@ def _check_report_clip(post, info):
 
 def candidates():
     """Posts that may become a Short now, best first."""
+    from . import autoshort as AS
     st = _state()
     tried, seen = used_stories(st)
     since = desk.now() - timedelta(hours=max_age(st))
@@ -646,6 +613,9 @@ def candidates():
                 drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
                 continue
             p = eligible
+        if why := AS.refused(p["id"]):
+            drop(f"its video was refused by the judge: {why[:120]}")
+            continue
         if p["id"] in refused:
             drop(f"set aside today: {refused[p['id']][:120]}")
             continue
@@ -1280,7 +1250,14 @@ def run(http=_http, render=build):
                     mp4, info = mp4_g, info_g
                     credit = info.get("credit") or credit
                 _check_report_clip(post, info)
+                if not post:
+                    metadata_job(job)  # a title that is held stops the job here, before the judge and the upload
+                judged = QA_FAILS["n"]
                 gate = qa_gate(job, post, mp4)
+                if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
+                    from . import autoshort as AS3
+                    AS3.refuse(post["id"], gate)  # out of both lanes for a day
+                    raise PostRefused("qa gate: " + gate)
                 if gate:
                     raise ValueError("qa gate: " + gate)
                 if post:
@@ -1288,13 +1265,18 @@ def run(http=_http, render=build):
                     job["claim"] = info.get("claim") or (CO.CLAIM[0] if info.get("hook_cover") else "")
                     from . import shortforms as SF2
                     post["series"] = SF2.SERIES.get(info.get("structure", ""), "")  # tagged on YouTube (E123)
-                    if not short_title(post, job["claim"]):
+                    if not short_title(post):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
             except autoshort_novoice() as e:
                 print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
                 mp4 = None
             except PostRefused as e:
+                from . import entities as E2
+                if E2.unfinished(e):   # not looked for long enough, so not "no photo": the story stays open
+                    print(f"shorts: {post['id']} waits: the picture lookups ran out of time")
+                    mp4 = None
+                    break
                 note_refused(st, post["id"], e)
                 _save(st)
                 print(f"shorts: {post['id']} set aside for today, the next story is tried next run: {str(e)[-200:]}")

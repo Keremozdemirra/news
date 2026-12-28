@@ -355,6 +355,34 @@ class Building(Env):
         self.assertEqual((Path(self.tmp) / "media" / rec["id"] / "reel.mp4").read_bytes(), b"video")
 
 
+class Refused(Env):
+    def test_a_pending_reel_of_a_refused_story_is_dropped_before_it_is_sent(self):
+        from aidaily import autoshort
+        self.state(pending={"id": "x-trial-p", "post": "p", "built": at(8, 30).isoformat(), "caption": "c"})
+        autoshort.refuse("p", "wrong map")
+        client = mock.Mock()
+        self.assertIsNone(TR.send(client, at(8, 40)))
+        with mock.patch.object(desk, "now", return_value=desk.now() + timedelta(hours=30)):   # the story may come back, the file may not
+            self.assertEqual(autoshort.refused("p"), "")
+            self.assertIsNone(TR.send(client, desk.now()))
+        client.reel.assert_not_called()
+        self.assertIsNone(TR._state()["pending"])
+        self.assertEqual(TR._state()["reels"], [])
+
+    def test_a_reel_the_judge_refuses_keeps_the_story_from_the_shorts_too(self):
+        from aidaily import autoshort
+
+        def fake_build(p, dest, info=None, **kw):
+            Path(dest).write_bytes(b"x")
+            return Path(dest), "Photo: X"
+        with mock.patch.object(desk, "posts", return_value=[(post("p", score=9), None)]), mock.patch.object(desk, "video_allowed", return_value=True), \
+                mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
+                mock.patch.object(TR.qa, "judge_video", return_value="wrong map"), mock.patch.object(TR, "caption_for", return_value="cap"):
+            self.assertIsNone(TR.build(at(8, 30)))
+        self.assertEqual(autoshort.refused("p"), "wrong map")
+        self.assertIsNone(TR._state().get("pending"))
+
+
 class Sending(Env):
     def pending(self):
         return {"id": "2026-12-08-0830-trial-p", "post": "p", "built": at(8, 30).isoformat(), "narrated": True, "caption": "cap"}

@@ -13,6 +13,7 @@ newsshort.shift_clear moves the window clear of them or the picture is swapped; 
 name says portrait/official/headshot; any other is left out of the named shots (it can still not be used at all). The finder is a
 heuristic: it misses faces it cannot see as skin. Where it fails the picture is dropped or held, never a different person named.
 """
+import difflib
 import re
 import shutil
 import tempfile
@@ -20,6 +21,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
+from . import entities
 from . import focus as FO
 from . import narration
 from . import newsshort as N
@@ -82,7 +84,8 @@ def voice_wanted():
 # the modules the build draws with: newsshort (layout, beats, captions), this file (the plan), briefmotion (camera, canvas, screenshots),
 # cardvideo (layer rendering), focus and cutout (head finding, mattes). Raw bytes, so any edit to them (a comment too) makes the old files
 # stale: a rebuild costs one render, a stale file costs a post. templates and video are left out: the build uses only their escape and CSS helpers.
-DESIGN_FILES = ("newsshort.py", "autoshort.py", "clipshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py")
+DESIGN_FILES = ("newsshort.py", "autoshort.py", "clipshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py",
+                "footage.py", "people.py")   # what may stand for a story (stands_for): a video built under another rule is built again
 
 
 def design_stamp(root=None, files=DESIGN_FILES):
@@ -141,6 +144,31 @@ def unregister(post_id):
         desk._save(desk.STATE / "built-videos.json", reg)
         return True
     return False
+
+
+REFUSED_HOURS = 24
+
+
+def refuse(post_id, why):
+    """The judge saw a fault in this story's video: neither the Short nor the trial Reel is made of the story for a day, and the file is
+    forgotten. No second build is tried: what the judge names cannot be sorted safely into "only the map" and "something else"."""
+    f = desk.STATE / "refused-videos.json"
+    cutoff = (desk.now() - timedelta(hours=REFUSED_HOURS)).isoformat(timespec="seconds")
+    rows = {k: v for k, v in desk._load(f, {}).items() if v.get("at", "") >= cutoff}
+    desk._save(f, {**rows, post_id: {"at": desk.now().isoformat(timespec="seconds"), "why": str(why)[:200]}})
+    unregister(post_id)
+    from . import trialreel
+    st = trialreel._state()
+    if (st.get("pending") or {}).get("post") == post_id:   # now, not at the next send: after a day the refusal ends, the file may not come back
+        print(f"trial: the waiting Reel of {post_id} is dropped, its story's video was refused")
+        st["pending"] = None
+        trialreel._save(st)
+
+
+def refused(post_id):
+    """Why the judge refused a video of this story in the last day, or ""."""
+    v = desk._load(desk.STATE / "refused-videos.json", {}).get(post_id)
+    return (v.get("why") or "refused") if v and desk.now() - datetime.fromisoformat(v["at"]) < timedelta(hours=REFUSED_HOURS) else ""
 
 
 def uploaded_shorts(max_age_hours=36):
@@ -556,6 +584,95 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
 CLIP_SECONDS = 24  # enough moving picture for the clip to come back two or three times without repeating a frame
 
 
+def checked_clip(post, c):
+    """The clip when its own words name this story (footage.stands_for), else None: the last look before it is played, whatever found it."""
+    from . import footage as F
+    if not c:
+        return None
+    ok, why = F.clip_stands_for(post, c)
+    if not ok:
+        print(f"autoshort: {post.get('id', '')}: clip {c.get('id')} left out: {why}")
+    return c if ok else None
+
+
+def same_person(a, b):
+    """Two spellings of one person's name. The family name alone is not enough: Mark Kelly is not John Kelly."""
+    from . import entities as E
+    from . import footage as F
+    from . import people
+    x, y = ([people.surname_key(w) for w in F.not_possessive(E._fold(n)).replace(".", " ").replace("-", " ").split()] for n in (a, b))
+    if not x or not y:
+        return False
+    if x[-1] == y[-1]:
+        return len(x) == 1 or len(y) == 1 or x[0] == y[0]
+    # one family name in two transliterations, under the same first name: Eisenkot and Eizenkot, Zelensky and Zelenskyy
+    return (len(x) > 1 and len(y) > 1 and x[0] == y[0] and min(len(x[-1]), len(y[-1])) >= 7
+            and difflib.SequenceMatcher(None, x[-1], y[-1]).ratio() >= 0.85)
+
+
+def portrait_of(file_, people):
+    """Which of these people the Commons file shows, by its own record: its title, what it "depicts", its description and categories, or
+    because it is the lead picture of the person's own Wikidata entry; "" when nothing there says so. A lookup that fails says nothing."""
+    from . import entities as E
+    from . import footage as F
+    title = re.sub(r"[_\-]+", " ", file_ or "")
+    for n in dict.fromkeys(p for p in people if p):
+        n_ = E._fold(n).replace("-", " ")
+        said = E._fold(title).split()
+        if len(n_.split()) > 1 and any(same_person(" ".join(said[i:i + k]), n) for k in (2, 3) for i in range(len(said) - k + 1)):
+            return n
+        if any(F.names_person(k, title) and not same_person(k, n) for k in F.known_people()):
+            continue   # the title says somebody else of that family name: Jensen Huang is not Alice Huang
+        first, last, _ = E.split_name(n_)
+        if E.namesake(first, last, E._fold(title), name_words=n_.split()):
+            continue
+        if E.photo_is_of(file_, n) or E.file_names(n, title):
+            return n
+        try:
+            meta = E._commons_info(file_).get("extmetadata", {})
+            told = " ".join(re.sub(r"<[^>]+>", " ", str(meta.get(k, {}).get("value", ""))) for k in ("ImageDescription", "Categories", "ObjectName"))
+            if F.names_person(n, told) and not named_people(re.sub(r"\.\w{3,4}$", "", title), 1):
+                return n
+            own = [x["mainsnak"]["datavalue"]["value"] for x in E._entity(n)[1].get("P18", []) if "datavalue" in x.get("mainsnak", {})]
+            if any(o.replace("_", " ") == file_.replace("_", " ") for o in own):
+                return n
+        except Exception:  # noqa: BLE001  no answer is no evidence
+            continue
+    return ""
+
+
+def checked_pictures(post, pics, tmp):
+    """The pictures that may stand for this story, the last look before rendering, whatever found them. A portrait whose own record does not
+    say it shows the person, and a place or company picture whose file names somebody else, fall away. `opens` marks what may open the video: a story about a person opens on that
+    person, on somebody its headline names, or on a picture of no person. With faces of other people only, a plain ground opens it."""
+    from . import footage as F
+    main, mine = F.main_people(post), F.people_of(post)
+    out = []
+    for p in pics:
+        name = re.sub(r"[_\-]+", " ", p.get("name") or "")
+        who, why = "", ""
+        if p.get("clip"):
+            pass   # checked_clip read its words
+        elif p.get("kind") == "person":
+            who = portrait_of(p.get("name"), [p["who"]] if p.get("who") else mine)
+            if who:
+                p = dict(p, who=who, anchor_name=who)
+            else:
+                why = f"nothing in its record says it shows {p.get('who') or 'a person of the story'}"
+        else:
+            other = next((n for n in F.known_people() if F.names_person(n, name) and not any(same_person(n, m) for m in mine)), "")
+            if other:
+                why = f"its file names {other}"
+        if why:
+            print(f"autoshort: {post.get('id', '')}: picture {p.get('name')} left out: {why}")
+            continue
+        out.append(dict(p, opens=not who or not main or any(same_person(who, m) for m in mine)))
+    if out and not any(p["opens"] for p in out):
+        ground = make_card(tmp, "keypoint", "", "")
+        out.insert(0, {**{k: v for k, v in ground.items() if k not in ("type_text", "kicker")}, "kind": "ground", "opens": True})
+    return out
+
+
 def story_clip(post, tmp):
     """The story's own moving footage as a picture dict (path: a still of it; clip: the segment), or None. Only a clip found by
     searching for this story (broll.discover: its subject in the clip's title, two more headline words), never the library's
@@ -563,11 +680,11 @@ def story_clip(post, tmp):
     from . import broll, videodesk
     try:
         # a video-desk clip that confirmed this story is its footage: that exact clip, no second search (videodesk.load_picks)
-        c = videodesk.pick(post)
+        c = checked_clip(post, videodesk.pick(post))
         if c:
             broll.record(c)
         else:
-            c = discover(post)
+            c = checked_clip(post, discover(post))
         if not c:
             print(f"autoshort: {post.get('id', '')}: no story footage: the video desk confirms no clip and the search found none")
             return None
@@ -714,15 +831,17 @@ def keep_faces_to_their_lines(taken, slots, sentences, post, pics):
     if not main:
         return
 
-    def surname(k):
+    from . import entities as E
+
+    def who(k):
         p = pics[k] if k < len(pics) else {}
-        return (p.get("anchor_name") or "").split()[-1:] if p.get("kind") == "person" else []
+        return (p.get("who") or p.get("anchor_name") or "") if p.get("kind") == "person" else ""
 
     def wrong(idx):
-        name = surname(taken[idx]["pic"])
+        name = who(taken[idx]["pic"])
         text = sentences[slots[idx][0]]
-        return bool(name) and name[0].lower() != main.split()[-1].lower() and (name[0].lower() not in text.lower() or bool(PRONOUN.match(text)))
-    safe = [k for k, p in enumerate(pics) if p.get("kind") != "person" or surname(k)[:1] == main.split()[-1:]]
+        return bool(name) and not same_person(name, main) and (not E.surname_named(name, text) or bool(PRONOUN.match(text)))
+    safe = [k for k in range(len(pics)) if not who(k) or same_person(who(k), main)]
     for idx in range(len(slots)):
         if not wrong(idx) or not safe:
             continue
@@ -765,7 +884,8 @@ def plan_beats(sentences, post, pics):
         first_of.setdefault(i, idx)
     taken = [None] * len(slots)
     # the hero opens the Short: a picture anchored at the hook, else the first picture
-    hero = next((it for it in items if not it.get("card") and it["anchor"] == 0), None) or next((it for it in items if not it.get("card")), None)
+    may = [it for it in items if not it.get("card") and pics[it["pic"]].get("opens", True)]
+    hero = next((it for it in may if it["anchor"] == 0), None) or next(iter(may), None)
     if len(items) < len(slots):
         # too few visuals for the lines (so few pictures that the beats were stretched): spread them evenly over the running time in the order the
         # story names them, the hero first and a picture last (a card never holds to the end), each holding until the next arrives
@@ -866,12 +986,19 @@ def of_an_institution(name, line):
 
 
 def map_for(post, sentences):
-    """(lat, lon, label, sentence index) for the first real place the script names, or None."""
+    """(lat, lon, label, sentence index) for the first real place the script names, or None. The story's own company and
+    organisations are never a place: "Meta" is also a department of Colombia, and its map stopped the same Short six times (25 and 26 Dec 2026)."""
     from . import entities as E
+    own = {str(x).strip().lower() for x in (post.get("company"), *(post.get("orgs") or [])) if x}
+
+    def is_own(nm):
+        """The whole name or its beginning ("Meta" of "Meta Platforms"), but a country stays one ("Iran" beside "Iran Air")."""
+        nm = nm.lower()
+        return nm in own or not E.PLACES.fullmatch(nm) and any(o.startswith(nm + " ") for o in own)
     seen = set()
     for i, line in enumerate(sentences):
         for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
-            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or of_an_institution(nm, line) or "reported the story" in line:
+            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or is_own(nm) or of_an_institution(nm, line) or "reported the story" in line:
                 continue
             seen.add(nm)
             got = place_coords(nm)
@@ -915,7 +1042,8 @@ def silent_beats(post, pics, sentences, tmp):
         return len(pics) - 1
 
     black = add_card("keypoint", "", "", "ground")
-    hero = next((i for i in real if anchors[i] == 0), real[0])
+    may = [i for i in real if pics[i].get("opens", True)]
+    hero = next((i for i in may if anchors[i] == 0), may[0] if may else black)
     used.add(hero)
     beats = [dict(kind="headline", pic=hero)]
     facts = [(i, t) for i, t in enumerate(sentences) if i > 0 and "reported the story" not in t and len(t.split()) >= 4]
@@ -991,7 +1119,7 @@ def footage_of(post):
     another day is not the story's own (story_clip)."""
     from . import videodesk
     try:
-        c = videodesk.pick(post) or discover(post)
+        c = checked_clip(post, videodesk.pick(post)) or checked_clip(post, discover(post))
     except Exception as e:  # noqa: BLE001  no footage is a normal outcome
         print(f"autoshort: {post.get('id', '')}: footage search failed: {str(e)[:140]}")
         return None
@@ -1026,6 +1154,7 @@ class NoVoice(RuntimeError):
     """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
 
 
+@entities.photo_clock()
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
@@ -1051,7 +1180,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         raise shorts.PostRefused("not enough published copy for a Short")
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        pics = gather(post, tmp, fetch, texts=sentences)
+        pics = checked_pictures(post, gather(post, tmp, fetch, texts=sentences), tmp)
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
         plan, silent_path, silent_spec = {}, False, None

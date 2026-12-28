@@ -292,6 +292,35 @@ def resolve_unclear(plan, spec, tmp):
     return plan
 
 
+def keep_opening(plan, spec, hook_end, tmp):
+    """The last word on which picture opens the video: one marked opens=False (autoshort.checked_pictures: somebody else's face) never stands
+    under the headline, whatever step put it there, nor on a later line that does not name its person. In its place the first picture that
+    may open and whose person is certain, else the plain ground."""
+    from . import entities as E
+    pics = spec["pics"]
+    texts = [s.get("text", "") for s in spec.get("sentences") or []]
+    for k, sh in enumerate(plan):
+        pic = pics[sh["pic"]]
+        if pic.get("opens", True):
+            continue
+        line = texts[sh["sentence"]] if isinstance(sh.get("sentence"), int) and sh["sentence"] < len(texts) else ""
+        if k > 0 and sh["t0"] >= hook_end and pic.get("who") and E.surname_named(pic["who"], line):
+            continue
+        near = {plan[j]["pic"] for j in (k - 1, k + 1) if 0 <= j < len(plan)}
+        may = [i for i, p in enumerate(pics) if p.get("opens", True) and not p.get("type_text") and not p.get("figure") and not p.get("bars") and not p.get("map")
+               and not name_unverified(p, p.get("head"), p.get("others", ()))]
+        if not may:
+            bg = Path(tmp) / "cardbg.png"
+            if not bg.exists():
+                card_background(tmp)
+            pics.append(dict(path=bg, credit="", fx=.5, fy=.5, face=False, z=1.0, card=True, kind="ground", solo=True, opens=True))
+            may = [len(pics) - 1]
+        sh.update(pic=min(may, key=lambda i: (i in near, i)), callout=None)
+        for key in ("head", "others"):
+            sh.pop(key, None)
+    return plan
+
+
 def head_plan(path, head, dest, others=()):
     """(picture path, move) that keep a whole head in frame with HEAD_TOP of headroom. When the photograph has too little room above
     the head, the ground above it is extended (extend_top) by the smallest amount that gives the headroom, and the head box and the
@@ -1468,8 +1497,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     wav = mix(tmp, spoken, starts, total)
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
     hook_end = plan[0]["t1"]  # the headline leaves and the captions take over here, whatever the beats do after
-    plan = resolve_unclear(plan, spec, tmp)
+    plan = keep_opening(resolve_unclear(plan, spec, tmp), spec, hook_end, tmp)
     plan = sync_cards(relieve(merge_runs(plan, spec["pics"]), spec, words, tmp), spec, words, tmp)
+    plan = merge_runs(keep_opening(plan, spec, hook_end, tmp), spec["pics"])   # the steps between pick pictures too
 
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]

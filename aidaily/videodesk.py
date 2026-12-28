@@ -306,7 +306,7 @@ def queue_match(c, rows):
         if re.search(r"-(?:data|last\d+|brief)$", p.get("id") or ""):
             continue  # a roundup names no single event
         head = (p.get("headlines") or [""])[0]
-        if told_from(c, p.get("urls"))[0]:
+        if told_from(c, p.get("urls"))[0] and F.clip_stands_for(p, c)[0]:
             return ["the story's own recording"] * 3, p
         if c["source"] in OWN_POSTS and not F.names_account(p, c.get("aliases") or []):
             continue  # an account's post is its own subject's news only: PlayStation's trophy post played under UK retail sales (18 Dec 2026)
@@ -324,7 +324,7 @@ def queue_match(c, rows):
         # Serbia probe factory blasts", 21 Dec 2026, beside the briefing on Serbia and the blast). The clip's own words are read before it plays
         own = 1 if shared & alias or (c["source"] == "ecav" and alias and F.names_account(p, c["aliases"])) else 0
         if len(hits) >= 3 or (len(hits) + own >= 3 and set(hits) & named) or (len(hits) == 2 and set(hits) <= named):
-            if best is None or len(hits) > len(best[0]):
+            if (best is None or len(hits) > len(best[0])) and F.clip_stands_for(p, c)[0]:
                 best = (hits, p)
     return best
 
@@ -755,6 +755,7 @@ def to_clip(c, post, start, length):
             "file": c["id"], "licence": c["licence"], "author": who, "page": c["page"], "date": c["date"].date().isoformat(),
             "start": start, "seconds": int(start + length), "full": c.get("seconds"), "people": c["source"] in F.OFFICIAL, "match": ".", "dynamic": True,
             "for": [post["headlines"][0]], "age": "event", "audio": False, "alt": c["title"], "desk": True,
+            "said": f"{c['title']} {F._strip(c.get('desc') or '')}"[:1500], "aliases": c.get("aliases") if c["source"] in (*OWN_POSTS, "kremlin") else None,
             # broll.record keeps it in the clip library, where every clip carries the day it was checked (test_broll.Library)
             "checked": datetime.now(timezone.utc).date().isoformat()}
 

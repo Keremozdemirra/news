@@ -68,11 +68,36 @@ class Metadata(unittest.TestCase):
 
     def test_title_and_description_limits(self):
         p = post(headlines=["<b>" + "word " * 40 + "</b>"], dek="é" * 6000)
-        self.assertLessEqual(len(SH.title(p)), 100)
-        self.assertNotIn("<", SH.title(p))
-        self.assertFalse(SH.title(p).endswith("…"))  # cut at a word, never an ellipsis (E065)
-        self.assertLessEqual(len(SH.title(p)), SH.TITLE_TARGET)
+        self.assertEqual(SH.short_title(p), "")   # over YouTube's 100 characters: held, not cut
+        self.assertRaises(ValueError, SH.metadata, p, CREDIT)
         self.assertLessEqual(len(SH.description(p, CREDIT).encode("utf-8")), 5000)
+
+
+class FinalTitle(unittest.TestCase):
+    def test_a_title_youtube_refuses_is_held_and_never_repaired(self):
+        from datetime import date
+        from aidaily import voicedbrief as VB
+        self.assertEqual(SH.final_title("a" * 100), "a" * 100)
+        self.assertRaises(ValueError, SH.final_title, "a" * 101)
+        low = post(headlines=["Fed says inflation <2% by 2028"])
+        self.assertEqual(SH.short_title(low), "")
+        self.assertRaises(ValueError, SH.metadata, low, CREDIT)
+        self.assertRaises(ValueError, SH._resource, "Inflation <2%", ["x"])
+        head = "Fed keeps its rate " + "a" * 90   # fits with no prefix only
+        self.assertRaises(ValueError, SH._resource, f"Markets today: {head[:90]}", ["x"])
+        info = {"scenes": [{"headline": head[:60]}]}
+        self.assertTrue(VB.title(info, date(2026, 12, 28)).endswith(head[:60]))
+        self.assertRaises(ValueError, VB.title, {"scenes": [{"headline": head[:90]}]}, date(2026, 12, 28))
+
+
+class RateDate(unittest.TestCase):
+    def test_a_rate_not_yet_in_force_is_not_called_unchanged(self):
+        from datetime import date
+        m = {"dfr": {"value": 2.75, "since": "2026-12-23"}, "series": {}}
+        row = lambda day: next(r for r in desk._close_rows(m, day)[2] if r[0] == "ECB deposit rate")
+        self.assertEqual(row(date(2026, 12, 18))[2:], ("set", "from 23 Dec"))
+        self.assertEqual(row(date(2026, 12, 23))[2:], ("set", "today"))
+        self.assertEqual(row(date(2026, 12, 28))[2:], ("unchanged", "since 23 Dec"))
 
 
 class TitleGate(unittest.TestCase):
@@ -88,30 +113,18 @@ class TitleGate(unittest.TestCase):
         self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar mines…"))
         self.assertTrue(SH.title_problems("x" * 70))
 
-    def test_a_long_headline_gives_its_card_headline_or_itself_never_a_stump(self):
-        long = "US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia"
-        cover = "US Senate rejects bid to block Saudi nuclear deal"
-        self.assertEqual(SH.title(post(headlines=[long], cover=cover)), cover)
-        self.assertEqual(SH.title(post(headlines=[long], cover="")), long)  # "US Senate rejects bid" stopped the Shorts of 9 Dec 2026
-        states = "AI attacks hit at least 17 states' unemployment systems, US official says"
-        self.assertEqual(SH.title(post(headlines=[states], cover="")), states)
-        for p in (post(headlines=[long], cover=""), post(headlines=[states], cover="")):
-            self.assertTrue(SH.short_title(p))
-
-    def test_a_short_whole_headline_is_a_title_and_a_cut_never_ends_on_a_span(self):
-        self.assertEqual(SH.short_title(post(headlines=["Audi plans to cut 12,500 jobs"])), "Audi plans to cut 12,500 jobs")
-        h = "South Korea approves abortion pill seven years after court struck down ban"
-        self.assertEqual(SH.title(post(headlines=[h], cover="")), h)
-
-    def test_a_card_headline_that_names_someone_else_is_not_the_title(self):
-        h = "Judd Trump beats Wu Yize 10-6 to win a third UK Championship title in York"
-        self.assertNotEqual(SH.title(post(headlines=[h], cover="Trump beats Wu Yize 10-6 for third UK title")), "Trump beats Wu Yize 10-6 for third UK title")
-
-    def test_the_title_repeats_the_claim_when_it_passes(self):
-        p = post(headlines=["Spain holds snap election, its fifth general vote in over a decade, after budget defeat"])
-        self.assertEqual(SH.short_title(p, "Spain holds its fifth general vote in a decade"), "Spain holds its fifth general vote in a decade")
-        self.assertLessEqual(len(SH.title(p)), 50)
-        self.assertEqual(SH.short_title(p, "Spain votes"), SH.title(p))  # a claim that fails the gate gives way
+    def test_a_headline_is_never_shortened(self):
+        for h in ("Iran attacked US military bases, Pentagon officials told CNN",
+                  "Netanyahu says he ordered Iran strike in August 2024",
+                  "Netanyahu says he ordered Iran strike before Eisenkot took office",
+                  "Trump says Iran attacked US bases, Reuters reports he was mistaken",
+                  "South Korea approves abortion pill seven years after court struck down ban",
+                  "Judd Trump beats Wu Yize 10-6 to win a third UK Championship title in York",
+                  "Bennett rules out backing an Eisenkot minority government that relies on the Joint List",
+                  "Audi plans to cut 12,500 jobs"):
+            p = post(headlines=[h], cover="Iran attacked US military bases")
+            self.assertEqual((SH.title(p), SH.short_title(p), SH.metadata(p, CREDIT)["snippet"]["title"]), (h, h, h))
+        self.assertEqual(SH.short_title(post(headlines=["Bennett " + "rules out a deal " * 6])), "")   # over YouTube's 100: no Short, no cut
 
 
 class Original(unittest.TestCase):
@@ -172,6 +185,15 @@ class Choice(Tmp):
                 self.assertEqual(SH.due(), (False, "outside the posting windows"))
             with mock.patch.object(SH, "urgent", return_value=True):
                 self.assertEqual(SH.due(), (True, ""))
+
+    def test_the_company_of_the_story_is_never_its_place(self):
+        from aidaily import autoshort as AS
+        with mock.patch.object(AS, "place_coords", side_effect=lambda n: (3.5, -73.0, n)):
+            line = ["The court ruled against Meta over its cameras."]
+            self.assertIsNone(AS.map_for({"company": "Meta", "orgs": []}, line))
+            self.assertIsNone(AS.map_for({"company": "Meta Platforms", "orgs": []}, line))
+            self.assertEqual(AS.map_for({"orgs": ["Iran Air"]}, ["Flights to Iran stopped."])[2], "Iran")
+            self.assertEqual(AS.map_for({"company": "Acme"}, ["Soldiers entered Havana overnight."])[2], "Havana")
 
     def test_a_quiet_day_lowers_the_bar_and_a_recent_short_restores_it(self):
         from datetime import timedelta
@@ -278,6 +300,9 @@ class Upload(unittest.TestCase):
         self.assertEqual(sum(1 for c in f.calls if c[0] == "PUT"), 1)
 
 
+REAL_GATE = SH.qa_gate
+
+
 class Run(Choice):
     def setUp(self):
         super().setUp()
@@ -286,6 +311,57 @@ class Run(Choice):
         gate.start()
         self.addCleanup(gate.stop)
         self.enterContext(mock.patch.object(SH, "qa_gate", return_value=""))   # no frames in three bytes either: tests/test_qa.py
+
+    def judged(self, verdicts):
+        """Runs of the real path (autoshort's registry, shared file, qa_gate), the judge answering from `verdicts`. Returns (ids, builds)."""
+        from aidaily import autoshort as AS, cardvideo as CV, qa
+        self.good()
+        builds, answers = [], iter(verdicts)
+
+        def make(p, out, **kw):
+            builds.append(p["id"])
+            Path(out).write_bytes(b"mp4")
+            (desk.MEDIA / "built").mkdir(parents=True, exist_ok=True)
+            (desk.MEDIA / "built" / "a.mp4").write_bytes(b"mp4")
+            AS.register(p["id"], "built/a.mp4", {"credit": CREDIT}, lane="short")
+            return Path(out), CREDIT
+        ids = []
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(SH, "qa_gate", REAL_GATE), \
+                mock.patch.object(AS, "build", side_effect=make), \
+                mock.patch.object(CV, "audit_file", return_value=[]), mock.patch.object(SH, "_check_report_clip"), \
+                mock.patch.object(qa, "enabled", return_value=True), mock.patch.object(qa, "dry", return_value=False), \
+                mock.patch.object(qa, "video_frames", return_value=[]), mock.patch.object(qa, "commons_categories", return_value=[]), \
+                mock.patch.object(qa, "gate_files", side_effect=lambda *a, **k: next(answers)):
+            for _ in verdicts:
+                SH.QA_FAILS.update(n=0, errors=5)   # errors=5: a judge that is down would let any other Short go up
+                ids.append(SH.run(Fake()))
+        return ids, builds
+
+    MAP = {"code": "wrong_subject", "detail": "The map labelled 'THE PLACE Meta' puts its dot in Colombia, but the court is Dutch."}
+
+    def test_a_story_the_judge_refused_is_out_of_both_lanes_for_a_day(self):
+        from datetime import timedelta
+        from aidaily import autoshort as AS, trialreel as TR
+        ids, builds = self.judged([{"verdict": "fail", "reasons": [self.MAP]}, {"verdict": "pass", "reasons": []}])
+        self.assertEqual((ids, builds), ([None, None], ["a"]))   # no second build, though the judge would have passed it
+        self.assertIsNone(AS.shared("a"))
+        self.assertEqual(SH.candidates(), [])
+        self.assertEqual([p["id"] for p in TR.candidates({"reels": []}, desk.now())], [])
+        with mock.patch.object(desk, "now", return_value=desk.now() + timedelta(hours=25)):
+            self.assertEqual(AS.refused("a"), "")
+
+    def test_no_picture_because_the_time_ran_out_does_not_cost_the_story_its_day(self):
+        from aidaily import entities as E
+        self.good()
+
+        def late(p, out, **kw):
+            raise SH.PostRefused("no photo or footage of the story: no Short")
+        with mock.patch.dict("os.environ", ENV), mock.patch.dict(E.CLOCK, {"spent": E.PHOTO_SECONDS}):
+            self.assertIsNone(SH.run(Fake(), render=late))
+        self.assertFalse(SH._state().get("refused"))
+        with mock.patch.dict("os.environ", ENV):
+            self.assertIsNone(SH.run(Fake(), render=late))
+        self.assertIn("a", next(iter(SH._state()["refused"].values())))
 
     def render(self, p, out, **kw):
         Path(out).write_bytes(b"mp4")
@@ -409,16 +485,6 @@ class Windows(unittest.TestCase):
         at = lambda h: datetime(2026, 11, 28, h, 10, tzinfo=timezone.utc)  # noqa: E731
         with mock.patch.dict(desk.CONFIG, {"growth": {}}):
             self.assertEqual([h for h in range(24) if SH.in_window(at(h))], [0, 16, 17, 18, 22, 23])
-
-    def test_long_titles_drop_the_context_or_stay_whole(self):
-        self.assertEqual(SH.title(post(headlines=["Spain heads to early election Sunday as housing and immigration dominate debate"])),
-                         "Spain heads to early election Sunday")
-        self.assertEqual(SH.title(post(headlines=["South Korean banks' net profit rises 2.1% to 21.5 trillion won"])),
-                         "South Korean banks' net profit rises 2.1% to 21.5 trillion won")  # no clean break: the whole headline
-        self.assertEqual(SH.title(post(headlines=["India finds second unsafe Bisleri water sample, this time with bacteria"])),
-                         "India finds second unsafe Bisleri water sample")
-        self.assertEqual(SH.title(post(headlines=["Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli strike"])),
-                         "Hamas says Izzeldeen al-Hayya survived Israeli strike")
 
 
 class OutletsLine(unittest.TestCase):

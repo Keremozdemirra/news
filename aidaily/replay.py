@@ -326,6 +326,10 @@ def build(job, out_mp4, fetch=True, info=None):
         photo, credit = SH.source_photo(post, Path(tmp) / "photo.jpg", fetch)
         if not SH.V.photo_ok({"credit": credit}):
             raise ValueError("photo licence does not allow an edited video")
+        from . import autoshort
+        shown = dict(name=post.get("photo_file") or "", kind=post.get("photo_kind") or "place")
+        if not any(p.get("name") and p["opens"] for p in autoshort.checked_pictures(post, [shown], tmp)):
+            raise ValueError("the story's photo does not show the story's own subject")
         story = SH.story_from(post, photo, credit)
         pages, total = timeline(log, story)
         fx, fy = CV.reel_focus(story)[:2]
@@ -368,7 +372,7 @@ def metadata(job, credit=""):
     tail = f"\n\n{SH.AI_LINE}"  # always: a Checked Short is a machine's reading of named newsrooms
     while len((text + tail).encode("utf-8")) > SH.DESCRIPTION_MAX:
         text = text[:-50]
-    title = SH.short_title(post, log["claim"]) or SH.title(post)
+    title = SH.final_title(SH.title(post))
     tags = ["BoardRead Checked", post.get("topic"), "business news", "news"]
     return {"snippet": {"title": title, "description": text + tail, "categoryId": SH.NEWS_CATEGORY, "tags": [x for x in tags if x],
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
