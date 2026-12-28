@@ -101,7 +101,7 @@ def value_html(key, m):
     label, v, d, ch, pct, pts = s
     unit = markets.SERIES[key][1]
     monthly = markets.SERIES[key][3] == "wb"
-    return (f'<p class="mv"><b>{E(markets.fmt(key, v))}</b>{f"<small>{E(unit)}</small>" if unit not in ("", "%") else ""} '
+    return (f'<p class="mv"><b>{E(markets.fmt(key, v))}</b>{f"<small>{E(markets.after(unit))}</small>" if markets.after(unit) else ""} '
             f'{markets.change_html(key, ch, pct)}</p>{markets.chart(pts, 640, 160, 90, monthly=monthly)}'
             f'<p class="meta">{E(markets.dlabel(key, d))}. {E(markets.SRC_OF[markets.SERIES[key][3]])}</p>')
 

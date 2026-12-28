@@ -1564,7 +1564,9 @@ def craft_problems(post, head_):
 HEAD_FROM = "2026-11-30T11:00:00"
 # accuracy.py (audit 2026-12-02): posts created from here on are held for what it finds; the posts already out are reported, not re-held
 ACCURACY_FROM = "2026-12-02T10:30:00"
-CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!hired )(?<!returns )(?<!return )(?<!returned )(?<!re-elected )(?<!elected )(?<!emerges )(?<!emerged )(?<!remains )(?<!stays )(?<!hailed )(?<!seen )(?<!known )(?<!works )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
+# the second "as" of "as much as 52%" compares, it gives no cause: cut there, "Rayson Hi-Tech rises as much" ran (18 Dec 2026)
+CUT_SHORT = re.compile(r"\b(?:as (?:much|many|little|few|high|low|far)|more than|less than|up to|as much as)\s*$", re.I)
+CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!as much )(?<!as many )(?<!as little )(?<!as few )(?<!as high )(?<!as low )(?<!as far )(?<!hired )(?<!returns )(?<!return )(?<!returned )(?<!re-elected )(?<!elected )(?<!emerges )(?<!emerged )(?<!remains )(?<!stays )(?<!hailed )(?<!seen )(?<!known )(?<!works )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
 # outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
 OUTCOMES = {
     "a rise": r"ris|rose|climb|jump|surg|soar|gain|rall|increas|higher|up\b|boost|grow|grew|rebound|spike|leap|lift|high",
@@ -1844,6 +1846,8 @@ def audit(post):
     if (post.get("created") or "") >= E023_FROM:
         problems += [x for x in copy.allegation_problems({}, {"headline": head_, "dek": post.get("dek"), "linkedin_post": post.get("body")})
                      if "as fact" in x]
+    if CUT_SHORT.search(head_):
+        problems.append("headline stops in the middle of a comparison")
     two = copy.two_stories(head_)
     if two:
         problems.append(f"headline: two stories in one ({two})")

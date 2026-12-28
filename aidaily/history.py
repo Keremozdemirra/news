@@ -197,7 +197,7 @@ def badge(p, base):
         return ""
     n = len(v) - 1
     last = v[-1]["at"]
-    return (f'<p class="chg"><a href="{base}/s/{html.escape(p["id"])}/history/">Changed {n} time{"s" * (n != 1)}</a>, '
+    return (f'<p class="edits"><a href="{base}/s/{html.escape(p["id"])}/history/">Changed {n} time{"s" * (n != 1)}</a>, '
             f'last {_when(last)}. See what changed.</p>')
 
 

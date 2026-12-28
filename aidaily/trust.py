@@ -23,7 +23,7 @@ HOLD_CHECKS = (
     ("visual gate", "Text off the canvas, overlapping text or an empty band on a card", r"^visual gate"),
     ("photo checks", "No photo, no credit, or a photo or scene that does not fit the story",
      r"^no photo|^photo|^scene|photo file names|^logo for|^ticker "),
-    ("text gap", "A sentence with a word missing", r"has a gap where a word is missing"),
+    ("text gap", "A sentence with a word missing", r"has a gap where a word is missing|^headline stops in the middle"),
     ("topic filters", "A skipped topic, or violence-centred wording", r"^skipped topic|^centred on deaths|website-only topic|^Culture label|is not one of the nine"),
     ("repeat event", "The same event or market session already ran", r"^same event|^same market session"),
     ("stock phrase", "A stock phrase in the copy", r"^stock phrase"),

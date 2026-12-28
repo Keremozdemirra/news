@@ -68,9 +68,9 @@ class Tone(unittest.TestCase):
     def test_the_site_states_the_rule_as_the_owner_approved_it(self):
         import inspect
         src = inspect.getsource(site)
-        self.assertIn("The desk does not cover violence, abuse or deaths from accidents and disasters. "
-                      "The death of a public figure is reported as news.", src)
-        self.assertIn("Stories about violence, abuse and deaths from accidents or disasters are skipped.", src)
+        self.assertIn("The desk skips violence, abuse and death. The death of a public figure is reported as news. "
+                      "A war, disaster, accident or political event is reported when four or more newsrooms carry it.", src)
+        self.assertIn("Violence, abuse and death are skipped, with the two exceptions on the standards page.", src)
         self.assertNotIn("does not cover deaths, violence or abuse", src)
 
 

@@ -74,7 +74,7 @@ def image_html(c, day, fonts):
     """The card as a page for headless Chrome: wordmark, date, the series, its value and move, its last 30 readings."""
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
     chart = markets.chart(c["pts"][-30:], 1072, 210, 30)
-    unit = f'<small>{E(c["unit"])}</small>' if c["unit"] not in ("", "%") else ""
+    unit = f'<small>{E(markets.after(c["unit"]))}</small>' if markets.after(c["unit"]) else ""
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
 *{{box-sizing:border-box;margin:0}}body{{width:{W}px;height:{H}px;background:#000;color:#fff;font-family:'Libre Franklin',Arial,sans-serif;padding:48px 64px 40px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
 .top{{display:flex;justify-content:space-between;align-items:baseline}}.w{{font-weight:800;font-size:36px;letter-spacing:-.055em}}.d{{font-weight:600;font-size:24px;color:#b4b4b4}}
@@ -91,7 +91,7 @@ def slug_for(key):
 
 
 def page_body(c, day, base, prev=None, nxt=None, image=None):
-    unit = f'<small>{E(c["unit"])}</small>' if c["unit"] not in ("", "%") else ""
+    unit = f'<small>{E(markets.after(c["unit"]))}</small>' if markets.after(c["unit"]) else ""
     exp = slug_for(c["key"])
     nav = "".join(f'<a href="{base}/card/{d}/" rel="{r}">{t}</a>' for d, r, t in ((prev, "prev", "&larr; The day before"), (nxt, "next", "The day after &rarr;")) if d)
     img = (f'<p class="meta"><a href="{base}{image}">The card as an image</a> (1200 by 675), to share.</p>') if image else ""

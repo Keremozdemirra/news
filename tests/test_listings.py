@@ -1,4 +1,5 @@
 """A ticker on the site or in a caption belongs to the company it stands beside (/c/microsoft/ showed AMZN, 28 Dec 2026)."""
+import importlib.util
 import json
 import unittest
 from pathlib import Path
@@ -35,6 +36,29 @@ class Listings(unittest.TestCase):
         rows = json.loads((Path(entities.__file__).with_name("listings.json")).read_text())["companies"]
         self.assertTrue(all(r["source"].startswith("http") for r in rows.values()))
         self.assertEqual(len(rows), len({(r["exchange"], r["symbol"]) for r in rows.values()}))
+
+    def test_the_generator_stops_when_a_symbol_no_longer_carries_the_checked_name(self):
+        spec = importlib.util.spec_from_file_location("build_listings", Path(__file__).resolve().parent.parent / "scripts" / "build_listings.py")
+        b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(b)
+        directory = {("NASDAQ", sym): begins + " - Common Stock" for sym, begins in b.US.values()}
+        directory[("NASDAQ", "MSFT")] = "Another Company - Common Stock"
+        with self.assertRaisesRegex(SystemExit, "Microsoft MSFT"):
+            b.build(directory, {"companies": {}}, "2026-12-28")
+
+    def test_the_large_names_have_their_listing_and_names_that_are_something_else_do_not(self):
+        for name, symbol in (("Microsoft", "MSFT"), ("Google", "GOOGL"), ("Meta", "META"), ("TSMC", "TSM"), ("J.P. Morgan", "JPM")):
+            self.assertEqual(entities.listing(name)["symbol"], symbol, name)
+        for name in ("Compass", "Nasdaq", "Square", "OpenAI", "Megaspeed", "Samsung", "Foxconn", "YouTube"):
+            self.assertIsNone(entities.listing(name), name)
+
+    def test_a_foreign_company_shows_its_home_listing(self):
+        self.assertEqual(entities.listing("Hyundai Motor"), {"exchange": "KRX", "symbol": "005380"})
+
+    def test_a_ticker_comes_from_the_company_field_never_from_the_text(self):
+        p = post("", None, "Police set a price Target outside the Visa office in Block Square")
+        self.assertIsNone(site.ticker_of(p))
+        self.assertEqual(platforms.cashtag(p), "")
 
 
 if __name__ == "__main__":

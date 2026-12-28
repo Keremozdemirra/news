@@ -1061,8 +1061,8 @@ LISTINGS = Path(__file__).with_name("listings.json")  # company name -> its own 
 
 @functools.lru_cache(maxsize=1)
 def _listings():
-    return {name.casefold(): {"exchange": r["exchange"], "symbol": r["symbol"]}
-            for name, r in json.loads(LISTINGS.read_text())["companies"].items()}
+    return {n.casefold(): {"exchange": r["exchange"], "symbol": r["symbol"]}
+            for name, r in json.loads(LISTINGS.read_text())["companies"].items() for n in [name, *r.get("also", [])]}
 
 
 def listing(name):
