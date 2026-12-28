@@ -263,6 +263,10 @@ def build(now=None, out=None, post=None, narrate=None):
                 info = dict(have[1])
                 print(f"trial: {p['id']}: the Short's video is posted as the trial Reel")
             else:
+                from . import shorts
+                if post is None and shorts.time_left() < shorts.BUILD_SECONDS:
+                    print(f"trial: {int(shorts.time_left())} s of the run left, no build is started; the next run makes it")
+                    return None
                 info = {}
                 _, credit = autoshort.build(p, dest, info=info, narrate=narrate)
                 info["credit"] = credit

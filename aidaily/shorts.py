@@ -678,11 +678,20 @@ FOOTAGE_POOL = 6  # each look is several source searches; six keeps a run under 
 _CLIPS = {}
 
 
+BUILD_SECONDS = 360  # one build with its picture search, judge and upload (runs of 27 and 28 Dec 2026: 6 to 7 minutes)
+
+
+def time_left():
+    """Seconds until the publish job has to be at its last steps (DESK_JOB_END, publish.yml); no end outside it."""
+    end = os.environ.get("DESK_JOB_END")
+    return float(end) - time.time() if end else float("inf")
+
+
 def event_clip(post):
     """True when broll.discover finds footage of this story's own event (age 'event', 7 days). Only on the live Short step,
     which sets SHORTS_FOOTAGE_FIRST=1 (publish.yml): the search goes to the network, and tests and previews must not."""
     from . import videodesk
-    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1" or videodesk.is_quiet():
+    if os.environ.get("SHORTS_FOOTAGE_FIRST") != "1" or videodesk.is_quiet() or time_left() < BUILD_SECONDS:
         return False
     if videodesk.pick(post):  # a video-desk clip confirms this story: no search
         return True
@@ -1206,6 +1215,10 @@ def run(http=_http, render=build):
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
             if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
+            from . import autoshort as AS0
+            if time_left() < BUILD_SECONDS and not (post and AS0.shared(post["id"])):
+                print(f"shorts: {int(time_left())} s of the run left, no build is started; the next run makes it")
+                break
             try:
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
                 if post and not short_title(post):  # before the build, not after it: a title that cannot pass costs the story, not the run

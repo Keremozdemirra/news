@@ -18,6 +18,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15   # the desk group is held for the whole run; it takes 1 to 3 minutes
     steps:
+      # 28 Dec 2026: two runs in a row sat in the Short step until the job's limit killed them, and Trial Reel, Games, Health and
+      # Commit never ran. The video steps have limits of their own, and aidaily starts no build that cannot end before this time.
+      - name: Clock
+        run: echo "DESK_JOB_END=$(( $(date +%s) + 780 ))" >> "$GITHUB_ENV"
       # main as it is when the job starts, not the commit the run was queued on: a run that waited behind another
       # read the state from before that run's sends and posted the evening digest a second time (2026-11-27)
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -129,7 +133,10 @@ jobs:
       # the model key that writes the spoken script; the CLI runs with no tools and gets neither the YouTube secrets
       # nor this key (copy.cli_env). Without either, the Short goes out silent.
       - name: YouTube Short
+        id: short
         if: always()
+        timeout-minutes: 8    # a build takes 6 to 7 minutes
+        continue-on-error: true   # a stopped step keeps its log, and Games, Health and Commit still run
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -144,6 +151,7 @@ jobs:
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
           if python3 -m aidaily shorts due; then
+            echo "due=1" >> "$GITHUB_OUTPUT"
             python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             scripts/ensure-tools.sh ffmpeg claude whisper
             # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
@@ -162,6 +170,9 @@ jobs:
       # not the YouTube secrets.
       - name: Trial Reel
         if: always()
+        # alone it may need a build of its own (6 to 8 minutes); after a Short it only posts the Short's file
+        timeout-minutes: ${{ steps.short.outputs.due == '1' && 3 || 9 }}
+        continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
