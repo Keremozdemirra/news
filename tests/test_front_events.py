@@ -83,14 +83,5 @@ class Pictures(unittest.TestCase):
         self.assertIn('<div class="leadrow type">', views.front(day(), {}, None))
 
 
-class Pages(unittest.TestCase):
-    def test_the_disclosure_is_said_once_on_an_article(self):
-        p = dict(story("x", "A headline", 1), urls=["https://example.com/a"])
-        made = site.how_made(p, {"feeds": 1})
-        self.assertNotIn("Written by AI from the sources", made.split("</summary>")[0])
-        self.assertIn("Written by an AI model", site.process_line(p))
-        self.assertIn("Written by AI from the sources", site.how_made(dict(p, sources=[], urls=[]), {"feeds": 1}))
-
-
 if __name__ == "__main__":
     unittest.main()

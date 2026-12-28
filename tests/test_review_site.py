@@ -47,11 +47,10 @@ class Ranking(unittest.TestCase):
         self.assertLess(html.index('class="newspanel"'), html.index('<aside class="frail latest"'))  # beside it, not above
         self.assertTrue(html.startswith('<div class="frontgrid">'))
         rail = re.search(r'<aside class="frail latest".*?</aside>', html, re.S).group(0)
-        # the stories the panel does not list (20 less its 14), never a repeat of one it does (audit 2026-12-02); the stylesheet shows the ones that fit
-        self.assertEqual(len(re.findall(r'<li><a href="[^"]*/s/', rail)), 6)
-        self.assertEqual(rail.count("data-age"), 6)
-        panel = html[:html.index('<aside class="frail latest"')]
-        self.assertEqual(set(re.findall(r"/s/([^/\"]+)/", panel)) & set(re.findall(r"/s/([^/\"]+)/", rail)), set())
+        # the eight newest, newest first, whether the panel ranks them or not (28 Dec 2026: leaving the panel's out made "Latest"
+        # start four hours back); the stylesheet shows the ones that fit
+        self.assertEqual(re.findall(r'<li><a href="[^"]*/s/([^/"]+)/"', rail), [f"r{i}" for i in range(8)])
+        self.assertEqual(rail.count("data-age"), 8)
         self.assertNotIn("Most important", rail)  # the panel is already in importance order
         self.assertNotIn("<img", rail)
         self.assertTrue(rail.endswith('All latest news</a></p></aside>'))

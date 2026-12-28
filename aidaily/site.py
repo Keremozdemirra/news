@@ -1516,8 +1516,7 @@ def how_made(p, counts):
               "Sentences: each is compared with the source text, and any that is mostly absent from it is rejected.",
               "Photo: " + ("licensed for reuse, with the credit shown." if p.get("credit") else "none on this article."),
               "Audit: topic, photo, hashtags and stock phrases."]
-    said = "" if rooms else "Written by AI from the sources listed and checked by code. "  # with newsrooms, process_line() says it under the sources
-    return (f'<details class="made"><summary>{said}<span class="how">How it was made</span></summary><div class="made-body">'
+    return (f'<details class="made"><summary>Written by AI from the sources listed and checked by code. <span class="how">How it was made</span></summary><div class="made-body">'
             f'<p>An AI model wrote it from the text of {len(rooms)} newsroom{"" if len(rooms) == 1 else "s"}{", plus the primary sources listed under Primary sources," if p.get("context") else ""} and had no other input. '
             f'Code checked it before it went up.</p>'
             f'<dl><dt>Feeds scanned</dt><dd>{counts["feeds"]} feeds, every 30 minutes</dd>'

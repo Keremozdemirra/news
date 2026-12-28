@@ -111,7 +111,7 @@ class BusinessAngle(unittest.TestCase):
 class HowMade(unittest.TestCase):
     def test_one_line_that_opens_into_the_panel(self):
         got = site.how_made({"id": "x", "headlines": ["H"], "sources": ["Reuters"], "source_urls": []}, {"feeds": 145})
-        self.assertTrue(got.startswith('<details class="made"><summary><span class="how">How it was made</span></summary>'))  # the disclosure is under the sources
+        self.assertTrue(got.startswith('<details class="made"><summary>Written by AI from the sources listed and checked by code.'))
         self.assertNotIn(" open", got.split(">", 1)[0])
         self.assertIn("Report an error", got)
 
