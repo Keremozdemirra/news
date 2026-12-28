@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T13:22:27+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T14:03:18+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T12:08:05+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T19:23:25+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
    "headline": "US retail diesel falls below $5 a gallon for first time since July",
@@ -3755,6 +3747,14 @@
    "why": "adds 'after 25 overs against England', not in headline",
    "verdict": "cover dropped",
    "at": "2026-12-28T11:33:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
+   "headline": "Lawmakers swiftly criticize US strike on Cuba",
+   "claim": "H",
+   "text": "Lawmakers swiftly criticize US strike on Cuba",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T12:08:05+00:00"
   }
  ]
 }

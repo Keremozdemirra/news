@@ -1,11 +1,5 @@
 {
  "cache": {
-  "768afc712feb05bf99f7": {
-   "ok": false,
-   "why": "Generic Seoul skyline with jet skis on the Han River; no link to the AI story.",
-   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
-   "at": "2026-12-14T08:24:56+00:00"
-  },
   "ffa04eb645e7ca53188f": {
    "ok": false,
    "why": "Night skyline of Seoul with Lotte World Tower; generic city stand-in, not tied to the AI story.",
@@ -8999,6 +8993,12 @@
    "why": "Marble Judicial building of Georgia's Supreme Court, USA, not Thailand's court.",
    "file": "The Judicial building which housed the Supreme Court of Georgia.jpg",
    "at": "2026-12-28T10:58:06+00:00"
+  },
+  "13efd65ad16c74b2fe46": {
+   "ok": true,
+   "why": "Aerial view of Google's own data center in Council Bluffs, Iowa, at sunset.",
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "at": "2026-12-28T12:08:34+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 33,
+   "calls": 34,
    "refused": 12,
    "error": 0
   }
