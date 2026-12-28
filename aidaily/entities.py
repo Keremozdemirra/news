@@ -90,6 +90,27 @@ def _get(url, raw=False):
     return _get_live(url, raw)
 
 
+class SearchBusy(OSError):
+    """Wikimedia said it was too busy, four times: not the same as "nothing found"."""
+
+
+def _busy(body):
+    """True for Wikimedia's "too busy" answer. It comes with HTTP 200 and no "query" (28 Dec 2026: three of six searches), so it read
+    as "no photo", and the portraits already found for the same person were thrown away with it."""
+    code = (body.get("error") or {}).get("code", "") if isinstance(body, dict) and isinstance(body.get("error"), dict) else ""
+    return code in ("cirrussearch-too-busy-error", "ratelimited", "maxlag", "readonly")
+
+
+def _search(query, limit=50):
+    """Commons file search rows. A search that stays busy or fails gives none, so files found another way are kept."""
+    try:
+        return _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+                    f"&srnamespace=6&srlimit={limit}&srsearch={query}")["query"]["search"]
+    except (OSError, ValueError, KeyError) as e:
+        print(f"photo search: no answer for {urllib.parse.unquote(query)[:60]}: {type(e).__name__} {str(e)[:60]}")
+        return []
+
+
 def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
@@ -98,7 +119,14 @@ def _get_live(url, raw=False):
         try:
             with urllib.request.urlopen(req, timeout=15, context=CTX) as r:
                 body = r.read()
-            return body if raw else json.loads(body)
+            if raw:
+                return body
+            got = json.loads(body)
+            if not _busy(got):
+                return got
+            if wait is None:
+                raise SearchBusy(got["error"]["code"])
+            time.sleep(min(wait, 8))
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503) or wait is None:
                 raise
@@ -433,7 +461,32 @@ def pick_logo(label, claims):
     return rows[0][2]
 
 
+INFO_AHEAD = {}  # (file, width) -> imageinfo fetched in one request for many files (look_ahead)
+LOOKS = {True: 90, False: 30}  # how many files of one subject may be asked about: a person's list is long, and the first 30 of Donald
+#                               Trump's were ShareAlike, old or just used while the White House's own portraits stood behind them (28 Dec 2026)
+
+
+def look_ahead(files, width):
+    """Fetch the licence facts of up to 90 files, 30 per request, so a long list costs three requests. A failure costs nothing:
+    each file is then asked about on its own."""
+    files = [f for f in files if (f, width) not in INFO_AHEAD][:LOOKS[True]]
+    for i in range(0, len(files), 30):
+        part = files[i:i + 30]
+        try:
+            q = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|sha1|extmetadata|metadata"
+                     f"&iiurlwidth={width}&titles=" + urllib.parse.quote("|".join("File:" + f for f in part)))["query"]
+            asked = {n["to"]: n["from"] for n in q.get("normalized", [])}
+            for page in q["pages"].values():
+                if page.get("imageinfo"):
+                    title = page["title"]
+                    INFO_AHEAD[(asked.get(title, title)[5:], width)] = page["imageinfo"][0]
+        except Exception:  # noqa: BLE001
+            return
+
+
 def _commons_info(filename, width=None):
+    if (filename, width) in INFO_AHEAD:
+        return INFO_AHEAD[(filename, width)]
     extra = f"&iiurlwidth={width}" if width else ""
     t = urllib.parse.quote("File:" + filename)
     pages = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
@@ -1667,8 +1720,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
         searched = []
         for form in dict.fromkeys(_flat(x) for x in forms):
             q = urllib.parse.quote(f'"{form}" filetype:bitmap')
-            got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
-                       f"&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
+            got = _search(q)
             searched += [m["title"][5:] for m in got]
         # the title must name the person, and nobody else from a list of the people news photos pair them with
         words = set().union(*(_words(x) for x in forms))
@@ -1715,8 +1767,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
             except Exception:  # noqa: BLE001  no entity, no image: the search below still runs
                 pass
         q = urllib.parse.quote(f"{subject} filetype:bitmap")
-        got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
-                   f"&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
+        got = _search(q)
         # the whole name as a phrase: word overlap let "Anthropic" match a museum textile with an "anthropic
         # figure" and "Rockstar Games" match a fan in a branded shirt
         phrase = re.compile(r"(?<![a-z0-9])" + re.escape(subject.strip()) + r"(?![a-z0-9])", re.I)
@@ -1786,8 +1837,7 @@ SCREENSHOT = re.compile(r"screenshots?|video games?|\bgameplay\b", re.I)
 
 def _search_titles(query, limit=50):
     q = urllib.parse.quote(query + " filetype:bitmap")
-    got = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
-               f"&srnamespace=6&srlimit={limit}&srsearch={q}")["query"]["search"]
+    got = _search(q, limit)
     return [m["title"][5:] for m in got]
 
 
@@ -2054,13 +2104,15 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
         looked = 0
+        if is_person and len(names) > 30:
+            look_ahead([f for f in names if f not in used and f not in never_use()], PHOTO_WIDTH)
         for f in names:
             if f in used or f in never_use():
                 _skip("used or retired", f, text)
                 continue
             # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
             # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
-            if looked >= 30:
+            if looked >= LOOKS[bool(is_person)]:
                 break
             # strict (a place or organisation named in the headline): the title leads with the name, shows no people
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands

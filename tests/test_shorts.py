@@ -173,6 +173,20 @@ class Choice(Tmp):
             with mock.patch.object(SH, "urgent", return_value=True):
                 self.assertEqual(SH.due(), (True, ""))
 
+    def test_a_story_loses_its_map_once(self):
+        st = {}
+        self.assertTrue(SH.note_no_map(st, "p1"))
+        self.assertFalse(SH.note_no_map(st, "p1"))
+        self.assertTrue(SH.MAP_FAULT.search("wrong_subject: The map labelled 'THE PLACE Meta' puts its dot in Colombia"))
+
+    def test_the_company_of_the_story_is_never_its_place(self):
+        from aidaily import autoshort as AS
+        with mock.patch.object(AS, "place_coords", side_effect=lambda n: (3.5, -73.0, n)):
+            line = ["The court ruled against Meta over its cameras."]
+            self.assertIsNone(AS.map_for({"company": "Meta", "orgs": []}, line))
+            self.assertEqual(AS.map_for({"company": "Acme"}, ["Soldiers entered Havana overnight."])[2], "Havana")
+            self.assertIsNone(AS.map_for({"company": "Acme", "_no_map": True}, ["Soldiers entered Havana overnight."]))
+
     def test_a_quiet_day_lowers_the_bar_and_a_recent_short_restores_it(self):
         from datetime import timedelta
         g = dict(desk.CONFIG["growth"], shorts_quiet_hours=10, shorts_quiet_floor=8.4, shorts_quiet_age_hours=18)

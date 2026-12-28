@@ -211,6 +211,13 @@ def narrator(folder, narrate=None, voice_id=None, post=None):
     return voice.Narrator(folder, key, vid, name=name)
 
 
+MAP_FAULT = re.compile(r"\bmap\b", re.I)
+
+
+class MapRefused(ValueError):
+    """The judge refused the video for its map: the next run builds the story without one, and nothing counts as failed."""
+
+
 class PostRefused(ValueError):
     """This story cannot be this Short (no fitting photo, licence, too little copy). Unlike a render or tool failure it
     says nothing about the structure: run() sets the story aside for the day and tries the next one, and does not count
@@ -930,6 +937,14 @@ def note_refused(st, key, why):
     st["build_error"] = f"{key}: {str(why)[-300:]}"
 
 
+def note_no_map(st, key):
+    """True when the story had its map until now: from here on it is built without one."""
+    if key in st.get("no_map", []):
+        return False
+    st["no_map"] = [*st.get("no_map", []), key][-20:]
+    return True
+
+
 def note_failure(st, name, why):
     day = f"{desk.now():%Y-%m-%d}"
     st["failures"] = {day: {**((st.get("failures") or {}).get(day) or {})}}  # only today's counts are kept
@@ -1234,6 +1249,8 @@ def run(http=_http, render=build):
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
             if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
+            if post and post["id"] in st.get("no_map", []):
+                post["_no_map"] = True
             try:
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
                 if post and not short_title(post):  # before the build, not after it: a title that cannot pass costs the story, not the run
@@ -1280,7 +1297,12 @@ def run(http=_http, render=build):
                     mp4, info = mp4_g, info_g
                     credit = info.get("credit") or credit
                 _check_report_clip(post, info)
+                judged = QA_FAILS["n"]
                 gate = qa_gate(job, post, mp4)
+                if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
+                    if MAP_FAULT.search(gate) and note_no_map(st, post["id"]):
+                        raise MapRefused("qa gate: " + gate)
+                    raise PostRefused("qa gate: " + gate)
                 if gate:
                     raise ValueError("qa gate: " + gate)
                 if post:
@@ -1293,6 +1315,10 @@ def run(http=_http, render=build):
                 break
             except autoshort_novoice() as e:
                 print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
+                mp4 = None
+            except MapRefused as e:
+                _save(st)
+                print(f"shorts: {post['id']} is built again without its map next run: {str(e)[-200:]}")
                 mp4 = None
             except PostRefused as e:
                 note_refused(st, post["id"], e)

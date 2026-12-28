@@ -866,12 +866,16 @@ def of_an_institution(name, line):
 
 
 def map_for(post, sentences):
-    """(lat, lon, label, sentence index) for the first real place the script names, or None."""
+    """(lat, lon, label, sentence index) for the first real place the script names, or None. The story's own company and
+    organisations are never a place: "Meta" is also a department of Colombia, and its map stopped the same Short six times (25 and 26 Dec 2026)."""
     from . import entities as E
+    if post.get("_no_map"):
+        return None
+    own = {str(x).strip().lower() for x in (post.get("company"), *(post.get("orgs") or [])) if x}
     seen = set()
     for i, line in enumerate(sentences):
         for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
-            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or of_an_institution(nm, line) or "reported the story" in line:
+            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC | own or of_an_institution(nm, line) or "reported the story" in line:
                 continue
             seen.add(nm)
             got = place_coords(nm)
