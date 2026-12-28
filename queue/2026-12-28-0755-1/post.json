@@ -113,5 +113,28 @@
  },
  "status": "web",
  "published": "2026-12-28T07:55:31+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18103953014414793",
+   "url": "https://www.threads.com/@boardread/post/DhgHnjYIyCz",
+   "at": "2026-12-28T18:14:15+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18124333586102443"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5qqn6doy22n",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5qqn6doy22n",
+   "at": "2026-12-28T18:14:50+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "351",
+   "url": "https://t.me/boardread/351",
+   "at": "2026-12-28T18:14:56+00:00",
+   "format": "photo"
+  }
+ }
 }
