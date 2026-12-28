@@ -128,5 +128,36 @@
  },
  "status": "web",
  "published": "2026-12-28T04:13:49+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18087326840342336",
+   "url": "https://www.threads.com/@boardread/post/Dhfy5tCm6Fr",
+   "at": "2026-12-28T15:13:14+00:00",
+   "format": "photo",
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"A3qTvUvxb",
+   "reply": {
+    "id": "18174307225471917"
+   },
+   "reply_plain": true
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5qgimrsdo2f",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5qgimrsdo2f",
+   "at": "2026-12-28T15:13:20+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "350",
+   "url": "https://t.me/boardread/350",
+   "at": "2026-12-28T15:13:24+00:00",
+   "format": "photo"
+  },
+  "facebook": {
+   "id": "1508957942295455_122117428749564316",
+   "url": "https://www.facebook.com/1508957942295455_122117428749564316",
+   "at": "2026-12-28T15:14:11+00:00",
+   "format": "photo"
+  }
+ }
 }
