@@ -110,6 +110,72 @@ def fetch_photo(name, dest, width=2400):
 
 
 MIN_WINDOW_PX = 720  # a window narrower than this many source pixels would be blown up past 1.5x: not used
+CHIN_MAX = 1100  # no chin below this line of a 1920 frame that carries words: they start under it
+CARD_CHIN = 960  # the ground of a code-drawn card: the white card starts at CARD_TOP, under the chin
+CARD_TOP = 1000
+MOVE_UP = 110  # the most a picture is moved up to lift a chin, in frame px
+
+
+def face_span(path, head=None):
+    """(top, chin) of the face in a picture, as shares of its height, or None: the head box the picture check measured, else the
+    same finder the cover gate uses."""
+    if head:
+        return head[1], head[3]
+    from . import focus
+    dims = focus.jpeg_size(path) or CV.probe_size(path)
+    # widest=1.0: in a portrait of one person a head that fills most of the width is still the head
+    face = focus.detect_face(path, size=dims, widest=1.0)
+    if not face or not 0.15 <= face[0] <= 0.85 or face[1] > 0.6:
+        return None
+    across = face[2] * dims[0] / dims[1]  # the head's width as a share of the picture's height
+    return max(0.0, face[1] - 0.65 * across), min(1.0, face[1] + 0.75 * across)
+
+
+def face_place(sw, sh, span, cx, chin_max):
+    """(x, y, width, height) of the picture on the frame so the chin ends at or above chin_max. The picture keeps its own top edge
+    at the frame's top, so no head is cut: it is made smaller until the chin fits, never narrower than the frame. Only when that is
+    not enough is it moved up, and never past the top of the head (nor far, since the finder can take a bright jacket for a face)."""
+    top, chin = span
+    cover = max(W / sw, H / sh)
+    least = max(W / sw, 0.75 * H / sh)
+    k = min(cover, max(least, chin_max / (chin * sh)))
+    w, h = max(W, round(sw * k)), round(sh * k)
+    x = min(max(W / 2 - cx * w, W - w), 0)
+    y = max(min(0, chin_max - chin * h), -min(top * h, MOVE_UP))
+    return round(x), round(y), w, h
+
+
+def face_frame(path, dest, chin_max=CHIN_MAX, head=None, fx=0.5):
+    """(1080x1920 picture with the chin above chin_max, edited) or None when the picture has no face to keep clear. Where the
+    picture ends above the foot of the frame, its foot melts into a soft dark copy of itself; that counts as an edit."""
+    span = face_span(path, head)
+    if not span:
+        return None
+    sw, sh = CV.probe_size(path)
+    x, y, w, h = face_place(sw, sh, span, (head[0] + head[2]) / 2 if head else fx, chin_max)
+    seen = min(h + y, H)
+    shown = f"scale={w}:{h}:flags=lanczos,crop={W}:{seen}:{-x}:{-y}"
+    edited = seen < H
+    if edited:
+        graph = (f"split[a][b];[b]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=60,eq=brightness=-0.12[bg];"
+                 f"[a]{shown},format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*clip((H-Y)/220,0,1)'[top];[bg][top]overlay=0:0")
+    else:
+        graph = shown
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-filter_complex", graph + ",format=rgb24", "-frames:v", "1", str(dest)])
+    return Path(dest), edited
+
+
+def clear_faces(pics, tmp):
+    """Every photograph of a person is reframed once, so no words and no card lie on a face. A picture of several people keeps its
+    own framing (head_plan), which already leaves the others out."""
+    for n, pic in enumerate(pics):
+        if pic.get("card") or pic.get("clip") or not pic.get("face", True) or pic.get("others"):
+            continue
+        framed = face_frame(pic["path"], Path(tmp) / f"clear{n}.png", head=pic.get("head"), fx=pic.get("fx") or 0.5)
+        if framed:
+            pic.update(path=framed[0], head=None, fx=0.5, fy=0.5, face=False, z=1.0, edited=pic.get("edited") or framed[1])
+
+
 HEAD_TOP = 0.13  # a head's top sits this far (of the window's height) below the window's top: clear of the wordmark
 
 
@@ -369,7 +435,7 @@ BASE_CSS = ("*{text-shadow:0 2px 18px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.45)}")
 
 def curly(text):
     """Typographic apostrophes for everything shown on screen (the speech keeps what the script says)."""
-    return re.sub(r"(?<=\w)'(?=\w)", "\u2019", text or "")
+    return re.sub(r"(?<=\w)-(?=\w)", "-\u2060", re.sub(r"(?<=\w)'(?=\w)", "\u2019", text or ""))
 
 
 def page(body, css=""):
@@ -386,38 +452,102 @@ def credit_with_edit(credit, edited):
     return credit if not edited or re.search(r"(?i)\bedited\b", credit) else credit.rstrip(". ") + ". Edited"
 
 
-def base_layer(credit, site=False, fade=True):
-    """The part every frame shares: the fade up from the bottom, the fade down from the top, the wordmark. The credit is kept in the
-    markup and not drawn (templates.head: the caption carries it; owner, 10 Dec 2026). `fade` false (a
-    code-drawn card on black) leaves the black as it is: a fade would grey the white figure."""
-    # two fades that read as fades on any picture (owner, 10 Dec 2026): black at the very top and bottom edge, thinning steadily toward the
-    # picture. The bottom one carries the words, the top one the wordmark, which stands on a light sky or grey hair as often as not.
-    shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:640px;background:linear-gradient(to bottom,rgba(0,0,0,.9) 0%,rgba(0,0,0,.66) 30%,'
-             f'rgba(0,0,0,.4) 60%,rgba(0,0,0,.14) 82%,rgba(0,0,0,0) 100%)"></div>'
-             f'<div class=a style="left:0;bottom:0;width:{W}px;height:1060px;background:linear-gradient(to top,#000 0%,rgba(0,0,0,.86) 16%,rgba(0,0,0,.72) 42%,'
-             f'rgba(0,0,0,.52) 62%,rgba(0,0,0,.2) 82%,rgba(0,0,0,0) 100%)"></div>') if fade else ""
+NEAR_BLACK = "#111"
+MARK_W = 270  # the wordmark's width at 52 px
+MARK_BELOW = 1486  # its top under the words of a Short, above the players' own caption
+
+
+def luminance(path, box, q=0.5):
+    """Median relative luminance (WCAG) of the region `box` (x0, y0, x1, y1 as shares of the picture)."""
+    x0, y0, x1, y1 = box
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf",
+                        f"crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0:.4f}:ih*{y0:.4f},scale=32:12:flags=area,format=rgb24",
+                        "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=60)
+    if len(r.stdout) != 32 * 12 * 3:
+        return 0.0
+    lin = [(v / 255 / 12.92) if v <= 10 else ((v / 255 + 0.055) / 1.055) ** 2.4 for v in r.stdout]
+    # the median: a few white letters on a red wall must not make the corner read as light
+    return sorted(0.2126 * lin[i] + 0.7152 * lin[i + 1] + 0.0722 * lin[i + 2] for i in range(0, len(lin), 3))[int(32 * 12 * q)]
+
+
+def ink_on(lum):
+    """Near-black or white, whichever contrasts more with a ground of this luminance: no shade is laid under the wordmark."""
+    return NEAR_BLACK if (lum + 0.05) / (0.0056 + 0.05) > 1.05 / (lum + 0.05) else "#fff"
+
+
+def corner(path, box):
+    """(ink, calm) for the wordmark on this part of a picture: calm when one even ground lies there and the ink reads on it.
+    Lettering on a sponsor wall or a lit facade is not calm, whatever its average."""
+    low, mid, high = (luminance(path, box, q) for q in (0.1, 0.5, 0.9))
+    ink = ink_on(mid)
+    worst = 1.05 / (high + 0.05) if ink == "#fff" else (low + 0.05) / (0.0056 + 0.05)
+    return ink, worst >= 3.0 and (high + 0.05) / (low + 0.05) <= 2.2
+
+
+def mark_place(frame, person=True, left=LEFT, right=W - LEFT - MARK_W, y=None, below=MARK_BELOW):
+    """(x, ink, y) of the wordmark on a 1080x1920 picture: the top left corner, the top right one when the head is in the left, and
+    under the words (`below`) when neither is free and calm: it never lies on hair, a forehead or lettering."""
+    from . import focus
+    y = WORDMARK_TOP if y is None else y
+    head = None
+    face = focus.detect_face(frame, size=(W, H), widest=1.0) if person else None
+    if face:
+        half, across = 0.65 * face[2] * W, face[2] * W
+        head = (face[0] * W - half, face[1] * H - across, face[0] * W + half, face[1] * H + 0.75 * across)
+
+    def covered(x):
+        if not head:
+            return 0
+        return (max(0, min(x + MARK_W, head[2]) - max(x, head[0])) * max(0, min(y + 60, head[3]) - max(y, head[1])))
+    for x in sorted((left, right), key=covered):
+        if covered(x) > 0.05 * MARK_W * 60:
+            break
+        ink, calm = corner(frame, (x / W, y / H, (x + MARK_W) / W, (y + 60) / H))
+        if calm:
+            return x, ink, y
+    return left, "#fff", below   # on the shade under the words
+
+
+def frame_of(pic, dest):
+    """The 1080x1920 cut of a picture as a beat shows it at its start, for measuring what lies under the wordmark."""
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(pic["path"]), "-vf",
+         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{pic.get('fx') or 0.5}:(ih-{H})*{pic.get('fy') or 0.5}",
+         "-frames:v", "1", str(dest)])
+    return dest
+
+
+def mark_html(x, ink, y=None):
+    return (f'<div class=a style="left:{x}px;top:{y or WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em;color:{ink};'
+            f'text-shadow:none">boardread.</div>')
+
+
+def base_layer(credit, site=False, fade=True, mark=(LEFT, "#fff")):
+    """The part every frame shares: one soft shade up from the bottom, just strong enough for the words (the upper half stays as
+    photographed), and the wordmark where mark_place put it. The credit is kept in the markup and not drawn (templates.head: the
+    caption carries it; owner, 10 Dec 2026). `fade` false (a code-drawn card) lays nothing over the card."""
+    shade = (f'<div class=a style="left:0;bottom:0;width:{W}px;height:{H - CHIN_MAX + 140}px;background:linear-gradient(to top,rgba(0,0,0,.84) 0%,rgba(0,0,0,.78) 42%,'
+             f'rgba(0,0,0,.66) 68%,rgba(0,0,0,.36) 85%,rgba(0,0,0,0) 100%)"></div>') if fade else ""
     body = (shade
-            + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+            + (mark_html(*mark) if mark else "") +
             f'<div class=a data-credit style="display:none;left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
             f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
             + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
     return page(body)
 
 
-# the dark behind a block of words, as tall as the block: six lines reach above the bottom fade, two do not (a label on a white sign was unreadable)
-WORDS_FADE = (f'<div style="position:absolute;z-index:-1;left:{-LEFT}px;width:{W}px;top:-220px;bottom:-80px;'
-              'background:linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,.3) 120px,rgba(0,0,0,.5) 230px,rgba(0,0,0,.5) 60%,rgba(0,0,0,0) 100%)"></div>')
+WORDS_FADE = ""  # the one bottom shade (base_layer) is the only dark laid on a picture
 
 
 FIT_JS = """<script>document.fonts.ready.then(function(){var el=document.getElementById('h');
 for(var s=+el.dataset.max;s>=+el.dataset.min;s-=2){el.style.fontSize=s+'px';
-if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el.scrollWidth<=el.clientWidth+1)break;}});</script>"""
+if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el.scrollWidth<=el.clientWidth+1
+&&el.getBoundingClientRect().height<=+(el.dataset.h||1e4))break;}});</script>"""
 
 
 def headline_layer(text, topic):
     body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">{WORDS_FADE}'
             f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
-            f'<div id=h data-max=94 data-min=60 data-lines=4 style="text-wrap:balance;font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
+            f'<div id=h data-max=94 data-min=56 data-lines=4 data-h={CAP_BOTTOM - 35 - CHIN_MAX - 70} style="text-wrap:balance;font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
     return page(body) .replace("</body>", FIT_JS + "</body>")
 
 
@@ -598,7 +728,7 @@ def sync_cards(plan, spec, words, tmp):
             continue
         pic = pics[sh["pic"]]
         said = passage(words, sh["t0"], sh["t1"], before=not (k and typed(plan[k - 1])), after=not (k + 1 < len(plan) and typed(plan[k + 1])))
-        if "QUOTE" in pic.get("kicker", ""):
+        if pic.get("quote"):
             quote = {re.sub(r"\W", "", w).lower() for w in pic["type_text"].split()}
             if len(quote & {re.sub(r"\W", "", w).lower() for w in said}) >= 0.5 * len(quote):
                 continue
@@ -659,12 +789,26 @@ def callout_window(sh, words, seconds):
     return start, min(seconds - 0.1, start + CALLOUT_SECONDS)
 
 
+MARK, PAPER, INK = "#ffd84a", "#fbfbf9", "#111"   # the marker under the figure or the quoted words, the card it stands on, its type
+
+
+def paper(inner, top, extra=""):
+    """A white card for a number or quoted words, ink type, no shadow on the letters. It lies on the story's picture."""
+    return (f'<div class=a style="left:{LEFT - 40}px;top:{top}px;width:{TEXT_W + 80}px;box-sizing:border-box;padding:44px 40px;background:{PAPER};'
+            f'color:{INK};box-shadow:0 24px 70px rgba(0,0,0,.45);{extra}">{inner}</div>')
+
+
+def marked(html_text):
+    return f'<span style="background:linear-gradient({MARK},{MARK}) left 62%/100% 76% no-repeat;-webkit-box-decoration-break:clone">{html_text}</span>'
+
+
+INK_CSS = "*{text-shadow:none}"
+
+
 def callout_layer(big, small):
-    body = (f'<div class=a style="left:{LEFT}px;top:820px;width:{TEXT_W}px">'
-            f'<div style="font-size:230px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
-            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12;text-wrap:balance;max-width:760px">{T.e(curly(small))}</div>' if small else "")
-            + "</div>")
-    return page(body)
+    inner = (f'<div style="font-size:{200 if len(big) <= 5 else 150}px;font-weight:800;letter-spacing:-0.05em;line-height:1">{marked(T.e(curly(big)))}</div>'
+             + (f'<div style="font-size:44px;font-weight:600;margin-top:18px;line-height:1.14;text-wrap:balance">{T.e(curly(small))}</div>' if small else ""))
+    return page(paper(inner, CARD_TOP), INK_CSS)
 
 
 def logo_layer(svg, css, white=False):
@@ -724,7 +868,7 @@ def extend_top(path, dest, frac=0.28):
     sw, sh = CV.probe_size(path)
     pad = round(sh * frac)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf",
-         f"pad=iw:ih+{pad}:0:{pad}:color=black,fillborders=top={pad}:mode=smear,split[a][b];"
+         f"format=gbrp,pad=iw:ih+{pad}:0:{pad}:color=black,fillborders=top={pad}:mode=smear,split[a][b];"
          f"[b]gblur=sigma=25,crop=iw:{pad + 80}:0:0[bt];[a][bt]overlay=0:0,format=rgb24", "-frames:v", "1", str(dest)])
     return Path(dest)
 
@@ -1107,15 +1251,15 @@ def read_layer(text, step="", label=""):
     body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">{WORDS_FADE}'
             + (f'<div style="font-size:26px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:6px">{T.e(label)}</div>' if label else "")
             + (f'<div style="font-size:24px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:16px">{T.e(step)}</div>' if step else "")
-            + f'<div id=h data-max=76 data-min=46 data-lines=6 style="text-wrap:balance;font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
+            + f'<div id=h data-max=76 data-min=44 data-lines=6 data-h={1490 - CHIN_MAX - (108 if label else 70)} style="text-wrap:balance;font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
     return page(body).replace("</body>", FIT_JS + "</body>")
 
 
 def end_card(tmp, name="end"):
     """The closing card: the site address large, the pointer to the full story under it. boardread.news stays on the end card only."""
-    body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-            f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em">boardread.news</div>'
-            f'<div class=a style="left:{LEFT}px;top:900px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.85)">Full story and sources</div>')
+    body = (ground_html(tmp) + f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:rgba(0,0,0,.45)"></div>'
+            f'<div class=a style="left:{LEFT}px;top:1120px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em">boardread.news</div>'
+            f'<div class=a style="left:{LEFT}px;top:1260px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.85)">Full story and sources</div>')
     png = Path(tmp) / f"{name}.png"
     CV.shoot_layer(page(body), png, W, H)
     return png
@@ -1127,6 +1271,8 @@ def build_silent(spec, out_mp4, tmp=None):
     a label once when its picture first appears, no captions and no audio. Returns {"seconds", "beats"}."""
     tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-silent-"))
     tmp.mkdir(parents=True, exist_ok=True)
+    ground_from(tmp, spec["pics"])
+    clear_faces(spec["pics"], tmp)
     plan, t = [], 0.0
     for b in spec["beats"]:
         secs = HEAD_SECONDS if b["kind"] == "headline" else END_SECONDS if b["kind"] == "end" else (read_seconds(b["text"]) if b.get("text") else 2.8)
@@ -1142,11 +1288,12 @@ def build_silent(spec, out_mp4, tmp=None):
         label = " \u00b7 ".join(x for x in (strap or ()) if x)
         credit = " \u00b7 ".join(x for x in (shot_strap(pic) or ()) if x) + " \u00b7 " if b["kind"] == "headline" and shot_strap(pic) else ""
         line = (credit + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited")))).lstrip(" \u00b7")
-        jobs.append((f"base{k}", base_layer(line, fade=b["kind"] not in ("end",) and not pic.get("card"))))
+        jobs.append((f"base{k}", base_layer(line, fade=b["kind"] not in ("end",) and not pic.get("card"),
+                                            mark=None if pic.get("card") else mark_place(frame_of(pic, tmp / f"mark{k}.png"), pic.get("face", True)))))
         if strap and b["kind"] != "text":
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if b["kind"] == "text" and pic.get("card"):  # no picture left for this beat: designed type on the charcoal ground, not a small line in black
-            jobs.append((f"type{k}", type_layer(b["text"], b.get("kicker", "THE DETAIL"))))
+            jobs.append((f"type{k}", type_layer(b["text"], b.get("kicker", ""))))
         elif b["kind"] == "text":
             jobs.append((f"read{k}", read_layer(b["text"], b.get("step", ""), label)))
         elif pic.get("type_text"):
@@ -1175,7 +1322,7 @@ def build_silent(spec, out_mp4, tmp=None):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
             continue
         if pic.get("bars") or pic.get("map"):
-            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"sbars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"sbars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW"), what=pic.get("small", "")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
             if vid:
                 beats.append(vid)
                 continue
@@ -1276,21 +1423,67 @@ def merge_runs(plan, pics=None):
 CARD_BG = "radial-gradient(ellipse at 50% 58%,#25272c 0%,#101114 52%,#000 100%)"
 
 
+def _wordmark_on_picture(tmp):
+    photo = Path(tmp) / "ground.jpg"
+    return mark_html(*(mark_place(photo, below=1570) if photo.exists() else (LEFT, "#fff")))
+
+
+def _counted(value, g):
+    """The figure as written, its number scaled by g while it counts up."""
+    m = FIGURE.match(value)
+    if not m or g >= 1:
+        return value
+    dec = len(m.group(2).split(".")[1]) if "." in m.group(2) else 0
+    v = float(m.group(2).replace(",", "")) * g
+    return m.group(1) + (f"{v:,.{dec}f}" if "," in m.group(2) else f"{v:.{dec}f}") + m.group(3)
+
+
+def ground_html(tmp):
+    """What a code-drawn beat lies on: the story's own picture (ground_from), full frame under a shallow neutral shade. The charcoal
+    vignette stays only for a spec that brings no picture at all."""
+    photo = Path(tmp) / "ground.jpg"
+    if not photo.exists():
+        return f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+    return (f'<img class=a style="left:0;top:0;width:{W}px;height:{H}px;object-fit:cover" src="{photo.resolve().as_uri()}">'
+            f'<div class=a style="left:0;bottom:0;width:{W}px;height:{H // 2}px;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,.2) 55%,rgba(0,0,0,0))"></div>')
+
+
+def ground_from(tmp, pics):
+    """The ground of a spec's code-drawn beats: a photograph without a face where the story has one (a place picture), else the
+    person, moved so the chin stands above the card (CARD_CHIN). Its credit is already the post's (the same picture runs as its own
+    beat)."""
+    real = [p for p in pics if not p.get("card") and not p.get("figure") and not p.get("bars") and not p.get("map")
+            and str(p.get("path", "")).lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
+    if not real:
+        return False
+    pic = next((p for p in real if not p.get("face", True)), real[0])
+    dest = Path(tmp) / "ground.jpg"
+    if pic.get("face", True) and face_frame(pic["path"], dest, chin_max=CARD_CHIN, head=pic.get("head"), fx=pic.get("fx") or 0.5):
+        return True
+    fx, fy = pic.get("fx", .5), pic.get("fy", .5)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(pic["path"]), "-vf",
+         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", "-frames:v", "1", str(dest)])
+    return True
+
+
 def card_background(tmp, name="cardbg"):
-    """The ground of a code-drawn beat: a dark charcoal vignette that is never flat black (a frame is never empty or fully black), under the same fades
-    as a picture. White Libre Franklin on it, no accent colour."""
-    body = f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+    """The ground of a code-drawn beat (ground_html): the story's picture, or a charcoal vignette that is never flat black."""
+    body = ground_html(tmp)
     png = Path(tmp) / f"{name}.png"
     CV.shoot_layer(page(body), png, W, H)
     return png
 
 
 def type_layer(text, kicker=""):
-    """The text of a code-drawn beat: a small kicker, then the words at headline scale (90-112 px), set in the lower middle of the frame."""
-    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;top:640px">'
-            + (f'<div style="font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7);margin-bottom:26px">{T.e(kicker)}</div>' if kicker else "")
-            + f'<div id=h data-max=112 data-min=64 data-lines=7 style="font-weight:800;letter-spacing:-0.03em;line-height:1.05;font-size:112px">{T.e(curly(text))}</div></div>')
-    return page(body).replace("</body>", FIT_JS + "</body>")
+    """The words of a code-drawn beat on a white card under the chin (CARD_TOP). Quoted words take the yellow marker; a kicker is
+    only ever the name of the person quoted."""
+    shown = T.e(curly(text))
+    quoted = re.search("\u201c[^\u201d]+\u201d|&quot;.+?&quot;", shown)
+    if quoted:
+        shown = shown[:quoted.start()] + marked(quoted.group(0)) + shown[quoted.end():]
+    inner = ((f'<div style="font-size:30px;font-weight:700;letter-spacing:.14em;margin-bottom:20px">{T.e(kicker)}</div>' if kicker else "")
+             + f'<div id=h data-max=88 data-min=40 data-lines=7 data-h={430 if kicker else 480} style="font-weight:800;letter-spacing:-0.025em;line-height:1.1;font-size:88px">{shown}</div>')
+    return page(paper(inner, CARD_TOP), INK_CSS).replace("</body>", FIT_JS + "</body>")
 
 
 FIGURE = re.compile(r"^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$")
@@ -1350,40 +1543,36 @@ def change_line(a, b):
     return f"{'+' if pct > 0 else chr(0x2212)}{body}%"
 
 
-BAR_TOP, BAR_BASE, BAR_W, BAR_GAP, BAR_MIN = 820, 1440, 300, 80, 76   # the bars stand on a shared baseline in the lower third, inside the safe zone
+BAR_ROWS, BAR_MIN = (1292, 1402), 76   # the two bars' rows on the card; neither is ever shorter than BAR_MIN px
 
 
-def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), kicker="THE CHANGE"):
-    """A number change as a full-frame motion graphic: two vertical bars side by side on a shared baseline, the earlier one dim and the new one
-    white, growing together while their numbers count up (headline scale); a label under each, the change in large type above. The smaller bar
-    never drops below BAR_MIN px, so an extreme ratio (60,000 against 3,000) keeps both visible. Inside the 9:16 safe zone. Returns an MP4 of
-    `seconds`, or None when either figure is not a number."""
+def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), what=""):
+    """A number change as motion on a white card under the chin: what changed in words, the change in large type, and two horizontal
+    bars on one baseline, the earlier one grey and the new one yellow, growing while their numbers count up. The smaller bar never
+    drops below BAR_MIN px, so an extreme ratio (60,000 against 3,000) keeps both visible. Returns an MP4 of `seconds`, or None when
+    either figure is not a number."""
     na, nb = _number(a), _number(b)
     if not na or not nb or max(na, nb) <= 0:
         return None
     count = min(1.4, max(seconds - 0.8, 0.5))
     steps = _motion_steps(count)
-    x0 = LEFT + (TEXT_W - (2 * BAR_W + BAR_GAP)) // 2
-    top_h = BAR_BASE - BAR_TOP
     change = change_line(a, b)
+    wide = TEXT_W - 300  # the longest bar; its number stands to the right of it
 
     def frame(j):
         g = _ease(j, steps)
-        ha, hb = max(BAR_MIN * g, top_h * na / max(na, nb) * g), max(BAR_MIN * g, top_h * nb / max(na, nb) * g)
-        xa, xb = x0, x0 + BAR_W + BAR_GAP
-        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-                f'<div class=a style="left:{LEFT}px;top:450px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">{T.e(kicker)}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:490px;width:{TEXT_W}px;font-size:128px;font-weight:800;letter-spacing:-0.04em;line-height:1">{T.e(change)}</div>' if change else "")
-                + f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha:.0f}px;width:{BAR_W}px;height:{ha:.0f}px;background:rgba(255,255,255,.32)"></div>'
-                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb:.0f}px;width:{BAR_W}px;height:{hb:.0f}px;background:#fff"></div>'
-                f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha - 150:.0f}px;width:{BAR_W}px;font-size:{128 if len(a) <= 7 else 100}px;font-weight:800;letter-spacing:-0.04em;color:rgba(255,255,255,.72);white-space:nowrap">{T.e(_scaled(a, g))}</div>'
-                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb - 170:.0f}px;width:{BAR_W}px;font-size:{160 if len(b) <= 6 else 120}px;font-weight:800;letter-spacing:-0.04em;white-space:nowrap">{T.e(_scaled(b, g))}</div>'
-                f'<div class=a style="left:{xa}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.65)">{T.e(labels[0].upper())}</div>'
-                f'<div class=a style="left:{xb}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em">{T.e(labels[1].upper())}</div>'
-                f'<div class=a style="left:{x0 - 20}px;top:{BAR_BASE}px;width:{2 * BAR_W + BAR_GAP + 40}px;height:3px;background:rgba(255,255,255,.4)"></div>')
+        rows = ""
+        for y, value, n, label, colour in zip(BAR_ROWS, (a, b), (na, nb), labels, ("#b9b9b4", "#e0a800")):
+            w = max(BAR_MIN * g, wide * n / max(na, nb) * g)
+            rows += (f'<div class=a style="left:{LEFT}px;top:{y}px;font-size:26px;font-weight:700;letter-spacing:.1em;color:#444">{T.e(label.upper())}</div>'
+                     f'<div class=a style="left:{LEFT}px;top:{y + 38}px;width:{w:.0f}px;height:52px;background:{colour}"></div>'
+                     f'<div class=a style="left:{LEFT + w + 20:.0f}px;top:{y + 36}px;font-size:54px;font-weight:800;letter-spacing:-0.03em;line-height:1;white-space:nowrap">{T.e(curly(_counted(value, g)))}</div>')
+        body = (ground_html(tmp) + paper("", CARD_TOP, "height:540px") + _wordmark_on_picture(tmp)
+                + (f'<div id=h data-max=40 data-min=28 data-lines=2 data-h=96 class=a style="left:{LEFT}px;top:1032px;width:{TEXT_W}px;font-weight:700;line-height:1.15;font-size:40px">{T.e(curly(what))}</div>' if what else "")
+                + (f'<div class=a style="left:{LEFT}px;top:{1144 if what else 1080}px;font-size:110px;font-weight:800;letter-spacing:-0.04em;line-height:1">{T.e(change)}</div>' if change else "")
+                + rows)
         png = Path(tmp) / f"{name}-f{j}.png"
-        CV.shoot_layer(page(body), png, W, H)
+        CV.shoot_layer(page(body, f".a{{color:{INK}}}" + INK_CSS).replace("</body>", (FIT_JS if what else "") + "</body>"), png, W, H)
         return png
     return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
 
@@ -1410,12 +1599,12 @@ def land_rings():
 
 def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
     """A map pin for a named place as motion: the land slowly closes in on the place (about 150 degrees wide to 40), the pin lands with a ring, the
-    name under it. Natural Earth land, white Libre Franklin on the charcoal ground. Returns an MP4 of `seconds`."""
+    name under it. Natural Earth land on a white card over the story's picture. Returns an MP4 of `seconds`."""
     import math
     rings = rings or land_rings()
     count = min(2.0, max(seconds - 0.8, 0.6))
     steps = _motion_steps(count)
-    cy = 860
+    cy = CARD_TOP + 215
 
     def frame(j):
         span = 150 - (150 - 40) * _ease(j, steps)
@@ -1426,20 +1615,19 @@ def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
             return f"{W / 2 + (x - lon) * k * cx:.1f},{cy + (lat - y) * k:.1f}"
         paths = "".join("M" + "L".join(pt(x, y) for x, y in r) + "Z" for r in rings)
         ring = 16 + 70 * (1 - _ease(j, steps))
-        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-                f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#4b4f59" stroke="#7a808c" stroke-width="1.2" stroke-opacity=".7"/>'
-                f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#fff"/></svg>'
-                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-                f'<div class=a style="left:{LEFT}px;top:960px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
-                f'<div class=a style="left:{LEFT}px;top:1008px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em;line-height:1.02">{T.e(curly(label))}</div>')
+        body = (ground_html(tmp) + paper("", CARD_TOP, "height:540px")
+                + f'<svg class=a style="left:{LEFT}px;top:{CARD_TOP + 30}px" width="{TEXT_W}" height="370" viewBox="{LEFT} {cy - 185} {TEXT_W} 370"><path d="{paths}" fill="#d6d6d0" stroke="#8a8a84" stroke-width="1.2" stroke-opacity=".7"/>'
+                f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#e0a800" stroke-width="10"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#111"/></svg>'
+                + _wordmark_on_picture(tmp)
+                + f'<div class=a style="left:{LEFT}px;top:{CARD_TOP + 420}px;width:{TEXT_W}px;font-size:80px;font-weight:800;letter-spacing:-0.035em;line-height:1.02;white-space:nowrap">{T.e(curly(label))}</div>')
         png = Path(tmp) / f"{name}-f{j}.png"
-        CV.shoot_layer(page(body), png, W, H)
+        CV.shoot_layer(page(body, f".a{{color:{INK}}}" + INK_CSS), png, W, H)
         return png
     return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
 
 
 def figure_beat(tmp, big, small, seconds, name):
-    """A figure card as motion: the number counts up from zero (eased, about a second), then holds; the wordmark and a kicker and one line under it.
+    """A figure card as motion: the number counts up from zero (eased, about a second), then holds; the wordmark and what it counts under it.
     Returns an MP4 of exactly `seconds`. A figure that is not a plain number is shown whole."""
     m = FIGURE.match(big)
     count = min(1.2, max(seconds - 0.8, 0.4))
@@ -1456,13 +1644,11 @@ def figure_beat(tmp, big, small, seconds, name):
             values.append(big)
 
     def frame(j):
-        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-                f'<div class=a style="left:{LEFT}px;top:700px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE NUMBER</div>'
-                f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:290px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(values[j]))}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:1110px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
+        inner = (f'<div style="font-size:{230 if len(big) <= 5 else 170}px;font-weight:800;letter-spacing:-0.05em;line-height:1.05;white-space:nowrap">{marked(T.e(curly(values[j])))}</div>'
+                 + (f'<div style="font-size:48px;font-weight:600;margin-top:18px;line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
+        body = ground_html(tmp) + _wordmark_on_picture(tmp) + paper(inner, CARD_TOP)
         png = Path(tmp) / f"{name}-f{j}.png"
-        CV.shoot_layer(page(body), png, W, H)
+        CV.shoot_layer(page(body, INK_CSS), png, W, H)
         return png
     pngs = BM.pmap(frame, list(range(steps)))
     each = count / steps
@@ -1491,6 +1677,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     Returns {"seconds", "beats", "words"}."""
     tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-"))
     tmp.mkdir(parents=True, exist_ok=True)
+    if ground_from(tmp, spec["pics"]) and (tmp / "cardbg.png").exists():
+        card_background(tmp)
+    clear_faces(spec["pics"], tmp)
     sentences = spec["sentences"]
     spoken = speak_all(tmp, [s["text"] for s in sentences], key, speak_fn)
     starts, words, total = timeline(spoken)
@@ -1517,7 +1706,8 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
         credit_line = label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI")
-        jobs.append((f"base{k}", base_layer(credit_line.lstrip(" \u00b7"), fade=not pic.get("card"))))
+        jobs.append((f"base{k}", base_layer(credit_line.lstrip(" \u00b7"), fade=not pic.get("card"),
+                                            mark=None if pic.get("card") else mark_place(frame_of(pic, tmp / f"mark{k}.png"), pic.get("face", True)))))
         if strap and k > 0:
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):
@@ -1568,7 +1758,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
             continue
         if pic.get("bars") or pic.get("map"):  # a bar for a change, a pin for a place: their own motion too
-            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"bars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"bars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW"), what=pic.get("small", "")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
             if vid:
                 beats.append(vid)
                 continue

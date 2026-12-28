@@ -672,7 +672,7 @@ def _boxes(html, js):
     from aidaily import render as R
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html.replace("</body>", f"<script>document.body.setAttribute('data-b',{js})</script></body>"))
-    out = subprocess.run([R.CHROME, "--headless=new", "--disable-gpu", "--window-size=1080,1920", "--virtual-time-budget=3000",
+    out = subprocess.run([R.CHROME, "--headless=new", "--use-mock-keychain", "--mute-audio", "--disable-gpu", "--window-size=1080,1920", "--virtual-time-budget=3000",
                           "--dump-dom", f"file://{f.name}"], capture_output=True, text=True, timeout=60).stdout
     Path(f.name).unlink()
     import html as H

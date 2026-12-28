@@ -25,6 +25,7 @@ data-fill, data-col, data-steps, data-grow and data-even (the headline fit, feed
 c-meta (the label and the wordmark), c-head (the headline), c-foot (the credit) and c-chips (logos and figure), which
 cardvideo.py shows one at a time as the layers of a video.
 """
+import functools
 import re
 import urllib.parse
 from pathlib import Path
@@ -46,7 +47,6 @@ CSS = f"""
 .cr{{font:500 22px/1.32 {SANS};color:{SOFT}}}
 .fig{{position:absolute;left:{MX}px;font-family:{SANS};font-weight:800;line-height:.82;letter-spacing:-0.035em;white-space:nowrap}}
 .logos{{position:absolute;left:{MX}px;display:flex;flex-direction:column;align-items:flex-start}}.logos img{{display:block}}
-.sol .fill img,.sol img[data-cutout],.sol img[data-photo]{{filter:grayscale(1) contrast(1.05)}}
 .fill{{position:absolute;overflow:hidden;background:{GROUND}}}.fill img{{display:block;width:100%;height:100%;object-fit:cover}}
 .fd{{justify-content:flex-start}}.fdtop{{font:500 26px/1.15 {SANS};letter-spacing:.12em;text-transform:uppercase;color:#d2d2d2;margin-bottom:20px}}
 .fd .fdh{{margin:0;font-family:{SANS};font-weight:800;line-height:1.04;letter-spacing:-0.025em;color:{TEXT};text-wrap:balance}}
@@ -56,6 +56,7 @@ h1[data-even]{{text-wrap:pretty}}
 .fdrow{{height:16px;flex:none;margin:0!important}}.fdrow>*{{display:none!important}}
 .fdrow.fdkeep{{height:auto;margin-top:24px!important}}.fdrow.fdkeep>*{{display:block!important}}
 .fdrow .cr.fdcr{{flex:1;color:#a8a8a8;font:500 22px/1.32 {SANS}}}.fdsite{{flex:none;color:#d6d6d6;font:500 22px/1.32 {SANS};white-space:nowrap}}
+.fdmarked{{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:20px}}.fdmarked .fdtop{{margin:0}}
 .fdmark{{position:absolute;color:{TEXT};font:800 52px/1 {SANS};letter-spacing:-0.03em;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
 """
 
@@ -90,7 +91,8 @@ def glue(text):
     """The headline with a figure tied to the word it counts ("15 votes", "$4.2 billion") and a month to its day or year
     ("Nov. 13"), so no line ends on a number whose unit opens the next: the third panel of 2 Dec 2026 read "more than 15 /
     votes" as a slip. A year is not tied to the word after it, nor a number inside a name ("COVID-19")."""
-    text = re.sub(rf"\b({MONTH}) (?=\d)", "\\1\u00a0", text or "")
+    text = re.sub(r"(?<=[A-Za-z])-(?=[A-Za-z])", "-\u2060", text or "")  # "pro-Netanyahu" never breaks after its hyphen
+    text = re.sub(rf"\b({MONTH}) (?=\d)", "\\1\u00a0", text)
     return re.sub(r"(?<![\u00a0\w.,/-])(?!(?:19|20)\d\d\b)([$€£]?\d[\d.,]*%?) (?=[A-Za-z])", "\\1\u00a0", text)
 
 
@@ -127,7 +129,7 @@ def _logo_imgs(pairs, area=62000, most=130, scale=1.0):
 
 
 def solemn(story):
-    """A death or a grave story: the same cover with its photo in greyscale and nothing set large above it. (It was a
+    """A death or a grave story: the same cover with nothing set large above it. (It was a
     graphite card with a white tab until the third panel of 2 Dec 2026: a death needs no look of its own, and the white
     tab was the one tab of twelve that was not ink.)"""
     from . import desk
@@ -303,10 +305,10 @@ def framing(story, layout):
     return "plate" if fade_room(story, a, T.cover_title(story))[1] else "window"
 
 
-TOP_WASH = "top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"
+TOP_WASH = "top:0;height:240px;background:radial-gradient(ellipse 380px 150px at 180px 66px,rgba(0,0,0,.6),rgba(0,0,0,.35) 55%,rgba(0,0,0,0) 100%)"   # behind the wordmark only
 # the deeper wash a bright sky or a white building takes under "boardread.": 4 of 6 photo cards that fell to pure type over
 # 10-12 Dec 2026 failed only on the wordmark's contrast (the Supreme Court's pale sky, 2.4:1), and the photo was lost for it
-TOP_WASH_DEEP = "top:0;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.85),rgba(0,0,0,.55) 45%,rgba(0,0,0,0))"
+TOP_WASH_DEEP = "top:0;height:300px;background:radial-gradient(ellipse 460px 200px at 180px 66px,rgba(0,0,0,.85),rgba(0,0,0,.6) 55%,rgba(0,0,0,0) 100%)"
 
 
 def deepen_top(page):
@@ -321,6 +323,7 @@ def mark_only(problems):
 
 
 WORDMARK = (MX, MY, MX + 262, MY + 52)   # where "boardread." stands (52 px, weight 800)
+EVEN_TOP = 9                             # how far any part of a top edge may differ from its median and still be one plain ground
 HEADROOMS = (112, 150)                   # how far a photo is let down when its head would lie under the wordmark
 
 
@@ -348,8 +351,8 @@ def _wordmark_clear(uri, kind, pos, top):
 def _headroom(uri, kind, pos):
     """0, or how far the photo is let down so the wordmark stands clear of the head (a tight crop whose forehead reaches the top of
     the card: Schumer's "ad." lay on his hair). The photo fades in from the card's ink; nothing is drawn over the face."""
-    if _wordmark_clear(uri, kind, pos, 0):
-        return 0
+    if _wordmark_clear(uri, kind, pos, 0) or not _even_top(_path(uri)):
+        return 0  # no even edge to extend: the crop stays and the wordmark sits on the picture
     return next((t for t in HEADROOMS if _wordmark_clear(uri, kind, pos, t)), HEADROOMS[-1])
 
 
@@ -369,11 +372,60 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))
-    top_css = f"{top}px" if top else "0"
-    fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
-            if top else "")
-    return (f'<div class="fill" style="left:{left}px;top:{top_css};width:{width}px;height:{H - top}px{fade}">'
+    # the room made under the wordmark is the plain ground of the picture's own top edge; _headroom gives room only where that edge is even
+    ground = _even_top(_path(uri)) if top else ""
+    return ((f'<div style="position:absolute;left:{left}px;top:0;width:{width}px;height:{top + 2}px;background:{ground}"></div>' if ground else "")
+            + f'<div class="fill" style="left:{left}px;top:{f"{top}px" if top else 0};width:{width}px;height:{H - top}px{";background:none" if top else ""}">'
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
+
+
+def _even_top(path):
+    """The colour of the picture's top edge as #rrggbb when that edge is one even tone (a studio wall, a black backdrop), else ""."""
+    import subprocess
+    if not path:
+        return ""
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "crop=iw:max(4\\,ih/25):0:0,scale=64:4:flags=area,format=rgb24",
+                        "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=60)
+    px = [r.stdout[i:i + 3] for i in range(0, len(r.stdout), 3)]
+    if len(px) != 256:
+        return ""
+    mid = [sorted(p[c] for p in px)[128] for c in range(3)]
+    if max(abs(p[c] - mid[c]) for p in px for c in range(3)) > EVEN_TOP:
+        return ""
+    return "#{:02x}{:02x}{:02x}".format(*mid)
+
+
+MARK_TAG = '<div class="fdmark c-meta" data-text style="'
+LABEL_TAG = '<div class="fdtop c-meta" data-text>'
+
+
+@functools.lru_cache(maxsize=32)
+def inked(html_text, height):
+    """The page with its wordmark in near-black or white, whichever reads on what lies under it: the page is drawn once without
+    the mark and that corner measured. No shade is laid under it. A corner with lettering or strong contrast in it takes no
+    wordmark: it goes to the right of the label line, on the shade the words already stand on."""
+    import re, tempfile
+    from . import newsshort as N, render
+    if MARK_TAG not in html_text:
+        return html_text
+    with tempfile.TemporaryDirectory() as tmp:
+        png = Path(tmp) / "ground.png"
+        try:
+            render.shoot(html_text.replace(MARK_TAG, MARK_TAG + "visibility:hidden;"), png, W, height)
+            x0, y0, x1, y1 = WORDMARK
+            at = re.search(re.escape(MARK_TAG) + r"left:(\d+)px;top:(\d+)px", html_text)   # the reel cover's sits lower than a card's
+            if at:
+                x0, y0, x1, y1 = int(at[1]), int(at[2]), int(at[1]) + x1 - x0, int(at[2]) + y1 - y0
+            ink, calm = N.corner(png, (x0 / W, y0 / height, x1 / W, y1 / height))
+        except Exception:  # noqa: BLE001  no browser or no picture: the mark stays white, and the gate still judges the card
+            return html_text
+    label = re.search(re.escape(LABEL_TAG) + r"[^<]*</div>", html_text)
+    mark = re.search(re.escape(MARK_TAG) + r'[^<]*?">([^<]*)</div>', html_text)
+    if not calm and label and mark:
+        row = ('<div class="fdmarked">' + label.group(0)
+               + f'<div class="fdmark c-meta" data-text style="position:static;flex:none">{mark.group(1)}</div></div>')
+        return html_text.replace(mark.group(0), "").replace(label.group(0), row)
+    return html_text.replace(MARK_TAG, MARK_TAG + f"color:{TEXT if ink == '#fff' else N.NEAR_BLACK};text-shadow:none;")
 
 
 def _subject_logo(story, a, title):
@@ -800,8 +852,8 @@ def _words(story, title, credit, who, dark, top=False, wash=True):
     last = steps.split(",")[-1].split(":")[0]
     first = steps.split(",")[0].split(":")[0]
     where = f"top:{MY + 84}px" if top else f"bottom:{MB}px"
-    edge = f"top:0;height:{FADE_BOX + MY + 300}px;background:linear-gradient(to bottom,#000 0%,#000 28%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)" if top else \
-        f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,#000 0%,#000 30%,rgba(0,0,0,.82) 52%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)"
+    edge = f"top:0;height:{FADE_BOX + MY + 300}px;background:linear-gradient(to bottom,rgba(0,0,0,.92) 0%,rgba(0,0,0,.86) 32%,rgba(0,0,0,.74) 52%,rgba(0,0,0,.46) 76%,rgba(0,0,0,0) 100%)" if top else \
+        f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.86) 34%,rgba(0,0,0,.74) 54%,rgba(0,0,0,.46) 76%,rgba(0,0,0,0) 100%)"
     block = (f'<div class="col fd c-head-wrap" data-lockup data-col style="left:{MX}px;right:{MX}px;{where};height:{FADE_BOX}px">'
              + ('' if top else '<div style="flex:1;min-height:0"></div>')
              + f'<div class="fdtop c-meta" data-text>{T.e(label)}</div>'
@@ -810,7 +862,7 @@ def _words(story, title, credit, who, dark, top=False, wash=True):
              + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
     washes = (f'<div class="c-grad" style="position:absolute;left:0;right:0;{edge}"></div>'
-              f'<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+              "")
     return mark, block, (washes if wash else "")
 
 
@@ -821,7 +873,7 @@ def plate_cover(story, layout, a, title, dark, motion=False):
     above it, "boardread." top left, the credit small at the foot with the domain beside it. No accent colour, no plate, no
     box. When the subject is a person of a company, its logo stands beside them as part of the scene (_scene_logo): between
     the photo and a cut-out of the person where a cut-out exists. Two parties fill a half each. A picture whose subject lies
-    low takes the text at the top instead. A solemn story's photo is set in greyscale."""
+    low takes the text at the top instead. A solemn story keeps the photo's own colours, as its video does."""
     from . import entities
     from . import feedlayouts as FL
     x = story.get("_extras") or {}
@@ -830,7 +882,7 @@ def plate_cover(story, layout, a, title, dark, motion=False):
            and low_subject(a.get("photo", "")))
     clear = fade_room(story, a, title)[0] if single and not top else H
     who = ""
-    lowered, base = 0, ""
+    lowered, base, head_pos = 0, "", ""
     scene, cut, logo_credit = "", "", ""
     if layout == "split" and len(x.get("pair") or []) == 2:
         (n1, s1), (n2, s2) = x["pair"]
@@ -1049,7 +1101,7 @@ def type_cover(story, layout, a, title, dark):
     return page(crown + mark + block, H, GROUND, cls=" sol" if dark else "")
 
 
-def cover(story, layout="photo", height=H, motion=False):
+def _cover(story, layout="photo", height=H, motion=False):
     """The feed cover in the named layout (feedlayouts.NAMES), or with motion its overlay for a video."""
     a = T.assets(story)
     title = T.cover_title(story)
@@ -1073,6 +1125,13 @@ def cover(story, layout="photo", height=H, motion=False):
     if mode in ("window", "whole"):
         return sharp_cover(story, a, title, dark, mode)
     return type_cover(story, layout, a, title, dark)
+
+
+def cover(story, layout="photo", height=H, motion=False):
+    """The feed cover (_cover); a still one is marked to have its wordmark inked when drawn, a video's overlay keeps it white."""
+    html_text = _cover(story, layout, height, motion)
+    from . import render
+    return html_text if motion or not html_text else html_text + render.INK
 
 
 def visual(story, layout):
@@ -1123,9 +1182,9 @@ def footage_overlay(story, title):
     label = " \u00b7 ".join(t for t in ("Breaking" if T.breaking(story) else "",
                                        story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")) if t)
     cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
-    edge = f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,#000 0%,#000 30%,rgba(0,0,0,.82) 52%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)"
+    edge = f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.86) 34%,rgba(0,0,0,.74) 54%,rgba(0,0,0,.46) 76%,rgba(0,0,0,0) 100%)"
     washes = (f'<div class="c-grad" style="position:absolute;left:0;right:0;{edge}"></div>'
-              f'<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+              "")
     block = (f'<div class="col fd c-head-wrap" data-lockup data-col style="left:{MX}px;right:{MX}px;bottom:{MB}px;height:{FADE_BOX}px">'
              f'<div style="flex:1;min-height:0"></div><div class="fdtop c-meta" data-text>{T.e(label)}</div>'
              f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'

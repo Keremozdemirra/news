@@ -122,6 +122,11 @@ class Shots(unittest.TestCase):
             self.assertTrue(0 < at_ < len(seq) - 1)                    # a picture before it and one after
         self.assertLess(seq[-1], 2)                                    # the last item is a picture
 
+    def test_years_are_a_period_and_a_short_unit_stays_with_its_figure(self):
+        self.assertIsNone(A.change_of("Prices fell 2% from 2010 to 2025."))
+        self.assertEqual(A.callout_for("He joined in a \u00a345m move.")[0], "\u00a345M")
+        self.assertEqual(A.callout_for("The fund raised $2bn for it.")[0], "$2B")
+
     def test_few_pictures_use_few_cards_and_the_rest_hold(self):
         shots, cards = A.plan_beats(STORY, STORY_POST, STORY_PICS[:3])
         n_beats = sum(len(line) for _, line in shots)
@@ -129,8 +134,8 @@ class Shots(unittest.TestCase):
 
     def test_a_number_becomes_a_figure_card_and_a_quotation_a_quote_card_before_key_points(self):
         sents = ["Rates held steady.", "It cost $300 million for the bank this year alone.",
-                 "The governor said \"inflation remains too high for comfort\" on Tuesday, and she added more words to this line."]
-        cards = [c[0:2] for c in A.card_candidates(sents, {"headlines": ["x"], "dek": "", "person": "Michele Bullock"})]
+                 "Bullock said \"inflation remains too high for comfort\" on Tuesday, and she added more words to this line."]
+        cards = [c[0:2] for c in A.card_candidates(sents, {"headlines": ["x"], "dek": sents[2], "person": "Michele Bullock"})]
         self.assertIn((1, "figure"), cards)
         self.assertIn((2, "quote"), cards)
 

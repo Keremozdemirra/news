@@ -30,7 +30,7 @@ from . import templates as T
 
 W, H, FPS = 1080, 1920, 30
 BG, INK, GREY, DIM, LINE = "#0a0a0a", "#f4f4f2", "#9c9c97", "#5e5e5a", "#2b2b29"
-UP, DOWN = "#5ad08a", "#ff7a6b"  # only the change figure takes a colour, as on the site
+UP = DOWN = "#ffd84a"  # one colour carries the change (owner, 28 Dec 2026); the arrow says which way
 FONTS = Path(__file__).resolve().parent.parent / "assets-site" / "fonts"
 # Instagram draws its own UI over a Reel: the name and caption at the bottom, the buttons on the right, the title at the top
 TOP, BOTTOM, LEFT, RIGHT = 250, 400, 72, 72

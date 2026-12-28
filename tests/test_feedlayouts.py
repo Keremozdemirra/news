@@ -153,7 +153,7 @@ class SafeArea(unittest.TestCase):
         f = Path(tmp) / "p.html"
         f.write_text(page.replace("</body>", SAFE, 1))
         with tempfile.TemporaryDirectory() as profile:
-            dom = subprocess.run([render.CHROME, "--headless=new", "--disable-gpu", f"--user-data-dir={profile}",
+            dom = subprocess.run([render.CHROME, "--headless=new", "--use-mock-keychain", "--mute-audio", "--disable-gpu", f"--user-data-dir={profile}",
                                   "--window-size=1080,1350", "--virtual-time-budget=4000", "--dump-dom", f.as_uri()],
                                  capture_output=True, text=True, timeout=60).stdout
         m = re.search(r'data-rects="([^"]+)"', dom)
@@ -272,7 +272,8 @@ class WordmarkWash(unittest.TestCase):
     def test_the_card_washes_are_the_shared_string(self):
         from pathlib import Path
         from aidaily import cards
-        self.assertEqual(Path(cards.__file__).read_text().count(cards.TOP_WASH[20:]), 3)
+        src = Path(cards.__file__).read_text()
+        self.assertEqual((src.count(cards.TOP_WASH[20:]), src.count("{TOP_WASH}")), (1, 0))
 
 
 if __name__ == "__main__":

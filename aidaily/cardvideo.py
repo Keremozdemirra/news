@@ -322,11 +322,30 @@ def build_reel(story, out_mp4, layout, footage=None, cover_html=None):
     on the plan's clock: headline, fact, who reported it, end frame."""
     from . import reelcard as RC
     parts, total = RC.plan(story)
-    pages = [(RC.layer(story, layout, name), t_in, t_out, "base" if name == "base" else "end" if name == "end" else "text")
-             for name, t_in, t_out in parts]
     fx, fy, face, _ = reel_focus(story) if not footage else (0.5, 0.5, False, None)
-    return build_sequence(out_mp4, with_cover(pages, cover_html, total), total, RC.GEO[layout]["band"], photo=photo_path(story),
-                          focus_xy=(fx, fy), footage=footage, face=face)
+    photo = photo_path(story)
+    with tempfile.TemporaryDirectory() as tmp:
+        framed = None
+        if face and photo and not footage and layout != "plain":
+            from . import newsshort as N
+            framed = N.face_frame(photo, Path(tmp) / "clear.png", fx=fx)
+        if framed:
+            # the words stand under the chin, so they are set low whatever the layout asked for
+            photo, fx, fy, face, layout = framed[0], 0.5, 0.5, False, "lower"
+            if framed[1]:
+                story = dict(story, credit=N.credit_with_edit(story.get("credit", ""), True))
+        if photo and not footage and layout != "plain":
+            from . import newsshort as N
+            if framed:
+                seen = photo
+            else:
+                seen = N.frame_of({"path": photo, "fx": fx, "fy": fy}, Path(tmp) / "mark.png")
+            x, ink, my = N.mark_place(seen, bool(framed), left=RC.LEFT, right=RC.RIGHT - N.MARK_W, y=RC.MARK_Y, below=1436)
+            story = dict(story, _face=bool(framed), _mark=(x, ink, my))
+        pages = [(RC.layer(story, layout, name), t_in, t_out, "base" if name == "base" else "end" if name == "end" else "text")
+                 for name, t_in, t_out in parts]
+        return build_sequence(out_mp4, with_cover(pages, cover_html, total), total, RC.GEO[layout]["band"], photo=photo,
+                              focus_xy=(fx, fy), footage=footage, face=face)
 
 
 class GateFail(ValueError):

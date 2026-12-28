@@ -106,7 +106,7 @@ def run(site):
         for path, skip in pages:
             out = tmp / "report.json"
             subprocess.run(["npx", "-y", LIGHTHOUSE, base + path, "--quiet", "--output=json", f"--output-path={out}",
-                            "--chrome-flags=--headless=new --no-sandbox"], check=False, timeout=240,
+                            "--chrome-flags=--headless=new --no-sandbox --use-mock-keychain --mute-audio"], check=False, timeout=240,
                            env={**os.environ, "CHROME_PATH": chrome() or ""})
             if not out.exists():
                 found.append(f"{path}: Lighthouse wrote no report")

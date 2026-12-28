@@ -143,13 +143,25 @@ class FewPictures(unittest.TestCase):
 
 
 class Attribution(unittest.TestCase):
-    def test_a_quote_is_signed_only_by_the_person_the_line_is_about(self):
-        lines = ["A court ruled for Mark Kelly.", 'President Trump called it "a crime that should be punished by law".']
-        with mock.patch.object(A, "named_people", return_value=[]):
-            quote = [c for c in A.card_candidates(lines, {"person": "Mark Kelly", "dek": ""}) if c[1] == "quote"][0]
-            self.assertEqual(quote[3], "")
-            own = [c for c in A.card_candidates(["x y.", 'Kelly said "this court has done its job well".'], {"person": "Mark Kelly", "dek": ""}) if c[1] == "quote"][0]
-            self.assertEqual(own[3], "Mark Kelly")
+    def quotes(self, line, person="Mark Kelly", body=None):
+        post = {"person": person, "dek": "", "body": line if body is None else body}
+        return [c for c in A.card_candidates(["x y.", line], post) if c[1] == "quote"]
+
+    def test_a_quote_card_needs_the_persons_own_direct_words(self):
+        for line in ('Kelly said "this court has done its job well".', 'Mark Kelly told reporters: "This court has done its job well."',
+                     '"This court has done its job well," Kelly said.'):
+            self.assertEqual([c[3] for c in self.quotes(line)], ["Mark Kelly"], line)
+
+    def test_reported_speech_somebody_elses_words_and_scare_quotes_get_no_quote_card(self):
+        for line in ('President Trump called it "a crime that should be punished by law".',
+                     'Trump said Kelly is "a man who broke the law".',
+                     'Stubb said Kelly told him "it was only a technical fault".',
+                     'According to Stubb, Kelly said "it was only a technical fault".',
+                     'Kelly said the ruling was "a great and total victory".',
+                     'Kelly said "witch hunt".',
+                     'The bill is known as the "Clean Air For All Act".'):
+            self.assertEqual(self.quotes(line), [], line)
+        self.assertEqual(self.quotes('Kelly said "words the published copy never carried at all".', body="Kelly won in court."), [])
 
     def test_an_institution_is_not_pinned_on_the_map(self):
         with mock.patch.object(A, "place_coords", side_effect=lambda n: None if n == "Bank" else (1.0, 2.0, n)):
