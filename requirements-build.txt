@@ -1,6 +1,10 @@
 # Build-time only: the site build draws the date on the games' share images (aidaily/play.py) and writes the photos'
 # WebP copies (webp_set in the site module). Nothing at run time imports it; without it the build ships JPEG only.
 # Every file PyPI serves for this version, by hash, so pip refuses anything else.
+# Open advisory, checked 28 Dec 2026: GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940, medium). ImageMath's integer divide and modulo crash on
+# INT32_MIN by -1. It names <= 13.0.0 and no patched version; 13.0.0 is the latest release, so the weekly audit stays red.
+# No file in this repository uses ImageMath. The fix is merged upstream (python-pillow/Pillow#10641), and 13.1.0 is planned for
+# 2 Jan 2027 (issue #10276): move the pin to it then, with its hashes.
 Pillow==13.0.0 \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \
     --hash=sha256:04a63720f79e22fd54d897c233a68314c50ca0603360f54ce2bd5db8f0f43782 \
