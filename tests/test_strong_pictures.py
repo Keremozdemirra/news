@@ -1,0 +1,69 @@
+"""A strong story without a picture reaches no channel: the lookups that left it bare (28 December), and the line that says why."""
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from aidaily import covers, desk, entities as E, photoeye, scenes
+
+
+class Brand(unittest.TestCase):
+    CATS = {"Hynix": (["Hynix logo old 1999.jpg"], ["Hynix memory products", "LG Semiconductor"]),
+            "Hynix memory products": (["SK Hynix DDR5 form factors.jpg", "Hynix H5PS5162FFA.jpg",
+                                       "SK Hynix advertisement.jpg", "SK Hynix engineer speaking.jpg"], []),
+            "LG Semiconductor": ([], [])}
+
+    def test_only_files_of_its_own_category_that_carry_its_name(self):
+        claims = {"P373": [{"mainsnak": {"datavalue": {"value": "Hynix"}}}]}
+        with mock.patch.object(E, "company_for_story_id", return_value=("Q1", "SK Hynix", claims, set())), \
+                mock.patch.object(E, "_category", side_effect=lambda c: self.CATS[c]):
+            self.assertEqual(E.fallback_files("SK hynix", "brand"), ["SK Hynix DDR5 form factors.jpg"])   # not "Hynix ...", nor its staff
+
+    def ask(self, score, yes, head="SK hynix starts mass output of a memory chip"):
+        post = {"headlines": [head], "company": "SK hynix", "topic": "Tech", "score": score}
+
+        def fresh(subjects, used, **kw):
+            if subjects[0][3:] == ("brand",) and "SK Hynix memory module.jpg" not in used:
+                return Path("img.jpg"), "Photo: A, CC BY 4.0, via Wikimedia Commons", "SK Hynix memory module.jpg"
+            return None, "", ""
+
+        with mock.patch.object(E, "fresh_photo", side_effect=fresh), mock.patch.object(photoeye, "approves", return_value=yes), \
+                mock.patch.object(photoeye, "refuses", return_value=""), \
+                mock.patch.object(scenes, "photo", return_value=(None, "", "", "")):
+            return covers.cover_photo(post)
+
+    def test_a_strong_story_takes_it_only_after_a_look_said_yes(self):
+        self.assertEqual(self.ask(9.6, True)[2:], ("SK Hynix memory module.jpg", "company"))
+        self.assertIsNone(self.ask(9.6, False))
+        self.assertIsNone(self.ask(8.0, True))
+
+    def test_a_product_the_story_is_not_about_is_passed_over(self):
+        self.assertIsNone(self.ask(9.6, True, head="SK hynix says shoppers' card details may be exposed"))
+
+    def test_the_cover_lookup_uses_the_storys_own_countries(self):
+        E.HOME["groups"] = frozenset({"left over from another story"})
+        self.ask(8.0, True)
+        self.assertNotIn("left over from another story", E.HOME["groups"])
+
+
+class Why(unittest.TestCase):
+    def test_the_reason_says_what_happened(self):
+        self.assertIn("no candidate", desk.why_no_picture({"_visual": "none"}, {}))
+        s = {"_passed_over": [("x", "a.jpg", "too old"), ("x", "b.jpg", "too old"), ("x", "", "lookup failed: SearchBusy")]}
+        self.assertEqual(desk.why_no_picture({"_visual": "none"}, s),
+                         "candidates passed over: too old 2, lookup failed: SearchBusy 1")
+        self.assertIn("visual gate", desk.why_no_picture({"_visual": "photo"}, {}))
+        self.assertIn("48 h", desk.why_no_picture({"_visual": "none"}, {"_no_photo": True}))
+
+
+
+
+class Bodies(unittest.TestCase):
+    def test_a_body_every_country_has_is_not_asked_by_its_bare_name(self):
+        from aidaily import leaders
+        story = {"headline": "Thailand's Supreme Court suspends 25 senators", "orgs": ["Supreme Court", "Senate"],
+                 "dek": "The Senate loses members.", "topic": "Politics"}
+        self.assertEqual(leaders.more_subjects(story, story["headline"], ""), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

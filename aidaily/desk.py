@@ -3994,7 +3994,7 @@ def _card_from_late_picture(post, path, t):
     # a strong story as much as a big one, while it is fresh enough to be sent at all (27 and 28 Dec 2026: the picture came
     # late, reached only the page, and the card without one kept a 10.9 off every channel)
     strong_ = post.get("topic") != "Sport" and (post.get("score") or 0) >= CONFIG["social_min_score"]
-    hours = BIG_LATE_HOURS if big else publish_age_hours()
+    hours = max(BIG_LATE_HOURS, publish_age_hours()) if big else publish_age_hours()   # big never has less time than strong
     if not (born and t - born <= timedelta(hours=hours) and (big or strong_) and post.get("status") == "web"
             and post.get("tier") == "web" and card_photo_less(post)
             and not any(post.get(k) for k in ("late_card", "platforms", "media_id", "permalink", "attempted"))):
@@ -4116,6 +4116,32 @@ def repeated_on(post, seen=None):
     return next((i for c, f, i in seen if f == post["photo_file"] and i != post.get("id") and start <= c < post["created"]), "")
 
 
+def _visual_traced(m, s, fetch):
+    """ensure_visual, and for a strong story what the lookups passed over, kept for the line that says why it was built
+    without a picture (queue)."""
+    from . import entities as E
+    before, E.TRACE = E.TRACE, []
+    try:
+        got = ensure_visual(m, s, fetch=fetch)
+        s["_passed_over"] = list(E.TRACE)
+        return got
+    finally:
+        E.TRACE = before if before is None else before + E.TRACE
+
+
+def why_no_picture(m, s):
+    """One line's worth of why a built card shows no picture."""
+    from collections import Counter
+    if s.get("_no_photo"):
+        return "its photo ran on another card inside %d h and no other passed" % REPEAT_HOURS
+    if m.get("_visual") not in ("none", "", None):
+        return "a picture was found (%s) but the card does not show it (the visual gate or the layout)" % m["_visual"]
+    passed = Counter(why for _, _, why in s.get("_passed_over") or [])
+    if not passed:
+        return "no candidate file for any subject it names"
+    return "candidates passed over: " + ", ".join(f"{why} {n}" for why, n in passed.most_common(4))
+
+
 def ensure_visual(m, s, fetch=True):
     """The story's visual for the tiers: photo, photo+ (found by a second search and put on the card), footage,
     exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
@@ -4139,7 +4165,8 @@ def ensure_visual(m, s, fetch=True):
             from . import covers
             ask = {"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
                    "person": s.get("person", ""), "person_role": s.get("person_role", ""),
-                   "venue": s.get("venue", ""), "topic": s.get("topic", ""), "orgs": s.get("orgs", [])}
+                   "venue": s.get("venue", ""), "topic": s.get("topic", ""), "orgs": s.get("orgs", []),
+                   "score": _row_score((m, s))}
             found = covers.cover_photo(ask, avoid=recent)
             if found and ask.get("_leader"):
                 s["_leader"] = ask["_leader"]
@@ -4269,8 +4296,9 @@ def queue(day_dir, batch=None, render=True):
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
     # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
     _EXEMPT_BATCH.clear()
-    for m, s in ranked:
-        m["_visual"] = ensure_visual(m, s, fetch=render)
+    # strong stories first: the run's waiting budget for busy picture hosts (entities.SLEEP_BUDGET) is not theirs to lose
+    for m, s in sorted(ranked, key=lambda r: _row_score(r) < CONFIG["social_min_score"]):
+        m["_visual"] = _visual_traced(m, s, render)
     room_urls = slot_room_urls(ranked, ig_room)
     _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
@@ -4502,6 +4530,9 @@ def queue(day_dir, batch=None, render=True):
             web, slot = True, slot_before
         _save(out / "post.json", post)
         made.append(out / "post.json")
+        if post.get("status") != "held" and post.get("topic") != "Sport" and (post.get("score") or 0) >= CONFIG["social_min_score"] \
+                and m.get("_visual") != "footage" and card_photo_less(post):
+            print(f"no picture: {out.name} ({post['score']}): {why_no_picture(m, s)}")
         print(f"web {out.name}: {m['headline'][:60]}" if web
               else f"queued {out.name}: {m['headline'][:60]} at {(earliest if place else slot):%H:%M} UTC")
     if not made:

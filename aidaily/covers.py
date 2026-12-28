@@ -190,7 +190,7 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     which the desk refuses to repeat: the top hit came back and the story went without a picture)."""
     from . import entities as E
     from . import feedlayouts as FL
-    from . import photoeye, scenes
+    from . import homeland, photoeye, scenes
     if not fetch:
         return None
     head_ = post["headlines"][0]
@@ -210,6 +210,9 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
             pass
     found, kind = (None, "", ""), ""
     post.pop("_leader", None)
+    # the story's own countries, as the card's lookup sets them: left unset, the last story's stayed and "Supreme Court"
+    # in a Thai story drew Connecticut's (28 December)
+    E.HOME["groups"] = frozenset(homeland.story_home(dict(post, headline=head_)))
     for tag, subject, leader in chances:
         if not subject[0]:
             continue
@@ -235,6 +238,30 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
             found, kind = (ph, credit, file_), "place"
         except Exception:  # noqa: BLE001
             found = (None, "", "")
+    from . import desk
+    if not found[2] and not sport and co and T.in_headline(co, head_.lower()) \
+            and (post.get("score") or 0) >= desk.CONFIG["social_min_score"]:
+        # a strong story with nothing yet: the company's own product or sign from its Commons category ("SK Hynix SOCAMM
+        # module" for SK hynix's memory chips), run only when somebody looked at it and said yes
+        refused = set()
+        for _ in range(12):   # a company's category holds many products: pass over those the story is not about
+            try:
+                got = E.fresh_photo([(co, False, None, "brand")], set(avoid) | refused, fetch=True, allow=head_ + " " + co)
+            except Exception:  # noqa: BLE001
+                break
+            if not got[2]:
+                break
+            # the product must be what the story is about: its title or category shares a word with the headline ("Hynix
+            # memory products" for a memory chip; a vacuum cleaner is not Electrolux's card breach)
+            shown = f"{got[2]} {E.BRAND_CAT.get(got[2], '')}"
+            about = {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", head_.lower())} - set(re.findall(r"[a-z]{4,}", co.lower()))
+            if not about & {w.rstrip("s") for w in re.findall(r"[a-z]{4,}", shown.lower())}:
+                refused.add(got[2])
+                continue
+            if photoeye.approves(got[0], got[2], dict(post, headline=head_)):
+                found, kind = got, "company"
+                break
+            refused.add(got[2])
     ph, credit, file_ = found
     if file_ and photoeye.refuses(ph, file_, dict(post, headline=head_)):  # kept answers: only a scene view is a new look here
         return None
