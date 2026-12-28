@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Microsoft's Nadella asks whether AI will leave people better off\n\nMicrosoft, Satya Nadella · AI\n\nIn a Sunday X post, Microsoft's chief executive compared the AI boom to the Renaissance. Nadella cited a 2025 book by author Ada Palmer in the post.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-28-0755-1\n\nSend this on if you invest in AI or build AI products.\n\n#microsoft #nadella #ai\n\nWritten by AI from named newsrooms.",
+ "caption": "Microsoft's Nadella wonders whether AI will leave people better off\n\nMicrosoft, Satya Nadella · AI\n\nIn a Sunday X post, Microsoft's chief executive compared the AI boom to the Renaissance. Nadella cited a 2025 book by author Ada Palmer in the post.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-28-0755-1\n\nSend this on if you invest in AI or build AI products.\n\n#microsoft #nadella #ai\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
@@ -39,7 +39,7 @@
   "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
  ],
  "headlines": [
-  "Microsoft's Nadella asks whether AI will leave people better off"
+  "Microsoft's Nadella wonders whether AI will leave people better off"
  ],
  "share_for": "if you invest in AI or build AI products",
  "categories": [
@@ -68,7 +68,7 @@
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
  "body": "Nadella cited a 2025 book by author Ada Palmer in the post.",
- "supported": "6d3cd419b2cb",
+ "supported": "3eaf50dbba5a",
  "by_source": [],
  "so_what": "",
  "sources": [

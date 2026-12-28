@@ -426,9 +426,9 @@ class Depth(unittest.TestCase):
                      reports=[{"outlet": "Reuters", "title": "Luxon needs a third partner", "summary": SRC_B},
                               {"outlet": "AP", "title": "NZ count ends", "summary": "Turnout was 82 percent."}])
 
-    def test_the_prompt_asks_for_two_sentences_from_one_newsroom_and_three_to_five_from_more(self):
+    def test_the_prompt_asks_for_two_to_four_sentences_from_one_newsroom_and_three_to_five_from_more(self):
         text = copy.prompt("id: 0")
-        self.assertIn("Two sentences when one newsroom reported", text)
+        self.assertIn("Two to four sentences when one newsroom reported", text)
         self.assertIn("three to five when two or more newsrooms", text)
         self.assertIn("under 600 characters", text)
 

@@ -173,13 +173,14 @@
   "id": "2026-12-28-0755-1",
   "time": "2026-12-28T19:00:00+00:00",
   "wrong": "The headline said Nadella says AI may not leave humanity better off.",
-  "right": "Nadella asked the question. Business Insider reports that he questioned whether the technology would truly improve people's lives.",
+  "right": "Nadella wrote that he sometimes catches himself wondering whether any of this will actually leave people better off.",
   "checked": {
    "sources": [
-    "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
+    "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+    "https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/"
    ],
-   "latest": "Business Insider, read on 28 Dec 2026: he \"questioned whether such technology would truly improve people's lives\".",
-   "refute": "Looked for a sentence in which Nadella states that AI will not leave people better off: the article quotes questions and an ambition, no such statement.",
+   "latest": "Business Insider and Fortune, read on 28 Dec 2026: Nadella wrote \"I sometimes catch myself wondering whether any of this will actually leave people better off.\"",
+   "refute": "Looked for a sentence in which Nadella states that AI will not leave people better off: both reports quote a question he asks himself and an ambition, no such statement.",
    "at": "2026-12-28T19:00:00+00:00"
   }
  }
