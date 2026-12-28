@@ -1,9 +1,4 @@
 {
- "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences": {
-  "at": "2026-12-27T18:47:51+00:00",
-  "n": 2,
-  "why": "repeats recent headline R20"
- },
  "https://www.smh.com.au/business/companies/buying-a-fire-extinguisher-from-the-arsonists-to-protect-us-from-ai-we-have-to-get-more-ai-20261228-p61o83.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-27T19:23:13+00:00",
   "n": 1,
@@ -140,9 +135,9 @@
   "why": "repeats recent headline R8"
  },
  "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/": {
-  "at": "2026-12-28T12:44:16+00:00",
-  "n": 7,
-  "why": "repeats recent headline R8"
+  "at": "2026-12-28T18:54:06+00:00",
+  "n": 6,
+  "why": "repeats recent headline R16"
  },
  "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html": {
   "at": "2026-12-28T12:44:16+00:00",
@@ -235,9 +230,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
-  "at": "2026-12-28T17:28:29+00:00",
-  "n": 5,
-  "why": "repeats recent headline R32"
+  "at": "2026-12-28T18:54:06+00:00",
+  "n": 6,
+  "why": "repeats recent headline R34"
  },
  "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action": {
   "at": "2026-12-28T16:13:58+00:00",
@@ -336,6 +331,11 @@
  },
  "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/": {
   "at": "2026-12-28T18:36:09+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://businessday.ng/news-2/article/adc-dismisses-phone-ban-at-polling-units-cites-inec-guidelines/": {
+  "at": "2026-12-28T18:54:06+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }

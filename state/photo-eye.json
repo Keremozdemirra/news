@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d61cd24b8e639ce23ef8": {
-   "ok": false,
-   "why": "Commemorative CIA 65th anniversary medallion in NYSE Euronext box; a 2012 keepsake, not listings news.",
-   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
-   "at": "2026-12-14T12:05:36+00:00"
-  },
   "050795ec59dec40d69f3": {
    "ok": true,
    "why": "New York Stock Exchange building facade with columns, pediment and American flags, on Wall Street.",
@@ -8999,6 +8993,12 @@
    "why": "Close portrait of a man in dark suit and tie, file titled Vladimir Putin, the story's subject.",
    "file": "Vladimir Putin 2 September 2026.jpg",
    "at": "2026-12-28T18:44:15+00:00"
+  },
+  "315f751f378919d25439": {
+   "ok": true,
+   "why": "Amazon Spheres under construction in Seattle, Amazon's own headquarters building; plain but correct company building.",
+   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
+   "at": "2026-12-28T18:54:03+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 54,
+   "calls": 55,
    "refused": 23,
    "error": 0
   }
