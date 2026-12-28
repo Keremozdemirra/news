@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T02:13:43+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T02:15:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T02:53:18+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T02:26:52+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T02:27:33+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
-   "headline": "Adam Silver says NBA approved Las Vegas expansion before Seattle",
-   "claim": "H",
-   "text": "Adam Silver says NBA approved Las Vegas expansion before Seattle",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T09:43:53+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions",
-   "headline": "Hong Kong's top court lets 11 democracy activists appeal convictions",
-   "claim": "H",
-   "text": "Hong Kong's top court lets 11 democracy activists appeal convictions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T10:12:57+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/china-chemical-plant-blast-missing-6735666",
    "headline": "Shanxi chemical plant blast kills at least two, five missing",
@@ -3752,6 +3736,22 @@
    "text": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T00:46:33+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/malaysias-anwar-to-meet-king-amid-political-crisis",
+   "headline": "Anwar to meet Malaysia's king as coalition support stays unclear",
+   "claim": "H",
+   "text": "Anwar to meet Malaysia's king as coalition support stays unclear",
+   "why": "Report says BN will remain in government, contradicting 'unclear'",
+   "at": "2026-12-28T02:26:52+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
+   "headline": "Chiefs beat 49ers in NFL game",
+   "claim": "H",
+   "text": "Chiefs beat 49ers in NFL game",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T02:27:33+00:00"
   }
  ]
 }
