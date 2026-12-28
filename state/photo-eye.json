@@ -1,29 +1,5 @@
 {
  "cache": {
-  "050795ec59dec40d69f3": {
-   "ok": true,
-   "why": "New York Stock Exchange building facade with columns, pediment and American flags, on Wall Street.",
-   "file": "New York Stock Exchange (10197531115).jpg",
-   "at": "2026-12-14T12:05:39+00:00"
-  },
-  "a7e17165d69344cf8509": {
-   "ok": true,
-   "why": "Smiling man in navy fleece and blue gingham shirt; file title names Andy Burnham, the story's subject.",
-   "file": "Andy Burnham.jpg",
-   "at": "2026-12-14T12:21:58+00:00"
-  },
-  "026ced6f0f43180fe183": {
-   "ok": true,
-   "why": "Formal portrait of a man in glasses and navy suit, file title identifies Andy Burnham, the story's subject.",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
-   "at": "2026-12-14T12:22:06+00:00"
-  },
-  "10e8451dbd7f65037384": {
-   "ok": true,
-   "why": "Portrait of Vladimir Putin per file title, who is named in the story, with Russian flag behind.",
-   "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
-   "at": "2026-12-14T12:22:12+00:00"
-  },
   "0519ff9f6e86b352977e": {
    "ok": true,
    "why": "G20 South Africa 2025 leaders' group photo with readable banner; the G20 is the story's subject.",
@@ -8999,6 +8975,30 @@
    "why": "Amazon Spheres under construction in Seattle, Amazon's own headquarters building; plain but correct company building.",
    "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
    "at": "2026-12-28T18:54:03+00:00"
+  },
+  "4e3163ee054be3e7b21d": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of President Trump, the named subject, standing at a desk before flags.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-28T19:14:08+00:00"
+  },
+  "3e2fea2d2960895c2c72": {
+   "ok": true,
+   "why": "Portrait of a man in dark suit and blue tie, file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-28T19:14:12+00:00"
+  },
+  "02d85d62d7467b5c110d": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-28T19:14:15+00:00"
+  },
+  "1e57ffd12dba3ed497a0": {
+   "ok": true,
+   "why": "Per file title, Donald Trump in the Oval Office, smiling in a suit and blue tie; story's named subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-28T19:14:19+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 55,
+   "calls": 59,
    "refused": 23,
    "error": 0
   }
