@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-chiefs-cowboys-jaguars-nfl-week-16/": {
-  "at": "2026-12-27T19:59:17+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://mexiconewsdaily.com/el-jalapeno/el-jalapeno-mexico-india-trade-talks/": {
   "at": "2026-12-27T20:27:51+00:00",
   "n": 1,
@@ -180,7 +175,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player": {
-  "at": "2026-12-28T13:53:51+00:00",
+  "at": "2026-12-28T20:27:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -348,5 +343,15 @@
   "at": "2026-12-28T19:52:06+00:00",
   "n": 4,
   "why": "repeats recent headline R34"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference": {
+  "at": "2026-12-28T20:27:26+00:00",
+  "n": 3,
+  "why": "repeats recent headline R35"
+ },
+ "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/": {
+  "at": "2026-12-28T20:27:26+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
