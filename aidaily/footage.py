@@ -189,7 +189,7 @@ def main_people(post):
     if main:
         return [main]
     head = post["headlines"][0]
-    known = [n for n, spans in _headline_known(head).items() if any(not re.match(_THEIR_THING, head[end:], re.I) for end in spans)]
+    known = _known_themselves(head)
     have, found = {E._fold(n).lower() for n in known}, []
     for n in _full_names(head):
         if E._fold(n).lower() not in have and not any(f.endswith(n) for f in found) and not E.PLACES.search(n.lower()) and E.is_human(n):
@@ -228,10 +228,21 @@ def _headline_known(head):
     return out
 
 
+def _known_themselves(text):
+    """The well-known people a text names, without those only a thing is called after ("the Trump tariffs")."""
+    return [n for n, spans in _headline_known(text).items() if any(not re.match(_THEIR_THING, text[end:], re.I) for end in spans)]
+
+
 def people_of(post):
     """Everybody the story is about or its headline names, the story's own people first."""
     main = main_people(post)
     return main + [n for n in _headline_known(post["headlines"][0]) if n not in main]
+
+
+def _somebody_else(mine, text):
+    """A well-known person the text names, by full name or an unmistakable surname, who is not one of `mine`; else ""."""
+    alone = _known_themselves(text)
+    return next((n for n in known_people() if n not in mine and (n in alone or names_person(n, text))), "")
 
 
 def names_subject(post, text, countries=True):
@@ -269,7 +280,7 @@ def stands_for(post, text, aliases=None, military=False):
             if names_subject(post, text) or any(names_person(n, text) for n in mine) or len(shared & words(text)) >= 2:
                 return True, "the person's own account on the story's subject"
             return False, "the person's own account on something else"
-    other = next((n for n in known_people() if n not in mine and names_person(n, text)), "")
+    other = _somebody_else(mine, text)
     if main:
         if not any(names_person(n, text) for n in main):
             return False, f"does not name {main[0]}"
@@ -291,7 +302,7 @@ def clip_stands_for(post, c):
     text = c.get("said") or f"{c.get('title') or c.get('alt') or ''} {_strip(c.get('desc') or '')}"
     if told_from(c, post.get("urls"))[0]:
         mine = people_of(post)
-        other = next((n for n in known_people() if n not in mine and names_person(n, text)), "")
+        other = _somebody_else(mine, text)
         if not other or any(names_person(n, text) for n in mine):
             return True, "the story's own recording"
         return False, f"the story's own recording, but it names {other}, nobody of the story"

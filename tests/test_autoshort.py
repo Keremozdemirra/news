@@ -629,6 +629,12 @@ class StandsForTheStory(unittest.TestCase):
             self.assertTrue(F.names_person("Brooke Rollins", f"Brooke Rollins{q} visit"))
             self.assertTrue(A.same_person(f"Zelenskyy{q}s", "Volodymyr Zelensky"))
 
+    def test_a_surname_alone_in_a_clips_text_is_that_well_known_person(self):
+        for t in ("Zelenskiy with President von der Leyen", "President von der Leyen welcomes Zelenskyy", "President von der Leyen and Macron in Paris"):
+            self.assertIsNone(A.checked_clip(self.BELGRADE, self.clip(dict(source="ecav", title=t, desc=""))), t)
+        for t in ("President von der Leyen on the Trump tariffs", "President von der Leyen and Macron in Belgrade"):
+            self.assertIsNotNone(A.checked_clip(self.BELGRADE, self.clip(dict(source="ecav", title=t, desc=""))), t)
+
     def test_a_full_name_after_an_office_is_looked_up(self):
         from aidaily import footage as F
         people_ = ("Paul Martin", "Hu Henghua", "Sergio Di Clemente")
