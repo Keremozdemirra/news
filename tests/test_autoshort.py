@@ -134,11 +134,9 @@ class Shots(unittest.TestCase):
         self.assertIn((1, "figure"), cards)
         self.assertIn((2, "quote"), cards)
 
-    def test_a_key_point_fits_a_card(self):
-        self.assertEqual(A._short("Short point"), "Short point")
-        long = A._short("a " * 80)
-        self.assertLessEqual(len(long), 73)
-        self.assertTrue(long.endswith("\u2026"))
+    def test_a_key_point_is_whole_or_there_is_none(self):
+        self.assertEqual(A.key_point("Short point."), "Short point")
+        self.assertIsNone(A.key_point("a " * 90))
 
     def test_beats_needed_keeps_every_beat_under_the_limit(self):
         self.assertEqual(A.beats_needed(1, " ".join(["w"] * 8)), 1)
