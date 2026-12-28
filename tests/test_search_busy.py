@@ -28,7 +28,7 @@ class Busy(unittest.TestCase):
     def test_a_search_that_stays_busy_gives_no_rows_and_no_error(self):
         self.assertEqual(self.ask([BUSY] * 4), ([], 3))
 
-    def test_a_throttled_commons_costs_a_long_list_ninety_seconds_at_most(self):
+    def test_a_throttled_commons_costs_a_long_list_its_budget_at_most(self):
         """The whole way through fresh_photo: 90 files, every request answered 429."""
         import urllib.error
         naps, asked = [], []
@@ -41,7 +41,8 @@ class Busy(unittest.TestCase):
                 mock.patch.object(E.urllib.request, "urlopen", side_effect=refuse):
             self.assertEqual(E.fresh_photo([("Ann Lee", True)], set()), (None, "", ""))
         self.assertLessEqual(sum(naps), E.SLEEP_BUDGET)
-        self.assertLessEqual(len(asked), 4)   # the batch and its retries; no file is asked about on its own
+        # the batch and its retries, then one question after each full pause that still fits the budget
+        self.assertLessEqual(len(asked), 4 + E.SLEEP_BUDGET // E.THROTTLE_REST)
 
     def test_a_slow_host_ends_the_search_in_time(self):
         """Not refused, only slow: 15 s an answer, or a body that trickles in. All subjects together stay inside one limit."""

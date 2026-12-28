@@ -103,11 +103,66 @@ def _busy(body):
     return code in ("cirrussearch-too-busy-error", "ratelimited", "maxlag", "readonly")
 
 
-def _search(query, limit=50):
-    """Commons file search rows. A search that stays busy or fails gives none, so files found another way are kept."""
+# What the runs keep between them (state/pictures.json, committed with the queue): search answers, the files that have passed
+# every check for a subject, and the late tries of stories still without a picture (desk.late_pictures). Off unless a run
+# calls keep_answers, so tests and tools write nothing.
+ANSWERS = {"path": None, "data": {}}
+ANSWER_DAYS, EMPTY_DAYS, ANSWERS_MAX, FOUND_MAX = 7, 1, 600, 6
+
+
+@contextlib.contextmanager
+def keep_answers(path):
+    if ANSWERS["path"] == Path(path):   # already open further up: one record, saved once at the end
+        yield ANSWERS["data"]
+        return
+    before = dict(ANSWERS)
     try:
-        return _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+        data = json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        data = {}
+    ANSWERS.update(path=Path(path), data=data if isinstance(data, dict) else {})
+    try:
+        yield ANSWERS["data"]
+    finally:
+        _save_answers()
+        ANSWERS.update(before)
+
+
+def _save_answers():
+    path, data = ANSWERS["path"], ANSWERS["data"]
+    if not path:
+        return
+    for key, most in (("search", ANSWERS_MAX), ("found", ANSWERS_MAX)):
+        rows = data.get(key) or {}
+        data[key] = dict(list(rows.items())[-most:])
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=0, sort_keys=False) + "\n")
+    except OSError as e:
+        print(f"photo answers not kept: {e}")
+
+
+def _today():
+    return datetime.now(timezone.utc).date()
+
+
+def _search(query, limit=50):
+    """Commons file search rows. A search that stays busy or fails gives none, so files found another way are kept. An answer
+    a run already had is read back instead of asked again (a week; a day when it was empty); a failure is never kept."""
+    key = f"{limit} {urllib.parse.unquote(query)}"
+    kept = (ANSWERS["data"].get("search") or {}).get(key) if ANSWERS["path"] else None
+    if kept:
+        age = (_today() - datetime.fromisoformat(kept[0]).date()).days
+        if age < (ANSWER_DAYS if kept[1] else EMPTY_DAYS):
+            return [{"title": t} for t in kept[1]]
+    try:
+        rows = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
                     f"&srnamespace=6&srlimit={limit}&srsearch={query}")["query"]["search"]
+        if ANSWERS["path"]:
+            answers = ANSWERS["data"].setdefault("search", {})
+            answers.pop(key, None)   # newest last: the cap drops the oldest
+            answers[key] = [_today().isoformat(), [r["title"] for r in rows]]
+        return rows
     except (OSError, ValueError, KeyError) as e:
         print(f"photo search: no answer for {urllib.parse.unquote(query)[:60]}: {type(e).__name__} {str(e)[:60]}")
         return []
@@ -116,7 +171,7 @@ def _search(query, limit=50):
 THROTTLED = {}   # host (and "search" for the search index) -> monotonic time until which it is left alone
 THROTTLE_REST = 60    # seconds a host that refused four times in a row is not asked at all
 SLEPT = {"s": 0.0}    # seconds this process has waited for Wikimedia, all lookups together
-SLEEP_BUDGET = 90     # and the most it may wait: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
+SLEEP_BUDGET = 180    # and the most it may wait: two full pauses and the tries around them: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
 PHOTO_SECONDS = 240   # the most a video build may spend in these requests and waits, every subject and every story of the run together
 CLOCK = {"on": False, "spent": 0.0}
 
@@ -180,9 +235,14 @@ def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
     where = urllib.parse.urlsplit(url).netloc + (" search" if "list=search" in url else "")
-    if time.monotonic() < THROTTLED.get(where, 0):
+    # a pause the host was given is sat out, not turned into "no picture": one busy answer failed every later name for a minute
+    # (28 Dec 2026, the strike on Cuba among them). Without time left for it, nothing is asked.
+    rest = THROTTLED.get(where, 0) - time.monotonic()
+    if rest > 0 and not _nap(rest):
         raise SearchBusy(f"{where} refused a moment ago")
-    for wait in (3, 8, 20, None):
+    THROTTLED.pop(where, None)
+    # after a pause the host gets one question, not the four tries again
+    for wait in ((None,) if rest > 0 else (3, 8, 20, None)):
         left, began = _left(), time.monotonic()
         if left <= 0:
             raise SearchOver("the run's time for picture lookups is used up")
@@ -204,8 +264,14 @@ def _get_live(url, raw=False):
             if e.code not in (429, 503):
                 raise
             why = e
+            told = (e.headers.get("Retry-After") or "") if e.headers else ""
+            if told.isdigit() and wait is not None:
+                wait = max(wait, int(told))   # the host said how long: never sooner than that
+            elif told.isdigit():
+                THROTTLED[where] = time.monotonic() + max(THROTTLE_REST, int(told))
+                raise why
         if wait is None or not _nap(wait):
-            THROTTLED[where] = time.monotonic() + THROTTLE_REST
+            THROTTLED[where] = time.monotonic() + max(THROTTLE_REST, wait or 0)
             raise why
 
 
@@ -1742,6 +1808,13 @@ def views(subject):
     return VIEWS.get(key.removeprefix("the "), ())
 
 
+ENOUGH_PORTRAITS = 8   # usable names in a person's own categories after which the search index is left alone
+
+
+def _found_key(subject, person, role):
+    return f"{'person' if person else 'thing'} {_flat(subject)} {_flat(role or '')}".strip()
+
+
 def candidates(subject, person=False, company=False, role=None, venue=False):
     """Commons JPEG names that may show the subject: a person's Wikidata image and category, or a search
     whose hits must name the subject in their own title and must not be photos of people or events.
@@ -1796,10 +1869,6 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
         # many people have a handful of files in their category and many more elsewhere; a title that
         # carries the full name and nobody else's is a photo of them
         searched = []
-        for form in dict.fromkeys(_flat(x) for x in forms):
-            q = urllib.parse.quote(f'"{form}" filetype:bitmap')
-            got = _search(q)
-            searched += [m["title"][5:] for m in got]
         # the title must name the person, and nobody else from a list of the people news photos pair them with
         words = set().union(*(_words(x) for x in forms))
         own = re.compile(r"\b(" + "|".join(map(re.escape, words)) + r")\b", re.I)
@@ -1830,6 +1899,12 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
                     RELAXED.add(f)
                 return True
             return False
+        # the person's own categories answer first; the search index, the part of Commons that says "too busy", is asked
+        # only when they hold fewer than ENOUGH_PORTRAITS usable names, and by title, since keep() wants the name there
+        if len([f for f in dict.fromkeys(portraits + main + years) if keep(f)]) < ENOUGH_PORTRAITS:
+            for form in dict.fromkeys(_flat(x) for x in forms):
+                got = _search(urllib.parse.quote(f'intitle:"{form}" filetype:bitmap'))
+                searched += [m["title"][5:] for m in got]
         files = lead + [f for f in dict.fromkeys(portraits + main + years + searched) if f not in lead and keep(f)]
         SEARCHED.update(f for f in searched if f not in category)
     else:
@@ -1844,7 +1919,8 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
                           and phrase_in(_fold(subject).lower(), _fold(f := x["mainsnak"]["datavalue"]["value"]).lower())]
             except Exception:  # noqa: BLE001  no entity, no image: the search below still runs
                 pass
-        q = urllib.parse.quote(f"{subject} filetype:bitmap")
+        said = subject.replace('"', " ").strip()
+        q = urllib.parse.quote(f'intitle:"{said}" filetype:bitmap')   # only the title is read below, so only titles are asked
         got = _search(q)
         # the whole name as a phrase: word overlap let "Anthropic" match a museum textile with an "anthropic
         # figure" and "Rockstar Games" match a fan in a branded shirt
@@ -1943,7 +2019,7 @@ def _fallback_files(subject, mode):
         return files
     if mode in ("query", "search"):
         phrase = re.compile(r"(?<![a-z0-9])" + re.escape(subject) + r"(?![a-z0-9])", re.I)
-        files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
+        files = [n for n in _search_titles('intitle:"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
     elif mode == "object":
         stems = [re.sub(r"(?:re|er)$", "", w.rstrip("s")) for w in _flat(subject).split()]
         files = [n for n in _search_titles(subject) if all(re.search(r"\b" + re.escape(x), _flat(n)) for x in stems)]
@@ -1993,6 +2069,25 @@ def _fallback_files(subject, mode):
 # what a photo of a place or an organisation found by name must not be: people on a street, a march, a talk
 STRICT_NOT = re.compile(r"\b(walking|walks?|talk|talking|giving|speaking|speech|standing|sitting|holding|wearing|march(?:ing)?|"
                         r"protest\w*|queue|crowds?|selfie|portrait|interview|octopus|dog|cat|ceiling|interior|inside|detail)\b", re.I)
+
+
+# a seating plan on a sign is a plan, not the ground: "Selhurst Park.JPG" (categories "Association football venue seating
+# diagrams", "Plans of sports venues") stood over an Arsenal draw on 28 Dec 2026
+PLAN = re.compile(r"\b(seating (?:plans?|diagrams?|charts?|maps?)|(?:site|floor|ground|stadium) plans?|plans of [a-z ]*venues)\b", re.I)
+POSTCARD = re.compile(r"\bpost ?cards?\b", re.I)   # an old view sold as a card, not a photo of the place as it stands
+# what a ground's photo is filed under: "Celtic Cross at the Artillery Park 1.jpg" passed for Celtic's draw on its "Park"
+SPORTS_FILE = re.compile(r"\b(stadi(?:um|a)|arenas?|football|soccer|rugby|cricket|basketball|baseball|hockey|tennis|golf|motorsport|"
+                         r"racing|velodromes?|racecourses?|sports? (?:venues?|centres?|complex(?:es)?))\b|stadion|estadio|stade\b", re.I)
+STREET = r"(?:road|street|avenue|lane|drive|boulevard|terrace|walk|crescent|way|close)"
+
+
+def street_of(subject, title):
+    """True when the title uses the subject's name for a road: "Anfield Road, Liverpool.jpg" is the street outside, not Anfield.
+    A subject that is itself a street ("Downing Street", "Wall Street") keeps its own photos."""
+    name = re.escape(_fold(subject).strip())
+    if not name or re.search(rf"\b{STREET}$", _fold(subject).strip(), re.I):
+        return False
+    return bool(re.search(rf"(?<![a-z0-9]){name}[ _]+{STREET}(?![a-z0-9])", _fold(title), re.I))
 
 
 # a map, chart or logo is filed under a category that says so even when the file name does not ("2026 FIFA World cup.jpg")
@@ -2180,7 +2275,11 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role,
                               venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
-            continue
+            names = []
+        # files that passed for this subject before stand by: a busy search cannot take them away. Each is checked again below.
+        found_key = _found_key(text, is_person, role) + (f" {mode}" if mode else "")
+        kept = (ANSWERS["data"].get("found") or {}).get(found_key, []) if ANSWERS["path"] and not (teams or strict) else []
+        names = list(names) + [f for f in kept if f not in names]
         looked = 0
         if is_person and len(names) > 30:
             look_ahead([f for f in names if f not in used and f not in never_use()], PHOTO_WIDTH)
@@ -2223,8 +2322,14 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
-            if graphic(raw_cats) or (mode in FALLBACK_MODES and SCREENSHOT.search(raw_cats)):
-                _skip("map, flag, logo or screenshot category", f, text)
+            if POSTCARD.search(f"{f} {raw_cats}"):
+                _skip("a postcard", f, text)
+                continue
+            if graphic(raw_cats) or PLAN.search(f"{raw_cats.replace('|', ' | ')} {desc}") or (mode in FALLBACK_MODES and SCREENSHOT.search(raw_cats)):
+                _skip("map, plan, flag, logo or screenshot category", f, text)
+                continue
+            if not is_person and street_of(text, f):
+                _skip("a street named after the subject", f, text)
                 continue
             # a concert, rally or ceremony at the place is not the place: the title alone let "One Direction - Lincoln
             # Financial Field" through; the categories and description say what the picture shows
@@ -2255,7 +2360,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 # a photo found by that name is accepted only when the file itself names a ground (craft review
                 # 2026-11-30: a "Public Right of Way" sign for England's cricket win, a Barcelona cathedral statue
                 # for a match report). A venue lookup is already resolved by its Wikidata class.
-                if not is_person and not place and not GROUND.search(f):
+                if not is_person and not place and not (GROUND.search(f) and SPORTS_FILE.search(f"{f} {cats}")):
                     _skip("not a ground", f, text)
                     continue
             # an archive scan from 1920 is free to use and wrong for today's news
@@ -2302,14 +2407,22 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if len(passed) >= RANK_AMONG:
                 break
         if passed:
-            return _strongest(passed)
+            return _remember(found_key, _strongest(passed))
         if deferred:
             return _fetched(*deferred)
         if small:
             return _fetched(*small)
         if aged:
-            return _fetched(*aged)
+            return _remember(found_key, _fetched(*aged))
     return None, "", ""
+
+
+def _remember(key, got):
+    if ANSWERS["path"] and got[2]:
+        found = ANSWERS["data"].setdefault("found", {})
+        files = [f for f in found.pop(key, []) if f != got[2]]
+        found[key] = (files + [got[2]])[-FOUND_MAX:]
+    return got
 
 
 GROUND = re.compile(r"\b(stadi(?:um|a)|stade|estadio|stadion|arena|ground|oval|park|field|pitch|course|circuit|speedway|"
