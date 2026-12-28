@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T04:04:07+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T04:05:19+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,42 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T04:12:41+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-   "headline": "US sanctions a privately owned Cuban company for first time",
-   "claim": "H",
-   "text": "US sanctions a privately owned Cuban company for first time",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T13:08:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "headline": "Imperial Brands set to leave FTSE 100 in £30bn takeover",
-   "claim": "H",
-   "text": "Imperial Brands set to leave FTSE 100 in £30bn takeover",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T13:08:03+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
-   "headline": "CSB Bank detects unauthorized transactions after suspected cyber incident",
-   "claim": "C",
-   "text": "CSB Bank detects unauthorized transactions in accounts",
-   "why": "adds 'in accounts', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T13:44:26+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
-   "headline": "CSB Bank detects unauthorized transactions after suspected cyber incident",
-   "claim": "H",
-   "text": "CSB Bank detects unauthorized transactions after suspected cyber incident",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T13:44:26+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
    "headline": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
@@ -3756,6 +3723,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T03:37:52+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker",
+   "headline": "South Korean lawmaker says hackers breached Samsung through a vendor",
+   "claim": "C",
+   "text": "Lawmaker says hackers breached Samsung through vendor",
+   "why": "drops 'South Korean' qualifier from lawmaker",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T04:12:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+   "headline": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
+   "claim": "C",
+   "text": "Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
+   "why": "drops 'chip suppliers' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T04:12:41+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker",
+   "headline": "South Korean lawmaker says hackers breached Samsung through a vendor",
+   "claim": "H",
+   "text": "South Korea's privacy regulator has opened an investigation into the incident, which the lawmaker traced to a vendor's systems.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T04:12:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+   "headline": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
+   "claim": "H",
+   "text": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T04:12:41+00:00"
   }
  ]
 }

@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R15"
  },
- "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056": {
-  "at": "2026-12-27T04:12:12+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-vikings-commanders-nfl-ucf-minnesota-cfb/": {
   "at": "2026-12-27T07:47:28+00:00",
   "n": 1,
@@ -168,5 +163,15 @@
   "at": "2026-12-28T02:27:02+00:00",
   "n": 2,
   "why": "repeats recent headline R32"
+ },
+ "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum": {
+  "at": "2026-12-28T04:13:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bankofengland.co.uk/test-folder/test281226": {
+  "at": "2026-12-28T04:13:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

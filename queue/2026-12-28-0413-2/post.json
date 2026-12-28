@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-28-0413-2",
+ "batch": "2026-12-28-0413",
+ "n": 2,
+ "created": "2026-12-28T04:13:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The Federal Reserve - Washington DC.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "The Federal Reserve - Washington DC.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+    "title": "The Federal Reserve - Washington DC",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump calls the Federal Reserve America's most dangerous enemy\n\nDonald Trump · Economy\n\nUS President Trump compares the Fed with China and Russia as he demands lower interest rates. Trump has returned to attacking the central bank, which he wants to cut rates.\n\nOfficial figure: The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. Source: Federal Reserve Board via FRED.\n\nReported by Al Jazeera; CNBC.\nFull article and sources: boardread.news/s/2026-12-28-0413-2\n\nSend this on if you borrow in dollars or follow the Fed.\n\n#donaldtrump #federalreserve #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+ ],
+ "headlines": [
+  "Trump calls the Federal Reserve America's most dangerous enemy"
+ ],
+ "cover": "Trump calls the Fed America's most dangerous enemy",
+ "share_for": "if you borrow in dollars or follow the Fed",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "The Federal Reserve - Washington DC.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "The Federal Reserve - Washington DC.jpg",
+ "score": 8.126,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, US head of state",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Marriner S. Eccles Federal Reserve Board Building",
+ "logo_names": [],
+ "dek": "US President Trump compares the Fed with China and Russia as he demands lower interest rates.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump has returned to attacking the central bank, which he wants to cut rates.",
+ "supported": "265e2bbf5621",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-28T02:29:02+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-28T03:55:21+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-27 4.00; DFEDTARU 2026-12-27 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-27"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-27 4.00; DFEDTARU 2026-12-27 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Fed's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The Federal Reserve - Washington DC.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "The Federal Reserve - Washington DC.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+  "title": "The Federal Reserve - Washington DC",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T04:13:49+00:00",
+ "story": ""
+}
