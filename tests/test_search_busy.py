@@ -11,6 +11,11 @@ GOOD = {"query": {"search": [{"title": "File:A.jpg"}]}}
 
 
 class Busy(unittest.TestCase):
+    def setUp(self):
+        for d in (E.THROTTLED, E.INFO_AHEAD):
+            self.enterContext(mock.patch.dict(d, clear=True))
+        self.enterContext(mock.patch.dict(E.SLEPT, {"s": 0.0}))
+
     def ask(self, answers):
         rows = iter(answers)
         with mock.patch.dict(E.FB_CACHE, {"on": False}), mock.patch.object(E.time, "sleep") as nap, \
@@ -22,6 +27,31 @@ class Busy(unittest.TestCase):
 
     def test_a_search_that_stays_busy_gives_no_rows_and_no_error(self):
         self.assertEqual(self.ask([BUSY] * 4), ([], 3))
+
+    def test_a_throttled_commons_costs_a_long_list_ninety_seconds_at_most(self):
+        """The whole way through fresh_photo: 90 files, every request answered 429."""
+        import urllib.error
+        naps, asked = [], []
+
+        def refuse(req, **kw):
+            asked.append(req.full_url)
+            raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, None)
+        with mock.patch.dict(E.FB_CACHE, {"on": False}), mock.patch.object(E.time, "sleep", naps.append), \
+                mock.patch.object(E, "candidates", return_value=[f"Ann Lee {i}.jpg" for i in range(90)]), \
+                mock.patch.object(E.urllib.request, "urlopen", side_effect=refuse):
+            self.assertEqual(E.fresh_photo([("Ann Lee", True)], set()), (None, "", ""))
+        self.assertLessEqual(sum(naps), E.SLEEP_BUDGET)
+        self.assertLessEqual(len(asked), 4)   # the batch and its retries; no file is asked about on its own
+
+    def test_ninety_files_cost_three_requests(self):
+        def page(req, **kw):
+            names = E.urllib.parse.parse_qs(E.urllib.parse.urlsplit(req.full_url).query)["titles"][0].split("|")
+            return io.BytesIO(json.dumps({"query": {"pages": {str(i): {"title": n, "imageinfo": [{"url": n}]} for i, n in enumerate(names)}}}).encode())
+        with mock.patch.dict(E.FB_CACHE, {"on": False}), mock.patch.object(E.urllib.request, "urlopen", side_effect=page) as net:
+            E.look_ahead([f"Ann Lee {i}.jpg" for i in range(120)], 2560)
+            self.assertEqual(net.call_count, 3)
+            self.assertEqual(E._commons_info("Ann Lee 89.jpg", width=2560)["url"], "File:Ann Lee 89.jpg")
+            self.assertEqual(net.call_count, 3)
 
 
 if __name__ == "__main__":

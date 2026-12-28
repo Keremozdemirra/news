@@ -111,9 +111,27 @@ def _search(query, limit=50):
         return []
 
 
+THROTTLED = {}   # host (and "search" for the search index) -> monotonic time until which it is left alone
+THROTTLE_REST = 60    # seconds a host that refused four times in a row is not asked at all
+SLEPT = {"s": 0.0}    # seconds this process has waited for Wikimedia, all lookups together
+SLEEP_BUDGET = 90     # and the most it may wait: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
+
+
+def _nap(seconds):
+    """Wait, and True; False without waiting once the process has used up its budget."""
+    if SLEPT["s"] + seconds > SLEEP_BUDGET:
+        return False
+    SLEPT["s"] += seconds
+    time.sleep(seconds)
+    return True
+
+
 def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
+    where = urllib.parse.urlsplit(url).netloc + (" search" if "list=search" in url else "")
+    if time.monotonic() < THROTTLED.get(where, 0):
+        raise SearchBusy(f"{where} refused a moment ago")
     for wait in (3, 8, 20, None):
         req = urllib.request.Request(url, headers=UA)
         try:
@@ -124,13 +142,15 @@ def _get_live(url, raw=False):
             got = json.loads(body)
             if not _busy(got):
                 return got
-            if wait is None:
-                raise SearchBusy(got["error"]["code"])
-            time.sleep(min(wait, 8))
+            why = SearchBusy(got["error"]["code"])
+            wait = wait and min(wait, 8)
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or wait is None:
+            if e.code not in (429, 503):
                 raise
-            time.sleep(wait)
+            why = e
+        if wait is None or not _nap(wait):
+            THROTTLED[where] = time.monotonic() + THROTTLE_REST
+            raise why
 
 
 def _slug(name):
@@ -464,6 +484,9 @@ def pick_logo(label, claims):
 INFO_AHEAD = {}  # (file, width) -> imageinfo fetched in one request for many files (look_ahead)
 LOOKS = {True: 90, False: 30}  # how many files of one subject may be asked about: a person's list is long, and the first 30 of Donald
 #                               Trump's were ShareAlike, old or just used while the White House's own portraits stood behind them (28 Dec 2026)
+
+
+LOOK_SECONDS = 45  # and one subject's list is left after this long, whatever is still on it
 
 
 def look_ahead(files, width):
@@ -2103,7 +2126,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                               venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
-        looked = 0
+        looked, began = 0, time.monotonic()
         if is_person and len(names) > 30:
             look_ahead([f for f in names if f not in used and f not in never_use()], PHOTO_WIDTH)
         for f in names:
@@ -2112,7 +2135,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
             # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
-            if looked >= LOOKS[bool(is_person)]:
+            if looked >= LOOKS[bool(is_person)] or time.monotonic() - began > LOOK_SECONDS:
                 break
             # strict (a place or organisation named in the headline): the title leads with the name, shows no people
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands

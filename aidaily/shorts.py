@@ -212,6 +212,12 @@ def narrator(folder, narrate=None, voice_id=None, post=None):
 
 
 MAP_FAULT = re.compile(r"\bmap\b", re.I)
+OTHER_FAULT = re.compile(r"\b(?:face|person|portrait|photo\w*|picture|logo|footage|clip|headline|caption|quote|figure|number|text)\b", re.I)
+
+
+def only_the_map(reasons):
+    """True when every fault the judge named is about the map and about nothing else in the video."""
+    return bool(reasons) and all(MAP_FAULT.search(r) and not OTHER_FAULT.search(r) for r in reasons)
 
 
 class MapRefused(ValueError):
@@ -1166,14 +1172,15 @@ def autoshort_wanted(job):
     return job.get("structure") not in ("brief", "data", "replay", "lasttime")
 
 
-QA_FAILS = {"n": 0, "errors": 0}
+QA_FAILS = {"n": 0, "errors": 0, "reasons": []}
 
 
-def _judge_down(why):
-    """`why` the first time in a run, "" from the second: the judge is down, not the Short."""
+def _judge_down(why, refused_before=False):
+    """`why` the first time in a run, "" from the second: the judge is down, not the Short. A story the judge already refused
+    (`refused_before`) waits until the judge has looked at its new video and passed it."""
     from . import qa
     QA_FAILS["errors"] += 1
-    if QA_FAILS["errors"] < qa.MAX_ERRORS:
+    if refused_before or QA_FAILS["errors"] < qa.MAX_ERRORS:
         return why
     print(f"shorts: {why}; the Short goes up unjudged")
     return ""
@@ -1199,13 +1206,14 @@ def qa_gate(job, post, mp4):
                               categories=qa.commons_categories(p.get("photo_file", "")) if p.get("photo_file") else [])
     except Exception as e:  # noqa: BLE001
         print(f"shorts: qa gate could not look: {type(e).__name__}: {str(e)[:160]}")
-        return "" if qa.dry() else _judge_down(f"the gate could not look ({type(e).__name__})")
+        return "" if qa.dry() else _judge_down(f"the gate could not look ({type(e).__name__})", bool((post or {}).get("_no_map")))
     if qa.dry():
         return ""
     if v["verdict"] == "fail":
         QA_FAILS["n"] += 1
-        return "; ".join(qa.r_text(r) for r in v["reasons"])[:300]
-    return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}") if v["verdict"] == "error" else ""
+        QA_FAILS["reasons"] = [qa.r_text(r) for r in v["reasons"]]
+        return "; ".join(QA_FAILS["reasons"])[:300]
+    return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}", bool((post or {}).get("_no_map"))) if v["verdict"] == "error" else ""
 
 
 # a new story's build starts only this many seconds into the run: one build takes up to about 5 minutes, and the publish job,
@@ -1300,7 +1308,9 @@ def run(http=_http, render=build):
                 judged = QA_FAILS["n"]
                 gate = qa_gate(job, post, mp4)
                 if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
-                    if MAP_FAULT.search(gate) and note_no_map(st, post["id"]):
+                    from . import autoshort as AS3
+                    AS3.unregister(post["id"])  # the refused file is never handed out again, here or to the trial Reel
+                    if only_the_map(QA_FAILS["reasons"]) and note_no_map(st, post["id"]):
                         raise MapRefused("qa gate: " + gate)
                     raise PostRefused("qa gate: " + gate)
                 if gate:
