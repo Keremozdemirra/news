@@ -598,8 +598,9 @@ def checked_clip(post, c):
 def same_person(a, b):
     """Two spellings of one person's name. The family name alone is not enough: Mark Kelly is not John Kelly."""
     from . import entities as E
+    from . import footage as F
     from . import people
-    x, y = ([people.surname_key(w) for w in E._fold(n or "").replace(".", " ").replace("-", " ").split()] for n in (a, b))
+    x, y = ([people.surname_key(w) for w in F.not_possessive(E._fold(n)).replace(".", " ").replace("-", " ").split()] for n in (a, b))
     if not x or not y:
         return False
     if x[-1] == y[-1]:

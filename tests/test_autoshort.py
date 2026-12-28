@@ -619,6 +619,32 @@ class StandsForTheStory(unittest.TestCase):
             rule = {"id": "t", "headlines": ["Trump administration asks a court to allow the arch in Washington"]}
             self.assertIsNotNone(A.checked_clip(rule, self.clip(dict(source="commons", title="The arch site in Washington", desc=""))))
 
+    def test_a_possessive_is_still_the_name(self):
+        from aidaily import footage as F
+        for q in ("'", "\u2019"):
+            title = f"Volodymyr Zelenskyy{q}s meeting with Ursula von der Leyen in Brussels"
+            self.assertTrue(F.names_person("Volodymyr Zelensky", title), q)
+            self.assertIsNone(A.checked_clip(self.BELGRADE, self.clip(dict(source="ecav", title=title, desc=""))), q)
+            self.assertTrue(F.names_person("Mary Barra", f"Mary Barra{q}s plan"))
+            self.assertTrue(F.names_person("Brooke Rollins", f"Brooke Rollins{q} visit"))
+            self.assertTrue(A.same_person(f"Zelenskyy{q}s", "Volodymyr Zelensky"))
+
+    def test_a_full_name_after_an_office_is_looked_up(self):
+        from aidaily import footage as F
+        people_ = ("Paul Martin", "Hu Henghua", "Sergio Di Clemente")
+        with mock.patch("aidaily.entities.is_human", side_effect=lambda n: n in people_):
+            for head, who in (("Former Canadian Prime Minister Paul Martin dies in Ottawa", "Paul Martin"),
+                              ("Ex-Prime Minister Paul Martin dies in Ottawa", "Paul Martin"),
+                              ("Canada mourns former Finance Minister Paul Martin", "Paul Martin"),
+                              ("China's party expels ex-Chongqing Mayor Hu Henghua", "Hu Henghua"),
+                              ("Argentine General Sergio Di Clemente visits Georgia", "Sergio Di Clemente")):
+                self.assertEqual(F.main_people({"headlines": [head]}), [who], head)
+            self.assertEqual(F.main_people({"headlines": ["Paul Martin tells Trump that Canada is not for sale"]}), ["Donald Trump", "Paul Martin"])
+            self.assertEqual(F.main_people({"headlines": ["SpaceX puts two shares into 9.2 million Trump Accounts"]}), [])
+            carney = dict(name="Mark Carney 2025.jpg", kind="person", who="Mark Carney", anchor_name="Mark Carney")
+            got = self.pictures({"headlines": ["Former Canadian Prime Minister Paul Martin dies in Ottawa"]}, carney)
+            self.assertEqual([p["opens"] for p in got], [True, False])
+
     def test_a_word_or_a_thing_is_no_person_of_the_headline(self):
         from aidaily import footage as F
         with mock.patch("aidaily.entities.is_human", side_effect=lambda n: n == "Alice Huang"):

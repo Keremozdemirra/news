@@ -117,13 +117,17 @@ _PARTICLES = {"von", "van", "der", "den", "de", "del", "della", "da", "di", "do"
 _NOT_SUBJECT = {"western", "eastern", "northern", "southern", "west", "east", "north", "south", "american", "european"}
 
 
+def not_possessive(text):
+    """"Zelenskyy's meeting" and "Rollins' visit" without the possessive, for comparing names; a name's own apostrophe (O'Neill) stays."""
+    return re.sub(r"(?<=\w)['\u2019]s\b|(?<=s)['\u2019](?!\w)", "", text or "")
+
+
 def names_person(person, text):
     """Does the text name this person, in any usual spelling? The full name, or the family name with its particles ("von der Leyen") straight
     after an office ("Commissioner Kubilius"). A bare surname, and a surname after somebody else's first name, is anybody who shares it."""
     from . import entities as E
     from . import people
-    text = " ".join(people.surname_key(w) for w in re.findall(r"[\w'-]+|\.", E._fold(text or "").replace("\u2019", "'")))
-    text = re.sub(r"'s\b", "", text)
+    text = " ".join(people.surname_key(w) for w in re.findall(r"[\w'-]+|\.", not_possessive(E._fold(text))))
     plain = " ".join(text.replace(".", " ").split())
     for name in [person or "", *people.ALSO.get(person or "", [])]:
         parts = [people.surname_key(w) for w in E._fold(name).replace(".", " ").split()]
@@ -145,9 +149,36 @@ def known_people():
 
 
 # what is only called after a person or belongs to them: "Trump Tower", "Trump's veto", "Trump-linked"
-_THEIR_THING = (r"(?:['\u2019]s?\b|-(?:linked|era|backed|branded|appointed|owned)| (?:administration|government|cabinet|era|white house|officials?|aides?|"
-                r"allies|tariffs?|tower|library|organi[sz]ation|family|golf|hotel|foundation|media|projects?)\b)")
-_FULL_NAME = re.compile(r"(?<![\w.])([A-Z][a-z]+(?:-[A-Z][a-z]+)? (?:[A-Z][a-z]+ )?[A-Z][a-z]+(?:-[A-Z][a-z]+)?)")
+_THEIR_THING = (r"(?:['\u2019](?:s\b|(?!\w))|-(?:linked|era|backed|branded|appointed|owned)| (?:administration|government|cabinet|era|white house|officials?|aides?|"
+                r"allies|tariffs?|tower|library|organi[sz]ation|family|golf|hotel|foundation|media|projects?|accounts?)\b)")
+_LEAD = {"former", "ex", "late", "acting", "interim", "deputy", "vice", "prime", "first", "chief", "foreign", "finance", "interior", "attorney", "the", "new"}
+_CROWNED = {"king", "queen", "prince", "princess", "pope"}
+
+
+def _full_names(head):
+    """The full names a headline may hold, for Wikidata to settle. A run of capitalised words is cut at an office and the words around it, so
+    "Former Canadian Prime Minister Paul Martin" gives Paul Martin; a longer run also gives its last two words ("Comedian Paul Martin")."""
+    office = re.compile(rf"{_OFFICE}$", re.I)
+    runs, cur = [], []
+    for raw in re.sub(r"(?<=\w)['\u2019]s\b|(?<=s)['\u2019](?!\w)", ",", head).split():
+        w = re.sub(r"^(?:ex|former)-", "", raw.strip("\"\u201c\u201d\u2018\u2019'()[],;:!?"), flags=re.I)
+        bare = w.rstrip(".").lower()
+        name = bool(re.match(r"[^\W\d_a-z]", w)) or (cur and bare in _PARTICLES)
+        cut = bare in _LEAD or (bool(office.match(w)) or bool(office.match(bare))) and bare not in _CROWNED
+        if name and not cut:
+            cur.append(w)
+        if (not name or cut or raw[-1:] in ",;:!?") and cur:
+            runs.append(cur)
+            cur = []
+    out = []
+    for run in runs + [cur]:
+        while run and run[-1].lower() in _PARTICLES:
+            run = run[:-1]
+        solid = [i for i, w in enumerate(run) if w.lower() not in _PARTICLES or w[0].isupper()]
+        for pick in ([run] if 2 <= len(solid) <= 3 else []) + ([run[-2:]] if len(run) > 2 else []):
+            if all(len(w.rstrip(".")) > 1 and not w.isupper() for w in (pick[0], pick[-1])):
+                out.append(" ".join(pick))
+    return out
 
 
 def main_people(post):
@@ -159,10 +190,11 @@ def main_people(post):
         return [main]
     head = post["headlines"][0]
     known = [n for n, spans in _headline_known(head).items() if any(not re.match(_THEIR_THING, head[end:], re.I) for end in spans)]
-    if known:
-        return known
-    plain = re.sub(r"['\u2019]s\b", ",", head)   # "Canada's Paul Martin" is two names
-    return [n for n in _FULL_NAME.findall(plain) if not E.PLACES.search(n.lower()) and E.is_human(n)]
+    have, found = {E._fold(n).lower() for n in known}, []
+    for n in _full_names(head):
+        if E._fold(n).lower() not in have and not any(f.endswith(n) for f in found) and not E.PLACES.search(n.lower()) and E.is_human(n):
+            found.append(n)
+    return known + found
 
 
 _ALONE = set("trump macron starmer merz modi carney erdogan meloni sheinbaum takaichi leyen zelensky vance rubio bessent lutnick hegseth kushner "

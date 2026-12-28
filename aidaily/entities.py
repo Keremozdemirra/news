@@ -285,7 +285,8 @@ def cache_name(filename):
 
 def _fold(text):
     """"Hernández" and "Hernandez" are one name: accents go before names are compared."""
-    return unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode()
+    text = re.sub("[\u2018\u2019\u02bc]", "'", text or "")   # a curly apostrophe is a letter's neighbour, dropped it made "Zelenskyy\u2019s" one word
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
 
 
 def _entity(name):
