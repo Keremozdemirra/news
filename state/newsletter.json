@@ -1,30 +1,21 @@
 {
- "date": "2026-12-25",
- "attempted": "2026-12-25T17:30:22+00:00",
- "subject": "Fri 25 Dec: Pope Leo laments wars before estimated 25,000; Dutch court orders Meta to stop selling AI smart glasses",
+ "date": "2026-12-28",
+ "attempted": "2026-12-28T17:30:24+00:00",
+ "subject": "Mon 28 Dec: Oil futures settle after brief surge following US strike on Cuba",
  "posts": [
-  "2026-12-25-1514-1",
-  "2026-12-25-1554-1",
-  "2026-12-25-1139-2",
-  "2026-12-25-1403-1",
-  "2026-12-25-1139-1",
-  "2026-12-25-0513-1",
-  "2026-12-25-0919-1",
-  "2026-12-25-0214-2"
+  "2026-12-28-1648-1",
+  "2026-12-28-0743-1",
+  "2026-12-28-1058-1",
+  "2026-12-28-1504-1",
+  "2026-12-28-1024-1",
+  "2026-12-28-1317-1",
+  "2026-12-28-0947-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
   "actor": "github-actions[bot]"
  },
  "history": [
-  {
-   "date": "2026-12-01",
-   "id": "em_37886rw39n8s3vr04th307cv9f",
-   "status": "sent",
-   "confirmed": "2026-12-02T01:24:42+00:00",
-   "at": "2026-12-01T13:40:56+00:00",
-   "attempted": "2026-12-01T13:40:56+00:00"
-  },
   {
    "date": "2026-12-02",
    "id": "em_14qvaw5r259eet4endcmeeyrn9",
@@ -180,6 +171,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-25",
+   "id": "em_3daw0aphaa97fsbyhy48p5mmmw",
+   "status": "sent",
+   "confirmed": "2026-12-25T17:31:03+00:00",
+   "at": "2026-12-25T17:30:22+00:00",
+   "attempted": "2026-12-25T17:30:22+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -262,10 +265,14 @@
   "2026-12-25": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-28": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_3daw0aphaa97fsbyhy48p5mmmw",
+ "id": "em_7651yzy0rn9a1ada17zt8tp3gj",
  "status": "sent",
- "at": "2026-12-25T17:30:22+00:00",
- "confirmed": "2026-12-25T17:31:03+00:00"
+ "at": "2026-12-28T17:30:25+00:00",
+ "confirmed": "2026-12-28T17:30:45+00:00"
 }
