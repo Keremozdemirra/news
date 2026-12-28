@@ -162,6 +162,7 @@ jobs:
           # SIGINT first, so a stopped command prints where it was
           limited() { local s=$(( DESK_JOB_END - $(date +%s) )); timeout --signal=INT --kill-after=10 $(( s > 0 ? s : 1 )) "$@"; }
           if limited python3 -m aidaily shorts due; then
+            scripts/resource_watch.sh & watch=$!; trap 'kill $watch 2>/dev/null || true' EXIT   # why: at the top of the script
             limited python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             limited scripts/ensure-tools.sh ffmpeg claude whisper
             # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
@@ -201,6 +202,7 @@ jobs:
           # SIGINT first, so a stopped command prints where it was
           limited() { local s=$(( DESK_JOB_END - $(date +%s) )); timeout --signal=INT --kill-after=10 $(( s > 0 ? s : 1 )) "$@"; }
           if limited python3 -m aidaily trial due; then
+            scripts/resource_watch.sh & watch=$!; trap 'kill $watch 2>/dev/null || true' EXIT   # why: at the top of the script
             limited python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             limited scripts/ensure-tools.sh ffmpeg claude whisper
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"

@@ -40,6 +40,7 @@ def run_step(name, left, built=True):
         fake = {"bin/python3": log + ("" if built else 'case "$*" in *"trial build"*) exit 1;; esac\n'), "bin/git": log,
                 "bin/timeout": 'echo "timeout $3" >> calls\nshift 3\nexec "$@"\n'}
         fake.update({f"scripts/{n}": log for n in ("ensure-tools.sh", "media.sh", "commit.sh")})
+        fake["scripts/resource_watch.sh"] = ""   # beside the step, not one of its commands; ends at once, as a dead watch would
         for path, body in fake.items():
             (root / path).write_text("#!/bin/bash\n" + body)
             (root / path).chmod(0o755)
