@@ -103,6 +103,7 @@ def _chosen(slots):
 
 def prepare(args):
     """Fetch and rank, then write copy-request.md for the Claude session that writes the copy."""
+    from . import desk
     try:
         desk.reaudit_held()
     except Exception as e:  # noqa: BLE001  a recovery step never stops the news run

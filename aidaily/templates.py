@@ -8,6 +8,7 @@ every page that is not a cover.
 """
 import functools
 import html
+import os
 import re
 import subprocess
 import time
@@ -598,16 +599,22 @@ def _breaking(story, dark=False):
     return (f'<span data-breaking style="margin-left:18px;color:{TEXT};font:700 26px/1 {SANS};letter-spacing:-0.01em;white-space:nowrap">Breaking</span>')
 
 
+_POS = {}  # what the focal point depends on, the file's time and length included -> (focal point, pixel size)
+
+
 def _pos(uri, w, h, about=None):
     """CSS object-position for the photo at `uri` in a w x h box, centred on its focal point (the face of a portrait), so the crop
     does not cut the forehead or the chin. `about`: a dict with person / photo_file of the story, or None for a portrait."""
     from urllib.parse import unquote, urlparse
     from . import focus
     path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
-    if (path, bool(about)) not in _POS:
-        at = focus.for_post(about if about is not None else {"person": "portrait"}, path)[0] if path else focus.PRIOR_SCENE
-        _POS[path, bool(about)] = (at, focus.jpeg_size(path) or (w, h))
-    at, size = _POS[path, bool(about)]
+    about = about if about is not None else {"person": "portrait"}
+    seen = os.stat(path) if path else None  # a new photo may be written to the same path inside one run
+    key = (path, seen and (seen.st_mtime_ns, seen.st_size), focus.about_a_face(about), str(about.get("focus")))
+    if key not in _POS:
+        at = focus.for_post(about, path)[0] if path else focus.PRIOR_SCENE
+        _POS[key] = (at, focus.jpeg_size(path) or (w, h))
+    at, size = _POS[key]
     return focus.object_position(at, size, w / h)
 
 
@@ -982,7 +989,9 @@ CTA_ARTICLE, CTA_ARTICLES, CTA_ANSWER = "Full article: link in bio", "Full artic
 def _story_pos(uri, w, h, portrait=True):
     """CSS object-position that keeps the photo's focal point (the face of a portrait) in a w x h frame."""
     try:
-        return _pos(uri, w, h, None if portrait else {"scene": True})
+        pos = _pos(uri, w, h, None if portrait else {"scene": True})
+        # these frames are wide and short: centring a head that fills the photo cut the chin, so a portrait keeps its height
+        return f"{pos.split()[0]} 28%" if portrait else pos
     except Exception:  # noqa: BLE001  an unreadable file: a portrait is held at its upper third, a scene at its centre
         return "50% 28%" if portrait else "50% 45%"
 
