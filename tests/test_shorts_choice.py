@@ -38,6 +38,13 @@ class Choice(Env):
                   "Senegal's president puts 2027 budget into force"):
             self.assertEqual(grade(h), 2, h)
 
+    def test_the_viewers_own_money_goes_before_a_rule_abroad_and_after_war(self):
+        rows = ("India bars foreign nationals from protests", "China's party expels an ex-mayor", "Trump signs farm bill with SNAP cuts",
+                "Russia fires missiles at the capital", "SpaceX puts shares into Trump Accounts")
+        got = [shorts.tier(post(headlines=[h], person="")) for h in rows]
+        self.assertEqual(got, [3, 3, 1, 0, 1])
+        self.assertEqual(shorts.grade(post(headlines=[rows[4]], person="", topic="Business")), 0)
+
     def test_inside_a_grade_the_score_decides(self):
         self.story("low", "Russia fires missiles at the capital", score=8.9, layout="photo", photo_kind="person")
         self.story("high", "Iran attacks a tanker in the strait", score=9.4, layout="photo", photo_kind="person")

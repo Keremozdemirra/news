@@ -736,7 +736,7 @@ def rank(post):
     security before company and product news. An order only: nothing is dropped and no check changes."""
     from . import videodesk
     # footage stays above the grade (owner, 13 Dec 2026): a confirmed desk clip, or footage of the event this run already found
-    return (not urgent(post), not (videodesk.pick(post) or _CLIPS.get(post["id"])), grade(post), grade(post) > 0 and not known(post), -(post.get("score") or 0), -newsrooms(post))
+    return (not urgent(post), not (videodesk.pick(post) or _CLIPS.get(post["id"])), grade(post), tier(post), grade(post) > 0 and not known(post), -(post.get("score") or 0), -newsrooms(post))
 
 
 # YouTube Studio, 30 Nov to 27 Dec 2026: 15 of the channel's 17 Shorts above 1,000 views were about leaders, wars, governments or state
@@ -756,6 +756,31 @@ KNOWN = re.compile(r"\b(?:Trump|Vance|US|U\.S\.|America\w*|White House|Pentagon|
                    r"Kim Jong Un|NATO|EU|Pope|Cuba\w*|Canada\w*|Carney|Mexico)\b")
 
 
+AMERICAN = re.compile(r"\b(?:Trump|Vance|US|U\.S\.|America\w*|White House|Congress|Senate|Pentagon|Supreme Court|Appeals court|"
+                      r"Justice Department|FBI|Fed)\b")
+# what an older American viewer has money of their own in; the programmes count by their name, taxes, tariffs and prices with a US action
+PROGRAMMES = re.compile(r"\b(?:SNAP|food stamps|Social Security|Medicare|Medicaid|Trump Accounts?)\b")
+MONEY_AT_HOME = re.compile(r"\b(?:tax(?:es)?|tariffs?|prices?)\b", re.I)
+WARLIKE = re.compile(r"\b(?:missiles?|drones?|troops|warship\w*|strikes? (?!(?:a |an )?(?:[\w-]+ )?(?:deal|agreement|pact|partnership)))", re.I)
+
+
+def stake(post):
+    head_ = post["headlines"][0]
+    return bool(PROGRAMMES.search(head_) or (MONEY_AT_HOME.search(head_) and AMERICAN.search(head_) and ACTION.search(head_)))
+
+
+def tier(post):
+    """Inside the first grade: war and attacks, then the viewer's own money, then other US action, then a rule or act abroad."""
+    head_ = post["headlines"][0]
+    if grade(post):
+        return 0
+    if BLOODY.search(head_) or WARLIKE.search(head_):
+        return 0
+    if stake(post):
+        return 1
+    return 2 if AMERICAN.search(head_) else 3
+
+
 def known(post):
     from . import people
     head_ = post["headlines"][0]
@@ -772,7 +797,7 @@ def grade(post):
     """0: a war or attack, or a leader or government doing something concrete to someone. 2: procedure, budgets, appointments and
     hearings without conflict. 1: everything else, company and product news among it."""
     head_ = post["headlines"][0]
-    if WAR.search(head_) or (known(post) and ACTION.search(head_)):
+    if WAR.search(head_) or stake(post) or (known(post) and ACTION.search(head_)):
         return 0
     return 2 if PROCEDURE.search(head_) else 1
 
