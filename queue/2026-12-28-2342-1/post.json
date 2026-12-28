@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-28-2342-1",
+ "batch": "2026-12-28-2342",
+ "n": 1,
+ "created": "2026-12-28T23:42:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Australian Securities Exchange entrance (cropped).jpg",
+   "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jason7825",
+    "licence": "Public domain",
+    "file": "Australian Securities Exchange entrance (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Securities_Exchange_entrance_%28cropped%29.jpg",
+    "title": "Australian Securities Exchange entrance (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ASX set to open 73 points higher as Wall Street slips\n\nASX · Markets\n\nFutures point to a 73 point rise for the Australian sharemarket, while Wall Street slips and the dollar rises after US strikes on Cuba. Cruise operators and airlines came under pressure after the US strikes on Cuba.\n\nReported by The Sydney Morning Herald; Euronews.\nFull article and sources: boardread.news/s/2026-12-28-2342-1\n\nSend this on if you invest in airlines or chipmakers.\n\n#asx #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.smh.com.au/business/markets/asx-to-open-higher-wall-street-slips-as-us-strikes-cuba-big-tech-pulls-back-20261229-p61p5f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "links": [
+  "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+  "https://www.smh.com.au/business/markets/asx-to-open-higher-wall-street-slips-as-us-strikes-cuba-big-tech-pulls-back-20261229-p61p5f.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "headlines": [
+  "ASX set to open 73 points higher as Wall Street slips"
+ ],
+ "share_for": "if you invest in airlines or chipmakers",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "score": 9.108,
+ "figure": "73",
+ "company": "ASX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange trading board",
+ "orgs": [
+  "ASX"
+ ],
+ "venue": "Australian Securities Exchange",
+ "logo_names": [],
+ "dek": "Futures point to a 73 point rise for the Australian sharemarket, while Wall Street slips and the dollar rises after US strikes on Cuba.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cruise operators and airlines came under pressure after the US strikes on Cuba. Big Tech shares pulled back.",
+ "supported": "b983744cd683",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Sydney Morning Herald",
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Euronews",
+   "2026-12-28T14:45:40+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-28T23:18:38+00:00"
+  ]
+ ],
+ "consequence": "Shareholders in cruise operators, airlines and chipmakers see their holdings fall in value.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 16,
+    "s": "73",
+    "quote": "… with futures pointing to a 73 point rise.",
+    "outlet": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/business/markets/asx-to-open-higher-wall-street-slips-as-us-strikes-cuba-big-tech-pulls-back-20261229-p61p5f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 19,
+    "s": "73",
+    "quote": "… with futures pointing to a 73 point rise.",
+    "outlet": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/business/markets/asx-to-open-higher-wall-street-slips-as-us-strikes-cuba-big-tech-pulls-back-20261229-p61p5f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.smh.com.au/business/markets/asx-to-open-higher-wall-street-slips-as-us-strikes-cuba-big-tech-pulls-back-20261229-p61p5f.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+ ],
+ "credit": "Photo: Jason7825, Public domain, via Wikimedia Commons",
+ "credit_file": "Australian Securities Exchange entrance (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jason7825",
+  "licence": "Public domain",
+  "file": "Australian Securities Exchange entrance (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Securities_Exchange_entrance_%28cropped%29.jpg",
+  "title": "Australian Securities Exchange entrance (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-28T23:42:55+00:00",
+ "story": ""
+}

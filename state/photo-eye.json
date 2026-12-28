@@ -1,17 +1,5 @@
 {
  "cache": {
-  "65673942c5f9c5c14d49": {
-   "ok": false,
-   "why": "Fisheye view of a person working at generic data center server racks, unrelated to AJ Bell.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-14T13:34:54+00:00"
-  },
-  "77b786d9f3a76d2b862d": {
-   "ok": true,
-   "why": "NASA's red logo sign outside Mary W. Jackson NASA Headquarters, a named victim agency.",
-   "file": "NASA Headquarters (53839146142).jpg",
-   "at": "2026-12-14T13:35:21+00:00"
-  },
   "ba7deefe608cf56bfe82": {
    "ok": false,
    "why": "Generic hand holding a Samsung phone showing an app grid; no Telegram or TikTok visible.",
@@ -8999,6 +8987,18 @@
    "why": "Black-and-white 2026 portrait of Trump, the named subject, leaning on a desk before flags.",
    "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
    "at": "2026-12-28T23:06:55+00:00"
+  },
+  "0cb14da0ac82a6e5272c": {
+   "ok": false,
+   "why": "Wall Street sign and NYSE with US flags; story is about Australian ASX, a different country's market.",
+   "file": "Wall Street Sign Close-up with American Flags (50849584006).jpg",
+   "at": "2026-12-28T23:42:13+00:00"
+  },
+  "10ac8912359975099fa4": {
+   "ok": true,
+   "why": "Interior of the Australian Securities Exchange, with ASX board and signage visible.",
+   "file": "Australian Securities Exchange entrance (cropped).jpg",
+   "at": "2026-12-28T23:42:39+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 70,
-   "refused": 25,
+   "calls": 72,
+   "refused": 26,
    "error": 0
   }
  }
