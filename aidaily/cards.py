@@ -1058,6 +1058,10 @@ def sharp_cover(story, a, title, dark, mode):
             hw = fw * width
             under = hx - hw / 2 < MX + 262 and hx + hw / 2 > MX and hy - hw * 0.65 < MY + 52   # the wordmark lies on the face
             top = 112 if under else 0
+        elif kind == "person":
+            # no face box to measure (a half-length portrait the finder misses): the photo ends where the words begin, so
+            # they never lie on the skin of hands or neck (JD Vance, arms crossed, under "boardread.", 28 December)
+            width = max(round(W * 0.55), min(width, round(clear * dw / dh)))
         left = round((W - width) * pos_x)
         pics = _floating(uri, kind, left, top, width, width < W - 1, bool(top), face, lettering)
         changed = True

@@ -189,6 +189,15 @@ def redraw(post, path, desk=None, R=None, scratch=False):
                 page = CD.deepen_top(page)  # a bright sky under the wordmark: the deeper top wash (desk._card does the same)
                 R.shoot(page, png, 1080, 1350)
                 problems = desk._gate(page, png, story, layout, "")
+            if name == "card" and problems and CD.framing(story, layout) == "plate" and CD.visual(story, layout) == "photo":
+                # the same retry as the build (desk._card): the photo in its window with nothing on it, when the words or
+                # the wordmark land on a face over the full photo (JD Vance's portrait, 28 December)
+                story["_frame"] = "window"
+                page = FL.html(story, layout)
+                R.shoot(page, png, 1080, 1350)
+                problems = desk._gate(page, png, story, layout, "")
+                if problems:
+                    story.pop("_frame")
             if name == "detail" and detail_text_args and any(x.startswith("empty band") for x in problems):
                 # a short report leaves the slide half white: it is set again, grown until the slide is full, as the queue step does
                 # (a post whose photo was dropped was held for this: "visual gate on detail: empty band 18%", 8 Dec 2026)
