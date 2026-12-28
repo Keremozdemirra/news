@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T16:53:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T17:27:34+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T17:27:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T15:38:01+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T15:38:24+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-   "headline": "KPMG's global leadership approves a bailout of its Australian business",
-   "claim": "H",
-   "text": "KPMG's global leadership approves a bailout of its Australian business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T21:13:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
-   "headline": "Matviichuk says Christmas ceasefire shows no sign of lasting peace",
-   "claim": "S1",
-   "text": "Putin rejected proposals that linked ceasefires together.",
-   "why": "source says rejected unconditional ceasefire proposals; copy narrows to linking proposals",
-   "verdict": "line dropped",
-   "at": "2026-12-24T21:43:23+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
    "headline": "Matviichuk says Christmas ceasefire shows no sign of lasting peace",
@@ -3758,6 +3741,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T15:03:24+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/",
+   "headline": "Oil futures steady after brief jump on Cuba strike",
+   "claim": "H",
+   "text": "Oil futures steady after brief jump on Cuba strike",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T15:38:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
+   "headline": "US stocks open lower",
+   "claim": "H",
+   "text": "Investors moved money into safer assets after the Cuba strikes, while cryptocurrencies and high-growth sectors fell sharply.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T15:38:01+00:00"
   }
  ]
 }
