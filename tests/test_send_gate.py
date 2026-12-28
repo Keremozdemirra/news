@@ -237,7 +237,7 @@ class Queue(Tmp):
         m, s = self.gold()
         with mock.patch.object(desk, "site_holds", return_value=["empty body"]):
             (path,) = desk.queue(self.day([(m, s)]), batch="b", render=False)
-        self.assertEqual(desk.reaudit_held(), [])
+            self.assertEqual(desk.reaudit_held(), [])  # the page still cannot be built
         self.assertEqual(json.loads(path.read_text())["status"], "held")
 
     def test_a_post_whose_words_fail_only_the_copy_check_is_not_carried_by_instagram_and_names_the_reason(self):
