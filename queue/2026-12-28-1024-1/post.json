@@ -15,7 +15,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "EU halts all Russian LNG imports from January 1\n\nFrom January 1, the EU stops all liquefied natural gas imports from Russia, which will shift Russian supply toward Asia. The war in the Middle East had already rocked that market.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-28-1024-1\n\nSend this on if you trade LNG or sell energy to Europe.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "caption": "EU ban on long-term Russian LNG contracts starts January 1\n\nShort-term contracts for Russian liquefied natural gas were already banned in April; long-term ones follow on January 1. The war in the Middle East had already rocked that market.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-28-1024-1\n\nSend this on if you trade LNG or sell energy to Europe.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html"
@@ -24,7 +24,7 @@
   "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html"
  ],
  "headlines": [
-  "EU halts all Russian LNG imports from January 1"
+  "EU ban on long-term Russian LNG contracts starts January 1"
  ],
  "share_for": "if you trade LNG or sell energy to Europe",
  "categories": [
@@ -45,11 +45,11 @@
  "orgs": [],
  "venue": "",
  "logo_names": [],
- "dek": "From January 1, the EU stops all liquefied natural gas imports from Russia, which will shift Russian supply toward Asia.",
+ "dek": "Short-term contracts for Russian liquefied natural gas were already banned in April; long-term ones follow on January 1.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
- "body": "The embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
- "supported": "8f1cf428a214",
+ "body": "The end of long-term contracts is set to redistribute Russian supply toward Asia.\nThe embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
+ "supported": "3d28fa81e1a4",
  "by_source": [],
  "so_what": "",
  "sources": [

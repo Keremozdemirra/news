@@ -3598,11 +3598,15 @@ def strong_post(post):
 
 
 def rewrite_thin(chosen, ask=None):
-    """One more writer call for the strong stories whose first draft is too thin (copy.rewrite_thin), best first. A failed
-    call changes nothing: pick() still keeps a strong story that has a dek."""
+    """One more writer call for the strong stories whose first draft is too thin, and in the same call for every story
+    that lost sentences for copying a source (copy.rewrite_thin), best first. A failed call changes nothing: pick()
+    still keeps a strong story that has a dek."""
     todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and (strong(s) or (s.get("score") or 0) >= REWRITE_FLOOR)
                    and copy.thin(s)),
                   key=lambda s: -(s.get("score") or 0))[:REWRITE_MAX]
+    cut = sorted((s for s in chosen if s.get("copy_status") == "ok" and s.get("copied") and s not in todo),
+                 key=lambda s: -(s.get("score") or 0))
+    todo += cut[:max(0, REWRITE_MAX - len(todo))]
     if not todo:
         return []
     try:
@@ -3610,7 +3614,7 @@ def rewrite_thin(chosen, ask=None):
     except Exception as e:  # noqa: BLE001  the rewrite is an extra: the run goes on without it
         print(f"rewrite: skipped: {str(e)[:160]}")
         return []
-    print(f"rewrite: {len(fixed)} of {len(todo)} thin strong stories rewritten")
+    print(f"rewrite: {len(fixed)} of {len(todo)} stories rewritten (thin and strong, or cut for copying)")
     return fixed
 
 
