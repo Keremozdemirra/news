@@ -1,17 +1,5 @@
 {
  "cache": {
-  "4f877395bed1c6b76945": {
-   "ok": false,
-   "why": "Sydney Opera House and Harbour Bridge, a generic landmark unrelated to Bondi shootings or antisemitism.",
-   "file": "AUS Sydney, Central Business District, Sydney Opera House 001.jpg",
-   "at": "2026-12-14T06:41:36+00:00"
-  },
-  "fff729c47ca9383dd291": {
-   "ok": false,
-   "why": "Portrait of a woman in a suit, not the Sydney Opera House or anyone the story names.",
-   "file": "Pam Bondi official photo (cropped).jpg",
-   "at": "2026-12-14T06:41:39+00:00"
-  },
   "7492268b4f81f18b94dc": {
    "ok": true,
    "why": "Bondi Beach with sunbathers and seaside buildings, the place named in the headline",
@@ -8999,6 +8987,18 @@
    "why": "Darts player in PDC-branded jersey at a press backdrop; file title identifies Beau Greaves, the story's subject.",
    "file": "Beau Greaves in 2026.jpg",
    "at": "2026-12-28T00:24:49+00:00"
+  },
+  "6ee5b6ce361340213355": {
+   "ok": true,
+   "why": "Formal portrait of a man in suit and tie; file title names Scott Bessent, named in story.",
+   "file": "Scott Bessent 2025 Official Portrait.jpg",
+   "at": "2026-12-28T00:46:50+00:00"
+  },
+  "132296d905176569543e": {
+   "ok": false,
+   "why": "A stadium seating plan diagram of Selhurst Park, a plan rather than a match photo.",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-28T00:48:05+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 8,
-   "refused": 5,
+   "calls": 10,
+   "refused": 6,
    "error": 0
   }
  }

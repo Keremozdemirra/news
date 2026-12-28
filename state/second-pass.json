@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T00:08:16+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T00:09:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T00:43:42+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T00:46:33+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T00:47:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-   "headline": "US retail diesel falls below $5 a gallon for first time since July",
-   "claim": "C",
-   "text": "US diesel falls below $5, first time since July",
-   "why": "drops 'retail', broadening the claim from retail diesel to all diesel",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T09:43:05+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-   "headline": "US retail diesel falls below $5 a gallon for first time since July",
-   "claim": "H",
-   "text": "Retail diesel dipped under $5 for the first time since July, easing inflation pressure after a September record high tied to the Iran and Ukraine wars.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T09:43:05+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
    "headline": "Adam Silver says NBA approved Las Vegas expansion before Seattle",
@@ -3753,6 +3735,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T00:24:46+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+   "headline": "Vance and Bessent send Iran letter proposing direct talks",
+   "claim": "S2",
+   "text": "It says direct talks are needed to head off escalation.",
+   "why": "Source says talks proposed to avoid escalation, not needed.",
+   "verdict": "line dropped",
+   "at": "2026-12-28T00:46:33+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "headline": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
+   "claim": "H",
+   "text": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T00:46:33+00:00"
   }
  ]
 }

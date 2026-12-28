@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-28-0046-1",
+ "batch": "2026-12-28-0046",
+ "n": 1,
+ "created": "2026-12-28T00:47:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Scott Bessent 2025 Official Portrait.jpg",
+   "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Treasury Department",
+    "licence": "Public domain",
+    "file": "Scott Bessent 2025 Official Portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+    "title": "Scott Bessent 2025 Official Portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vance and Bessent send Iran letter proposing direct talks\n\nVice President Vance and Treasury Secretary Scott Bessent asked in early December for talks with Iran within days, U.S. officials said. The letter aimed to cut out intermediaries and move past the \"status quo of neither peace nor war.\"\n\nReported by The New York Times; Axios.\nFull article and sources: boardread.news/s/2026-12-28-0046-1\n\nSend this on if you follow U.S.-Iran diplomacy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+  "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+ ],
+ "headlines": [
+  "Vance and Bessent send Iran letter proposing direct talks"
+ ],
+ "cover": "Vance, Bessent send Iran letter seeking direct talks",
+ "share_for": "if you follow U.S.-Iran diplomacy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "score": 8.117,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Department of the Treasury building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Vice President Vance and Treasury Secretary Scott Bessent asked in early December for talks with Iran within days, U.S. officials said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The letter aimed to cut out intermediaries and move past the \"status quo of neither peace nor war.\" Axios obtained a copy of the message and says it had not been reported before.",
+ "supported": "6983fb7cfe1e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-27T19:37:11+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-28T00:26:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+  "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+ ],
+ "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Treasury Department",
+  "licence": "Public domain",
+  "file": "Scott Bessent 2025 Official Portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+  "title": "Scott Bessent 2025 Official Portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T00:47:16+00:00",
+ "story": ""
+}
