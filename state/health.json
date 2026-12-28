@@ -23,6 +23,6 @@
   "strong-story-held": "3 strong stories are held and nothing on the story is out: 2026-12-27-1703-1 (10.3) 'Google DeepMind adds dedicated cryptanalysis safeguards for Gemini': site page held back: empty body; 2026-12-28-0025-1 (8.9) 'Beau Greaves beats Jack Drayton 4-2, first woman in PDC World last 16': site page held back: empty body; 2026-12-28-0023-3 (8.8) 'Helicopter crash in eastern Nepal kills all four on board': site page held back: headline: headline claims a death the dek and report do not state.",
   "watchdog-stalled": "The watchdog found publish stopped 3 times in 3 hours and could not get it running: publish has not completed for 64 min",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
-  "live-verify-unreadable": "18 platform copies could not be read back in 4 tries (e.g. 2026-12-24-top5|og|2026-12-24-top5); nothing was verified or deleted for them."
+  "live-verify-unreadable": "17 platform copies could not be read back in 4 tries (e.g. 2026-12-24-markets|og|2026-12-24-markets); nothing was verified or deleted for them."
  }
 }
