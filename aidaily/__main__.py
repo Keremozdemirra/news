@@ -662,8 +662,9 @@ def main(argv=None):
         return 0
     if args.cmd == "corrections-push":
         from . import corrections_push
-        corrections_push.run()  # a refusal is stored on the post and retried by the next run; it never turns the run red
-        return 0
+        # a refusal is stored on the post and retried by the next run; the run turns red so the owner hears of it (Facebook
+        # refused every correction for want of its secrets and the job stayed green, 28 Dec 2026)
+        return 1 if any(r[2].startswith("failed") for r in corrections_push.run()) else 0
     if args.cmd == "health":
         from . import status
         # health never fails its run: a red run is an e-mail, and the issue is the one channel for problems
