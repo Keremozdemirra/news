@@ -213,5 +213,20 @@
    "refute": "Looked in the CNA report for an intraday high above or below 52% that would contradict it: it gives the open, a later HK$319 and trading around HK$313 while the session was still running, no day high.",
    "at": "2026-12-28T22:05:00+00:00"
   }
+ },
+ {
+  "id": "2026-12-27-0638-1",
+  "time": "2026-12-28T23:23:12+00:00",
+  "wrong": "The headline read \"Caixin says an AI-powered hack hit\": it stopped before saying what was hit.",
+  "right": "Caixin says an AI-powered hack hit more than 50 Chinese payment firms.",
+  "checked": {
+   "sources": [
+    "https://www.caixinglobal.com/2026-12-28/hackers-use-ai-to-breach-accounts-at-more-than-50-chinese-payment-providers-102519639.html",
+    "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+   ],
+   "latest": "Caixin Global, 28 Dec 2026: hackers using AI tools breached settlement accounts linked to more than 50 Chinese payment providers. Read on 29 Dec 2026.",
+   "refute": "Looked for a later report that lowers or withdraws the count: Reuters as carried by The Straits Times and Investing.com (27 Dec) and China Daily (28 Dec) surfaced none.",
+   "at": "2026-12-28T23:23:12+00:00"
+  }
  }
 ]

@@ -1566,6 +1566,10 @@ HEAD_FROM = "2026-11-30T11:00:00"
 ACCURACY_FROM = "2026-12-02T10:30:00"
 # the second "as" of "as much as 52%" compares, it gives no cause: cut there, "Rayson Hi-Tech rises as much" ran (18 Dec 2026)
 CUT_SHORT = re.compile(r"\b(?:as (?:much|many|little|few|high|low|far)|more than|less than|up to|as much as)\s*$", re.I)
+# a verb that takes an object, as the last word: "Caixin says an AI-powered hack hit" ran (27 Dec 2026). "hit" is also a noun
+# ("a tariff hit", "a dart hit"), so it counts only after what does the hitting
+NO_OBJECT = re.compile(r"\b(?:(?:hack|cyberattack|attack|strike|storm|quake|earthquake|flood|fire|blast|outage|virus|breach)s? hits?|"
+                       r"acquires|sues|appoints|approves|rejects|unveils|ousts|urges|imposes|considers)\s*$", re.I)
 CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!as much )(?<!as many )(?<!as little )(?<!as few )(?<!as high )(?<!as low )(?<!as far )(?<!hired )(?<!returns )(?<!return )(?<!returned )(?<!re-elected )(?<!elected )(?<!emerges )(?<!emerged )(?<!remains )(?<!stays )(?<!hailed )(?<!seen )(?<!known )(?<!works )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
 # outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
 OUTCOMES = {
@@ -1848,6 +1852,8 @@ def audit(post):
                      if "as fact" in x]
     if CUT_SHORT.search(head_):
         problems.append("headline stops in the middle of a comparison")
+    if NO_OBJECT.search(head_):
+        problems.append("headline ends on a verb without its object")
     two = copy.two_stories(head_)
     if two:
         problems.append(f"headline: two stories in one ({two})")
