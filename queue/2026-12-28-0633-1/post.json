@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-28-0633-1",
+ "batch": "2026-12-28-0633",
+ "n": 1,
+ "created": "2026-12-28T06:33:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's king says Anwar's government will remain in place\n\nKing Sultan Ibrahim Iskandar said Prime Minister Anwar Ibrahim's government stays and ministers can resume duties after a Monday meeting. Barisan Nasional chairman Ahmad Zahid Hamidi met the king and said his coalition remains in Anwar's unity government.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-28-0633-1\n\nSend this on if you follow Malaysian politics or invest there.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/malaysia-king-sultan-ibrahim-iskandar-anwar-ibrahim-government-ministers-umno"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/malaysia-king-sultan-ibrahim-iskandar-anwar-ibrahim-government-ministers-umno",
+  "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121"
+ ],
+ "headlines": [
+  "Malaysia's king says Anwar's government will remain in place"
+ ],
+ "cover": "Malaysia's king says Anwar's government will remain",
+ "share_for": "if you follow Malaysian politics or invest there",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.108,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian prime minister",
+ "image_query": "Parliament House Malaysia",
+ "orgs": [
+  "Barisan Nasional"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "King Sultan Ibrahim Iskandar said Prime Minister Anwar Ibrahim's government stays and ministers can resume duties after a Monday meeting.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Barisan Nasional chairman Ahmad Zahid Hamidi met the king and said his coalition remains in Anwar's unity government. Zahid said all of its officeholders retain their portfolios.",
+ "supported": "c903295f93fb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-27T06:08:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-28T06:09:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/malaysia-king-sultan-ibrahim-iskandar-anwar-ibrahim-government-ministers-umno",
+  "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T06:33:59+00:00",
+ "story": ""
+}

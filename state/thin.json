@@ -1,8 +1,4 @@
 {
- "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f": {
-  "at": "2026-12-27T06:02:02+00:00",
-  "n": 2
- },
  "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us": {
   "at": "2026-12-27T06:37:54+00:00",
   "n": 2
@@ -78,5 +74,9 @@
  "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12": {
   "at": "2026-12-28T05:57:29+00:00",
   "n": 2
+ },
+ "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/": {
+  "at": "2026-12-28T06:33:45+00:00",
+  "n": 1
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T05:52:42+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T06:27:21+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T06:27:24+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T06:33:31+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T06:34:14+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "headline": "Oil holds above $90",
-   "claim": "C",
-   "text": "Oil tops $90 after Trump rules out immediate action",
-   "why": "'Tops' implies a rise; sources say oil held above $90",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T14:53:01+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
    "headline": "Oil holds above $90",
@@ -3759,6 +3750,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T05:57:14+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+   "headline": "Yes Bank says Sumitomo Mitsui is weighing more investment",
+   "claim": "S1",
+   "text": "The Japan Times reports Sumitomo Mitsui is set to acquire a controlling stake in Yes Bank.",
+   "why": "body says only considering additional investment, no controlling stake",
+   "verdict": "line dropped",
+   "at": "2026-12-28T06:33:31+00:00"
   }
  ]
 }

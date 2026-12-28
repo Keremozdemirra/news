@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d328f8b2a6dc919ef6a3": {
-   "ok": false,
-   "why": "Generic Seoul skyline across the Han River; no company, ministry or AI link.",
-   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
-   "at": "2026-12-14T07:51:48+00:00"
-  },
   "f2380b885dd1a7d85f0d": {
    "ok": false,
    "why": "Generic Seoul skyline with Han River and jet skis; no link to SK Telecom, KT or Kakao.",
@@ -8999,6 +8993,12 @@
    "why": "Beach soccer match on sand, matching the sport of the story's named player",
    "file": "Euro Beach Soccer Challenge Cup 2010 Scheveningen (4826259221).jpg",
    "at": "2026-12-28T05:23:03+00:00"
+  },
+  "fbb8a93e2945a54a0e69": {
+   "ok": false,
+   "why": "Sumitomo Mitsui Trust Bank branch with a Doutor café, a different company from the investor SMBC.",
+   "file": "Sumitomo Mitsui Trust Bank Saga Branch.jpg",
+   "at": "2026-12-28T06:33:43+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 21,
-   "refused": 10,
+   "calls": 22,
+   "refused": 11,
    "error": 0
   }
  }
