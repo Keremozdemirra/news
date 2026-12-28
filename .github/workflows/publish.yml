@@ -133,9 +133,8 @@ jobs:
       # the model key that writes the spoken script; the CLI runs with no tools and gets neither the YouTube secrets
       # nor this key (copy.cli_env). Without either, the Short goes out silent.
       - name: YouTube Short
-        id: short
         if: always()
-        timeout-minutes: 8    # a build takes 6 to 7 minutes
+        timeout-minutes: 9    # a build takes 6 to 7 minutes; each command also ends by DESK_JOB_END (limited, below)
         continue-on-error: true   # a stopped step keeps its log, and Games, Health and Commit still run
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -150,19 +149,22 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
-          if python3 -m aidaily shorts due; then
-            echo "due=1" >> "$GITHUB_OUTPUT"
-            python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
-            scripts/ensure-tools.sh ffmpeg claude whisper
+          left=$(( DESK_JOB_END - $(date +%s) ))
+          if [ "$left" -lt 60 ]; then echo "shorts: ${left} s left before the job's end, step skipped"; exit 0; fi
+          # SIGINT first, so a stopped command prints where it was
+          limited() { local s=$(( DESK_JOB_END - $(date +%s) )); timeout --signal=INT --kill-after=10 $(( s > 0 ? s : 1 )) "$@"; }
+          if limited python3 -m aidaily shorts due; then
+            limited python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
+            limited scripts/ensure-tools.sh ffmpeg claude whisper
             # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
-            [ -d media ] || scripts/media.sh pull
-            python3 -m aidaily shorts run
+            [ -d media ] || limited scripts/media.sh pull
+            limited python3 -m aidaily shorts run
             # the upload is recorded on main at once: on 14 Dec 2026 the job's 15-minute limit cut the run in the next step, before
             # Commit, so the upload was never recorded and the next run sent the same Short a second time
             scripts/commit.sh "desk: short $(date -u +%F-%H%M)" || echo "Short state commit failed; the Commit step tries again"
             # the published Short and its key frames go to the media branch for the post review
-            if ls -d media/*-short-* >/dev/null 2>&1; then scripts/media.sh push || echo "media push failed; the Short is up"; fi
+            if ls -d media/*-short-* >/dev/null 2>&1; then limited scripts/media.sh push || echo "media push failed; the Short is up"; fi
           fi
       # Instagram trial Reels (growth.trial_reels): the same voiced video as the Short of the story, built once for both lanes, posted with
       # trial_params SS_PERFORMANCE (shown to non-followers first), up to growth.trial_reels_per_day a day and never above Meta's 240 a month.
@@ -170,8 +172,7 @@ jobs:
       # not the YouTube secrets.
       - name: Trial Reel
         if: always()
-        # alone it may need a build of its own (6 to 8 minutes); after a Short it only posts the Short's file
-        timeout-minutes: ${{ steps.short.outputs.due == '1' && 3 || 9 }}
+        timeout-minutes: 9    # a build takes 6 to 8 minutes; each command also ends by DESK_JOB_END (limited, below)
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -187,15 +188,19 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
-          if python3 -m aidaily trial due; then
-            python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
-            scripts/ensure-tools.sh ffmpeg claude whisper
+          left=$(( DESK_JOB_END - $(date +%s) ))
+          if [ "$left" -lt 60 ]; then echo "trial: ${left} s left before the job's end, step skipped"; exit 0; fi
+          # SIGINT first, so a stopped command prints where it was
+          limited() { local s=$(( DESK_JOB_END - $(date +%s) )); timeout --signal=INT --kill-after=10 $(( s > 0 ? s : 1 )) "$@"; }
+          if limited python3 -m aidaily trial due; then
+            limited python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
+            limited scripts/ensure-tools.sh ffmpeg claude whisper
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
-            [ -d media ] || scripts/media.sh pull
-            if python3 -m aidaily trial build; then
-              scripts/media.sh push
+            [ -d media ] || limited scripts/media.sh pull
+            if limited python3 -m aidaily trial build; then
+              limited scripts/media.sh push
               export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
-              python3 -m aidaily trial send
+              limited python3 -m aidaily trial send
               # recorded at once, like the Short above, so a run cut after the send never posts the Reel again
               scripts/commit.sh "desk: trial reel $(date -u +%F-%H%M)" || echo "Reel state commit failed; the Commit step tries again"
             fi
