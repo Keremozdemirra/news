@@ -4988,7 +4988,7 @@
    "permalink": "https://www.instagram.com/reel/DhQJjfriSPo/",
    "published": "2026-12-22T13:21:50+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-25T20:14:50+00:00"
+   "metrics_at": "2026-12-28T10:38:36+00:00"
   },
   {
    "id": "2026-12-22-1556-trial-2026-12-22-0035-1",
@@ -5065,7 +5065,7 @@
    "permalink": "https://www.instagram.com/reel/DhQcm2ahf4j/",
    "published": "2026-12-22T16:07:27+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-25T20:14:50+00:00"
+   "metrics_at": "2026-12-28T10:38:36+00:00"
   },
   {
    "id": "2026-12-22-1823-trial-2026-12-22-1646-1",
@@ -5798,7 +5798,7 @@
    "permalink": "https://www.instagram.com/reel/DhWS2sguF_E/",
    "published": "2026-12-24T22:38:32+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-25T20:14:50+00:00"
+   "metrics_at": "2026-12-28T10:38:36+00:00"
   },
   {
    "id": "2026-12-25-2013-trial-2026-12-24-1959-1",
@@ -6348,7 +6348,81 @@
    "mode": "normal",
    "media_id": "17954565939376490",
    "permalink": "https://www.instagram.com/reel/DhfICP4CarT/",
-   "published": "2026-12-28T08:57:09+00:00"
+   "published": "2026-12-28T08:57:09+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-28T10:38:36+00:00"
+  },
+  {
+   "id": "2026-12-28-1032-trial-2026-12-28-0046-1",
+   "post": "2026-12-28-0046-1",
+   "built": "2026-12-28T10:32:36+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 2.72,
+    "parts": {
+     "importance": 1.59,
+     "quotes": 1.0,
+     "complexity": 0.63,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 11.5,
+    "left": 9,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Vance and Bessent send Iran letter proposing direct talks\n\nVice President Vance and Treasury Secretary Scott Bessent asked in early December for talks with Iran within days, U.S. officials said. The letter aimed to cut out intermediaries and move past the \"status quo of neither peace nor war.\"\n\nReported by The New York Times; Axios.\nFull article and sources: boardread.news/s/2026-12-28-0046-1\nPhoto: Treasury Department, Public domain, via Wikimedia Commons. Archive photo from before this event. Voice: AI.\n\nSend this on if you follow U.S.-Iran diplomacy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.67,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.67,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      4.45,
+      0
+     ],
+     [
+      4.45,
+      8.41,
+      4
+     ],
+     [
+      8.41,
+      11.17,
+      5
+     ],
+     [
+      11.17,
+      14.37,
+      0
+     ],
+     [
+      14.37,
+      17.67,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "card:Vice President Vance and Treasury Secretary Scott Bessent sent it",
+     "card:The goal was to cut out intermediaries",
+     "photo:pic0.jpg",
+     "card:\"status quo of neither peace nor war.\""
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-28T10:38:36+00:00",
+   "mode": "normal",
+   "media_id": "18668842891042786",
+   "permalink": "https://www.instagram.com/reel/DhfToyQhvKp/",
+   "published": "2026-12-28T10:38:36+00:00"
   }
  ],
  "set_aside": {
@@ -6396,7 +6470,8 @@
   "2026-12-25-1554-1": "2026-12-25T16:05:28+00:00",
   "2026-12-26-0132-1": "2026-12-26T06:04:20+00:00",
   "2026-12-26-2142-2": "2026-12-26T21:54:14+00:00",
-  "2026-12-27-0746-1": "2026-12-27T07:52:36+00:00"
+  "2026-12-27-0746-1": "2026-12-27T07:52:36+00:00",
+  "2026-12-28-0413-2": "2026-12-28T10:32:36+00:00"
  },
  "pending": null,
  "refused": {

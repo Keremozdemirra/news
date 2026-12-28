@@ -1,17 +1,5 @@
 {
  "cache": {
-  "6f966caa80fe20a3b16f": {
-   "ok": true,
-   "why": "Official portrait of Andy Burnham, the Prime Minister named in the story, per file title",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped).jpg",
-   "at": "2026-12-14T07:53:01+00:00"
-  },
-  "b916f7ef4f53fca73ad6": {
-   "ok": true,
-   "why": "Seating plan sign of Selhurst Park, the stadium named in the story",
-   "file": "Selhurst Park.JPG",
-   "at": "2026-12-14T07:53:42+00:00"
-  },
   "fe8f972a6071424359d7": {
    "ok": false,
    "why": "Generic Seoul skyline across the Han River; no link to the AI service story.",
@@ -8999,6 +8987,18 @@
    "why": "England bowler mid-delivery on a cricket ground; file title names Jack Leach, the story's subject.",
    "file": "1 56 Jack Leach.jpg",
    "at": "2026-12-28T10:25:03+00:00"
+  },
+  "992046c4690afe5c0184": {
+   "ok": true,
+   "why": "Federal Reserve's Eccles Building exterior in Washington, the institution's own building, clearly visible at dusk",
+   "file": "The Federal Reserve Building - Washington D.C..jpg",
+   "at": "2026-12-28T10:33:14+00:00"
+  },
+  "601e992e6228ba0bbe83": {
+   "ok": true,
+   "why": "Official presidential portrait of Trump, the named person in the story, in suit and flag pin.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-28T10:33:22+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 30,
+   "calls": 32,
    "refused": 11,
    "error": 0
   }
