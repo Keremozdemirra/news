@@ -180,8 +180,8 @@
     "at": "2026-12-02T14:12:22+00:00"
    },
    "facebook": {
-    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
-    "tries": 0
+    "error": "facebook POST comments: HTTP 403: {\"error\":{\"message\":\"(#200) You do not have sufficient permissions to perform this action\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANiCIDbg8e7zjhRMiwk19CW\"}}",
+    "tries": 1
    }
   }
  },

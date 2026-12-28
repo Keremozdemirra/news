@@ -1038,5 +1038,27 @@
    "body": "The end of long-term contracts is set to redistribute Russian supply toward Asia.\nThe embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
    "numbers": ""
   }
+ ],
+ "2026-12-28-1835-1": [
+  {
+   "at": "2026-12-28T18:35:27+00:00",
+   "sha": "f582708aa3449f99064bbb9f5c2c20eb0b2219fa",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Putin admits a Russian cruise missile strayed into Finland",
+   "dek": "Russian President Vladimir Putin says a technical malfunction sent the cruise missile, shot down in Finland, into the country's airspace.",
+   "body": "The projectile entered Finland on December 23 and went deep into NATO territory. The FT says it was supposedly bound for Ukraine.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T23:24:30+00:00",
+   "sha": "a51e3ac380db6271e9db7720138196b3110d4457",
+   "kind": "correction",
+   "reason": "Putin telephoned Finland's President Alexander Stubb on Monday, and Stubb says Putin apologised.",
+   "headline": "Putin admits a Russian cruise missile strayed into Finland",
+   "dek": "Russian President Vladimir Putin says a technical malfunction sent the cruise missile, shot down in Finland, into the country's airspace.",
+   "body": "The projectile entered Finland on December 23 and went deep into NATO territory. The FT says it was supposedly bound for Ukraine. Putin telephoned Finland's President Alexander Stubb on Monday, and Stubb says Putin apologised.",
+   "numbers": ""
+  }
  ]
 }

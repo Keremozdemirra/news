@@ -55,8 +55,7 @@
     "skipped": "no copy of the post there"
    },
    "facebook": {
-    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
-    "tries": 0
+    "skipped": "no copy of the post there"
    },
    "telegram": {
     "skipped": "no copy of the post there"
