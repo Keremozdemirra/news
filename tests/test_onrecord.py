@@ -115,6 +115,8 @@ class Reach(unittest.TestCase):
         p = {"id": "2026-12-15-1800-1", "headlines": ["Chip bans will backfire"], "urls": ["https://audiovisual.ec.europa.eu/en/video/I-1"]}
         self.assertEqual(V.queue_match(dict(rec("I-1"), aliases=[]), [p])[1], p)
         self.assertIsNone(V.queue_match(dict(rec("I-11"), aliases=[]), [p]))
+        other = dict(rec("I-1"), aliases=[], title="Statement by President Emmanuel Macron", desc="")
+        self.assertIsNone(V.queue_match(other, [dict(p, person="Paul Martin")]))  # a cited page is no pass for another person's face
         self.assertEqual(V.told_from(rec("I-1"), ["https://a/1", p["urls"][0] + "#t=812"]), (True, 812))
         self.assertEqual(V.told_from(rec("I-1"), ["https://a/1"]), (False, 0))
 

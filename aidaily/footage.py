@@ -191,8 +191,16 @@ def stands_for(post, text, aliases=None):
 
 
 def clip_stands_for(post, c):
-    """stands_for of a clip in the library's or the desk's shape."""
+    """stands_for of a clip in the library's or the desk's shape. The recording the story was written from (its link is the clip's page)
+    needs no such words, unless they name a well-known person and nobody of the story."""
+    from .videodesk import told_from
     text = c.get("said") or f"{c.get('title') or c.get('alt') or ''} {_strip(c.get('desc') or '')}"
+    if told_from(c, post.get("urls"))[0]:
+        mine = people_of(post)
+        other = next((n for n in known_people() if n not in mine and names_person(n, text)), "")
+        if not other or any(names_person(n, text) for n in mine):
+            return True, "the story's own recording"
+        return False, f"the story's own recording, but it names {other}, nobody of the story"
     return stands_for(post, text, (c.get("aliases") or []) if c.get("source") in ("bluesky", "telegram", "kremlin") else None)
 
 
