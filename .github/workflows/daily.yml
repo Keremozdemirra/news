@@ -45,6 +45,22 @@ jobs:
         run: |
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
           scripts/ensure-tools.sh
+      # The same-event check (aidaily/sameevent.py). Its model is pinned by hash and cached; a run where this step fails posts as
+      # it did before the check and says "same-event check: off" in the log.
+      - name: Same-event model cache
+        continue-on-error: true
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/boardread/same-event
+          key: same-event-bge-small-aa8f8b06
+      - name: Same-event check tools
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          SAME_EVENT_MODEL: /home/runner/.cache/boardread/same-event
+        run: |
+          python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-same.txt
+          python3 -m aidaily.sameevent fetch
       - name: Media branch
         run: scripts/media.sh pull
       # aidaily/onrecord.py: what leaders said in official recordings, heard outside this group; a run without the file goes on without them
@@ -64,6 +80,7 @@ jobs:
           DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
           DESK_SEC_CONTACT: ${{ secrets.DESK_SEC_CONTACT }}
           PHOTO_EYE: "1"  # somebody looks at each photo before it is drawn (aidaily/photoeye.py)
+          SAME_EVENT_MODEL: /home/runner/.cache/boardread/same-event
         run: python3 -m aidaily daily
       - name: Push media
         run: scripts/media.sh push

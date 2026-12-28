@@ -27,7 +27,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import bigstory, copy, github, incidents, leaders, photometa, provenance, publicevents, rank, redact
+from . import bigstory, copy, github, incidents, leaders, photometa, provenance, publicevents, rank, redact, sameevent
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -552,6 +552,22 @@ def grave_repeat(headline, dek, earlier):
     return False
 
 
+def same_event_holds(manifest, by_url, recent):
+    """{url: [older item]} of the stories the writer model calls the same event, nothing new, as a post of the last 48 hours or
+    a story ranked above it (sameevent.py). Only stories the other rules would keep are asked about."""
+    new = []
+    for m in manifest:
+        s = by_url.get(m["url"], {})
+        mine = {"url": m["url"], "links": s.get("links", []), "headline": m["headline"]}
+        if not drop_reason(m["headline"], s, any(same_story(mine, r) for r in recent)):
+            new.append({"url": m["url"], "headline": m["headline"], "dek": s.get("dek", ""), "body": s.get("body", "")})
+    cut = now() - timedelta(hours=sameevent.HOURS)
+    earlier = [{"id": p.get("id"), "url": (p.get("urls") or [p.get("id")])[0], "headline": p["headlines"][0], "dek": p.get("dek") or "",
+                "body": p.get("body") or ""} for p, _ in posts() if p.get("headlines") and not p.get("kind") and not p.get("unrendered")
+               and p.get("status") in ("queued", "published", "web") and (_stamp(p.get("created", "")) or cut) > cut]
+    return sameevent.check(new, earlier, now(), STATE / "same-event.json")
+
+
 def pick(manifest, stories, weights):
     """Cards in rank order, minus repeats and topics the brand does not post about; a learned weight can
     lift a category a few places, never to the top on its own."""
@@ -560,6 +576,7 @@ def pick(manifest, stories, weights):
     cut = now() - timedelta(hours=GRAVE_HOURS)
     lately = [{"headline": p["headlines"][0], "dek": p.get("dek") or ""} for p, _ in posts() if p.get("headlines") and not p.get("kind")
               and p.get("status") in ("queued", "published", "web") and (_stamp(p.get("created", "")) or cut) > cut]
+    same = same_event_holds(manifest, by_url, recent)
     rows, taken, dropped, thin_rows, big_rows = [], [], [], [], []
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
@@ -571,6 +588,11 @@ def pick(manifest, stories, weights):
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
         repeat = repeat or grave_repeat(m["headline"], s.get("dek", ""), lately)
         why = drop_reason(m["headline"], s, repeat)
+        if not why:
+            # an older story of this same run counts only if it was kept itself
+            older = next((o for o in same.get(m["url"], []) if o.get("id") or o["url"] in {t["url"] for t in taken}), None)
+            if older:
+                why = f"same event ({'out as ' + older['id'] if older.get('id') else 'ranked above: ' + older['headline'][:50]})"
         if why:
             dropped.append((why, m["headline"]))
             big_rows.append((why, m["headline"], dict(s, url=m["url"])))
@@ -3811,7 +3833,7 @@ def _note_big_drops(rows):
     before = dict(got)
     for why, head_, s in rows:
         n = len(_real_newsrooms(s))
-        if why == "repeat" or not (n >= BIG_NEWSROOMS or (s.get("score") or 0) >= BIG_SCORE):
+        if why == "repeat" or why.startswith("same event") or not (n >= BIG_NEWSROOMS or (s.get("score") or 0) >= BIG_SCORE):
             continue
         url = s.get("url") or head_
         first = (got.get(url) or {}).get("first") or now().isoformat(timespec="seconds")
