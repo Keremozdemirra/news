@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-28-0023-3",
+ "batch": "2026-12-28-0023",
+ "n": 3,
+ "created": "2026-12-28T00:23:40+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Helicopter crash in eastern Nepal kills all four on board\n\nSimrik Air · World\n\nSimrik Air, a private operator, was flying from Kathmandu toward a hydropower plant in Dolakha district when it went down. The victims were the pilot, a technician and two passengers.\n\nReported by Al Jazeera; The Straits Times; CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-28-0023-3\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/nepal-helicopter-crash-kills-four-6738201",
+  "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+  "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash"
+ ],
+ "headlines": [
+  "Helicopter crash in eastern Nepal kills all four on board"
+ ],
+ "share_for": "if you work on projects in Nepal",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+ "score": 8.75,
+ "figure": "",
+ "company": "Simrik Air",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "helicopter Nepal",
+ "orgs": [
+  "Simrik Air"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Simrik Air, a private operator, was flying from Kathmandu toward a hydropower plant in Dolakha district when it went down.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The victims were the pilot, a technician and two passengers. The helicopter carried workers and construction supplies for a hydroelectric project.",
+ "supported": "f9e40a9ec945",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-27T07:18:30+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-27T08:50:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-27T12:07:11+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-27T17:59:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/nepal-helicopter-crash-kills-four-6738201",
+  "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+  "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash"
+ ],
+ "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Vyacheslav Argenberg",
+  "licence": "CC BY 4.0",
+  "file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tengboche%2C_Helicopter_in_flight%2C_Mountains_of_Nepal.jpg",
+  "title": "Tengboche, Helicopter in flight, Mountains of Nepal",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline claims a death the dek and report do not state"
+ ]
+}

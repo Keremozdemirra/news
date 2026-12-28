@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-28-0023-2",
+ "batch": "2026-12-28-0023",
+ "n": 2,
+ "created": "2026-12-28T00:23:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Tokyo Stock Exchange.JPG",
+   "credit": "Photo: EXECUTOR, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "EXECUTOR",
+    "licence": "Public domain",
+    "file": "Tokyo Stock Exchange.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange.JPG",
+    "title": "Tokyo Stock Exchange",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan stocks expected to rise again in 2027 on policy support\n\nBloomberg expects the rally to reach beyond a small group of artificial intelligence-linked shares. Easing upward pressure on bond yields is expected to help drive the gains.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-0023-2\n\nSend this on if you invest in Japanese stocks.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027"
+ ],
+ "headlines": [
+  "Japan stocks expected to rise again in 2027 on policy support"
+ ],
+ "cover": "Japan stocks expected to rise again in 2027",
+ "share_for": "if you invest in Japanese stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Tokyo Stock Exchange.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Tokyo Stock Exchange.JPG",
+ "score": 8.2,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tokyo Stock Exchange",
+ "orgs": [],
+ "venue": "Tokyo Stock Exchange",
+ "logo_names": [],
+ "dek": "Bloomberg expects the rally to reach beyond a small group of artificial intelligence-linked shares.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Easing upward pressure on bond yields is expected to help drive the gains.",
+ "supported": "ecd97904ca84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-27T23:44:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027"
+ ],
+ "credit": "Photo: EXECUTOR, Public domain, via Wikimedia Commons",
+ "credit_file": "Tokyo Stock Exchange.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "EXECUTOR",
+  "licence": "Public domain",
+  "file": "Tokyo Stock Exchange.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange.JPG",
+  "title": "Tokyo Stock Exchange",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T00:23:40+00:00",
+ "story": ""
+}

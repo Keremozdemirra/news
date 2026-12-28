@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-28-0025-1",
+ "batch": "2026-12-28-0025",
+ "n": 1,
+ "created": "2026-12-28T00:25:00+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Beau Greaves beats Jack Drayton 4-2, first woman in PDC World last 16\n\nPDC World Darts Championship, Beau Greaves · Sport\n\nGreaves finished the match on double four at Alexandra Palace, her third win of the event, which is a first for a woman.\n\nReported by The Guardian; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-28-0025-1\n\nSend this on if you follow the PDC World Championship.\n\n#beaugreaves #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+  "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+  "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton"
+ ],
+ "headlines": [
+  "Beau Greaves beats Jack Drayton 4-2, first woman in PDC World last 16"
+ ],
+ "cover": "Greaves beats Drayton 4-2, first woman in last 16",
+ "share_for": "if you follow the PDC World Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Beau Greaves in 2026.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Beau Greaves in 2026.jpg",
+ "score": 8.941,
+ "figure": "4-2",
+ "company": "PDC World Darts Championship",
+ "ticker": null,
+ "person": "Beau Greaves",
+ "person_role": "English darts player, PDC Women's Series",
+ "image_query": "Alexandra Palace",
+ "orgs": [],
+ "venue": "Alexandra Palace",
+ "logo_names": [],
+ "dek": "Greaves finished the match on double four at Alexandra Palace, her third win of the event, which is a first for a woman.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9cb00318a1c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-27T23:05:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-27T23:25:57+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-27T23:45:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 67,
+    "s": "16",
+    "quote": "… makes history as first woman to reach PDC World Championship last 16.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+  "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+  "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton"
+ ],
+ "credit": "Photo: Oche180, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Beau Greaves in 2026.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Oche180",
+  "licence": "CC BY 4.0",
+  "file": "Beau Greaves in 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Beau_Greaves_in_2026.jpg",
+  "title": "Beau Greaves in 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

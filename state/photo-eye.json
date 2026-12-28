@@ -1,53 +1,5 @@
 {
  "cache": {
-  "1042f40e14007bcaf53a": {
-   "ok": true,
-   "why": "Official portrait of Ursula von der Leyen, the named subject, per the file title.",
-   "file": "Official Portrait of Ursula von der Leyen (cropped 3).jpg",
-   "at": "2026-12-14T06:20:02+00:00"
-  },
-  "90469cef9b8b2617037d": {
-   "ok": true,
-   "why": "Close-up smiling portrait of a woman in white blouse, file titled as von der Leyen's official portrait",
-   "file": "Official Portrait of Ursula von der Leyen (cropped).jpg",
-   "at": "2026-12-14T06:20:08+00:00"
-  },
-  "468dfdc699454b0df3f5": {
-   "ok": true,
-   "why": "Portrait of a smiling woman in a pink blazer; file title names von der Leyen, the story's subject.",
-   "file": "Ursula von der Leyen 2024 (3x4 cropped).jpg",
-   "at": "2026-12-14T06:20:15+00:00"
-  },
-  "fa4c26fc63553ebd95d6": {
-   "ok": true,
-   "why": "Plain studio portrait, file title identifies Ursula von der Leyen, who is named in the story.",
-   "file": "Ursula von der Leyen 2024 v2 (cropped).jpg",
-   "at": "2026-12-14T06:20:21+00:00"
-  },
-  "d89d246eb3139860206a": {
-   "ok": false,
-   "why": "Distant office buildings across a marsh; mostly water and grass, generic stand-in for a tech outage.",
-   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
-   "at": "2026-12-14T06:41:16+00:00"
-  },
-  "2f7b379399361df938a1": {
-   "ok": false,
-   "why": "Sydney Opera House at sunset; story is about antisemitism and Bondi shootings, so it is a generic stand-in.",
-   "file": "Sunset over the Sydney Opera House.jpg",
-   "at": "2026-12-14T06:41:24+00:00"
-  },
-  "caa7ae25d962d5f096dc": {
-   "ok": false,
-   "why": "Sydney Opera House and bridge under cloudy sky; story is about Bondi shootings, not this landmark.",
-   "file": "Sydney - Opera House & Bridge 10 (4028518339).jpg",
-   "at": "2026-12-14T06:41:27+00:00"
-  },
-  "fc67dfe06912ced7803c": {
-   "ok": false,
-   "why": "Sydney Opera House and harbour scene; story is about Bondi shootings and antisemitism, so it's a generic stand-in.",
-   "file": "Sydney - Opera House & Bridge 11 (4028511627).jpg",
-   "at": "2026-12-14T06:41:30+00:00"
-  },
   "4f877395bed1c6b76945": {
    "ok": false,
    "why": "Sydney Opera House and Harbour Bridge, a generic landmark unrelated to Bondi shootings or antisemitism.",
@@ -8999,6 +8951,54 @@
    "why": "Smiling man in navy suit wearing a medal; file title names Tiger Woods, the story's subject.",
    "file": "2025 Tiger Woods (cropped).jpg",
    "at": "2026-12-27T23:13:35+00:00"
+  },
+  "ed3fa0f878d3011cbf6b": {
+   "ok": true,
+   "why": "Red-and-white AS350 helicopter flying in Nepal's mountains, matching a Nepal helicopter crash story.",
+   "file": "Tengboche, Helicopter in flight, Mountains of Nepal.jpg",
+   "at": "2026-12-28T00:22:22+00:00"
+  },
+  "371fdc5f78776902ccbe": {
+   "ok": false,
+   "why": "Old museum display of a trading-floor direct line telephone; reader wouldn't connect it to the stock outlook.",
+   "file": "Artefacts at Tokyo Stock Exchange (18617).jpg",
+   "at": "2026-12-28T00:22:31+00:00"
+  },
+  "ac52d110d85616000887": {
+   "ok": false,
+   "why": "Bronze statue 'Commerce' with a plaque; a reader wouldn't see its link to stock story.",
+   "file": "Artefacts at Tokyo Stock Exchange (21300).jpg",
+   "at": "2026-12-28T00:22:46+00:00"
+  },
+  "e7f5eed7c385bb776c45": {
+   "ok": false,
+   "why": "Old museum artefact, a vintage telephone headset device, with no clear link to current stock market news.",
+   "file": "Artefacts at Tokyo Stock Exchange (13374).jpg",
+   "at": "2026-12-28T00:22:51+00:00"
+  },
+  "ec23147df548a732ecb7": {
+   "ok": false,
+   "why": "Old bound Tokyo Stock Exchange reports on a shelf; archival artefacts, not relevant to a current market story.",
+   "file": "Artefacts at Tokyo Stock Exchange (16591).jpg",
+   "at": "2026-12-28T00:22:56+00:00"
+  },
+  "79f00396874eba2e7a3b": {
+   "ok": false,
+   "why": "Museum display of old seals and documents at the exchange; a detail, not a market story image.",
+   "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+   "at": "2026-12-28T00:23:01+00:00"
+  },
+  "10b4acd800c4a3eda7a5": {
+   "ok": true,
+   "why": "Tokyo Stock Exchange main building with JPX sign, clearly visible in daylight.",
+   "file": "Tokyo Stock Exchange.JPG",
+   "at": "2026-12-28T00:23:05+00:00"
+  },
+  "eb971cda2146eb04cca7": {
+   "ok": true,
+   "why": "Darts player in PDC-branded jersey at a press backdrop; file title identifies Beau Greaves, the story's subject.",
+   "file": "Beau Greaves in 2026.jpg",
+   "at": "2026-12-28T00:24:49+00:00"
   }
  },
  "days": {
@@ -9090,6 +9090,11 @@
   "2026-12-27": {
    "calls": 41,
    "refused": 17,
+   "error": 0
+  },
+  "2026-12-28": {
+   "calls": 8,
+   "refused": 5,
    "error": 0
   }
  }
