@@ -130,7 +130,7 @@ def silent_platforms(rows, t):
 def facebook_plan(rows, t):
     """The Page under its daily minimum (facebook_daily_min, counted from midnight UTC) FACEBOOK_DUE_HOURS after
     each of facebook_floor_hours, until the day ends; a known cooldown explains it."""
-    # one post per floor hour, each FACEBOOK_DUE_HOURS after its hour (facebook_floor_hours [10, 15]: one by 14:00, two by 19:00)
+    # one post per floor hour, each FACEBOOK_DUE_HOURS after its hour (facebook_floor_hours [12, 17]: one by 16:00, two by 21:00)
     due_hours = [h + FACEBOOK_DUE_HOURS for h in desk.facebook_floor_hours()][:desk.CONFIG.get("facebook_daily_min", 0)]
     want = sum(1 for h in due_hours if t.hour >= h)
     if not want or _cooling("facebook"):

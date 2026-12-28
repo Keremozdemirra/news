@@ -30,7 +30,9 @@ from . import qa, videogate
 STRATEGY = "SS_PERFORMANCE"
 MONTH_CAP = 240  # the monthly cap checked here (no official Meta source found for it; the ramp below is the real brake)
 START_PER_DAY = 2
-WINDOW = (6, 23)  # UTC hours the lane posts in
+# UTC hours the lane posts in: 06:00 to 19:00 in New York in winter. From 06:00 UTC, the start until 28 Dec 2026, 24 of
+# 62 Reels in 14 days went up before 11:00 UTC, while the US was asleep.
+WINDOW = (11, 24)
 MIN_GAP_MINUTES = 90
 PROBE_DAYS = 7  # in normal mode, one Reel a week is tried as a trial again
 MAX_BUILD_TRIES = 3  # stories tried in one tick

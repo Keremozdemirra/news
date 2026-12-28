@@ -10,6 +10,7 @@ from aidaily import trialreel as TR
 from aidaily import videogate
 
 UTC = timezone.utc
+WINDOW = TR.WINDOW  # the lane's real hours; the other tests run on a fixed early window, so their clock reads do not move with it
 
 
 def at(h, m=0, day=8, month=12):
@@ -25,7 +26,7 @@ class Env(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         from aidaily import metaguard
         self.patches = [mock.patch.object(metaguard, "blocked_until", return_value=None), mock.patch.object(metaguard, "ig_over_cap", return_value=False),
-                        mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(desk, "growth", return_value=True),
+                        mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(TR, "WINDOW", (6, 23)), mock.patch.object(desk, "growth", return_value=True),
                         mock.patch.object(desk, "paused", return_value=False), mock.patch.object(desk, "cooldown_until", return_value=None),
                         mock.patch.object(videogate, "check", return_value=[])]  # the fake mp4s here are not videos: the gate has its own tests (test_videogate.py)
         for p in self.patches:
@@ -87,6 +88,24 @@ class Limits(Env):
 def post(pid, topic="Business", hours_ago=2, score=5, **kw):
     return dict({"id": pid, "status": "published", "topic": topic, "headlines": [f"Headline {pid}"], "caption": f"Caption {pid} #a #b #c",
                  "published": (at(12) - timedelta(hours=hours_ago)).isoformat(timespec="seconds"), "score": score}, **kw)
+
+
+class UsHours(Env):
+    def setUp(self):
+        super().setUp()
+        p = mock.patch.object(TR, "WINDOW", WINDOW)
+        p.start()
+        self.addCleanup(p.stop)
+        self.state()
+
+    def test_nothing_goes_up_while_new_york_sleeps(self):
+        self.assertFalse(TR.due(at(6, 30))[0])                        # 01:30 in New York
+        self.assertFalse(TR.due(at(10, 55))[0])
+        self.assertTrue(TR.due(at(11, 5))[0])                         # 06:05
+        self.assertTrue(TR.due(at(23, 30))[0])                        # 18:30
+
+    def test_a_full_day_of_slots_still_keeps_the_minimum_gap(self):
+        self.assertGreaterEqual((WINDOW[1] - WINDOW[0]) * 60 / TR.ceiling(), TR.MIN_GAP_MINUTES)
 
 
 class Ramp(Env):

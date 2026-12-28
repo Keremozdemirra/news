@@ -144,7 +144,8 @@ class FacebookHours(Base):
             return desk.facebook_owed(), desk.facebook_needs_web(), desk.facebook_min_score_now()
 
     def test_the_config_spreads_the_two_posts(self):
-        self.assertEqual(REAL["facebook_floor_hours"], [10, 15])
+        self.assertEqual(REAL["facebook_floor_hours"], [12, 17])
+        self.assertTrue(all(h >= 11 for h in REAL["facebook_floor_hours"]))  # 11:00 UTC is 06:00 in New York
         self.assertNotIn("facebook_floor_hour", REAL)
         self.assertEqual(REAL["facebook_daily_min"], 2)
 
