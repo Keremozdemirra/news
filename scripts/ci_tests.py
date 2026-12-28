@@ -1,6 +1,13 @@
-"""Run one CI shard of the test suite: every Nth test, so the slow render tests spread over the shards.
+"""Run one CI shard of the test suite. Shards are cut by measured time, so they end at about the same moment.
 
     python3 scripts/ci_tests.py SHARD COUNT [--local]
+    python3 scripts/ci_tests.py SHARD COUNT --list                   the ids of that shard's tests, nothing run
+    python3 scripts/ci_tests.py --times LOG > tests/shard_times.json   new timings from a CI log (gh run view ID --log)
+
+A test class is kept whole (its setUpClass runs once) and tests keep discovery order inside a shard. Every class goes,
+slowest first, to the shard with the least time so far, by the seconds in tests/shard_times.json. A class the file
+does not know counts as the file's average per test: it still runs, in one shard, and the balance is a little off
+until the file is refreshed.
 
 Fails when a test skips because a tool is missing (ffmpeg, Chrome, Pillow, Playwright, node): CI installs them all,
 so such a skip means the install broke and the tests it guards would otherwise pass without running. --local (check.sh,
@@ -16,15 +23,83 @@ growth.threads_reply_line was on), a changed working directory, a changed os.env
 (a path, a number, a string, a function) that a test replaced and did not put back. Files git ignores are not counted.
 """
 import hashlib
+import json
 import os
 import re
 import subprocess
 import sys
+import time
 import types
 import unittest
 from pathlib import Path
 
 MISSING_TOOL = re.compile(r"not installed|needs (ffmpeg|chrome)|no chrome|no browser|ffmpeg draws", re.I)
+
+
+TIMES = Path(__file__).resolve().parent.parent / "tests" / "shard_times.json"
+DEFAULT_SECONDS = 0.2  # one test's time when there are no timings at all
+
+
+def unit(test):
+    """What moves between shards as one piece: a test class, or the one entry of a module that would not import."""
+    cls = type(test)
+    return test.id() if cls.__module__ == "unittest.loader" else f"{cls.__module__}.{cls.__qualname__}"
+
+
+def load_times(path=TIMES):
+    """{unit: [seconds, tests]}, or {} without the file."""
+    try:
+        return json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def shards(tests, count, times):
+    """The tests cut into `count` lists by time. Every test lands in exactly one of them."""
+    units = {}
+    for t in tests:
+        units.setdefault(unit(t), []).append(t)
+    known = sum(n for _, n in times.values())
+    each = sum(sec for sec, _ in times.values()) / known if known else DEFAULT_SECONDS
+
+    def seconds(name):
+        sec, n = times.get(name, (0.0, 0))
+        return sec * len(units[name]) / n if n else each * len(units[name])
+
+    load, home = [0.0] * count, {}
+    for name in sorted(units, key=lambda u: (-seconds(u), u)):
+        i = min(range(count), key=lambda k: (load[k], k))
+        home[name], load[i] = i, load[i] + seconds(name)
+    return [[t for t in tests if home[unit(t)] == i] for i in range(count)]
+
+
+def discovered(root):
+    sys.path.insert(0, str(root))
+    return list(flatten(unittest.defaultTestLoader.discover(str(root / "tests"), top_level_dir=str(root / "tests"))))
+
+
+class Timed(unittest.TextTestResult):
+    """Seconds per unit. The clock runs from one test's end to the next, so class and module fixtures count too."""
+
+    def startTestRun(self):
+        super().startTestRun()
+        self.times, self.mark = {}, time.monotonic()
+
+    def stopTest(self, test):
+        super().stopTest(test)
+        now = time.monotonic()
+        sec, n = self.times.get(unit(test), (0.0, 0))
+        self.times[unit(test)], self.mark = (round(sec + now - self.mark, 3), n + 1), now
+
+
+def times_from_log(text):
+    """The timings file from the "shard-times:" lines of one run's log."""
+    out = {}
+    for line in text.splitlines():
+        _, found, body = line.partition("shard-times: ")
+        if found and body.startswith("{"):
+            out.update(json.loads(body))
+    return "{\n" + ",\n".join(f" {json.dumps(k)}: [{round(v[0], 2)}, {v[1]}]" for k, v in sorted(out.items())) + "\n}\n"
 
 
 def flatten(suite):
@@ -109,12 +184,11 @@ def env_leaks(before, after):
 
 def main(shard, count, local=False):
     root = Path(__file__).resolve().parent.parent
-    sys.path.insert(0, str(root))
-    tests = list(flatten(unittest.defaultTestLoader.discover(str(root / "tests"), top_level_dir=str(root / "tests"))))
-    mine = unittest.TestSuite(t for i, t in enumerate(tests) if i % count == shard)
+    mine = unittest.TestSuite(shards(discovered(root), count, load_times())[shard])
     # taken after discovery: importing a test module may set a default on purpose (DESK_SITE_OFFLINE), and that is no test's leak
     tree0, cwd0, env0, globals0 = tree_state(root), os.getcwd(), dict(os.environ), globals_state()
-    result = unittest.TextTestRunner(verbosity=1).run(mine)
+    result = unittest.TextTestRunner(verbosity=1, resultclass=Timed).run(mine)
+    print(f"shard-times: {json.dumps(result.times)}", flush=True)
     for test, why in result.skipped:
         print(f"skipped: {test.id()}: {why}")
     broken = [] if local else [(t, why) for t, why in result.skipped if MISSING_TOOL.search(why)]
@@ -138,4 +212,11 @@ def main(shard, count, local=False):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--times":
+        sys.stdout.write(times_from_log(Path(sys.argv[2]).read_text()))
+        sys.exit(0)
+    if "--list" in sys.argv[3:]:
+        for t in shards(discovered(TIMES.parent.parent), int(sys.argv[2]), load_times())[int(sys.argv[1])]:
+            print(t.id())
+        sys.exit(0)
     sys.exit(main(int(sys.argv[1]), int(sys.argv[2]), local="--local" in sys.argv[3:]))

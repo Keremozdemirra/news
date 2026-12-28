@@ -19,7 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     # The render and video tests take most of the time; four shards keep each job well inside its ten
-    # minutes (with three, one was cut off at the limit twice on 22 Dec 2026, its 1,614 tests passed).
+    # minutes (with three, one was cut off at the limit twice on 22 Dec 2026, its 1,614 tests passed). The shards
+    # are cut by measured time (scripts/ci_tests.py, tests/shard_times.json).
     strategy:
       fail-fast: false
       matrix:
