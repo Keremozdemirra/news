@@ -1,23 +1,5 @@
 {
  "cache": {
-  "df25a5bc3536ffe9f425": {
-   "ok": true,
-   "why": "A Walmart sign on a pole, the company named in the story.",
-   "file": "Walmart sign - Quincy, FL.jpg",
-   "at": "2026-12-14T11:32:37+00:00"
-  },
-  "cb5e845c0af347092b2e": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with an Energy Union banner on its facade.",
-   "file": "Berlaymont building 2015.jpg",
-   "at": "2026-12-14T12:05:22+00:00"
-  },
-  "642e44d186629104ab37": {
-   "ok": true,
-   "why": "Goldman Sachs Tower, the company's own building in Jersey City, shown clearly.",
-   "file": "Goldman Sachs Tower (55191897465).jpg",
-   "at": "2026-12-14T12:05:30+00:00"
-  },
   "d61cd24b8e639ce23ef8": {
    "ok": false,
    "why": "Commemorative CIA 65th anniversary medallion in NYSE Euronext box; a 2012 keepsake, not listings news.",
@@ -8999,6 +8981,24 @@
    "why": "Official portrait of a suited man, file title identifies Vladimir Putin, the named subject.",
    "file": "Vladimir Putin - 2012.jpg",
    "at": "2026-12-28T18:34:34+00:00"
+  },
+  "a0b58b798521bc3e1baf": {
+   "ok": true,
+   "why": "Portrait of a man in dark suit and tie, file title names Vladimir Putin, the story's subject",
+   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "at": "2026-12-28T18:43:37+00:00"
+  },
+  "1433267cab077691d265": {
+   "ok": true,
+   "why": "Close portrait of a man in a checked shirt; file title names Putin, the story's subject.",
+   "file": "Vladimir Putin official photo 03.jpg",
+   "at": "2026-12-28T18:44:10+00:00"
+  },
+  "556c05dcd5b9bbe4c56c": {
+   "ok": true,
+   "why": "Close portrait of a man in dark suit and tie, file titled Vladimir Putin, the story's subject.",
+   "file": "Vladimir Putin 2 September 2026.jpg",
+   "at": "2026-12-28T18:44:15+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 51,
+   "calls": 54,
    "refused": 23,
    "error": 0
   }

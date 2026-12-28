@@ -772,5 +772,136 @@
     }
    ]
   }
+ },
+ "2026-12-28-1835-1": {
+  "file": "2026-12-28-1841-trial-2026-12-28-1835-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-28T18:47:22+00:00",
+  "design": "d-556e5726dd",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 18.14,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 5.65,
+    "parts": {
+     "importance": 1.52,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.53,
+     "audience": 1.6
+    },
+    "threshold": 3.5,
+    "left": 7,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: kremlin.ru, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: kremlin.ru, CC BY 4.0, via Wikimedia Commons. Edited | Photo: The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.22,
+     0
+    ],
+    [
+     2.22,
+     4.43,
+     1
+    ],
+    [
+     4.43,
+     7.47,
+     6
+    ],
+    [
+     7.47,
+     9.51,
+     4
+    ],
+    [
+     9.51,
+     11.64,
+     5
+    ],
+    [
+     11.64,
+     14.55,
+     2
+    ],
+    [
+     14.55,
+     18.14,
+     3
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "card:(65.0, 27.0, 'Finland')",
+    "photo:pic4.jpg",
+    "photo:pic5.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Vladimir Putin official photo 02.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Vladimir Putin official photo 03.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Vladimir Putin 2 September 2026.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Vladimir Putin - 2012.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
