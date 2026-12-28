@@ -173,6 +173,21 @@ class Choice(Tmp):
             with mock.patch.object(SH, "urgent", return_value=True):
                 self.assertEqual(SH.due(), (True, ""))
 
+    def test_a_newer_bigger_story_on_the_same_subject_replaces_the_older(self):
+        from datetime import timedelta
+        self.good("old", headlines=["Trump says Cuba is building more drones and missiles"], score=9.0, person="Donald Trump",
+                  published=(desk.now() - timedelta(hours=3)).isoformat())
+        self.assertEqual([p["id"] for p in SH.candidates()], ["old"])
+        self.good("new", headlines=["Trump says US launched precision strike on military sites in Cuba"], score=10.9, photo_file="", person="Donald Trump",
+                  published=(desk.now() - timedelta(hours=1)).isoformat())
+        self.assertNotIn("old", [p["id"] for p in SH.candidates()])
+
+    def test_a_title_keeps_who_said_it_and_when(self):
+        whole = "Netanyahu says he ordered Iran strike before Eisenkot took office"
+        self.assertEqual(SH.title({"headlines": [whole]}), whole)
+        self.assertTrue(SH.drops_meaning("Nvidia hid a second affair", "Nvidia hid a second affair, NYT says"))
+        self.assertFalse(SH.drops_meaning("Pentagon releases cyber strategy", "Pentagon releases cyber strategy to embed contractors"))
+
     def test_the_company_of_the_story_is_never_its_place(self):
         from aidaily import autoshort as AS
         with mock.patch.object(AS, "place_coords", side_effect=lambda n: (3.5, -73.0, n)):

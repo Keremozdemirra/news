@@ -3078,7 +3078,9 @@ def _close_rows(m, today, every=False, max_days=10, max_trading=None):
     if dfr.get("value") is not None and dfr.get("since"):
         since = date.fromisoformat(dfr["since"])
         when = "today" if since == today else f"since {since.strftime('%-d %b' if since.year == today.year else '%-d %b %Y')}"
-        re_rows.insert(0, ("ECB deposit rate", f"{dfr['value']:.2f}%", "set" if since == today else "unchanged", when))
+        if since > today:  # announced, not yet in force: "unchanged since 23 Dec" stood on the closes of 17, 18 and 21 Dec 2026
+            when = when.replace("since", "from", 1)
+        re_rows.insert(0, ("ECB deposit rate", f"{dfr['value']:.2f}%", "set" if since >= today else "unchanged", when))
         re_keys.insert(0, "dfr")
     return fx, fx_keys, re_rows, re_keys
 
