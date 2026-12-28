@@ -194,6 +194,8 @@ class Wordmark(unittest.TestCase):
     def test_under_the_words_when_the_head_fills_both_corners(self):
         with mock.patch("aidaily.focus.detect_face", return_value=(.5, .26, .75)), mock.patch.object(N, "luminance", return_value=.5):
             self.assertEqual(N.mark_place("x.png")[2], N.MARK_BELOW)
+        with mock.patch("aidaily.focus.detect_face", return_value=None), mock.patch.object(N, "luminance", side_effect=lambda p, box, q=.5: q):
+            self.assertEqual(N.mark_place("x.png")[2], N.MARK_BELOW)   # lettering behind both corners
         with mock.patch("aidaily.focus.detect_face", return_value=(.75, .3, .25)), mock.patch.object(N, "luminance", return_value=.01):
             self.assertEqual(N.mark_place("x.png"), (N.LEFT, "#fff", N.WORDMARK_TOP))
 

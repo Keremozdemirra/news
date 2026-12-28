@@ -70,7 +70,19 @@ def chrome(args, out=None, timeout=60, tries=2):
             raise subprocess.CalledProcessError(r.returncode, [CHROME, *args], r.stdout, r.stderr)
 
 
+INK = "<!--ink-->"  # a still cover whose wordmark takes its ink from what lies under it
+
+
+def prepared(html_text, h):
+    """The page as it is drawn and measured. A cover is inked here, when it is rendered, so building its HTML starts no browser."""
+    if INK not in html_text:
+        return html_text
+    from . import cards
+    return cards.inked(html_text.replace(INK, ""), h)
+
+
 def shoot(html_text, png, w, h):
+    html_text = prepared(html_text, h)
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html_text)
     try:

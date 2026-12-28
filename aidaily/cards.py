@@ -25,6 +25,7 @@ data-fill, data-col, data-steps, data-grow and data-even (the headline fit, feed
 c-meta (the label and the wordmark), c-head (the headline), c-foot (the credit) and c-chips (logos and figure), which
 cardvideo.py shows one at a time as the layers of a video.
 """
+import functools
 import re
 import urllib.parse
 from pathlib import Path
@@ -55,6 +56,7 @@ h1[data-even]{{text-wrap:pretty}}
 .fdrow{{height:16px;flex:none;margin:0!important}}.fdrow>*{{display:none!important}}
 .fdrow.fdkeep{{height:auto;margin-top:24px!important}}.fdrow.fdkeep>*{{display:block!important}}
 .fdrow .cr.fdcr{{flex:1;color:#a8a8a8;font:500 22px/1.32 {SANS}}}.fdsite{{flex:none;color:#d6d6d6;font:500 22px/1.32 {SANS};white-space:nowrap}}
+.fdmarked{{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:20px}}.fdmarked .fdtop{{margin:0}}
 .fdmark{{position:absolute;color:{TEXT};font:800 52px/1 {SANS};letter-spacing:-0.03em;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
 """
 
@@ -394,14 +396,15 @@ def _even_top(path):
 
 
 MARK_TAG = '<div class="fdmark c-meta" data-text style="'
-FADE_UNDER_MARK = ('<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:240px;background:linear-gradient(to bottom,'
-                   'rgba(0,0,0,.72),rgba(0,0,0,.6) 45%,rgba(0,0,0,0))"></div>')
+LABEL_TAG = '<div class="fdtop c-meta" data-text>'
 
 
+@functools.lru_cache(maxsize=32)
 def inked(html_text, height):
     """The page with its wordmark in near-black or white, whichever reads on what lies under it: the page is drawn once without
-    the mark and that corner measured, so every layout is judged by what the reader will see. No shade is laid under the mark."""
-    import tempfile
+    the mark and that corner measured. No shade is laid under it. A corner with lettering or strong contrast in it takes no
+    wordmark: it goes to the right of the label line, on the shade the words already stand on."""
+    import re, tempfile
     from . import newsshort as N, render
     if MARK_TAG not in html_text:
         return html_text
@@ -410,16 +413,16 @@ def inked(html_text, height):
         try:
             render.shoot(html_text.replace(MARK_TAG, MARK_TAG + "visibility:hidden;"), png, W, height)
             x0, y0, x1, y1 = WORDMARK
-            box = (x0 / W, y0 / height, x1 / W, y1 / height)
-            low, lum, high = (N.luminance(png, box, q) for q in (0.1, 0.5, 0.9))
+            ink, calm = N.corner(png, (x0 / W, y0 / height, x1 / W, y1 / height))
         except Exception:  # noqa: BLE001  no browser or no picture: the mark stays white, and the gate still judges the card
             return html_text
-    ink = TEXT if N.ink_on(lum) == "#fff" else N.NEAR_BLACK
-    worst = 1.05 / (high + 0.05) if ink == TEXT else (low + 0.05) / (0.0056 + 0.05)
-    if worst < 3.0:  # a busy corner neither ink reads on: a short even fade from the top edge, the full width, never a spot
-        ink = TEXT
-        html_text = html_text.replace(MARK_TAG, FADE_UNDER_MARK + MARK_TAG, 1)
-    return html_text.replace(MARK_TAG, MARK_TAG + f"color:{ink};text-shadow:none;")
+    label = re.search(re.escape(LABEL_TAG) + r"[^<]*</div>", html_text)
+    mark = re.search(re.escape(MARK_TAG) + r'[^<]*?">([^<]*)</div>', html_text)
+    if not calm and label and mark:
+        row = ('<div class="fdmarked">' + label.group(0)
+               + f'<div class="fdmark c-meta" data-text style="position:static;flex:none">{mark.group(1)}</div></div>')
+        return html_text.replace(mark.group(0), "").replace(label.group(0), row)
+    return html_text.replace(MARK_TAG, MARK_TAG + f"color:{TEXT if ink == '#fff' else N.NEAR_BLACK};text-shadow:none;")
 
 
 def _subject_logo(story, a, title):
@@ -1122,9 +1125,10 @@ def _cover(story, layout="photo", height=H, motion=False):
 
 
 def cover(story, layout="photo", height=H, motion=False):
-    """The feed cover (_cover), its wordmark inked for what lies under it; a video's overlay keeps it white."""
+    """The feed cover (_cover); a still one is marked to have its wordmark inked when drawn, a video's overlay keeps it white."""
     html_text = _cover(story, layout, height, motion)
-    return html_text if motion or not html_text else inked(html_text, height)
+    from . import render
+    return html_text if motion or not html_text else html_text + render.INK
 
 
 def visual(story, layout):

@@ -116,7 +116,7 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
                 + f'<span class="fdsite" data-text style="font-size:26px">{T.e(T.domain())}</span></div>')
     inner = ((pic or f'<div style="position:absolute;inset:0;background:#0a0a0b"></div>') + RC._fade("lower") + logo_html + RC._mark()
              + RC._col("lower", body) + foot)
-    return cards.inked(cards.page(inner, H, "#0a0a0b"), H)
+    return cards.page(inner, H, "#0a0a0b") + R.INK
 
 
 COVER_STEPS = "116:2,104:3,92:3,84:4,72:4,60:5"   # the claim's sizes in the 760 px column (Libre Franklin 800), each with the lines it may take

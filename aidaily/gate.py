@@ -141,6 +141,7 @@ def measure(html, fmt):
 
 def _measure(html, fmt):
     w, h = size(fmt)
+    html = R.prepared(html, h)
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "g.html"
         f.write_text(html.replace("</body>", MEASURE, 1) if "</body>" in html else html + MEASURE)

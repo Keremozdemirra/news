@@ -475,9 +475,18 @@ def ink_on(lum):
     return NEAR_BLACK if (lum + 0.05) / (0.0056 + 0.05) > 1.05 / (lum + 0.05) else "#fff"
 
 
+def corner(path, box):
+    """(ink, calm) for the wordmark on this part of a picture: calm when one even ground lies there and the ink reads on it.
+    Lettering on a sponsor wall or a lit facade is not calm, whatever its average."""
+    low, mid, high = (luminance(path, box, q) for q in (0.1, 0.5, 0.9))
+    ink = ink_on(mid)
+    worst = 1.05 / (high + 0.05) if ink == "#fff" else (low + 0.05) / (0.0056 + 0.05)
+    return ink, worst >= 3.0 and (high + 0.05) / (low + 0.05) <= 2.2
+
+
 def mark_place(frame, person=True, left=LEFT, right=W - LEFT - MARK_W, y=None, below=MARK_BELOW):
     """(x, ink, y) of the wordmark on a 1080x1920 picture: the top left corner, the top right one when the head is in the left, and
-    under the words (`below`) when the head fills both: it never lies on hair or a forehead."""
+    under the words (`below`) when neither is free and calm: it never lies on hair, a forehead or lettering."""
     from . import focus
     y = WORDMARK_TOP if y is None else y
     head = None
@@ -490,10 +499,13 @@ def mark_place(frame, person=True, left=LEFT, right=W - LEFT - MARK_W, y=None, b
         if not head:
             return 0
         return (max(0, min(x + MARK_W, head[2]) - max(x, head[0])) * max(0, min(y + 60, head[3]) - max(y, head[1])))
-    x = min((left, right), key=covered)
-    if covered(x) > 0.05 * MARK_W * 60:
-        x, y = left, below
-    return x, ink_on(luminance(frame, (x / W, y / H, (x + MARK_W) / W, (y + 60) / H))), y
+    for x in sorted((left, right), key=covered):
+        if covered(x) > 0.05 * MARK_W * 60:
+            break
+        ink, calm = corner(frame, (x / W, y / H, (x + MARK_W) / W, (y + 60) / H))
+        if calm:
+            return x, ink, y
+    return left, "#fff", below   # on the shade under the words
 
 
 def frame_of(pic, dest):
