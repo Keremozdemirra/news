@@ -177,7 +177,7 @@ def candidates(st, now):
     from . import autoshort, shorts, videodesk
     used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
     aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
-    by_id = {p["id"]: p for p, _ in desk.posts()}
+    by_id = {p["id"]: p for p, _ in desk.posts() if not autoshort.refused(p["id"])}
     first = [by_id[i] for i in autoshort.uploaded_shorts() if i in by_id and i not in used and i not in aside and by_id[i].get("headlines")
              and not on_ig_feed(by_id[i])]
     out = list(first)
@@ -235,7 +235,7 @@ def with_credits(cap, info):
 def build(now=None, out=None, post=None, narrate=None):
     """Build the next story's video into media/<id>/reel.mp4 (or `out`) and record it as pending. Returns the pending record or None.
     `post` (a post dict) builds that story instead of picking one: the local samples."""
-    from . import autoshort, narration
+    from . import autoshort, entities, narration
     now = now or desk.now()
     st = _state()
     if st.get("pending") and not st["pending"].get("attempted"):
@@ -277,6 +277,7 @@ def build(now=None, out=None, post=None, narrate=None):
             # a Short's video had its look before upload; one built here has had none
             why = qa.judge_video(p, dest, cap) if fresh and post is None else ""
             if why:
+                autoshort.refuse(p["id"], why)  # out of both lanes for a day
                 raise ValueError(f"qa gate: {why}")
             if fresh and not out:
                 autoshort.register(p["id"], f"{rid}/reel.mp4", info)
@@ -288,6 +289,9 @@ def build(now=None, out=None, post=None, narrate=None):
         except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
             if post is not None:
                 raise
+            if entities.unfinished(e):
+                print(f"trial: {p['id']} waits: the picture lookups ran out of time")
+                break
             failed = True
             st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
@@ -333,6 +337,12 @@ def send(client=None, now=None):
     rec = st.get("pending")
     if not desk.growth("trial_reels") or desk.paused() or not rec or rec.get("attempted"):
         print("trial: nothing to send")
+        return None
+    from . import autoshort
+    if why := autoshort.refused(rec["post"]):  # refused as a Short after this Reel was built
+        print(f"trial: {rec['post']} is dropped, its video was refused: {why[:120]}")
+        st["pending"] = None
+        _save(st)
         return None
     if desk.cooldown_until():
         print("trial: Instagram cooldown, not sent")

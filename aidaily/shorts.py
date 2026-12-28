@@ -211,19 +211,6 @@ def narrator(folder, narrate=None, voice_id=None, post=None):
     return voice.Narrator(folder, key, vid, name=name)
 
 
-MAP_FAULT = re.compile(r"\bmap\b", re.I)
-OTHER_FAULT = re.compile(r"\b(?:face|person|portrait|photo\w*|picture|logo|footage|clip|headline|caption|quote|figure|number|text)\b", re.I)
-
-
-def only_the_map(reasons):
-    """True when every fault the judge named is about the map and about nothing else in the video."""
-    return bool(reasons) and all(MAP_FAULT.search(r) and not OTHER_FAULT.search(r) for r in reasons)
-
-
-class MapRefused(ValueError):
-    """The judge refused the video for its map: the next run builds the story without one, and nothing counts as failed."""
-
-
 class PostRefused(ValueError):
     """This story cannot be this Short (no fitting photo, licence, too little copy). Unlike a render or tool failure it
     says nothing about the structure: run() sets the story aside for the day and tries the next one, and does not count
@@ -633,6 +620,7 @@ def _check_report_clip(post, info):
 
 def candidates():
     """Posts that may become a Short now, best first."""
+    from . import autoshort as AS
     st = _state()
     tried, seen = used_stories(st)
     since = desk.now() - timedelta(hours=max_age(st))
@@ -659,6 +647,9 @@ def candidates():
                 drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
                 continue
             p = eligible
+        if why := AS.refused(p["id"]):
+            drop(f"its video was refused by the judge: {why[:120]}")
+            continue
         if p["id"] in refused:
             drop(f"set aside today: {refused[p['id']][:120]}")
             continue
@@ -943,14 +934,6 @@ def note_refused(st, key, why):
     st["build_error"] = f"{key}: {str(why)[-300:]}"
 
 
-def note_no_map(st, key):
-    """True when the story had its map until now: from here on it is built without one."""
-    if key in st.get("no_map", []):
-        return False
-    st["no_map"] = [*st.get("no_map", []), key][-20:]
-    return True
-
-
 def note_failure(st, name, why):
     day = f"{desk.now():%Y-%m-%d}"
     st["failures"] = {day: {**((st.get("failures") or {}).get(day) or {})}}  # only today's counts are kept
@@ -1172,15 +1155,14 @@ def autoshort_wanted(job):
     return job.get("structure") not in ("brief", "data", "replay", "lasttime")
 
 
-QA_FAILS = {"n": 0, "errors": 0, "reasons": []}
+QA_FAILS = {"n": 0, "errors": 0}
 
 
-def _judge_down(why, refused_before=False):
-    """`why` the first time in a run, "" from the second: the judge is down, not the Short. A story the judge already refused
-    (`refused_before`) waits until the judge has looked at its new video and passed it."""
+def _judge_down(why):
+    """`why` the first time in a run, "" from the second: the judge is down, not the Short."""
     from . import qa
     QA_FAILS["errors"] += 1
-    if refused_before or QA_FAILS["errors"] < qa.MAX_ERRORS:
+    if QA_FAILS["errors"] < qa.MAX_ERRORS:
         return why
     print(f"shorts: {why}; the Short goes up unjudged")
     return ""
@@ -1206,14 +1188,13 @@ def qa_gate(job, post, mp4):
                               categories=qa.commons_categories(p.get("photo_file", "")) if p.get("photo_file") else [])
     except Exception as e:  # noqa: BLE001
         print(f"shorts: qa gate could not look: {type(e).__name__}: {str(e)[:160]}")
-        return "" if qa.dry() else _judge_down(f"the gate could not look ({type(e).__name__})", bool((post or {}).get("_no_map")))
+        return "" if qa.dry() else _judge_down(f"the gate could not look ({type(e).__name__})")
     if qa.dry():
         return ""
     if v["verdict"] == "fail":
         QA_FAILS["n"] += 1
-        QA_FAILS["reasons"] = [qa.r_text(r) for r in v["reasons"]]
-        return "; ".join(QA_FAILS["reasons"])[:300]
-    return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}", bool((post or {}).get("_no_map"))) if v["verdict"] == "error" else ""
+        return "; ".join(qa.r_text(r) for r in v["reasons"])[:300]
+    return _judge_down(f"the judge could not look: {v.get('error', '')[:120]}") if v["verdict"] == "error" else ""
 
 
 # a new story's build starts only this many seconds into the run: one build takes up to about 5 minutes, and the publish job,
@@ -1257,8 +1238,6 @@ def run(http=_http, render=build):
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
             if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
                 continue  # another structure of this story was refused a moment ago: it fails the same way
-            if post and post["id"] in st.get("no_map", []):
-                post["_no_map"] = True
             try:
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
                 if post and not short_title(post):  # before the build, not after it: a title that cannot pass costs the story, not the run
@@ -1309,9 +1288,7 @@ def run(http=_http, render=build):
                 gate = qa_gate(job, post, mp4)
                 if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
                     from . import autoshort as AS3
-                    AS3.unregister(post["id"])  # the refused file is never handed out again, here or to the trial Reel
-                    if only_the_map(QA_FAILS["reasons"]) and note_no_map(st, post["id"]):
-                        raise MapRefused("qa gate: " + gate)
+                    AS3.refuse(post["id"], gate)  # out of both lanes for a day
                     raise PostRefused("qa gate: " + gate)
                 if gate:
                     raise ValueError("qa gate: " + gate)
@@ -1326,11 +1303,12 @@ def run(http=_http, render=build):
             except autoshort_novoice() as e:
                 print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
                 mp4 = None
-            except MapRefused as e:
-                _save(st)
-                print(f"shorts: {post['id']} is built again without its map next run: {str(e)[-200:]}")
-                mp4 = None
             except PostRefused as e:
+                from . import entities as E2
+                if E2.unfinished(e):   # not looked for long enough, so not "no photo": the story stays open
+                    print(f"shorts: {post['id']} waits: the picture lookups ran out of time")
+                    mp4 = None
+                    break
                 note_refused(st, post["id"], e)
                 _save(st)
                 print(f"shorts: {post['id']} set aside for today, the next story is tried next run: {str(e)[-200:]}")

@@ -43,6 +43,47 @@ class Busy(unittest.TestCase):
         self.assertLessEqual(sum(naps), E.SLEEP_BUDGET)
         self.assertLessEqual(len(asked), 4)   # the batch and its retries; no file is asked about on its own
 
+    def test_a_slow_host_ends_the_search_in_time(self):
+        """Not refused, only slow: 15 s an answer, or a body that trickles in. All subjects together stay inside one limit."""
+        now = {"t": 1000.0}
+        asked = []
+
+        class Trickle(io.BytesIO):
+            def read1(self, n=-1):
+                now["t"] += 10
+                return b" "
+
+        def slow(req, timeout=None, **kw):
+            asked.append(timeout)
+            if len(asked) % 2:
+                now["t"] += timeout
+                raise TimeoutError("timed out")
+            return Trickle()
+        with mock.patch.dict(E.FB_CACHE, {"on": False}), mock.patch.dict(E.CLOCK, {"spent": 0.0}), \
+                mock.patch.object(E.time, "monotonic", lambda: now["t"]), \
+                mock.patch.object(E.time, "sleep", side_effect=lambda s: now.update(t=now["t"] + s)), \
+                mock.patch.object(E, "candidates", side_effect=lambda text, *a, **k: [f"{text} {i}.jpg" for i in range(90)]), \
+                mock.patch.object(E.urllib.request, "urlopen", side_effect=slow):
+            with E.photo_clock():
+                for who in ("Ann Lee", "Bo Chan", "Cy Dorn"):
+                    self.assertEqual(E.fresh_photo([(who, True)], set()), (None, "", ""))
+            n = len(asked)
+            with E.photo_clock(), self.assertRaises(E.SearchOver):
+                E._get("https://commons.wikimedia.org/w/api.php?x=1")
+        self.assertEqual(len(asked), n)   # nothing is asked once the time is up
+        self.assertLessEqual(now["t"] - 1000, E.PHOTO_SECONDS + 10)
+        self.assertTrue(all(0 < t <= 15 for t in asked))
+
+    def test_a_wait_that_does_not_fit_ends_the_search_and_says_so(self):
+        busy = E.urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+        with mock.patch.dict(E.FB_CACHE, {"on": False}), mock.patch.dict(E.CLOCK, {"spent": E.PHOTO_SECONDS - 1.0}), \
+                mock.patch.dict(E.THROTTLED, {}), mock.patch.object(E.time, "sleep") as nap, \
+                mock.patch.object(E.urllib.request, "urlopen", side_effect=busy), E.photo_clock():
+            self.assertRaises(OSError, E._get, "https://example.org/a")
+            nap.assert_not_called()
+            self.assertTrue(E.unfinished("no picture of the story's subject"))
+            self.assertFalse(E.unfinished("title gate: too long"))
+
     def test_ninety_files_cost_three_requests(self):
         def page(req, **kw):
             names = E.urllib.parse.parse_qs(E.urllib.parse.urlsplit(req.full_url).query)["titles"][0].split("|")

@@ -8,9 +8,11 @@ whose metadata names a photo agency is skipped even when Commons lists it as
 free: on 2026-09-28 every TechCrunch photo of Dario Amodei on Commons said
 CC BY 2.0 while its EXIF said "2023 Getty Images".
 """
+import contextlib
 import difflib
 import html
 import json
+import math
 import unicodedata
 import re
 import time
@@ -115,13 +117,61 @@ THROTTLED = {}   # host (and "search" for the search index) -> monotonic time un
 THROTTLE_REST = 60    # seconds a host that refused four times in a row is not asked at all
 SLEPT = {"s": 0.0}    # seconds this process has waited for Wikimedia, all lookups together
 SLEEP_BUDGET = 90     # and the most it may wait: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
+PHOTO_SECONDS = 240   # the most a video build may spend in these requests and waits, every subject and every story of the run together
+CLOCK = {"on": False, "spent": 0.0}
+
+
+class SearchOver(SearchBusy):
+    """The run's time for picture lookups is used up: nothing more is asked."""
+
+
+@contextlib.contextmanager
+def photo_clock():
+    """Inside it every request counts against PHOTO_SECONDS and none starts or runs on past it. The count is kept for the whole
+    process and holds only the time spent here, so a voice or a render of some minutes costs the search nothing."""
+    before, CLOCK["on"] = CLOCK["on"], True
+    try:
+        yield
+    finally:
+        CLOCK["on"] = before
+
+
+def search_over():
+    return CLOCK["spent"] >= PHOTO_SECONDS
+
+
+def unfinished(e):
+    """True when a build found no picture only because the time was up: that says nothing about the story."""
+    return search_over() and bool(re.search(r"\bno (?:photo|picture)", str(e)))
+
+
+def _left():
+    return max(0.0, PHOTO_SECONDS - CLOCK["spent"]) if CLOCK["on"] else math.inf
+
+
+def _read(r, until):
+    """The body. With an end time it is read piece by piece: a host that sends a byte now and then never trips a socket timeout."""
+    if until == math.inf:
+        return r.read()
+    parts = []
+    while part := r.read1(65536):
+        parts.append(part)
+        if time.monotonic() > until:
+            raise SearchOver("the answer came too slowly")
+    if getattr(r, "length", None):
+        raise OSError("the answer was cut short")
+    return b"".join(parts)
 
 
 def _nap(seconds):
     """Wait, and True; False without waiting once the process has used up its budget."""
+    if seconds >= _left():
+        CLOCK["spent"] = PHOTO_SECONDS   # no time for this wait: the search is over, and unfinished() has to know it
+        return False
     if SLEPT["s"] + seconds > SLEEP_BUDGET:
         return False
     SLEPT["s"] += seconds
+    CLOCK["spent"] += seconds if CLOCK["on"] else 0
     time.sleep(seconds)
     return True
 
@@ -133,10 +183,16 @@ def _get_live(url, raw=False):
     if time.monotonic() < THROTTLED.get(where, 0):
         raise SearchBusy(f"{where} refused a moment ago")
     for wait in (3, 8, 20, None):
+        left, began = _left(), time.monotonic()
+        if left <= 0:
+            raise SearchOver("the run's time for picture lookups is used up")
         req = urllib.request.Request(url, headers=UA)
         try:
-            with urllib.request.urlopen(req, timeout=15, context=CTX) as r:
-                body = r.read()
+            try:
+                with urllib.request.urlopen(req, timeout=min(15, left), context=CTX) as r:
+                    body = _read(r, began + left)
+            finally:
+                CLOCK["spent"] += time.monotonic() - began if CLOCK["on"] else 0
             if raw:
                 return body
             got = json.loads(body)
@@ -485,8 +541,6 @@ INFO_AHEAD = {}  # (file, width) -> imageinfo fetched in one request for many fi
 LOOKS = {True: 90, False: 30}  # how many files of one subject may be asked about: a person's list is long, and the first 30 of Donald
 #                               Trump's were ShareAlike, old or just used while the White House's own portraits stood behind them (28 Dec 2026)
 
-
-LOOK_SECONDS = 45  # and one subject's list is left after this long, whatever is still on it
 
 
 def look_ahead(files, width):
@@ -2126,7 +2180,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                               venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
-        looked, began = 0, time.monotonic()
+        looked = 0
         if is_person and len(names) > 30:
             look_ahead([f for f in names if f not in used and f not in never_use()], PHOTO_WIDTH)
         for f in names:
@@ -2135,7 +2189,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
             # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
-            if looked >= LOOKS[bool(is_person)] or time.monotonic() - began > LOOK_SECONDS:
+            if looked >= LOOKS[bool(is_person)]:
                 break
             # strict (a place or organisation named in the headline): the title leads with the name, shows no people
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands

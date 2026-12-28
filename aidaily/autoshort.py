@@ -20,6 +20,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
+from . import entities
 from . import focus as FO
 from . import narration
 from . import newsshort as N
@@ -141,6 +142,25 @@ def unregister(post_id):
         desk._save(desk.STATE / "built-videos.json", reg)
         return True
     return False
+
+
+REFUSED_HOURS = 24
+
+
+def refuse(post_id, why):
+    """The judge saw a fault in this story's video: neither the Short nor the trial Reel is made of the story for a day, and the file is
+    forgotten. No second build is tried: what the judge names cannot be sorted safely into "only the map" and "something else"."""
+    f = desk.STATE / "refused-videos.json"
+    cutoff = (desk.now() - timedelta(hours=REFUSED_HOURS)).isoformat(timespec="seconds")
+    rows = {k: v for k, v in desk._load(f, {}).items() if v.get("at", "") >= cutoff}
+    desk._save(f, {**rows, post_id: {"at": desk.now().isoformat(timespec="seconds"), "why": str(why)[:200]}})
+    unregister(post_id)
+
+
+def refused(post_id):
+    """Why the judge refused a video of this story in the last day, or ""."""
+    v = desk._load(desk.STATE / "refused-videos.json", {}).get(post_id)
+    return (v.get("why") or "refused") if v and desk.now() - datetime.fromisoformat(v["at"]) < timedelta(hours=REFUSED_HOURS) else ""
 
 
 def uploaded_shorts(max_age_hours=36):
@@ -869,8 +889,6 @@ def map_for(post, sentences):
     """(lat, lon, label, sentence index) for the first real place the script names, or None. The story's own company and
     organisations are never a place: "Meta" is also a department of Colombia, and its map stopped the same Short six times (25 and 26 Dec 2026)."""
     from . import entities as E
-    if post.get("_no_map"):
-        return None
     own = {str(x).strip().lower() for x in (post.get("company"), *(post.get("orgs") or [])) if x}
     seen = set()
     for i, line in enumerate(sentences):
@@ -1030,6 +1048,7 @@ class NoVoice(RuntimeError):
     """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
 
 
+@entities.photo_clock()
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
