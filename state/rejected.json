@@ -1,9 +1,4 @@
 {
- "https://www.smh.com.au/business/companies/buying-a-fire-extinguisher-from-the-arsonists-to-protect-us-from-ai-we-have-to-get-more-ai-20261228-p61o83.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-27T19:23:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-49ers-chiefs-cowboys-jaguars-nfl-week-16/": {
   "at": "2026-12-27T19:59:17+00:00",
   "n": 1,
@@ -285,8 +280,8 @@
   "why": "not relevant to the audience"
  },
  "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national": {
-  "at": "2026-12-28T16:48:30+00:00",
-  "n": 2,
+  "at": "2026-12-28T19:52:39+00:00",
+  "n": 3,
   "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
@@ -343,5 +338,15 @@
   "at": "2026-12-28T19:20:40+00:00",
   "n": 2,
   "why": "repeats recent headline R17"
+ },
+ "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
+  "at": "2026-12-28T19:52:06+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis": {
+  "at": "2026-12-28T19:52:06+00:00",
+  "n": 4,
+  "why": "repeats recent headline R34"
  }
 }

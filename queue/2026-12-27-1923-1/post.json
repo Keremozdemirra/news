@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -31,10 +31,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
  "score": 9.581,
  "figure": "",
  "company": "",
@@ -79,10 +79,19 @@
   "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
   "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2026-12-27T19:23:38+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg",
+  "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR)",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2026-12-28T19:53:13+00:00"
 }

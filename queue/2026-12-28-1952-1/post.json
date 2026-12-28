@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-28-1952-1",
+ "batch": "2026-12-28-1952",
+ "n": 1,
+ "created": "2026-12-28T19:52:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Andrew Gilding beats debutant Archie Self 4-2 at the darts worlds\n\nPDC World Championship, Andrew Gilding · Sport\n\nAndrew Gilding came from behind to beat 17-year-old debutant Archie Self 4-2 in the PDC World Championship despite illness. Gilding reaches the last 16 for the first time.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-28-1952-1\n\nSend this on if you follow darts.\n\n#gilding #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
+ ],
+ "headlines": [
+  "Andrew Gilding beats debutant Archie Self 4-2 at the darts worlds"
+ ],
+ "cover": "Gilding beats debutant Self 4-2 at darts worlds",
+ "share_for": "if you follow darts",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.826,
+ "figure": "4-2",
+ "company": "PDC World Championship",
+ "ticker": null,
+ "person": "Andrew Gilding",
+ "person_role": "English darts player, PDC professional",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Andrew Gilding came from behind to beat 17-year-old debutant Archie Self 4-2 in the PDC World Championship despite illness.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gilding reaches the last 16 for the first time. Self had reached the third round in his debut world championship. Gary Anderson beats Justin Hood in the third round and goes through.",
+ "supported": "e9234d7d1932",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-28T16:22:33+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-28T17:40:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 40,
+    "s": "17",
+    "quote": "The 17-year-old Self had captured the imagination with his run to the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 25,
+    "s": "16",
+    "quote": "… Gilding defied illness to reach the last 16 for the first time.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+  "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T19:52:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
