@@ -172,10 +172,10 @@ def due(now=None):
 def candidates(st, now):
     """Stories for the next Reel, in order. First every story whose video went to YouTube as a Short and is not yet a trial Reel (the owner's rule,
     8 Dec 2026: every Short is also a trial Reel, the same mp4; these take slots of the day's count before any new video is built). Then new
-    stories: published on the feed within FRESH_HOURS, social-eligible, not Sport, best score first. None repeats a trial Reel of the last 24 h
-    or a story set aside in the last 24 h."""
+    stories: published on the feed within FRESH_HOURS, social-eligible, not Sport, best score first. None repeats a story that had its trial Reel,
+    or one set aside in the last 24 h."""
     from . import autoshort, shorts, videodesk
-    used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
+    used = {r["post"] for r in st["reels"] if r.get("attempted")}   # one Reel a story, ever: with a 24 h rule one went out on three days (24 to 26 Dec 2026)
     aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
     by_id = {p["id"]: p for p, _ in desk.posts() if not autoshort.refused(p["id"])}
     first = [by_id[i] for i in autoshort.uploaded_shorts() if i in by_id and i not in used and i not in aside and by_id[i].get("headlines")

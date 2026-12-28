@@ -98,6 +98,21 @@ class OneName(unittest.TestCase):
         self.assertEqual(V.queue_match(clip, rows)[1]["id"], "s")
         self.assertIsNone(V.queue_match(clip, V.story_rows(NOW, [story("t", "Serbia beat Spain in a factory of goals")])))
 
+    def test_the_clip_names_the_story_in_its_own_words(self):
+        """22 Dec 2026: a Georgia National Guard visit to Argentina opened a Short on India's trade, on "build", "nations" and "ties"."""
+        rows = V.story_rows(NOW, [story("i", "India builds trade ties with Western nations to counter China")])
+        clip = dict(vid(title="Georgia National Guard / Argentina, State Partnership", creator="DVIDS", aliases=[],
+                        desc="The visit builds ties between the nations of the Western Hemisphere and supports trade"), source="dvids")
+        self.assertIsNone(V.queue_match(clip, rows))
+        self.assertIsNotNone(V.queue_match(dict(clip, title="India and US officials sign trade ties"), rows))
+
+    def test_a_story_about_a_person_needs_that_person(self):
+        """14 Dec 2026: Mark Carney's own post opened the Short on Paul Martin's death."""
+        rows = V.story_rows(NOW, [story("m", "Canada's Paul Martin, who ended the federal deficit, dies at 88", person="Paul Martin")])
+        text = "Paul Martin ended the federal deficit. Canada mourns a Prime Minister who dies at 88"
+        self.assertIsNone(V.queue_match(vid(title=text, aliases=["Carney", "Canada"]), rows))
+        self.assertIsNotNone(V.queue_match(vid(title=text, aliases=["Paul Martin"]), rows))
+
     def test_an_account_is_only_its_own_subjects_news(self):
         rows = V.story_rows(NOW, [story("r", "UK retail sales fall before Black Friday deals")])
         self.assertIsNone(V.queue_match(vid(title="Black Friday deals: sales on every game", creator="PlayStation", aliases=["PlayStation"]), rows))

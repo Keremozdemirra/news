@@ -295,6 +295,26 @@ def told_from(c, urls):
     return False, 0
 
 
+_NO_NAME = {"western", "eastern", "northern", "southern", "west", "east", "north", "south", "american", "european"}
+
+
+def shows_subject(c, p):
+    """The clip's own title or description names a person, organisation or place of the story; a story about a person needs that person.
+    Common words prove nothing: "build", "nation" and "ties" put a Georgia National Guard visit to Argentina under a story on India's
+    trade (22 Dec 2026). An account's own post shows the account: under a story about a person it must be that person's account, since
+    Mark Carney's tribute opened the Short on Paul Martin's death (14 Dec 2026)."""
+    text = f"{c['title']} {c['desc']}"
+    said = lambda n: bool(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text, 0 if len(n) <= 4 else re.I))  # noqa: E731
+    who = (p.get("person") or "").strip()
+    if who:
+        if c["source"] in OWN_POSTS:
+            return F.names_account({"headlines": [who]}, c.get("aliases") or [])
+        return said(who) or said(who.split()[-1])
+    from . import entities as E
+    first = p["headlines"][0].split()[0].strip(",:'’")   # F.subjects leaves a single first word out; a country there is the story's place
+    return any(said(n) for n in F.subjects(p) + [first] * bool(E.PLACES.fullmatch(first.lower())) if n.lower() not in _NO_NAME)
+
+
 def queue_match(c, rows):
     """The story already in the queue this video confirms: the best (hits, post) whose headline shares at least two words with the video's
     text, once the account's own name and the generic place words are struck from both."""
@@ -324,7 +344,7 @@ def queue_match(c, rows):
         # Serbia probe factory blasts", 21 Dec 2026, beside the briefing on Serbia and the blast). The clip's own words are read before it plays
         own = 1 if shared & alias or (c["source"] == "ecav" and alias and F.names_account(p, c["aliases"])) else 0
         if len(hits) >= 3 or (len(hits) + own >= 3 and set(hits) & named) or (len(hits) == 2 and set(hits) <= named):
-            if best is None or len(hits) > len(best[0]):
+            if (best is None or len(hits) > len(best[0])) and shows_subject(c, p):
                 best = (hits, p)
     return best
 
