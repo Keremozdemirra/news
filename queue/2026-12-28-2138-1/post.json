@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-28-2138-1",
+ "batch": "2026-12-28-2138",
+ "n": 1,
+ "created": "2026-12-28T21:38:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "3 49 David Bedingham.jpg",
+   "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dave Morton",
+    "licence": "Public domain",
+    "file": "3 49 David Bedingham.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:3_49_David_Bedingham.jpg",
+    "title": "3 49 David Bedingham",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Africa lead England by 385 after Bedingham scores 182\n\nSouth Africa, David Bedingham · Sport\n\nSouth Africa's David Bedingham made 182 on day three of the second Test at Centurion Park, and South Africa closed on 405 for nine. England must beat the reigning world Test champions to win the match and, with it, the series.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-28-2138-1\n\nSend this on if you follow England's Test series against South Africa.\n\n#southafrica #bedingham #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket"
+ ],
+ "headlines": [
+  "South Africa lead England by 385 after Bedingham scores 182"
+ ],
+ "cover": "South Africa lead England by 385, Bedingham makes 182",
+ "share_for": "if you follow England's Test series against South Africa",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "3 49 David Bedingham.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "3 49 David Bedingham.jpg",
+ "score": 7.887,
+ "figure": "385",
+ "company": "South Africa",
+ "ticker": null,
+ "person": "David Bedingham",
+ "person_role": "South African cricketer, Test batter",
+ "image_query": "SuperSport Park",
+ "orgs": [],
+ "venue": "SuperSport Park",
+ "logo_names": [],
+ "dek": "South Africa's David Bedingham made 182 on day three of the second Test at Centurion Park, and South Africa closed on 405 for nine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The lead of 385 gives England a target larger than any made in a winning fourth innings in South Africa. No chase England have completed away from home was bigger. England must beat the reigning world Test champions to win the match and, with it, the series.",
+ "supported": "f86210ccc469",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-28T16:06:35+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-28T16:10:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 29,
+    "s": "385",
+    "quote": "… stumps on 405-9, a lead of 385 England face a daunting run …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 56,
+    "s": "182",
+    "quote": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 36,
+    "s": "182",
+    "quote": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 118,
+    "s": "405",
+    "quote": "South Africa reach stumps on 405-9 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 12,
+    "s": "385",
+    "quote": "… stumps on 405-9, a lead of 385 England face a daunting run …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+  "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
+ "credit_file": "3 49 David Bedingham.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dave Morton",
+  "licence": "Public domain",
+  "file": "3 49 David Bedingham.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:3_49_David_Bedingham.jpg",
+  "title": "3 49 David Bedingham",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T21:38:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
