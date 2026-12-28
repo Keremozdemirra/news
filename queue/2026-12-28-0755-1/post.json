@@ -136,5 +136,29 @@
    "at": "2026-12-28T18:14:56+00:00",
    "format": "photo"
   }
+ },
+ "corrections": {
+  "dff1df3d22": {
+   "bluesky": {
+    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5qtmxuqk52o",
+    "at": "2026-12-28T19:08:22+00:00"
+   },
+   "threads": {
+    "id": "18140923669797578",
+    "at": "2026-12-28T19:08:22+00:00"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
+   },
+   "telegram": {
+    "id": "353",
+    "mode": "reply",
+    "at": "2026-12-28T19:08:22+00:00"
+   },
+   "instagram": {
+    "skipped": "no copy of the post there"
+   }
+  }
  }
 }

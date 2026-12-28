@@ -91,6 +91,18 @@
     "instagram": "This has been corrected: https://boardread.news/corrections/"
    },
    "created": "2026-12-28T14:29:07+00:00"
+  },
+  "dff1df3d22": {
+   "post": "2026-12-28-0755-1",
+   "headline": "Microsoft's Nadella wonders whether AI will leave people better off",
+   "right": "Nadella wrote that he sometimes catches himself wondering whether any of this will actually leave people better off.",
+   "text": "77ba68fccd85",
+   "channels": {
+    "bluesky": "This has been corrected: https://boardread.news/s/2026-12-28-0755-1/",
+    "threads": "This has been corrected: https://boardread.news/s/2026-12-28-0755-1/",
+    "telegram": "This has been corrected: https://boardread.news/s/2026-12-28-0755-1/"
+   },
+   "created": "2026-12-28T19:08:22+00:00"
   }
  },
  "approved": {
@@ -141,6 +153,12 @@
    "by": "template",
    "text": "96e25ce2a4a9",
    "post": "2026-12-21-data"
+  },
+  "dff1df3d22": {
+   "at": "2026-12-28T19:08:22+00:00",
+   "by": "template",
+   "text": "77ba68fccd85",
+   "post": "2026-12-28-0755-1"
   }
  }
 }

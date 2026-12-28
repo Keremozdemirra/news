@@ -950,5 +950,49 @@
    "body": "The order further complicates Legarda's possible participation in the impending vote. The senator has been absent from Vice President Sara Duterte's impeachment trial since going on medical leave in August.",
    "numbers": ""
   }
+ ],
+ "2026-12-28-0755-1": [
+  {
+   "at": "2026-12-28T07:55:31+00:00",
+   "sha": "012fcb86a9ca20442cf9c5e808972ae1bb2bbcb7",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Microsoft's Nadella says AI may not leave humanity better off",
+   "dek": "In a Sunday X post, Nadella questioned whether AI will leave people better off and compared the boom to the Renaissance.",
+   "body": "Nadella cited a 2025 book by author Ada Palmer in the post.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T19:00:00+00:00",
+   "sha": "0afdcbfa432a8a0ae9862d03bd20cbc30e81319a",
+   "kind": "correction",
+   "reason": "Nadella wrote that he sometimes catches himself wondering whether any of this will actually leave people better off.",
+   "headline": "Microsoft's Nadella wonders whether AI will leave people better off",
+   "dek": "In a Sunday X post, Microsoft's chief executive compared the AI boom to the Renaissance.",
+   "body": "Nadella cited a 2025 book by author Ada Palmer in the post.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-28-1024-1": [
+  {
+   "at": "2026-12-28T10:24:21+00:00",
+   "sha": "3633d7f8cfe09ed9ae093f5140b2d2df04e2b55f",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "EU halts all Russian LNG imports from January 1",
+   "dek": "From January 1, the EU stops all liquefied natural gas imports from Russia, which will shift Russian supply toward Asia.",
+   "body": "The embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T19:00:00+00:00",
+   "sha": "0afdcbfa432a8a0ae9862d03bd20cbc30e81319a",
+   "kind": "correction",
+   "reason": "Russian LNG under short-term contracts has been banned since 25 April 2026. From 1 January 2027 the ban also covers long-term contracts.",
+   "headline": "EU ban on long-term Russian LNG contracts starts January 1",
+   "dek": "Short-term contracts for Russian liquefied natural gas were already banned in April; long-term ones follow on January 1.",
+   "body": "The end of long-term contracts is set to redistribute Russian supply toward Asia.\nThe embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
+   "numbers": ""
+  }
  ]
 }
