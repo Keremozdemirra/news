@@ -214,19 +214,15 @@ class Built(Tmp):
         h = self.pages()["s/2026-12-01-2303-1/index.html"]
         self.assertNotIn('href="/c/house/"', h)
 
-    def test_the_front_page_lists_no_story_twice_in_the_panel_or_in_the_rail_and_the_rail_is_the_newest(self):
+    def test_the_front_page_lists_no_story_twice_in_the_panel_and_the_rail(self):
         h = self.pages()["index.html"]
         panel = re.search(r'<div class="topstories">.*?</div>\s*</div>\s*(?=<aside)', h, re.S)
         rail = re.search(r'<aside class="frail.*?</aside>', h, re.S)
         self.assertTrue(rail and panel)
-        in_panel = re.findall(r'<a class="(?:row[^"]*|story-link(?: tcell)?)" href="/s/([^/"]+)/"', panel.group(0))
-        in_rail = re.findall(r'href="/s/([^/"]+)/"', rail.group(0))
+        in_panel = set(re.findall(r'href="/s/([^/"]+)/"', panel.group(0)))
+        in_rail = set(re.findall(r'href="/s/([^/"]+)/"', rail.group(0)))
         self.assertTrue(in_rail)
-        self.assertEqual(len(in_panel), len(set(in_panel)))
-        self.assertEqual(len(in_rail), len(set(in_rail)))
-        on_latest = re.findall(r'<a class="row[^"]*" href="/s/([^/"]+)/"', self.pages()["latest/index.html"])
-        self.assertEqual(len(on_latest), self.PER)
-        self.assertEqual(in_rail[:self.PER], on_latest)  # the same newest stories as /latest/, in the same order
+        self.assertEqual(in_panel & in_rail, set())
 
     def test_the_board_hero_has_no_empty_photo_block(self):
         h = self.pages()["board/index.html"]

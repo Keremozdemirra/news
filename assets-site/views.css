@@ -413,16 +413,12 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .frail.latest{margin-top:0}
 .frail{height:0;min-height:100%;overflow:hidden;display:flex;flex-direction:column;padding-top:var(--s2);border-bottom:2px solid var(--ink)}
 .frail .sh{margin-top:0;flex:none}
-.frail ul{list-style:none;margin:0;padding:0;flex:none}
-.frail li:nth-child(n+6){display:none}
+.frail ul{list-style:none;margin:0;padding:0;flex:0 1 auto;min-height:0;overflow-y:auto}
 .frail li a{height:96px;overflow:hidden;align-items:start;box-sizing:border-box}
 .frail li span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .frail .earlier{margin:auto 0 0;padding:var(--s1) 0;flex:none}
-/* rows that fit: 96 px each beside a panel of 72% of the window's height, less the heading and the last line */
-@media(max-height:760px){.frail li:nth-child(n+5){display:none}}
-@media(min-height:960px){.frail li:nth-child(6){display:list-item}}
-@media(min-height:1070px){.frail li:nth-child(7){display:list-item}}
-@media(max-width:1000px){.frontgrid{display:block}.frail{display:none}}
+/* a phone reads "Latest" under the panel, whose own "All latest" link is just above it */
+@media(max-width:1000px){.frontgrid{display:block}.frail{height:auto;min-height:0;margin-top:var(--s5)}.frail ul{overflow:visible}.frail .earlier{display:none}.frail li a{height:auto}}
 /* a link around a whole row or lead underlines the headline only, and only on hover or focus */
 .row:hover,.leadrow .story-link:hover,.row:focus-visible,.leadrow .story-link:focus-visible{text-decoration:none}
 .row:hover .h-l,.row:focus-visible .h-l,.leadrow .story-link:hover .h-xl,.leadrow .story-link:focus-visible .h-xl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

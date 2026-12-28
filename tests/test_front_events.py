@@ -63,15 +63,19 @@ class Lead(unittest.TestCase):
 
 
 class Latest(unittest.TestCase):
-    def test_latest_is_the_newest_stories_newest_first(self):
+    def test_latest_is_the_newest_of_what_the_top_does_not_show_and_nothing_is_twice(self):
         h = views.front(day(), {}, None)
-        rail = re.search(r'<aside class="frail latest".*?</aside>', h, re.S).group(0)
-        self.assertEqual(ids(rail)[:8], ["oil", "ties", "hamilton", "senators", "strike", "f0", "f1", "f2"])
+        cut = h.index('<aside class="frail latest"')
+        panel, rail = ids(h[:cut]), ids(h[cut:h.index("</aside>", cut)])
+        self.assertEqual(rail[:2], ["hamilton", "f1"])  # the strike, its two stories, the senators and f0 are on the first screen
+        self.assertEqual(set(panel) & set(rail), set())
+        self.assertEqual(len(panel), len(set(panel)))
+        self.assertLessEqual({"oil", "ties", "strike", "senators"}, set(panel))
 
 
 class Pictures(unittest.TestCase):
     def test_a_picture_further_down_comes_up_to_the_first_screen(self):
-        rows = [story(f"r{i}", f"Story number {i} of the day", i, "Economy", 3, 9) for i in range(20)]
+        rows = [story(f"r{i}", f"Story number {i} of the day", i, "Economy", 3, 9) for i in range(30)]
         rows[4].update(_thumb=True, photo_kind="place", photo_file="Bank of Japan.jpg")
         h = views.front(rows, {}, None)
         tier = re.search(r'<div class="tier">.*?(?=<ol>)', h, re.S).group(0)

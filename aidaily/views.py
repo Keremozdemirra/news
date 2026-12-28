@@ -196,6 +196,7 @@ def puzzles_block(cls=""):
 
 TOP_N = 14  # the stories in the front page's panel: the lead and the headlines after it, most important first
 WITH_LEAD = 3  # the further stories of the lead's event listed under it
+RAIL_N = 8  # the newest stories in "Latest"
 
 
 def front(shown, cos, m, sport=()):
@@ -207,14 +208,20 @@ def front(shown, cos, m, sport=()):
     lead = ranked[0]
     linked = event_stories(lead, ranked)[:WITH_LEAD]
     rest = [p for p in ranked[1:] if p not in linked]
-    tier, rows = rest[:2], rest[2:TOP_N - 1 - len(linked)]
+    tier, others = rest[:2], rest[2:]
     # no picture on the first screen: the best story further down that has one takes the second place of the middle tier
     if not any(p.get("_thumb") for p in [lead, *tier]):
-        pictured = next((p for p in rows if p.get("_thumb")), None)
+        pictured = next((p for p in others[:TOP_N] if p.get("_thumb")), None)
         if pictured:
-            rows = [tier[1]] + [p for p in rows if p is not pictured]
+            others = [tier[1]] + [p for p in others if p is not pictured]
             tier = [tier[0], pictured]
-    top = [lead, *linked, *tier, *rows]
+    first = [lead, *linked, *tier]
+    # "Latest" is the newest of what the top of the page does not show already; the rows then leave out what "Latest" lists,
+    # so no story is on the page twice. A site that fits in the panel has no rail.
+    seen = {p["id"] for p in first}
+    latest = [] if len(shown) <= TOP_N else sorted((p for p in shown if p["id"] not in seen), key=lambda p: p["published"], reverse=True)[:RAIL_N]
+    listed_latest = {p["id"] for p in latest}
+    rows = [p for p in others if p["id"] not in listed_latest][:TOP_N - len(first)]
     # every photo is an archive photo; a portrait one beside the headline reads as a face pulled from stock, so a lead with a
     # face runs text first with the picture at the side, and a scene keeps the full column (design audit 2026-11-30)
     side = bool(S.PHOTOS.get(lead["id"], {}).get("face"))
@@ -234,18 +241,14 @@ def front(shown, cos, m, sport=()):
     inner = (f'<div class="topstories">{lead_html}{cells}{listed}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
     # the email signup follows the panel at once, not the puzzles: it was the last thing on the page (audit 2026-12-02)
-    return (f'<div class="frontgrid">{panel(inner)}{rail(shown, listed={p["id"] for p in top})}</div>' + S.join_prompt("site-front")
+    return (f'<div class="frontgrid">{panel(inner)}{rail(latest)}</div>' + S.join_prompt("site-front")
             + S.ad_slot("front") + puzzles_block("inrow"))
 
 
-def rail(shown, listed=()):
-    """Beside the panel on a desktop: the newest stories with their age, as many rows as fit the panel's height (the stylesheet trims
-    the rest), ending with "All latest". The panel is in importance order, so the rail is only the clock, and it is the whole clock: a
-    story the panel also ranks stays in it. Leaving those out (2 to 28 Dec 2026) made "Latest" start four hours back. A site so small
-    that the panel lists every story (listed) has no rail. A phone drops it."""
-    if all(p["id"] in listed for p in shown):
-        return ""
-    latest = sorted(shown, key=lambda p: p["published"], reverse=True)[:8]
+def rail(latest):
+    """Beside the panel on a desktop, under it on a phone: the newest stories with their age (front() chooses them), ending with
+    "All latest". The panel is in importance order, so the rail is only the clock. Where the window is too low for all of them,
+    the list scrolls."""
     return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
             f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if latest else "")
 

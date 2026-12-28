@@ -32,8 +32,10 @@ class Ranking(unittest.TestCase):
         html = views.front(rows, {}, None)
         panel = re.search(r'<div class="newspanel".*?<aside', html, re.S).group(0)
         ids = re.findall(r'/s/([^/"]+)/', panel)
-        ranked = [p["id"] for p in views.front_rank(site.window(rows))[:views.TOP_N]]
-        self.assertEqual(list(dict.fromkeys(ids)), ranked)  # the lead, then the rows, in the one importance order
+        rail = set(re.findall(r'/s/([^/"]+)/', html[html.index('<aside class="frail'):html.index("</aside>")]))
+        # what "Latest" lists beside the panel is left out of it (28 Dec 2026); the rest keeps the one importance order
+        ranked = [p["id"] for p in views.front_rank(site.window(rows)) if p["id"] not in rail][:views.TOP_N]
+        self.assertEqual(list(dict.fromkeys(ids)), ranked)
         self.assertEqual(panel.count('class="story-link tcell"'), 2)  # the middle tier: the two after the lead
         self.assertEqual(panel.count('class="row'), views.TOP_N - 3)
         for gone in ('class="sect"', 'class="sportblk"', 'class="top5"', 'class="rates', 'class="chips"'):
@@ -47,17 +49,20 @@ class Ranking(unittest.TestCase):
         self.assertLess(html.index('class="newspanel"'), html.index('<aside class="frail latest"'))  # beside it, not above
         self.assertTrue(html.startswith('<div class="frontgrid">'))
         rail = re.search(r'<aside class="frail latest".*?</aside>', html, re.S).group(0)
-        # the eight newest, newest first, whether the panel ranks them or not (28 Dec 2026: leaving the panel's out made "Latest"
-        # start four hours back); the stylesheet shows the ones that fit
-        self.assertEqual(re.findall(r'<li><a href="[^"]*/s/([^/"]+)/"', rail), [f"r{i}" for i in range(8)])
+        # the newest of the stories the top of the page does not show, newest first: until 28 Dec 2026 the whole panel was left
+        # out of it, and "Latest" started four hours back
+        top = {p["id"] for p in views.front_rank(site.window(rows))[:3]}
+        self.assertEqual(re.findall(r'<li><a href="[^"]*/s/([^/"]+)/"', rail), [f"r{i}" for i in range(20) if f"r{i}" not in top][:8])
         self.assertEqual(rail.count("data-age"), 8)
+        panel = html[:html.index('<aside class="frail latest"')]
+        self.assertEqual(set(re.findall(r"/s/([^/\"]+)/", panel)) & set(re.findall(r"/s/([^/\"]+)/", rail)), set())
         self.assertNotIn("Most important", rail)  # the panel is already in importance order
         self.assertNotIn("<img", rail)
         self.assertTrue(rail.endswith('All latest news</a></p></aside>'))
         css = (site.ASSETS / "views.css").read_text()
         self.assertIn(".frail{height:0;min-height:100%;overflow:hidden;", css)  # its box is the panel's row and no more
         self.assertIn(".newspanel{height:var(--ph)}", css)
-        self.assertIn("@media(max-width:1000px){.frontgrid{display:block}.frail{display:none}}", css)  # a phone has the panel only
+        self.assertIn("@media(max-width:1000px){.frontgrid{display:block}.frail{height:auto;", css)  # a phone reads it under the panel
         self.assertIn("@media(max-width:1000px){.newspanel{height:auto;overflow:visible}}", css)  # and reads it as the page, no box
         self.assertIn(".leadrow .story-link:hover,", css)  # hovering a lead underlines its headline, not the dek and the age
 
