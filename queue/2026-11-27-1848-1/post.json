@@ -133,7 +133,7 @@
    },
    "instagram": {
     "error": "POST 18135603385666925/comments: HTTP 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '18135603385666925' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/doc",
-    "tries": 1
+    "tries": 2
    }
   }
  }

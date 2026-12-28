@@ -61,6 +61,36 @@
     "instagram": "This has been corrected: https://boardread.news/s/2026-11-27-1848-1/"
    },
    "created": "2026-12-28T14:19:01+00:00"
+  },
+  "837962e190": {
+   "post": "2026-12-17-data",
+   "headline": "Markets close, 17 Dec 2026",
+   "right": "The ECB deposit rate was 2.50% on 17 December 2026. The increase to 2.75% took effect on 23 December 2026.",
+   "text": "326487ea13e7",
+   "channels": {
+    "instagram": "This has been corrected: https://boardread.news/corrections/"
+   },
+   "created": "2026-12-28T14:29:07+00:00"
+  },
+  "dca99ac332": {
+   "post": "2026-12-18-data",
+   "headline": "Markets close, 18 Dec 2026",
+   "right": "The ECB deposit rate was 2.50% on 18 December 2026. The increase to 2.75% took effect on 23 December 2026.",
+   "text": "cf6d9caa0ecf",
+   "channels": {
+    "instagram": "This has been corrected: https://boardread.news/corrections/"
+   },
+   "created": "2026-12-28T14:29:07+00:00"
+  },
+  "2c6c9030a5": {
+   "post": "2026-12-21-data",
+   "headline": "Markets close, 21 Dec 2026",
+   "right": "The ECB deposit rate was 2.50% on 21 December 2026. The increase to 2.75% took effect on 23 December 2026.",
+   "text": "96e25ce2a4a9",
+   "channels": {
+    "instagram": "This has been corrected: https://boardread.news/corrections/"
+   },
+   "created": "2026-12-28T14:29:07+00:00"
   }
  },
  "approved": {
@@ -93,6 +123,24 @@
    "by": "template",
    "text": "757872f2b0ac",
    "post": "2026-11-27-1848-1"
+  },
+  "837962e190": {
+   "at": "2026-12-28T14:29:07+00:00",
+   "by": "template",
+   "text": "326487ea13e7",
+   "post": "2026-12-17-data"
+  },
+  "dca99ac332": {
+   "at": "2026-12-28T14:29:07+00:00",
+   "by": "template",
+   "text": "cf6d9caa0ecf",
+   "post": "2026-12-18-data"
+  },
+  "2c6c9030a5": {
+   "at": "2026-12-28T14:29:07+00:00",
+   "by": "template",
+   "text": "96e25ce2a4a9",
+   "post": "2026-12-21-data"
   }
  }
 }

@@ -42,5 +42,26 @@
  "attempted": "2026-12-21T17:14:31+00:00",
  "published": "2026-12-21T17:14:54+00:00",
  "media_id": "18144315769726238",
- "permalink": "https://www.instagram.com/p/DhN_Y9ODSXp/"
+ "permalink": "https://www.instagram.com/p/DhN_Y9ODSXp/",
+ "corrections": {
+  "2c6c9030a5": {
+   "bluesky": {
+    "skipped": "no copy of the post there"
+   },
+   "threads": {
+    "skipped": "no copy of the post there"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
+   },
+   "telegram": {
+    "skipped": "no copy of the post there"
+   },
+   "instagram": {
+    "id": "18430449262154480",
+    "at": "2026-12-28T14:29:07+00:00"
+   }
+  }
+ }
 }
