@@ -25,6 +25,8 @@ def day():
         story("hamilton", "Hamilton cancels China and Hong Kong tour dates after approvals fall through", 4, "Culture", 2, 8.1),
         story("senators", "Thailand's Supreme Court suspends 25 senators", 6, "Politics", 2, 9.6),
         story("strike", "Trump says US launched precision strike on military sites in Cuba", 9.3, "World", 4, 10.9),
+        # more stories than the panel holds, so the page has its rail
+        *[story(f"f{i}", f"Small note {i} from the desk", 10 + i / 4, "Business", 1, 2) for i in range(12)],
     ]
 
 
@@ -64,12 +66,12 @@ class Latest(unittest.TestCase):
     def test_latest_is_the_newest_stories_newest_first(self):
         h = views.front(day(), {}, None)
         rail = re.search(r'<aside class="frail latest".*?</aside>', h, re.S).group(0)
-        self.assertEqual(ids(rail), ["oil", "ties", "hamilton", "senators", "strike"])
+        self.assertEqual(ids(rail)[:8], ["oil", "ties", "hamilton", "senators", "strike", "f0", "f1", "f2"])
 
 
 class Pictures(unittest.TestCase):
     def test_a_picture_further_down_comes_up_to_the_first_screen(self):
-        rows = [story(f"r{i}", f"Story number {i} of the day", i, "Economy", 3, 9) for i in range(6)]
+        rows = [story(f"r{i}", f"Story number {i} of the day", i, "Economy", 3, 9) for i in range(20)]
         rows[4].update(_thumb=True, photo_kind="place", photo_file="Bank of Japan.jpg")
         h = views.front(rows, {}, None)
         tier = re.search(r'<div class="tier">.*?(?=<ol>)', h, re.S).group(0)
@@ -77,7 +79,7 @@ class Pictures(unittest.TestCase):
         self.assertIn('class="pic"', tier)
         self.assertIn('class="pcap"', tier)  # a picture always says what kind it is
         panel = h[:h.index('<aside class="frail')]
-        self.assertEqual(len(re.findall(r'class="(?:row|story-link)', panel)), 6)  # six stories, none twice and none lost
+        self.assertEqual(len(re.findall(r'class="(?:row|story-link)', panel)), views.TOP_N)  # as many places as before: none twice and none lost
 
     def test_a_lead_without_a_photo_is_set_as_a_type_lead(self):
         self.assertIn('<div class="leadrow type">', views.front(day(), {}, None))
