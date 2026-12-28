@@ -129,7 +129,17 @@ def size(fmt):
 
 
 def measure(html, fmt):
-    """The page's text boxes, chips and credit sizes as the browser lays them out."""
+    """The page's text boxes, chips and credit sizes as the browser lays them out. The card's face comes over the network on
+    every load, so a page that reports it missing is loaded once more (25 Dec 2026: one failed request held a post for good);
+    missing twice, it is reported."""
+    got = _measure(html, fmt)
+    if got.get("fonts"):
+        print(f"gate: font not loaded ({', '.join(got['fonts'])}), measuring once more")
+        got = _measure(html, fmt)
+    return got
+
+
+def _measure(html, fmt):
     w, h = size(fmt)
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "g.html"
