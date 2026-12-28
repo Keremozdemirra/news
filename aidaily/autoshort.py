@@ -783,17 +783,27 @@ def place_coords(name):
         return None
 
 
-def _short(text, limit=72):
-    """A key point fits a card: whole words up to `limit` characters, then an ellipsis."""
-    text = text.strip().rstrip(".")
-    if len(text) <= limit:
-        return text
-    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:. ") + "\u2026"
+# A first clause stands alone only when what follows its comma starts a new clause. Any other comma may sit inside a number ("HK$1,000"), a
+# list, a name's description or a lead-in, and the cut left "She said", "Jimmy Lai", "In a Sunday X post" and "More than 9" on cards (28 Dec 2026).
+CLAUSE_CUT = re.compile(r";|,\s+(?=(?:but|while|although|though|because|according to|saying|and (?:he|she|it|they|the|its)|as|after|before|when|amid|with)\b)")
+LEAD_IN = re.compile(r"^(?:in|on|at|as|after|before|since|with|under|across|speaking|following|while|although|though|when|if|amid)\b", re.I)
+# a card stands without the line before it, so it cannot open on a verb or point back at that line ("That's the call for 2027")
+DANGLING = re.compile(r"^(?:that|this|is|are|was|were|has|have|had|will|would|can|could|also|and|but|or|which|who)\b", re.I)
+POINT_LIMIT = 170  # the card's type shrinks to fit; a longer line gets no card rather than half a sentence
+
+
+def key_point(sentence):
+    """The words a key-point card may carry: the sentence, or its first clause where that says something alone. None when neither does."""
+    whole = sentence.strip().rstrip(".")
+    cut = CLAUSE_CUT.search(whole)
+    head = whole[:cut.start()].strip() if cut else whole
+    point = head if len(head.split()) >= 5 and not LEAD_IN.match(head) else whole
+    return point if point and len(point) <= POINT_LIMIT and not DANGLING.match(point) else None
 
 
 def card_candidates(sentences, post):
     """[(anchor sentence, kind, big, small)]: the code-drawn beats this story can have. A figure card for a number a line speaks (never the hook),
-    a quote card for a quotation, and key-point cards: the dek's own sentences, cut to their first clause, set where the script says them."""
+    a quote card for a quotation, and key-point cards: the dek's own sentences (key_point), set where the script says them."""
     who = post.get("person") or ""
     out, fig, quote = [], False, False
     for i, text in enumerate(sentences):
@@ -816,8 +826,9 @@ def card_candidates(sentences, post):
             fig = True
     from . import spoken
     for sent in spoken.sentences(post.get("dek") or ""):
-        point = re.split(r"[,;:]| \u2014 | - ", sent)[0].strip().rstrip(".")
-        point = _short(point)
+        point = key_point(sent)
+        if point is None:
+            continue
         best = max(range(len(sentences)), key=lambda i: _overlap(point, sentences[i])) if sentences else None
         if best is not None and _overlap(point, sentences[best]) >= 0.5 and best != 0:
             out.append((best, "keypoint", point, ""))
@@ -828,8 +839,9 @@ def card_candidates(sentences, post):
     for i, sent in enumerate(sentences):  # every other line can carry a key-point card too, when the dek gave too few
         if i == 0 or i in have or len(sent.split()) < 6:
             continue
-        point = re.split(r"[,;:]| \u2014 | - ", sent)[0].strip().rstrip(".")
-        point = _short(point)
+        point = key_point(sent)
+        if point is None:
+            continue
         out.append((i, "keypoint", point, ""))
     return out
 
