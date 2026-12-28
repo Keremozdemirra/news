@@ -951,6 +951,28 @@
    "numbers": ""
   }
  ],
+ "2026-12-18-0607-2": [
+  {
+   "at": "2026-12-18T06:08:13+00:00",
+   "sha": "fa861a1d7d9a8aa4d2097da5ad3b42ac73c7e403",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Rayson Hi-Tech rises as much",
+   "dek": "The memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.",
+   "body": "",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T22:05:00+00:00",
+   "sha": "5dbb4c71b56ecd74a19f48021ef4f690554b4614",
+   "kind": "correction",
+   "reason": "Rayson Hi-Tech jumps as much as 52% in Hong Kong debut.",
+   "headline": "Rayson Hi-Tech jumps as much as 52% in Hong Kong debut",
+   "dek": "The memory chip maker jumped as much as 52% in Hong Kong, and its retail offering was 713 times oversubscribed.",
+   "body": "",
+   "numbers": ""
+  }
+ ],
  "2026-12-28-0755-1": [
   {
    "at": "2026-12-28T07:55:31+00:00",
