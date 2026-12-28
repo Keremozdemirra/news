@@ -2090,11 +2090,13 @@ def audit(post):
 PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
 
 
-def swap_photo(post, path):
+def swap_photo(post, path, chosen=None, more=None):
     """True when the post's refused photo was replaced: covers.cover_photo (the picker's own rules: wire and handout files, edited
     composites, namesakes, other faces, licences, relevance) finds another picture of the story's subject, never the refused file;
     the post with that picture passes the whole audit; its card images are drawn again with it (restyle.redraw). The post is
-    changed in place and "photo_swapped" records what went. False, with every file and the record as they were, when there is no
+    changed in place and "photo_swapped" records what went. `chosen` (path, credit, file, kind) is a picture already picked by
+    name (redo_pictures) in place of the picker's, with `more` fields of the record that go with it. False, with every file and
+    the record as they were, when there is no
     other picture, the layout cannot be redrawn from the record (split, place), or anything in the new card fails."""
     from . import covers, photometa, restyle
     img = MEDIA / post["id"]
@@ -2105,7 +2107,7 @@ def swap_photo(post, path):
            "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
            "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
     try:
-        found = covers.cover_photo(ask, avoid={old})
+        found = chosen or covers.cover_photo(ask, avoid={old})
     except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
         print(f"{post['id']}: no other photo: {str(e)[:120]}")
         return False
@@ -2119,6 +2121,7 @@ def swap_photo(post, path):
     trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta, photos=[])
     for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried"):
         trial.pop(k, None)
+    trial.update(more or {})
     if ask.get("_leader"):
         trial["leader"] = ask["_leader"]
     if audit(trial):
@@ -2144,6 +2147,45 @@ def swap_photo(post, path):
     post.update(trial)
     print(f"{post['id']}: photo swapped: {old!r} -> {file_!r}")
     return True
+
+
+def redo_pictures():
+    """Stored posts whose picture was found wrong after they were built: the pickers' rules only act on new picks.
+    state/redo-pictures.json names each post and the Commons file that replaces its picture; the licence is read again, and the
+    card is drawn and audited as for any swap. What was sent to a channel stays as sent. A row goes when done, or after three
+    failures. Returns the posts redrawn."""
+    from . import entities as E
+    todo = STATE / "redo-pictures.json"
+    rows, done = _load(todo, {}), []
+    for pid, row in list(rows.items()):
+        path = QUEUE / pid / "post.json"
+        post = _load(path, {})
+        if not post or post.get("photo_file") == row["file"]:
+            rows.pop(pid)
+            continue
+        if not (MEDIA / pid / "card.jpg").exists():
+            continue   # a job without the media checkout: the row waits
+        try:
+            info = E._commons_info(row["file"], width=E.PHOTO_WIDTH)
+            ok, credit = E.photo_ok(info)
+            if not ok:
+                raise ValueError("the licence check refused it")
+            photo = E.CACHE / E.cache_name(row["file"])
+            E.CACHE.mkdir(parents=True, exist_ok=True)
+            E.download_photo(photo, info, row["file"])
+            swapped = swap_photo(post, path, chosen=(photo, credit, row["file"], row["kind"]), more=row.get("set"))
+        except Exception as e:  # noqa: BLE001
+            print(f"{pid}: picture not redone: {type(e).__name__}: {str(e)[:120]}")
+            swapped = False
+        row["tries"] = row.get("tries", 0) + 1
+        if swapped:
+            _save(path, post)
+            done.append(pid)
+        if swapped or row["tries"] >= 3:
+            rows.pop(pid)
+    if todo.exists():
+        _save(todo, rows)
+    return done
 
 
 def without_photo(post, path, problems, images=True, dry=False):
@@ -6430,6 +6472,13 @@ def publish(client=None, dry=False):
             recover.run()
         step("recovery", _recover)  # a failed recovery never stops the publish step
     if not dry:
+        def _redo():
+            sending = os.environ.get("DESK_PUBLISH") == "1"
+            if sending and _load(STATE / "redo-pictures.json", {}):
+                ensure_media()
+            if redo_pictures() and sending:
+                push_media()
+        step("redo-pictures", _redo)   # a failed redraw keeps the old images and never stops the publish step
         step("re-audit", reaudit_held)  # a failed re-audit never stops the publish step
         step("slot fill", fill_open_slot)  # a failed pick never stops the publish step
 

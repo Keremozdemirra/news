@@ -65,5 +65,36 @@ class Bodies(unittest.TestCase):
         self.assertEqual(leaders.more_subjects(story, story["headline"], ""), [])
 
 
+
+
+class Redo(unittest.TestCase):
+    def setUp(self):
+        import tempfile, json
+        self.tmp = Path(tempfile.mkdtemp())
+        for d in ("state", "queue/a", "media/a"):
+            (self.tmp / d).mkdir(parents=True)
+        (self.tmp / "queue/a/post.json").write_text(json.dumps({"id": "a", "photo_file": "Old.jpg"}))
+        (self.tmp / "media/a/card.jpg").write_bytes(b"x")
+        (self.tmp / "state/redo-pictures.json").write_text(json.dumps({"a": {"file": "New.jpg", "kind": "place"}}))
+        for name in ("state", "queue", "media"):
+            patch = mock.patch.object(desk, name.upper(), self.tmp / name)
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def redo(self, licensed, swapped):
+        with mock.patch.object(E, "_commons_info", return_value={}), mock.patch.object(E, "photo_ok", return_value=(licensed, "c")), \
+                mock.patch.object(E, "download_photo"), mock.patch.object(desk, "swap_photo", return_value=swapped) as swap:
+            done = desk.redo_pictures()
+        return done, swap.call_count, desk._load(self.tmp / "state/redo-pictures.json", {})
+
+    def test_a_redrawn_post_leaves_the_list(self):
+        self.assertEqual(self.redo(True, True), (["a"], 1, {}))
+
+    def test_an_unlicensed_file_is_never_drawn_and_the_row_ends_after_three_tries(self):
+        self.assertEqual(self.redo(False, True)[:2], ([], 0))
+        self.redo(False, True)
+        self.assertEqual(self.redo(False, True)[2], {})
+
+
 if __name__ == "__main__":
     unittest.main()
