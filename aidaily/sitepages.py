@@ -65,8 +65,8 @@ def brief_page(shown, day, m=None, puzzle=False):
             f'<a class="btn" href="{S.BASE}/board/">The Board</a> {f'<a class="btn alt" href="{S.BASE}/play/">Play today\'s games</a>' if "play" in S.SHIPPED else ""}</div>')
     head = V.head(S.day_label(day), "In brief", "The day’s top stories.")
     # E108: the way to get it every day (the email sign-up waits for a provider; until then the channels that send it)
-    head += (f'<p class="bfollow">Every day at <a href="{S.BASE}/brief/{day}/">its own address</a>; all of them in '
-             f'<a href="{S.BASE}/brief/archive/">the brief archive</a>. Get the evening top stories: <a href="{S.BASE}/follow/">follow BoardRead</a>.</p>')
+    head = head.removesuffix("</div>") + (f'<p class="bfollow">Every day at <a href="{S.BASE}/brief/{day}/">its own address</a>; all of them in '
+             f'<a href="{S.BASE}/brief/archive/">the brief archive</a>. Get the evening top stories: <a href="{S.BASE}/follow/">follow BoardRead</a>.</p></div>')  # inside the head: alone it took one column of the grid
     return f'<div class="bf">{head}<div class="bcol">{puzzle_module() if puzzle else ""}{items}{stop}</div><div class="bside">{markets.rates_box(m, S.BASE) if m else ""}</div></div>'
 
 

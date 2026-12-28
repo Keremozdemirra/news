@@ -483,6 +483,19 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 /* a phone: the picture beside the kicker and headline only; summary and times take the full width under them */
 @media(max-width:600px){.leadrow.side .story-link{grid-template-columns:minmax(0,1fr) 108px;grid-template-areas:"k p" "h p" "d d" "m m" "u u";grid-template-rows:auto 1fr auto auto auto}}
 .leadrow .upd{margin:var(--s1) 0 0}
+/* a lead without a photo is set as a type lead: a larger headline and summary across the column */
+.topstories .leadrow.type .h-xl{font-size:clamp(32px,4.4vw,56px);line-height:1.06;text-wrap:balance;margin:var(--s1) 0}
+.leadrow.type .dek{font-size:clamp(17px,1.6vw,21px);max-width:40em}
+/* the other stories of the lead's event: one line each, time first */
+.withlead{list-style:none;margin:var(--s2) 0 0;padding:0;border-top:1px solid var(--ink)}
+.withlead li+li{border-top:1px solid var(--rule)}
+.withlead a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:var(--s2);align-items:baseline;min-height:44px;padding:10px 0;box-sizing:border-box;color:var(--ink)}
+.withlead time{font:500 13px/1.4 var(--f);color:var(--soft)}
+.withlead span{font:600 17px/1.3 var(--serif)}
+.withlead a:hover span,.withlead a:focus-visible span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.tier .pic{width:100%}.tier .kick{display:block}
+/* a report that is only its headline and summary has no section above the disclosure: no second rule */
+.art-body>.made:first-child{border-top:0;margin-top:0}
 .tier{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3) var(--gut);padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
 .tier .tcell{display:block;color:var(--ink)}.tier .h-l{margin:var(--s0) 0 var(--s1)}.tier .dek{margin:0 0 var(--s1)}
 .tier .tcell:hover .h-l,.tier .tcell:focus-visible .h-l{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

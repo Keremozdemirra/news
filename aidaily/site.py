@@ -1516,7 +1516,8 @@ def how_made(p, counts):
               "Sentences: each is compared with the source text, and any that is mostly absent from it is rejected.",
               "Photo: " + ("licensed for reuse, with the credit shown." if p.get("credit") else "none on this article."),
               "Audit: topic, photo, hashtags and stock phrases."]
-    return (f'<details class="made"><summary>Written by AI from the sources listed and checked by code. <span class="how">How it was made</span></summary><div class="made-body">'
+    said = "" if rooms else "Written by AI from the sources listed and checked by code. "  # with newsrooms, process_line() says it under the sources
+    return (f'<details class="made"><summary>{said}<span class="how">How it was made</span></summary><div class="made-body">'
             f'<p>An AI model wrote it from the text of {len(rooms)} newsroom{"" if len(rooms) == 1 else "s"}{", plus the primary sources listed under Primary sources," if p.get("context") else ""} and had no other input. '
             f'Code checked it before it went up.</p>'
             f'<dl><dt>Feeds scanned</dt><dd>{counts["feeds"]} feeds, every 30 minutes</dd>'
@@ -2159,7 +2160,7 @@ def build(out=desk.HERE / "_site", page_cards=False):
     for key, title, fn, d in (("about", "About", about_page, "What BoardRead is and how the desk works."),
                               ("standards", "Editorial standards and corrections", standards_page, "What a BoardRead article promises and how corrections work."),
                               ("contact", "Contact", contact_page, "Corrections, tips and questions."),
-                              ("follow", "Follow BoardRead", follow_page, "The channels BoardRead is on and what they send."),
+                              ("follow", "Follow", follow_page, "The channels BoardRead is on and what they send."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
                               ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
         # the founder carries the @id keremozdemir.de declares for its Person, so engines join the operator's two sites (2026-12-11)

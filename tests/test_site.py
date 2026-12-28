@@ -53,7 +53,7 @@ class SiteMeta(Tmp):
         self.assertEqual(ld["author"], {"@type": "Organization", "name": "BoardRead", "url": site.SITE + "/about/"})  # the page that says who writes it
         self.assertTrue(ld["publisher"]["logo"]["url"].startswith("https://"))
         self.assertTrue(ld["datePublished"].endswith("Z"))
-        self.assertIn("Written by AI from the sources listed", h)
+        self.assertIn("Written by an AI model", h)  # said once, under the sources
         self.assertIn(f'href="{site.BASE}/standards/"', h)  # the corrections policy, which links the contact page
         self.assertNotIn("<b>here", h)  # field text is escaped, never markup
         self.assertIn("&lt;b&gt;here", h)

@@ -82,9 +82,70 @@ def front_rank(rows, newest=None):
     points at most, half gone after about eight hours. newest: the time freshness counts back from (the newest article
     of the page, when rows is only one section of it)."""
     newest = newest or max((S.dt(p["published"]) for p in rows), default=None)
-    def fresh(p):
-        return 5 * math.exp(-max((newest - S.dt(p["published"])).total_seconds(), 0) / 3600 / 12)
-    return sorted(rows, key=lambda p: front_score(p) + fresh(p), reverse=True)
+    ranked = sorted(rows, key=lambda p: front_score(p) + freshness(p, newest), reverse=True)
+    if not ranked:
+        return ranked
+    lead = event_lead(ranked, newest)
+    return [lead] + [p for p in ranked if p is not lead]
+
+
+def freshness(p, newest):
+    return 5 * math.exp(-max((newest - S.dt(p["published"])).total_seconds(), 0) / 3600 / 12)
+
+
+# One event, several stories. On 28 Dec 2026 the page led with the oil price after the US strike on Cuba while the strike itself,
+# reported by four newsrooms, stood below it: each story was ranked alone, so the newest consequence beat the event. Two stories are
+# the same event when their headlines share a name and the two also share a second one or a word for what happened. The names a
+# third of all headlines carry ("Trump", "US") join nothing.
+EVERYWHERE = {"trump", "china", "chinese", "american", "america", "europe", "european", "president", "court", "government",
+              "minister", "house", "senate", "supreme", "bank", "police", "world", "new", "ipo", "etf", "sec", "fbi"}
+HAPPENED = {"strike", "attack", "war", "invasion", "blockade", "coup", "ceasefire", "military", "missile", "drone", "earthquake",
+            "quake", "flood", "wildfire", "election", "vote", "referendum", "sanction", "tariff", "shutdown", "hack", "breach",
+            "cyberattack", "outage", "merger", "takeover", "acquisition", "stake", "ipo", "default", "bankruptcy", "crash",
+            "protest", "resignation", "impeachment", "ruling", "verdict"}
+
+
+def event_names(p):
+    """The names in a headline that can say which event it is about, lower-cased: places count, ordinary words and the names
+    every other headline carries do not."""
+    out = set()
+    for w in re.findall(r"\b[A-Z][A-Za-z0-9]+", p["headlines"][0]):
+        low = w.lower()
+        if len(w) >= 3 and w not in STOP_FIRST and w not in MONTHS and w not in NOT_NAMES and low not in EVERYWHERE and not english(low):
+            out.add(low)
+    return out
+
+
+def happened(p):
+    """The HAPPENED words of a headline and summary, plurals and "airstrike" folded into one form."""
+    words = re.findall(r"[a-z]+", f'{p["headlines"][0]} {p.get("dek", "")}'.lower())
+    forms = {w.removeprefix("air") if w.startswith("airstrike") else w for w in words}
+    return {s for w in forms for s in (w, w.removesuffix("s"), w.removesuffix("es")) if s in HAPPENED}
+
+
+def same_event(a, b):
+    shared = event_names(a) & event_names(b)
+    return len(shared) >= 2 or bool(shared and happened(a) & happened(b))
+
+
+def event_stories(p, rows):
+    """The other stories of p's event among rows, newest first."""
+    return sorted((o for o in rows if o is not p and same_event(p, o)), key=lambda o: o["published"], reverse=True)
+
+
+def event_lead(ranked, newest):
+    """The story that leads: the main report of the biggest event. An event weighs what its main report weighs (the member with
+    the most news value, so a price move after a strike never stands for the strike), stays fresh while new stories of it arrive,
+    and gains two points for each further story, three at most. When those stories stop or a bigger event comes, it gives way."""
+    best, weight = ranked[0], None
+    for p in ranked:
+        members = [p] + event_stories(p, ranked)
+        head = max(members, key=lambda o: (front_score(o), o["published"]))
+        fresh = (freshness(head, newest) + max(freshness(o, newest) for o in members)) / 2
+        w = front_score(head) + fresh + 2 * min(len(members) - 1, 3)
+        if weight is None or w > weight:
+            best, weight = head, w
+    return best
 
 
 NAME_TOKEN = re.compile(r"[A-Z][A-Za-z0-9]{2,}")
@@ -134,41 +195,54 @@ def puzzles_block(cls=""):
 
 
 TOP_N = 14  # the stories in the front page's panel: the lead and the headlines after it, most important first
+WITH_LEAD = 3  # the further stories of the lead's event listed under it
 
 
 def front(shown, cos, m, sport=()):
     """The front page: one panel that scrolls inside the page and holds only the top stories, in news-value order: the lead with a large
-    photo, then an open list of rows (headline, age, a photo on the right where there is one), the same rows as a section page. The
-    sections are one tap away in the masthead; the markets ticker stays above."""
+    photo and the other stories of its event under it, two more with their summaries, then an open list of rows (headline, age, a photo
+    on the right where there is one), the same rows as a section page. The sections are one tap away in the masthead; the markets ticker
+    stays above."""
     ranked = front_rank(S.window(shown))
-    top = ranked[:TOP_N]
-    lead = top[0]
+    lead = ranked[0]
+    linked = event_stories(lead, ranked)[:WITH_LEAD]
+    rest = [p for p in ranked[1:] if p not in linked]
+    tier, rows = rest[:2], rest[2:TOP_N - 1 - len(linked)]
+    # no picture on the first screen: the best story further down that has one takes the second place of the middle tier
+    if not any(p.get("_thumb") for p in [lead, *tier]):
+        pictured = next((p for p in rows if p.get("_thumb")), None)
+        if pictured:
+            rows = [tier[1]] + [p for p in rows if p is not pictured]
+            tier = [tier[0], pictured]
+    top = [lead, *linked, *tier, *rows]
     # every photo is an archive photo; a portrait one beside the headline reads as a face pulled from stock, so a lead with a
     # face runs text first with the picture at the side, and a scene keeps the full column (design audit 2026-11-30)
     side = bool(S.PHOTOS.get(lead["id"], {}).get("face"))
     shot = S.pic(lead, eager=True, ratio="4/5" if side else "3/2")
-    lead_html = (f'<div class="leadrow{" side" if side and shot else ""}"><a class="story-link" href="{S.href(lead)}"><div class="lt">'
+    also = "".join(f'<li><a href="{S.href(p)}">{S.row_time(p)}<span>{E(p["headlines"][0])}</span></a></li>' for p in linked)
+    also = f'<ul class="withlead" aria-label="More on this story">{also}</ul>' if also else ""
+    kind = " side" if side and shot else "" if shot else " type"  # type: no photo, so the headline is set as the picture of the page
+    lead_html = (f'<div class="leadrow{kind}"><a class="story-link" href="{S.href(lead)}"><div class="lt">'
                  f'<span class="kick">{E(S.topic(lead))}</span><h2 class="h-xl">{E(lead["headlines"][0])}</h2>'
                  f'<p class="dek">{E(lead.get("dek", ""))}</p>{S.meta(S.row_time(lead), S.cover(lead))}{S.updated_line()}</div>'
-                 f'{f"<div class=lp>{shot}{photo_cap(lead)}</div>" if shot else ""}</a></div>')
-    # the next two as a middle tier, headline and summary, before the rows
-    tier = "".join(f'<a class="story-link tcell" href="{S.href(p)}"><span class="kick">{E(S.topic(p))}</span><h3 class="h-l">{E(p["headlines"][0])}</h3>'
-                   f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</a>' for p in top[1:3])
-    tier = f'<div class="tier">{tier}</div>' if tier else ""
-    rows = f'<ol>{"".join(S.listing_row(p) for p in top[3:])}</ol>' if top[3:] else ""
-    inner = (f'<div class="topstories">{lead_html}{tier}{rows}'
+                 f'{f"<div class=lp>{shot}{photo_cap(lead)}</div>" if shot else ""}</a>{also}</div>')
+    cells = "".join(f'<a class="story-link tcell" href="{S.href(p)}">{S.pic(p, thumb=True)}{photo_cap(p) if p.get("_thumb") else ""}'
+                    f'<span class="kick">{E(S.topic(p))}</span><h3 class="h-l">{E(p["headlines"][0])}</h3>'
+                    f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</a>' for p in tier)
+    cells = f'<div class="tier">{cells}</div>' if cells else ""
+    listed = f'<ol>{"".join(S.listing_row(p) for p in rows)}</ol>' if rows else ""
+    inner = (f'<div class="topstories">{lead_html}{cells}{listed}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
     # the email signup follows the panel at once, not the puzzles: it was the last thing on the page (audit 2026-12-02)
-    return (f'<div class="frontgrid">{panel(inner)}{rail(shown, exclude={p["id"] for p in top})}</div>' + S.join_prompt("site-front")
+    return (f'<div class="frontgrid">{panel(inner)}{rail(shown)}</div>' + S.join_prompt("site-front")
             + S.ad_slot("front") + puzzles_block("inrow"))
 
 
-def rail(shown, exclude=()):
+def rail(shown):
     """Beside the panel on a desktop: the newest stories with their age, as many rows as fit the panel's height (the stylesheet trims
-    the rest), ending with "All latest". The panel is already in importance order, so the rail is only the clock. A phone drops it.
-    exclude: the ids the panel already lists (all of them, not only the lead and its tier: the panel's rows 4 to 14 sat in the rail again,
-    6 stories twice on the desktop front page, audit 2026-12-02). A rail with nothing left to list is not drawn."""
-    latest = sorted((p for p in shown if p["id"] not in exclude), key=lambda p: p["published"], reverse=True)[:8]
+    the rest), ending with "All latest". The panel is in importance order, so the rail is only the clock, and it is the whole clock: a
+    story the panel also ranks stays in it. Leaving those out (2 to 28 Dec 2026) made "Latest" start four hours back. A phone drops it."""
+    latest = sorted(shown, key=lambda p: p["published"], reverse=True)[:8]
     return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
             f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if latest else "")
 
