@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/college-football/news/malik-washington-qb-transfer-portal-maryland/": {
-  "at": "2026-12-27T16:17:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss": {
   "at": "2026-12-27T17:02:46+00:00",
   "n": 2,
@@ -298,5 +293,30 @@
   "at": "2026-12-28T16:16:04+00:00",
   "n": 2,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-28/us-attack-on-cuba-what-s-behind-trump-s-decision": {
+  "at": "2026-12-28T16:48:08+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities": {
+  "at": "2026-12-28T16:48:08+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html": {
+  "at": "2026-12-28T16:48:08+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/": {
+  "at": "2026-12-28T16:48:08+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national": {
+  "at": "2026-12-28T16:48:30+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

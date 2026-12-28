@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T18:37:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T19:12:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T19:46:50+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T16:47:50+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T16:48:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
-   "headline": "Storms delay more than 4,200 US flights on Christmas Eve",
-   "claim": "H",
-   "text": "Ground stops hit New York-area airports, and a Delta plane slid off a taxiway in Minneapolis as millions headed out for Christmas.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T21:43:23+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
    "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
@@ -3758,6 +3749,14 @@
    "why": "drops 'in seven league matches' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-28T16:15:00+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "headline": "Stocks post a record rally in a turbulent 2026",
+   "claim": "H",
+   "text": "Stocks post a record rally in a turbulent 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T16:47:50+00:00"
   }
  ]
 }
