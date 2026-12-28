@@ -620,6 +620,7 @@ def _check_report_clip(post, info):
 
 def candidates():
     """Posts that may become a Short now, best first."""
+    from . import autoshort as AS
     st = _state()
     tried, seen = used_stories(st)
     since = desk.now() - timedelta(hours=max_age(st))
@@ -646,6 +647,9 @@ def candidates():
                 drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
                 continue
             p = eligible
+        if why := AS.refused(p["id"]):
+            drop(f"its video was refused by the judge: {why[:120]}")
+            continue
         if p["id"] in refused:
             drop(f"set aside today: {refused[p['id']][:120]}")
             continue
@@ -1280,7 +1284,12 @@ def run(http=_http, render=build):
                     mp4, info = mp4_g, info_g
                     credit = info.get("credit") or credit
                 _check_report_clip(post, info)
+                judged = QA_FAILS["n"]
                 gate = qa_gate(job, post, mp4)
+                if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
+                    from . import autoshort as AS3
+                    AS3.refuse(post["id"], gate)  # out of both lanes for a day
+                    raise PostRefused("qa gate: " + gate)
                 if gate:
                     raise ValueError("qa gate: " + gate)
                 if post:
@@ -1295,6 +1304,11 @@ def run(http=_http, render=build):
                 print(f"shorts: {post['id'] if post else job['structure']} waits for its voice: {e}")
                 mp4 = None
             except PostRefused as e:
+                from . import entities as E2
+                if E2.unfinished(e):   # not looked for long enough, so not "no photo": the story stays open
+                    print(f"shorts: {post['id']} waits: the picture lookups ran out of time")
+                    mp4 = None
+                    break
                 note_refused(st, post["id"], e)
                 _save(st)
                 print(f"shorts: {post['id']} set aside for today, the next story is tried next run: {str(e)[-200:]}")

@@ -173,6 +173,15 @@ class Choice(Tmp):
             with mock.patch.object(SH, "urgent", return_value=True):
                 self.assertEqual(SH.due(), (True, ""))
 
+    def test_the_company_of_the_story_is_never_its_place(self):
+        from aidaily import autoshort as AS
+        with mock.patch.object(AS, "place_coords", side_effect=lambda n: (3.5, -73.0, n)):
+            line = ["The court ruled against Meta over its cameras."]
+            self.assertIsNone(AS.map_for({"company": "Meta", "orgs": []}, line))
+            self.assertIsNone(AS.map_for({"company": "Meta Platforms", "orgs": []}, line))
+            self.assertEqual(AS.map_for({"orgs": ["Iran Air"]}, ["Flights to Iran stopped."])[2], "Iran")
+            self.assertEqual(AS.map_for({"company": "Acme"}, ["Soldiers entered Havana overnight."])[2], "Havana")
+
     def test_a_quiet_day_lowers_the_bar_and_a_recent_short_restores_it(self):
         from datetime import timedelta
         g = dict(desk.CONFIG["growth"], shorts_quiet_hours=10, shorts_quiet_floor=8.4, shorts_quiet_age_hours=18)
@@ -278,6 +287,9 @@ class Upload(unittest.TestCase):
         self.assertEqual(sum(1 for c in f.calls if c[0] == "PUT"), 1)
 
 
+REAL_GATE = SH.qa_gate
+
+
 class Run(Choice):
     def setUp(self):
         super().setUp()
@@ -286,6 +298,57 @@ class Run(Choice):
         gate.start()
         self.addCleanup(gate.stop)
         self.enterContext(mock.patch.object(SH, "qa_gate", return_value=""))   # no frames in three bytes either: tests/test_qa.py
+
+    def judged(self, verdicts):
+        """Runs of the real path (autoshort's registry, shared file, qa_gate), the judge answering from `verdicts`. Returns (ids, builds)."""
+        from aidaily import autoshort as AS, cardvideo as CV, qa
+        self.good()
+        builds, answers = [], iter(verdicts)
+
+        def make(p, out, **kw):
+            builds.append(p["id"])
+            Path(out).write_bytes(b"mp4")
+            (desk.MEDIA / "built").mkdir(parents=True, exist_ok=True)
+            (desk.MEDIA / "built" / "a.mp4").write_bytes(b"mp4")
+            AS.register(p["id"], "built/a.mp4", {"credit": CREDIT}, lane="short")
+            return Path(out), CREDIT
+        ids = []
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(SH, "qa_gate", REAL_GATE), \
+                mock.patch.object(AS, "build", side_effect=make), \
+                mock.patch.object(CV, "audit_file", return_value=[]), mock.patch.object(SH, "_check_report_clip"), \
+                mock.patch.object(qa, "enabled", return_value=True), mock.patch.object(qa, "dry", return_value=False), \
+                mock.patch.object(qa, "video_frames", return_value=[]), mock.patch.object(qa, "commons_categories", return_value=[]), \
+                mock.patch.object(qa, "gate_files", side_effect=lambda *a, **k: next(answers)):
+            for _ in verdicts:
+                SH.QA_FAILS.update(n=0, errors=5)   # errors=5: a judge that is down would let any other Short go up
+                ids.append(SH.run(Fake()))
+        return ids, builds
+
+    MAP = {"code": "wrong_subject", "detail": "The map labelled 'THE PLACE Meta' puts its dot in Colombia, but the court is Dutch."}
+
+    def test_a_story_the_judge_refused_is_out_of_both_lanes_for_a_day(self):
+        from datetime import timedelta
+        from aidaily import autoshort as AS, trialreel as TR
+        ids, builds = self.judged([{"verdict": "fail", "reasons": [self.MAP]}, {"verdict": "pass", "reasons": []}])
+        self.assertEqual((ids, builds), ([None, None], ["a"]))   # no second build, though the judge would have passed it
+        self.assertIsNone(AS.shared("a"))
+        self.assertEqual(SH.candidates(), [])
+        self.assertEqual([p["id"] for p in TR.candidates({"reels": []}, desk.now())], [])
+        with mock.patch.object(desk, "now", return_value=desk.now() + timedelta(hours=25)):
+            self.assertEqual(AS.refused("a"), "")
+
+    def test_no_picture_because_the_time_ran_out_does_not_cost_the_story_its_day(self):
+        from aidaily import entities as E
+        self.good()
+
+        def late(p, out, **kw):
+            raise SH.PostRefused("no photo or footage of the story: no Short")
+        with mock.patch.dict("os.environ", ENV), mock.patch.dict(E.CLOCK, {"spent": E.PHOTO_SECONDS}):
+            self.assertIsNone(SH.run(Fake(), render=late))
+        self.assertFalse(SH._state().get("refused"))
+        with mock.patch.dict("os.environ", ENV):
+            self.assertIsNone(SH.run(Fake(), render=late))
+        self.assertIn("a", next(iter(SH._state()["refused"].values())))
 
     def render(self, p, out, **kw):
         Path(out).write_bytes(b"mp4")

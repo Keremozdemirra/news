@@ -20,6 +20,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
+from . import entities
 from . import focus as FO
 from . import narration
 from . import newsshort as N
@@ -141,6 +142,31 @@ def unregister(post_id):
         desk._save(desk.STATE / "built-videos.json", reg)
         return True
     return False
+
+
+REFUSED_HOURS = 24
+
+
+def refuse(post_id, why):
+    """The judge saw a fault in this story's video: neither the Short nor the trial Reel is made of the story for a day, and the file is
+    forgotten. No second build is tried: what the judge names cannot be sorted safely into "only the map" and "something else"."""
+    f = desk.STATE / "refused-videos.json"
+    cutoff = (desk.now() - timedelta(hours=REFUSED_HOURS)).isoformat(timespec="seconds")
+    rows = {k: v for k, v in desk._load(f, {}).items() if v.get("at", "") >= cutoff}
+    desk._save(f, {**rows, post_id: {"at": desk.now().isoformat(timespec="seconds"), "why": str(why)[:200]}})
+    unregister(post_id)
+    from . import trialreel
+    st = trialreel._state()
+    if (st.get("pending") or {}).get("post") == post_id:   # now, not at the next send: after a day the refusal ends, the file may not come back
+        print(f"trial: the waiting Reel of {post_id} is dropped, its story's video was refused")
+        st["pending"] = None
+        trialreel._save(st)
+
+
+def refused(post_id):
+    """Why the judge refused a video of this story in the last day, or ""."""
+    v = desk._load(desk.STATE / "refused-videos.json", {}).get(post_id)
+    return (v.get("why") or "refused") if v and desk.now() - datetime.fromisoformat(v["at"]) < timedelta(hours=REFUSED_HOURS) else ""
 
 
 def uploaded_shorts(max_age_hours=36):
@@ -866,12 +892,19 @@ def of_an_institution(name, line):
 
 
 def map_for(post, sentences):
-    """(lat, lon, label, sentence index) for the first real place the script names, or None."""
+    """(lat, lon, label, sentence index) for the first real place the script names, or None. The story's own company and
+    organisations are never a place: "Meta" is also a department of Colombia, and its map stopped the same Short six times (25 and 26 Dec 2026)."""
     from . import entities as E
+    own = {str(x).strip().lower() for x in (post.get("company"), *(post.get("orgs") or [])) if x}
+
+    def is_own(nm):
+        """The whole name or its beginning ("Meta" of "Meta Platforms"), but a country stays one ("Iran" beside "Iran Air")."""
+        nm = nm.lower()
+        return nm in own or not E.PLACES.fullmatch(nm) and any(o.startswith(nm + " ") for o in own)
     seen = set()
     for i, line in enumerate(sentences):
         for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
-            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or of_an_institution(nm, line) or "reported the story" in line:
+            if nm in seen or nm.lower() in NOT_A_PLACE | GENERIC or is_own(nm) or of_an_institution(nm, line) or "reported the story" in line:
                 continue
             seen.add(nm)
             got = place_coords(nm)
@@ -1026,6 +1059,7 @@ class NoVoice(RuntimeError):
     """The story has no voice yet. Not a refusal: the lanes try the next story and come back to this one once its narration is spoken."""
 
 
+@entities.photo_clock()
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
