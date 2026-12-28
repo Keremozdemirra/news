@@ -35,6 +35,7 @@ Say no when any of these is clearly true:
 - the main thing in it is a person who is neither named in the story nor the head of a company, government, party or team it names
 - it is an old or black-and-white archive scene, a drawing, a rendering, an advert or a poster, on current news
 - it is too dark, blurred, tilted or cluttered to make out the subject, or the subject is a small strip in a frame of grass, sky or road
+- it shows dead or injured people, victims, mourners, a funeral, or people in distress
 - a second person the story does not name is as large in it as the named one
 - the story is about one country's market or institution and the picture shows another's (Wall Street on a Korean or Asian index)
 Say yes to: the named person, or the head of the company, government or party the story is about, such as its chief executive,
@@ -44,6 +45,9 @@ about, even with no name in view (a container ship on shipping, a refinery on oi
 A plain but correct picture is a yes. An older portrait of the right person is a yes.
 
 Reply with JSON only: {{"ok": true or false, "why": "<what the picture shows, in under 15 words>"}}"""
+
+
+VICTIMS = re.compile(r"\b(victims?|corpses?|dead|bodies|body bags?|casualt\w+|wounded|injured|funerals?|mourn\w+|coffins?|massacre)\b", re.I)
 
 
 def enabled():
@@ -70,7 +74,11 @@ def ask(path, file_, story, cats="", runner=subprocess.run, model=None):
 
 
 def refuses(path, file_, story, cats="", runner=subprocess.run):
-    """Why this photo must not run with this story, '' when it may (or when nobody could look)."""
+    """Why this photo must not run with this story, '' when it may (or when nobody could look). A file whose own name or
+    categories say it shows victims never runs under a story about deaths, looked at or not."""
+    from . import desk
+    if desk.GRAVE.search(story.get("headline") or story.get("title") or "") and (m := VICTIMS.search(f"{file_} {cats}")):
+        return f"the picture may show victims: {m.group(0)!r}"
     if not enabled() or not path or not file_:
         return ""
     from . import desk

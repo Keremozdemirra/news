@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import bigstory, copy, github, leaders, photometa, provenance, rank, redact
+from . import bigstory, copy, github, leaders, photometa, provenance, publicevents, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -316,12 +316,13 @@ def solemn(post):
     return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "") or tribute(head, dek)
 
 
-def skip_topic(headline, dek="", newsrooms=0, person=""):
+def skip_topic(headline, dek="", newsrooms=0, person="", rooms=0, context=""):
     """The word that makes a story one the brand does not post (death and violence, desk.json skip_topics), or "". Only the
     headline and the dek are read: the source's own title and the body carry other stories' casualties (a Russian attack
     that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01). A named person's natural death
-    (obituary()) is not skipped."""
-    if obituary(headline, dek, newsrooms, person):
+    (obituary()) is not skipped, nor is a public event of war, disaster, accident or politics that `rooms` newsrooms
+    report (publicevents.event; `context`, the lead's title and summary, can only keep one out)."""
+    if obituary(headline, dek, newsrooms, person) or publicevents.event(headline, dek, rooms, context):
         return ""
     m = SKIP.search(headline or "")
     if m:
@@ -495,10 +496,34 @@ def drop_reason(headline, s, repeat=False, risk=True):
     if thin and strong(s) and (s.get("dek") or "").strip():
         thin = ""
     return (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
-            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "")
+            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "",
+                                           len(_real_newsrooms(s)), f"{s.get('title', '')} {s.get('summary', '')}") else "")
             or ("format" if FORMAT.search(s.get("title", "") + " " + headline) else "")
             or ("repeat" if repeat else "")
             or (risk_hold_of(headline, s) if risk else ""))
+
+
+GRAVE_HOURS = 24  # a death toll is updated many times a day: one post of such an event in this long
+
+
+def grave_repeat(headline, dek, earlier):
+    """True when a story with deaths reports an event that already has a post from the last GRAVE_HOURS. earlier: posts and
+    stories of this run, as {"headline", "dek"}. The section is left out: the same war runs under World and Politics."""
+    if not SKIP.search(f"{headline} {dek}"):
+        return False
+
+    def names(h, d):
+        return event_entities({"headline": h}, {"dek": d}), re.split("['\u2019]", (h.split() or [""])[0].lower())[0]
+    mine, first = names(headline, dek)
+    for e in earlier:
+        theirs, theirs_first = names(e["headline"], e["dek"])
+        # a headline often opens with the place ("Nepal flood kills 20"): an opening word counts when the other side names it
+        ours, other = mine | ({first} & theirs), theirs | ({theirs_first} & mine)
+        # "China earthquake kills 39" and "Earthquake in China kills 62": one big country and the same event word
+        worded = ours & other and len(copy._stems(headline) & copy._stems(e["headline"])) >= 2
+        if SKIP.search(f"{e['headline']} {e['dek']}") and (same_event(("", ours), ("", other)) or worded):
+            return True
+    return False
 
 
 def pick(manifest, stories, weights):
@@ -508,6 +533,9 @@ def pick(manifest, stories, weights):
     recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
               for p in _recent_posts(CONFIG["repeat_window_days"])
               for i, u in enumerate(p.get("urls", []))]
+    cut = now() - timedelta(hours=GRAVE_HOURS)
+    lately = [{"headline": p["headlines"][0], "dek": p.get("dek") or ""} for p, _ in posts() if p.get("headlines") and not p.get("kind")
+              and p.get("status") in ("queued", "published", "web") and (_stamp(p.get("created", "")) or cut) > cut]
     rows, taken, dropped, thin_rows, big_rows = [], [], [], [], []
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
@@ -517,6 +545,7 @@ def pick(manifest, stories, weights):
         # a repeat without a line in the log. It still repeats an earlier post that announced the death itself.
         announces = death_step(m["headline"], s.get("dek", ""))
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
+        repeat = repeat or grave_repeat(m["headline"], s.get("dek", ""), lately)
         why = drop_reason(m["headline"], s, repeat)
         if why:
             dropped.append((why, m["headline"]))
@@ -525,6 +554,7 @@ def pick(manifest, stories, weights):
                 thin_rows.append((m["url"], len(_newsrooms(s))))
             continue
         taken.append(mine)
+        lately.append({"headline": m["headline"], "dek": s.get("dek", "")})
         rows.append((i / max(weights.get(m["category"], 1.0), 0.5), m, s))
     # the drops were silent: a day of "no new story passed the checks" could not say which check (2026-11-28)
     if dropped:
@@ -1380,7 +1410,9 @@ DEMONYMS = {"spanish": "spain", "swiss": "switzerland", "israeli": "israel", "ir
             "british": "britain", "ukrainian": "ukraine", "korean": "korea", "turkish": "turkey", "dutch": "netherlands",
             "italian": "italy", "polish": "poland", "greek": "greece", "brazilian": "brazil", "mexican": "mexico",
             "canadian": "canada", "australian": "australia", "american": "america", "saudi": "saudi", "yemeni": "yemen",
-            "pakistani": "pakistan", "indonesian": "indonesia", "philippine": "philippines", "taiwanese": "taiwan"}
+            "pakistani": "pakistan", "indonesian": "indonesia", "philippine": "philippines", "taiwanese": "taiwan",
+            "afghan": "afghanistan", "serbian": "serbia", "colombian": "colombia", "cameroonian": "cameroon", "ecuadorian": "ecuador",
+            "nigerian": "nigeria", "nepali": "nepal", "nepalese": "nepal", "lebanese": "lebanon", "syrian": "syria"}
 MEGA_ENTITIES = frozenset({"trump", "us", "america", "china", "russia", "iran", "israel", "ukraine", "eu", "europe", "india",
                            "japan", "britain", "uk", "gaza", "congress", "senate", "washington", "beijing", "moscow",
                            "european", "union", "united", "states", "white", "house", "pentagon", "nato", "un"})
@@ -1978,7 +2010,8 @@ def audit(post):
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
             photo_problem(f"photo {pf!r} shows something of {subject}'s, not its premises")
     texts = (head_, post.get("dek", ""), post.get("body", ""))
-    word = skip_topic(head_, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or "")
+    word = skip_topic(head_, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or "",
+                      len(set(post.get("sources") or []) - set(CONFIG["not_sources"])))
     if word:
         problems.append(f"skipped topic {word!r}")
     for t in texts:
@@ -3540,7 +3573,8 @@ def _title_screen(s, sport=False):
     exemption pick() has), and "interview with" is a format only where the title is one (desk.json skip_formats)."""
     title = s["title"]
     m = SKIP.search(title)
-    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)):
+    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)) \
+            and not publicevents.event(title, "", len(_real_newsrooms(s)), s.get("summary", "")):
         return f"skip topic {m.group(0)!r}"
     m = FORMAT.search(title)
     if m:

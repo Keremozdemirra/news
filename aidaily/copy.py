@@ -35,7 +35,8 @@ RELEVANT = """false if a consultant or manager would not need it: crime and cour
   people, sports results, celebrity gossip, local news, weather, lifestyle, recipes, obituaries of private people
   (the death of a major business, political or cultural figure is news: true), opinion
   and advice pieces, personal-finance columns, explainers, product deals and reviews, a brand's marketing
-  stunt or social-media post; true otherwise"""
+  stunt or social-media post; true otherwise. A war, disaster, major accident or political event that four or more
+  newsrooms report is news: true, with deaths or without"""
 SPORT_RELEVANT = """false for betting tips and odds, gossip, fantasy-league advice, opinion and
   predictions, match previews with no news in them, podcasts and quizzes, and reports on minor or local
   competitions; true for results, signings and transfers, injuries, managerial changes, rulings, records and
@@ -854,6 +855,12 @@ def verify(story, copy):
     """Numbers in the copy must exist in the source text. Returns a list of problems."""
     src = _numbers(source_text(story))
     problems = []
+    from . import publicevents  # publicevents reads desk, which imports this module
+    if publicevents.grave_event(story, str(copy.get("headline", ""))):
+        rooms = publicevents.newsroom_texts(story)
+        for field in ("headline", "x_post"):
+            if alone := publicevents.unconfirmed_numbers(str(copy.get(field, "")), rooms):
+                problems.append(f"{field}: number that only one newsroom gives {alone}; leave it out")
     for field in ("headline", "dek", "figure", "x_post", "linkedin_post"):
         # the "Source: France 24" line names the outlet; its digits are not a claim
         text = "\n".join(l for l in str(copy.get(field, "")).splitlines() if not l.startswith("Source:"))
@@ -1175,6 +1182,9 @@ def article_copied(sentence, story, text=None):
     return len(covered) >= FULLTEXT_DENSE_SHARE * len(words)
 
 
+SOBER = ("\nnote: a public event with deaths. Sober words, no drama. A number goes into the headline only when two of the "
+         "newsrooms listed give that same number; otherwise the headline says what happened without it")
+
 SUMMARY_CAP = 600  # what the feeds keep (feeds.clean); the writer used to see only 500 and 400 of it
 
 
@@ -1187,7 +1197,9 @@ def block(stories):
         primary = (f"\nprimary source: {s['primary']} (the institution's own statement; the newsrooms report it)"
                    if s.get("primary") and s.get("primary_urls") else "")
         pages = article_pages(s)
-        out.append(f"id: {i}\noutlet: {s['source']}{primary}\ntitle: {s['title']}\nsummary: {s.get('summary', '')[:SUMMARY_CAP]}"
+        from . import publicevents
+        sober = SOBER if publicevents.grave_event(s) else ""
+        out.append(f"id: {i}\noutlet: {s['source']}{primary}{sober}\ntitle: {s['title']}\nsummary: {s.get('summary', '')[:SUMMARY_CAP]}"
                    + (f"\nalso reported:{also}" if also else "")
                    + "".join(f"\n{ARTICLE_RULE}, {o or 'newsroom'}:\n{t}" for o, _u, t in pages)
                    + ("\nprimary facts:" + "".join(f"\n- F{n}: {f['text']} (source: {f['label']})" for n, f in enumerate(facts, 1)) if facts else ""))
