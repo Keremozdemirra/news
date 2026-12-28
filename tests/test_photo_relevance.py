@@ -82,7 +82,7 @@ class Defects(unittest.TestCase):
         with mock.patch.object(entities, "candidates", return_value=[bad, good]), mock.patch.object(entities, "never_use", return_value=set()), \
                 mock.patch.object(entities, "_commons_info", return_value=info), mock.patch.object(entities, "photo_ok", return_value=(True, "Photo: x")), \
                 mock.patch.object(entities, "edited_composite", return_value=False), mock.patch.object(entities, "derivative_blocked", return_value=False), \
-                mock.patch.object(entities, "shows_person", return_value=False), mock.patch.object(entities, "_strongest", side_effect=lambda p: p[0]):
+                mock.patch.object(entities, "shows_person", return_value=False), mock.patch.object(entities, "_strongest", side_effect=lambda p, *_: p[0]):
             got = entities.fresh_photo([("United States Capitol", False, None, "venue")], set(), allow=self.HOUSE)
         self.assertEqual(got[2], good)
 

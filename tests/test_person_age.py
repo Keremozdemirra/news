@@ -19,7 +19,7 @@ class Age(unittest.TestCase):
                 mock.patch.object(E, "look_ahead"), mock.patch.object(E, "download_photo"), mock.patch.object(E, "_fetched", create=False,
                                                                                                              side_effect=lambda i, c, f: (f, c, f)), \
                 mock.patch.object(E.border, "framed", side_effect=lambda p: "poster" in str(p)), \
-                mock.patch.object(E, "_strongest", side_effect=lambda passed: (passed[-1][2], passed[-1][1], passed[-1][2]) if passed else (None, "", "")):
+                mock.patch.object(E, "_strongest", side_effect=lambda passed, *_: (passed[-1][2], passed[-1][1], passed[-1][2]) if passed else (None, "", "")):
             return E.fresh_photo([("Mikel Arteta", True, role)], set())[2]
 
     def test_a_footballer_is_never_shown_ten_years_younger(self):
