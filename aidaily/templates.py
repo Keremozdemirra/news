@@ -383,12 +383,12 @@ _PLAIN = frozenset("the of and in at de la building downtown skyline console".sp
 
 
 def about(subject, story, sport=False):
-    """True when the story is about what this subject's picture would show. A place or a searched phrase must be named in the
-    headline or the dek, word for word ("data center" names no place; Melbourne Park is not in a line about qualifying), and
+    """True when the story is about what this subject's picture would show. The story's venue is where it happens and needs
+    no naming; a searched phrase must be named in the headline or the dek, word for word ("data center" names no place), and
     a company must be one Wikidata knows as a company: "Friend" drew a shop in a town of that name, "Bavaria" a bell tower."""
     name, person = subject[0], subject[1]
     mode = subject[3] if len(subject) > 3 else ""
-    if person or mode in ("hq", "object", "brand"):
+    if person or mode in ("venue", "hq", "object", "brand"):
         return True
     if mode or (sport and name == story.get("image_query")):
         text = " ".join(str(story.get(k) or "") for k in ("headline", "cover", "dek", "summary"))
@@ -396,6 +396,8 @@ def about(subject, story, sport=False):
         words = [w for w in re.findall(r"\w{3,}", name) if w.lower() not in _PLAIN]
         named = [w for w in words if re.search(rf"(?i)\b{re.escape(w)}", text)]
         return bool(named) and len(named) == len(words) and any(w[0].isupper() for w in words)
+    if len(name.split()) > 1:   # "Al Jazeera" is nobody's ordinary word; "Friend" and "Bavaria" can be
+        return True
     try:
         entities.company_for_story_id(name, homeland.story_home(story))
     except LookupError:  # no company of that name

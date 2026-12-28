@@ -2575,8 +2575,9 @@ def not_the_subject(file_, about, text, person):
 
 
 def poor(path, file_, person):
-    """True when the downloaded picture cannot stand: a mounted print, or a person whose face is too small to recognise. A file
-    that calls itself a portrait is one (the skin finder misses JD Vance's)."""
+    """True when the downloaded picture cannot stand: a mounted print, or a person whose face is too small to recognise. The
+    skin finder misses most studio and close portraits, so a miss refuses only a wide picture (a driver far off on the grass);
+    an upright one is cut around its person. A file that calls itself a portrait is one."""
     from . import focus
     if border.framed(path):
         return True
@@ -2584,7 +2585,9 @@ def poor(path, file_, person):
     if not person or not size or re.search(r"(?i)\bportrait\b|\bofficial\b", file_):
         return False
     face = focus.detect_face(path)
-    return not face or 1.3 * face[2] * size[0] / size[1] < FACE_SHARE
+    if not face:
+        return size[0] > 1.1 * size[1]
+    return 1.3 * face[2] * size[0] / size[1] < FACE_SHARE
 
 
 def _strongest(passed, person=False):

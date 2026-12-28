@@ -11,16 +11,16 @@ def story(headline, **kw):
 
 
 class About(unittest.TestCase):
-    def test_a_generic_phrase_and_an_unnamed_place_are_not_searched(self):
+    def test_a_searched_phrase_the_words_do_not_name_is_not_searched(self):
         for name, headline in [("data center", "Japan residents sue GLP to halt data center project"),
-                               ("Melbourne Park", "Jack Draper enters Australian Open qualifying"),
-                               ("Parliament of Victoria", "Victoria's Wilson government cancels ban on gas appliances")]:
-            self.assertFalse(T.about((name, False, None, "venue"), story(headline)), name)
+                               ("Gulf of Mexico", "Finland reports a suspected airspace violation"),
+                               ("Forbidden City", "China's top legislature reviews an AI law")]:
+            self.assertFalse(T.about((name, False, None, "query"), story(headline)), name)
 
-    def test_a_place_the_words_name_is_searched(self):
-        for name, headline in [("Xbox console", "Xbox outage stops players"), ("Port of Beirut", "Beirut port judge issues warrants"),
-                               ("White House", "Trump names a White House communications director")]:
+    def test_a_named_place_and_the_storys_venue_are_searched(self):
+        for name, headline in [("Xbox console", "Xbox outage stops players"), ("Port of Beirut", "Beirut port judge issues warrants")]:
             self.assertTrue(T.about((name, False, None, "query"), story(headline)), name)
+        self.assertTrue(T.about(("Old Trafford", False, None, "venue"), story("Forest bring Murillo back")))
 
     def test_a_name_wikidata_knows_no_company_of_is_no_company(self):
         with mock.patch.object(E, "company_for_story_id", side_effect=LookupError("no company named 'Friend'")):
@@ -44,6 +44,10 @@ class Shows(unittest.TestCase):
                 self.assertTrue(E.poor(Path("x"), "Kimi Antonelli at Imola.jpg", True))
                 self.assertFalse(E.poor(Path("x"), "Official portrait of Kimi Antonelli.jpg", True))
                 self.assertFalse(E.poor(Path("x"), "Circuit at Imola.jpg", False))
+            with mock.patch.object(focus, "detect_face", return_value=None):
+                self.assertTrue(E.poor(Path("x"), "Kimi Antonelli at Imola.jpg", True))
+                with mock.patch.object(focus, "jpeg_size", return_value=(1500, 2000)):
+                    self.assertFalse(E.poor(Path("x"), "Kimi Antonelli at Imola.jpg", True))
             with mock.patch.object(focus, "detect_face", return_value=(0.5, 0.3, 0.2)):
                 self.assertFalse(E.poor(Path("x"), "Kimi Antonelli.jpg", True))
 
