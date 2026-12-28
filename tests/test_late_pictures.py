@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from aidaily import covers, desk, entities as E, photometa, site
+from aidaily import covers, desk, entities as E, photometa, restyle, site
 
 GOOD = {"query": {"search": [{"title": "File:A.jpg"}]}}
 
@@ -139,6 +139,31 @@ class Later(unittest.TestCase):
                          ("Donald Trump portrait.jpg", "photo", "type", [], "web"))
         self.assertTrue(desk.card_photo_less(got))   # no feed takes it that did not before
         self.assertTrue((self.media / self.post["id"] / "photo.jpg").exists())
+
+    def big(self, **more):
+        born = datetime(2026, 12, 29, 7, tzinfo=timezone.utc)
+        coverage = [[n, (born + timedelta(minutes=i)).isoformat()] for i, n in enumerate(("BBC", "CNBC", "Nikkei", "Le Monde"))]
+        post = dict(self.post, tier="web", cards=["card.jpg", "detail.jpg"], created=born.isoformat(), coverage=coverage,
+                    photo_file="Donald Trump portrait.jpg", credit="Photo: A, CC0", visual="photo", **more)
+        with mock.patch.object(desk, "audit", return_value=[]), mock.patch.object(restyle, "redraw", return_value=(True, "")) as draw:
+            drew = desk._card_from_late_picture(post, self.path, born + timedelta(hours=2))
+            again = desk._card_from_late_picture(post, self.path, born + timedelta(hours=3))
+        return post, drew, again, draw.call_count
+
+    def test_a_big_story_is_drawn_again_once_and_may_go_out(self):
+        post, drew, again, calls = self.big()
+        self.assertEqual((drew, again, calls), (True, False, 1))
+        self.assertFalse(desk.card_photo_less(post))
+        self.assertEqual((post["layout"], post["photos"][0]["file"], post["status"]), ("photo", "Donald Trump portrait.jpg", "web"))
+
+    def test_only_a_fresh_unsent_big_story_is_drawn_again(self):
+        self.assertEqual(self.big(platforms={"bluesky": {"id": "x"}})[1:], (False, False, 0))
+        self.assertEqual(self.big(score=8.0)[1:], (False, False, 0))
+        with mock.patch.object(restyle, "redraw") as draw:
+            post = self.big()[0]
+            post.update(layout="type", photos=[], late_card=None)
+            self.assertFalse(desk._card_from_late_picture(post, self.path, datetime(2026, 12, 29, 14, tzinfo=timezone.utc)))
+        draw.assert_not_called()
 
     def test_tries_are_spaced_and_end(self):
         with mock.patch.object(covers, "cover_photo", return_value=None) as pick:

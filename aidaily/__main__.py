@@ -816,16 +816,16 @@ def _daily(args, desk, out, digest):
     except Exception as e:  # noqa: BLE001  the sport section is an extra; it must never fail the business run
         print(f"sport lane failed: {e}")
     try:
-        from . import qa
-        qa.run()  # the pre-publish QA gate: every post queued above is looked at once, while the cards and the model are here
-    except Exception as e:  # noqa: BLE001  the gate keeps a post unsent when it cannot look; it never stops the day
-        print(f"qa gate failed: {e}")
-    try:
         late = desk.late_pictures()
         if late:
             print(f"pictures added to {len(late)} earlier story(ies): {', '.join(late)}")
     except Exception as e:  # noqa: BLE001  an extra, never in the news's way
         print(f"late pictures failed: {e}")
+    try:
+        from . import qa
+        qa.run()  # the pre-publish QA gate: every post queued above is looked at once, while the cards and the model are here
+    except Exception as e:  # noqa: BLE001  the gate keeps a post unsent when it cannot look; it never stops the day
+        print(f"qa gate failed: {e}")
 
 
 def business_lane(args, out, digest, picked):
