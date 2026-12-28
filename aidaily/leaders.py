@@ -65,6 +65,13 @@ def alt_text(person, company):
     return f"Archive photo of {person}, chief executive of {company}"
 
 
+# a body a hundred countries have: its bare name picks whichever one Commons shows first (Connecticut's Supreme Court for
+# Thailand's, 28 December). The story's own is asked by its full name, as the venue.
+GENERIC_BODY = re.compile(r"(?:the )?(?:(?:supreme|constitutional|high|district|appeals?) court|court of appeals?|senate|"
+                          r"parliament|congress|national assembly|cabinet|government|police|central bank|finance ministry|"
+                          r"election(?:s)? commission|electoral commission)", re.I)
+
+
 def more_subjects(story, head_, co):
     """[(tag, subject, leader)] to try after the story's own person, company and place found no photo, widest first:
     every other organisation the story names (its `orgs`, which the writer took from the source), every other listed
@@ -77,7 +84,7 @@ def more_subjects(story, head_, co):
     orgs = []
     for org in story.get("orgs") or []:
         key = (org or "").lower().strip()
-        if key and key not in seen and re.search(rf"\b{re.escape(key)}\b", named):
+        if key and key not in seen and not GENERIC_BODY.fullmatch(key) and re.search(rf"\b{re.escape(key)}\b", named):
             seen.add(key)
             orgs.append((org, key))
     # several organisations named in the dek and none in the headline are a list, not a subject: TikTok's head office stood for a

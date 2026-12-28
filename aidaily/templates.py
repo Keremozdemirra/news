@@ -205,8 +205,9 @@ def fallback_chances(story, head_, co, sport=False):
 
     if specific_query(iq, text) and len(iq.split()) >= 2:
         add("place", iq, "query")
+    from .leaders import GENERIC_BODY
     for name in [co] + list(story.get("orgs") or []):
-        if name and (_in_text(name, lowh) or (name == co and _in_text(name, low))):
+        if name and not GENERIC_BODY.fullmatch(name.strip()) and (_in_text(name, lowh) or (name == co and _in_text(name, low))):
             add("company", name, "hq")
     # "Indonesia Stock Exchange building" asks for the premises of "Indonesia Stock Exchange": the name itself is searched
     bare = re.sub(r"\s+(building|buildings|headquarters|hq|entrance|exterior|facade|offices?|skyline)$", "", iq, flags=re.I)
@@ -214,7 +215,8 @@ def fallback_chances(story, head_, co, sport=False):
         # an organisation only the dek names is a bystander ("tighter White House restrictions" in a Pentagon story)
         if (name and ("query", entities._flat(name)) not in seen
                 and len(name.split()) >= 2 and _in_text(name, low if name not in (story.get("orgs") or []) else lowh) and distinctive(name)
-                and not GENERIC_PLACE.fullmatch(name.strip()) and name.lower() != (co or "").lower()):
+                and not GENERIC_PLACE.fullmatch(name.strip()) and not GENERIC_BODY.fullmatch(name.strip())
+                and name.lower() != (co or "").lower()):
             add("place", name, "search")
     # "Jakarta skyline" or "Kyiv": a query that is a place and nothing else (a product or an object is not looked up as a city)
     city = GENERIC_PLACE.sub(" ", iq).strip()

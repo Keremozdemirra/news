@@ -170,8 +170,18 @@ class Later(unittest.TestCase):
         with mock.patch.object(restyle, "redraw") as draw:
             post = self.big()[0]
             post.update(layout="type", photos=[], late_card=None)
-            self.assertFalse(desk._card_from_late_picture(post, self.path, datetime(2026, 12, 29, 14, tzinfo=timezone.utc)))
+            self.assertFalse(desk._card_from_late_picture(post, self.path, datetime(2026, 12, 29, 20, tzinfo=timezone.utc)))
         draw.assert_not_called()
+
+    def test_a_big_story_never_has_less_time_than_a_strong_one(self):
+        born = datetime(2026, 12, 29, 7, tzinfo=timezone.utc)
+        for age, hours, drawn in ((12, 11, True), (12, 13, False), (3, 5, True)):
+            with mock.patch.object(restyle, "redraw") as draw:
+                post = self.big()[0]
+                post.update(layout="type", photos=[], late_card=None)
+                draw.return_value = (True, "")
+                with mock.patch.object(desk, "audit", return_value=[]), mock.patch.object(desk, "publish_age_hours", return_value=age):
+                    self.assertEqual(desk._card_from_late_picture(post, self.path, born + timedelta(hours=hours)), drawn, (age, hours))
 
     def strong(self, hours, **more):
         born = datetime(2026, 12, 29, 7, tzinfo=timezone.utc)

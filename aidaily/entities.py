@@ -447,7 +447,7 @@ SEARCHED = set()
 # what a company's Wikidata description says, and what a namesake's says: the TV channel "Minimax" stood in for the AI
 # company MiniMax, and "Parliament" found the UK's (logo: the portcullis) on an Indian story (2026-11-27)
 COMPANY_DESC = re.compile(r"\b(company|companies|corporation|conglomerate|firm|startup|start-up|developer|maker|manufacturer|"
-                          r"producer|retailer|airline|carrier|bank|insurer|lender|brand|platform|provider|operator|group|"
+                          r"producer|supplier|retailer|airline|carrier|bank|insurer|lender|brand|platform|provider|operator|group|"
                           r"chain|publisher|studio|enterprise|business|holding|automaker|carmaker|chipmaker|laborator(?:y|ies)|"
                           r"exchange|network|service|software|games?|website|app|marketplace|fund|investment|asset manager)\b", re.I)
 STRONG_COMPANY = re.compile(r"\b(company|corporation|conglomerate|firm|manufacturer|retailer|airline|bank|startup|"
@@ -1971,7 +1971,11 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
 #   object a thing that no name is tied to ("smart glasses", "aircraft engine"): files whose title carries every word of it. Nothing on
 #          Commons says such a file suits the story, so it runs only after somebody looked at it (templates.object_photo)
 #   city   a city or country the story names: the lead image Wikidata gives it
-FALLBACK_MODES = ("query", "search", "hq", "city", "object")
+#   brand  a company's own products and signs: files in its Commons category tree whose title leads with its name. The
+#          tie is the category, so it runs only after somebody looked at it (covers.cover_photo, strong stories only)
+FALLBACK_MODES = ("query", "search", "hq", "city", "object", "brand")
+BRAND_CATS = 24   # category listings one company's walk may ask for
+BRAND_CAT = {}    # file -> the category the walk found it in
 PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the subject: their title need not name it
 OWN = set()      # files in the own Commons category of a company that the story's country (or its being the only one of the name) verifies:
                  # its offices abroad are its own, so the country gate leaves them alone
@@ -2056,6 +2060,27 @@ def _fallback_files(subject, mode):
             PROVEN.update(f for f in files if f not in top)
             if verified:
                 OWN.update(files)
+    elif mode == "brand":
+        try:
+            _, _, claims, _ = company_for_story_id(subject, HOME["groups"])
+        except LookupError:
+            return files
+        todo = [(x["mainsnak"]["datavalue"]["value"], 0) for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]][:1]
+        seen = set()
+        while todo and len(seen) < BRAND_CATS:
+            cat, deep = todo.pop(0)
+            if cat in seen:
+                continue
+            seen.add(cat)
+            top, subs = _category(cat)
+            # the title leads with the name, its own product or sign: "Nokia Lumia board - SK Hynix chip" is another's
+            own = [f for f in top if f not in files and _flat(f).startswith(_flat(subject) + " ") and _unpeopled(f)
+                   and not OLD_TITLE.search(f) and not re.search(r"(?i)\b(circa|advertis\w*|postcard|vintage|museum)\b", f)]
+            BRAND_CAT.update((f, cat) for f in own)
+            files += own
+            if deep < 2:   # the subcategories that name the company first: the cap must not be spent on a predecessor's
+                todo += [(c, deep + 1) for c in sorted(subs, key=lambda c: not phrase_in(subject, c))]
+        PROVEN.update(files)
     elif mode == "city":
         q = urllib.parse.quote(subject)
         hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=5&search={q}")["search"]
@@ -2289,8 +2314,9 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # (teams) have their own checks
             names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role,
                               venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
-        except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
+        except Exception as e:  # noqa: BLE001  one failed lookup moves on to the next subject
             names = []
+            _skip(f"lookup failed: {type(e).__name__}", "", text)
         # files that passed for this subject before stand by: a busy search cannot take them away. Each is checked again below.
         found_key = _found_key(text, is_person, role) + (f" {mode}" if mode else "")
         kept = (ANSWERS["data"].get("found") or {}).get(found_key, []) if ANSWERS["path"] and not (teams or strict) else []

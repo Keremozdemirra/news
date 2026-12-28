@@ -2090,11 +2090,13 @@ def audit(post):
 PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
 
 
-def swap_photo(post, path):
+def swap_photo(post, path, chosen=None, more=None):
     """True when the post's refused photo was replaced: covers.cover_photo (the picker's own rules: wire and handout files, edited
     composites, namesakes, other faces, licences, relevance) finds another picture of the story's subject, never the refused file;
     the post with that picture passes the whole audit; its card images are drawn again with it (restyle.redraw). The post is
-    changed in place and "photo_swapped" records what went. False, with every file and the record as they were, when there is no
+    changed in place and "photo_swapped" records what went. `chosen` (path, credit, file, kind) is a picture already picked by
+    name (redo_pictures) in place of the picker's, with `more` fields of the record that go with it. False, with every file and
+    the record as they were, when there is no
     other picture, the layout cannot be redrawn from the record (split, place), or anything in the new card fails."""
     from . import covers, photometa, restyle
     img = MEDIA / post["id"]
@@ -2105,7 +2107,7 @@ def swap_photo(post, path):
            "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
            "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
     try:
-        found = covers.cover_photo(ask, avoid={old})
+        found = chosen or covers.cover_photo(ask, avoid={old})
     except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
         print(f"{post['id']}: no other photo: {str(e)[:120]}")
         return False
@@ -2119,6 +2121,7 @@ def swap_photo(post, path):
     trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta, photos=[])
     for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried"):
         trial.pop(k, None)
+    trial.update(more or {})
     if ask.get("_leader"):
         trial["leader"] = ask["_leader"]
     if audit(trial):
@@ -2144,6 +2147,45 @@ def swap_photo(post, path):
     post.update(trial)
     print(f"{post['id']}: photo swapped: {old!r} -> {file_!r}")
     return True
+
+
+def redo_pictures():
+    """Stored posts whose picture was found wrong after they were built: the pickers' rules only act on new picks.
+    state/redo-pictures.json names each post and the Commons file that replaces its picture; the licence is read again, and the
+    card is drawn and audited as for any swap. What was sent to a channel stays as sent. A row goes when done, or after three
+    failures. Returns the posts redrawn."""
+    from . import entities as E
+    todo = STATE / "redo-pictures.json"
+    rows, done = _load(todo, {}), []
+    for pid, row in list(rows.items()):
+        path = QUEUE / pid / "post.json"
+        post = _load(path, {})
+        if not post or post.get("photo_file") == row["file"]:
+            rows.pop(pid)
+            continue
+        if not (MEDIA / pid / "card.jpg").exists():
+            continue   # a job without the media checkout: the row waits
+        try:
+            info = E._commons_info(row["file"], width=E.PHOTO_WIDTH)
+            ok, credit = E.photo_ok(info)
+            if not ok:
+                raise ValueError("the licence check refused it")
+            photo = E.CACHE / E.cache_name(row["file"])
+            E.CACHE.mkdir(parents=True, exist_ok=True)
+            E.download_photo(photo, info, row["file"])
+            swapped = swap_photo(post, path, chosen=(photo, credit, row["file"], row["kind"]), more=row.get("set"))
+        except Exception as e:  # noqa: BLE001
+            print(f"{pid}: picture not redone: {type(e).__name__}: {str(e)[:120]}")
+            swapped = False
+        row["tries"] = row.get("tries", 0) + 1
+        if swapped:
+            _save(path, post)
+            done.append(pid)
+        if swapped or row["tries"] >= 3:
+            rows.pop(pid)
+    if todo.exists():
+        _save(todo, rows)
+    return done
 
 
 def without_photo(post, path, problems, images=True, dry=False):
@@ -3994,7 +4036,7 @@ def _card_from_late_picture(post, path, t):
     # a strong story as much as a big one, while it is fresh enough to be sent at all (27 and 28 Dec 2026: the picture came
     # late, reached only the page, and the card without one kept a 10.9 off every channel)
     strong_ = post.get("topic") != "Sport" and (post.get("score") or 0) >= CONFIG["social_min_score"]
-    hours = BIG_LATE_HOURS if big else publish_age_hours()
+    hours = max(BIG_LATE_HOURS, publish_age_hours()) if big else publish_age_hours()   # big never has less time than strong
     if not (born and t - born <= timedelta(hours=hours) and (big or strong_) and post.get("status") == "web"
             and post.get("tier") == "web" and card_photo_less(post)
             and not any(post.get(k) for k in ("late_card", "platforms", "media_id", "permalink", "attempted"))):
@@ -4116,6 +4158,32 @@ def repeated_on(post, seen=None):
     return next((i for c, f, i in seen if f == post["photo_file"] and i != post.get("id") and start <= c < post["created"]), "")
 
 
+def _visual_traced(m, s, fetch):
+    """ensure_visual, and for a strong story what the lookups passed over, kept for the line that says why it was built
+    without a picture (queue)."""
+    from . import entities as E
+    before, E.TRACE = E.TRACE, []
+    try:
+        got = ensure_visual(m, s, fetch=fetch)
+        s["_passed_over"] = list(E.TRACE)
+        return got
+    finally:
+        E.TRACE = before if before is None else before + E.TRACE
+
+
+def why_no_picture(m, s):
+    """One line's worth of why a built card shows no picture."""
+    from collections import Counter
+    if s.get("_no_photo"):
+        return "its photo ran on another card inside %d h and no other passed" % REPEAT_HOURS
+    if m.get("_visual") not in ("none", "", None):
+        return "a picture was found (%s) but the card does not show it (the visual gate or the layout)" % m["_visual"]
+    passed = Counter(why for _, _, why in s.get("_passed_over") or [])
+    if not passed:
+        return "no candidate file for any subject it names"
+    return "candidates passed over: " + ", ".join(f"{why} {n}" for why, n in passed.most_common(4))
+
+
 def ensure_visual(m, s, fetch=True):
     """The story's visual for the tiers: photo, photo+ (found by a second search and put on the card), footage,
     exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
@@ -4139,7 +4207,8 @@ def ensure_visual(m, s, fetch=True):
             from . import covers
             ask = {"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
                    "person": s.get("person", ""), "person_role": s.get("person_role", ""),
-                   "venue": s.get("venue", ""), "topic": s.get("topic", ""), "orgs": s.get("orgs", [])}
+                   "venue": s.get("venue", ""), "topic": s.get("topic", ""), "orgs": s.get("orgs", []),
+                   "score": _row_score((m, s))}
             found = covers.cover_photo(ask, avoid=recent)
             if found and ask.get("_leader"):
                 s["_leader"] = ask["_leader"]
@@ -4269,8 +4338,9 @@ def queue(day_dir, batch=None, render=True):
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
     # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
     _EXEMPT_BATCH.clear()
-    for m, s in ranked:
-        m["_visual"] = ensure_visual(m, s, fetch=render)
+    # strong stories first: the run's waiting budget for busy picture hosts (entities.SLEEP_BUDGET) is not theirs to lose
+    for m, s in sorted(ranked, key=lambda r: _row_score(r) < CONFIG["social_min_score"]):
+        m["_visual"] = _visual_traced(m, s, render)
     room_urls = slot_room_urls(ranked, ig_room)
     _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
@@ -4502,6 +4572,9 @@ def queue(day_dir, batch=None, render=True):
             web, slot = True, slot_before
         _save(out / "post.json", post)
         made.append(out / "post.json")
+        if post.get("status") != "held" and post.get("topic") != "Sport" and (post.get("score") or 0) >= CONFIG["social_min_score"] \
+                and m.get("_visual") != "footage" and card_photo_less(post):
+            print(f"no picture: {out.name} ({post['score']}): {why_no_picture(m, s)}")
         print(f"web {out.name}: {m['headline'][:60]}" if web
               else f"queued {out.name}: {m['headline'][:60]} at {(earliest if place else slot):%H:%M} UTC")
     if not made:
@@ -6399,6 +6472,13 @@ def publish(client=None, dry=False):
             recover.run()
         step("recovery", _recover)  # a failed recovery never stops the publish step
     if not dry:
+        def _redo():
+            sending = os.environ.get("DESK_PUBLISH") == "1"
+            if sending and _load(STATE / "redo-pictures.json", {}):
+                ensure_media()
+            if redo_pictures() and sending:
+                push_media()
+        step("redo-pictures", _redo)   # a failed redraw keeps the old images and never stops the publish step
         step("re-audit", reaudit_held)  # a failed re-audit never stops the publish step
         step("slot fill", fill_open_slot)  # a failed pick never stops the publish step
 
