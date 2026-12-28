@@ -51,6 +51,8 @@ COUNTRIES = {
     "nigeria": r"Nigeria|Nigerian|Lagos",
     "kenya": r"Kenya|Kenyan|Nairobi",
     "south_africa": r"South Africa|South African|Johannesburg|Cape Town",
+    "czech": r"Czech|Czechia|Brno|Prague|Ostrava",
+    "bulgaria": r"Bulgaria|Bulgarian|in Sofia",
     "brazil": r"Brazil|Brazilian|Sao Paulo|São Paulo|Rio de Janeiro",
     "argentina": r"Argentina|Argentine|Buenos Aires",
     "mexico": r"Mexico|Mexican",

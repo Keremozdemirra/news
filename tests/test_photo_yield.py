@@ -210,7 +210,8 @@ class FreshPhoto(unittest.TestCase):
         self.assertEqual(got[2], "Jane Doe portrait 35.jpg")
 
     def test_a_person_with_only_old_portraits_gets_the_newest_of_them_a_place_gets_none(self):
-        old = {"Thaksin Shinawatra official portrait.jpg": info(year="2005-06-01")}
+        # 29 December: a present holder's face stands to fifteen years old, so the year is counted from today
+        old = {"Thaksin Shinawatra official portrait.jpg": info(year=f"{datetime.now().year - 13}-06-01")}
         self.assertEqual(self.run_for(old, ("Thaksin Shinawatra", True, "prime minister"))[2], "Thaksin Shinawatra official portrait.jpg")
         scan = {"Bangkok street 2005.jpg": info(year="2005")}
         self.assertEqual(self.run_for(scan, ("Bangkok Street", False))[2], "")

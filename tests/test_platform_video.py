@@ -129,7 +129,7 @@ class BlueskyVideo(VideoEnv):
             "createSession": {"accessJwt": "jwt", "did": "did:plc:me", "handle": "me.bsky.social",
                               "didDoc": {"service": [{"id": "#atproto_pds", "serviceEndpoint": "https://pds.example.host"}]}},
             "getServiceAuth": {"token": "svc"},
-            VIDEO_URL: b"mp4bytes",
+            "raw.githubusercontent.com/o/r/abc/2026-11-26-1446-1/video.mp4": b"mp4bytes",  # Bluesky takes the bytes from the commit
             "uploadVideo": {"jobId": "j1", "state": "JOB_STATE_RUNNING"},
             "getJobStatus": {"jobStatus": {"jobId": "j1", "state": job_state,
                                            **({"blob": blob} if job_state == "JOB_STATE_COMPLETED" else {"error": "bad"})}},

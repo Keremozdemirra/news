@@ -20,9 +20,25 @@ ABBR = {"inc", "corp", "co", "ltd", "llc", "plc", "jr", "sr", "st", "no", "vs", 
 LOWER_START = re.compile(r"\b([A-Za-z][A-Za-z'’-]*)([.!?])[\"”’)]?\s+([a-z])")
 
 
+FIRST_WORD = re.compile(r"\s*[\"“‘']?([a-z][\w'’-]*(?:\.[a-z]+)*)")
+LOWER_NAMES = {"adidas", "lululemon"}  # names written without a capital anywhere; iPhone, eBay and xAI show theirs
+# an opening that has lost its subject ("is set for March 2027", 2026-12-18-0312-1): a capital would not mend it
+NO_SUBJECT = {"is", "are", "was", "were", "has", "have", "had", "will", "would", "can", "could", "may", "might", "and", "but",
+              "or", "which", "who", "whose", "while", "that", "than", "as", "of", "to"}
+
+
+def lower_opening(text):
+    """The match of a text's first word when it opens in lowercase and is not a name written that way, else None."""
+    m = FIRST_WORD.match(text or "")
+    if not m or any(c.isupper() or c.isdigit() for c in m.group(1)) or "." in m.group(1) or m.group(1) in LOWER_NAMES:
+        return None
+    end = text[m.end(1):m.end(1) + 1]
+    return None if end.isupper() or end.isdigit() else m
+
+
 def lowercase_starts(text):
     """The sentences that open in lowercase, as the few words around the break."""
-    out = []
+    out = [text.strip()[:30]] if lower_opening(text) else []
     for m in LOWER_START.finditer(text or ""):
         word = m.group(1)
         if m.group(2) == "." and (word.lower() in ABBR or len(word) == 1 or word.isupper()):
@@ -39,7 +55,11 @@ def capitalise_starts(text):
         if m.group(2) == "." and (word.lower() in ABBR or len(word) == 1 or word.isupper()):
             return m.group(0)
         return m.group(0)[:-1] + m.group(3).upper()
-    return LOWER_START.sub(up, text or "")
+    text = LOWER_START.sub(up, text or "")
+    m = lower_opening(text)  # the first sentence has no full stop before it ("the models include", 2026-12-21-2003-1)
+    if m and m.group(1) not in NO_SUBJECT:
+        text = text[:m.start(1)] + text[m.start(1)].upper() + text[m.start(1) + 1:]
+    return text
 
 
 def _opener(sentence, n=2):

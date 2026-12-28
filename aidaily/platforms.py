@@ -1084,6 +1084,8 @@ class Bluesky(Client):
     VIDEO = os.environ.get("BSKY_VIDEO", "https://video.bsky.app")
     host = os.environ.get("BSKY_PDS", "https://bsky.social")
     MAX_BYTES = 1_000_000
+    # app.bsky.embed.video "maxSize", bluesky-social/atproto lexicons/app/bsky/embed/video.json, read 2026-12-28; ours are under 20 MB
+    MAX_VIDEO_BYTES = 300_000_000
 
     def xrpc(self, name, body, jwt=None, raw=None, mime=None):
         headers = {"Authorization": f"Bearer {jwt}"} if jwt else {}
@@ -1184,7 +1186,11 @@ class Bluesky(Client):
             aud = "did:web:" + urllib.parse.urlparse(pds).hostname
             exp = int(time.time()) + 1800
             tok = self._service_auth(jwt, aud, exp)
-            data = self.fetch(v["url"])
+            # the bytes come from the media commit itself: jsDelivr, which the URL names for Meta, answered 403 over its own
+            # 20 MB a file and 50 MB a package, and four videos went out as cards (2026-11-28 to 12-21)
+            data = self.fetch(re.sub(r"^https://cdn\.jsdelivr\.net/gh/([^@]+)@([^/]+)/", r"https://raw.githubusercontent.com/\1/\2/", v["url"]))
+            if len(data) > self.MAX_VIDEO_BYTES:
+                raise PlatformError(f"{len(data)} bytes, over the {self.MAX_VIDEO_BYTES} limit")
             q = urllib.parse.urlencode({"did": did, "name": f"{post['id']}.mp4"})
             req = urllib.request.Request(f"{self.VIDEO}/xrpc/app.bsky.video.uploadVideo?{q}", data=data, method="POST",
                                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"})
