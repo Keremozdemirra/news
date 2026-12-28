@@ -1142,13 +1142,14 @@ def _header(headers, name):
     return next((v for k, v in headers.items() if k.lower() == name.lower()), None)
 
 
-def upload(path, meta, token, http=_http, tries=3):
+def upload(path, meta, token, http=_http, tries=3, notify=True):
     """videos.insert, resumable: open a session with the metadata, then send the bytes; after a broken transfer,
     ask how much arrived and send the rest. Returns the video id."""
     data = Path(path).read_bytes()
     size = len(data)
     auth = {"Authorization": f"Bearer {token}"}
-    qs = urllib.parse.urlencode({"uploadType": "resumable", "part": "snippet,status"})
+    qs = urllib.parse.urlencode({"uploadType": "resumable", "part": "snippet,status",
+                                 "notifySubscribers": "true" if notify else "false"})
     code, h, raw = http("POST", f"{UPLOAD_URL}?{qs}", {**auth, "Content-Type": "application/json; charset=UTF-8",
                                                        "X-Upload-Content-Length": str(size),
                                                        "X-Upload-Content-Type": "video/mp4"},
@@ -1321,6 +1322,13 @@ def run(http=_http, render=build):
     if not ok:
         print(f"shorts: not now ({why})")
         return None
+    from . import channel
+    live = channel.feed(http)  # None: the desk's own record only, as before
+    if live is not None:
+        wait = channel.too_soon(channel.uploads(live))
+        if wait:
+            print(f"shorts: not now ({wait})")
+            return None
     QA_FAILS["n"] = 0
     started = time.monotonic()
     st = _state()
@@ -1358,6 +1366,14 @@ def run(http=_http, render=build):
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
                 if post and not short_title(post):  # before the build, not after it: a title that cannot pass costs the story, not the run
                     raise PostRefused("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
+                if live is not None:
+                    for p in job.get("posts") or ([post] if post else []):
+                        told = channel.covered(p["headlines"][0], channel.uploads(live))
+                        if told:
+                            why = f"already on the channel: {told['title'][:80]}"
+                            if post:
+                                raise PostRefused(why)
+                            raise ValueError(why)
                 if not post:
                     mp4, credit = build_plain(job, out, info=info)
                     info["layout"] = "plain"
@@ -1461,6 +1477,13 @@ def run(http=_http, render=build):
         if job["structure"] == "brief":
             rec["stories"] = [p["id"] for p in job["posts"]]
             rec["story_headlines"] = [p["headlines"][0] for p in job["posts"]]
+        if live is not None:
+            rows = channel.uploads(channel.feed(http) or live)  # again: a build takes minutes, and a hand upload may have gone
+            wait = channel.too_soon(rows)
+            if wait:
+                print(f"shorts: {job['key']} built but not uploaded ({wait}); a later run makes it")
+                return None
+        rec["notify"] = bool(post and urgent(post) and channel.may_notify(channel.uploads(live)))  # the strongest only
         st.setdefault("attempted", {})[job["key"]] = rec
         st["last_structure"] = info["structure"]
         if job["structure"] == "data":
@@ -1473,7 +1496,7 @@ def run(http=_http, render=build):
             st["replay_day"] = day
         _save(st)  # on disk before the upload: never twice
         try:
-            vid = upload(mp4, metadata_job(dict(job, narrated=info.get("narrated")), credit), token, http)
+            vid = upload(mp4, metadata_job(dict(job, narrated=info.get("narrated")), credit), token, http, notify=rec["notify"])
             rec["media"] = keep_copy(mp4, job["key"])
             if post and rec["media"]:
                 from . import autoshort

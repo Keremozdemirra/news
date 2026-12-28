@@ -242,6 +242,8 @@ class Fake:
         self.calls, self.put, self.token = [], list(put or [(200, {}, b'{"id": "vid1"}')]), token
 
     def __call__(self, method, url, headers=None, body=None, timeout=0):
+        if "/feeds/videos.xml" in url:  # the channel's upload feed (channel.py): unreadable here, as on a bad day
+            return 404, {}, b""
         self.calls.append((method, url, dict(headers or {}), body))
         if url == SH.TOKEN_URL:
             return (self.token, {}, b'{"access_token": "at"}' if self.token == 200 else b'{"error": "invalid_grant"}')
@@ -414,6 +416,16 @@ class Run(Choice):
             self.assertIsNone(SH.run(f, render=self.render))
         self.assertIn("bad", SH._state()["attempted"]["a"]["error"])
         self.assertEqual(SH.candidates(), [])
+
+    def test_a_story_a_hand_upload_already_tells_is_not_uploaded_again(self):
+        self.good()
+        head = SH.candidates()[0]["headlines"][0]
+        told = [{"title": head, "description": "", "at": desk.now() - timedelta(hours=2)}]
+        f = Fake()
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), \
+                mock.patch("aidaily.channel.feed", return_value=told):
+            self.assertIsNone(SH.run(f, render=self.render))
+        self.assertEqual([u for m, u, _, _ in f.calls if "upload/youtube" in u], [])
 
     def test_stories_without_a_fitting_photo_do_not_block_the_structure(self):
         # 30 Nov: three such refusals in the day's first 20 minutes blocked "story" until midnight; the afternoon's
