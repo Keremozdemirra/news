@@ -340,9 +340,9 @@
   }
  },
  "2026-12-27-2202-1": {
-  "file": "2026-12-27-2213-trial-2026-12-27-2202-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-27T22:16:44+00:00",
+  "file": "2026-12-28-0903-short-2026-12-27-2202-1/short.mp4",
+  "lane": "short",
+  "at": "2026-12-28T09:03:20+00:00",
   "design": "d-f2f49d9ebc",
   "info": {
    "structure": "story",
@@ -366,9 +366,6 @@
     "rank": null,
     "why": "every Short is voiced while the credits last"
    },
-   "credits": [
-    "Photo: Daniel Torok, Public domain, via Wikimedia Commons"
-   ],
    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
    "beats": [
     [

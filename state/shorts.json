@@ -1355,6 +1355,40 @@
    "video_id": "0V9QXOBuy0k",
    "url": "https://youtube.com/shorts/0V9QXOBuy0k",
    "playlist": "PLfPVkPhyHNVY"
+  },
+  "2026-12-27-2202-1": {
+   "at": "2026-12-28T09:03:18+00:00",
+   "headline": "Trump says Cuba is building more drones and missiles",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 3.72,
+    "parts": {
+     "importance": 2.22,
+     "people": 1.0,
+     "quotes": 1.0,
+     "audience": 2.0,
+     "pictures": -2.5
+    },
+    "threshold": 3.5,
+    "left": 12,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "layout": "newsshort",
+   "footage_seconds": 0,
+   "claim": "",
+   "claim_words": 0,
+   "title": "Trump says Cuba is building more drones and missiles",
+   "recognised": 2,
+   "consequence": false,
+   "media": "2026-12-28-0903-short-2026-12-27-2202-1",
+   "video_id": "CXXX_6p4eqo",
+   "url": "https://youtube.com/shorts/CXXX_6p4eqo",
+   "playlist": "PLNfVkKg_xFYE"
   }
  },
  "build_date": "2026-11-28",
