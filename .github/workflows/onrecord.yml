@@ -40,6 +40,14 @@ jobs:
             ~/.npm
             ~/whisper
           key: tools-${{ runner.os }}-ffmpeg-claude-whisper-v3
+      # whisper.cpp and its models have a cache of their own, the one publish.yml keeps: a key already saved by a run that
+      # had built no whisper is not saved again, so the Tool cache above never held it
+      - name: Whisper cache
+        id: whisper
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/whisper
+          key: whisper-${{ runner.os }}-${{ hashFiles('scripts/ensure-tools.sh') }}
       - name: Hear them
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -49,6 +57,17 @@ jobs:
           scripts/ensure-tools.sh ffmpeg claude whisper
           export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
           python3 -m aidaily.onrecord assets/cache/onrecord
+      - name: Whisper built
+        id: built
+        if: always() && steps.whisper.outputs.cache-hit != 'true'
+        run: if [ -x "$HOME/whisper/whisper-cli" ] && [ -s "$HOME/whisper/.pins" ]; then echo "yes=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Keep whisper
+        if: always() && steps.built.outputs.yes == '1'
+        continue-on-error: true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/whisper
+          key: whisper-${{ runner.os }}-${{ hashFiles('scripts/ensure-tools.sh') }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: onrecord
