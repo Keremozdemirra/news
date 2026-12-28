@@ -2361,7 +2361,35 @@ def keep_claim(report, written, dek, headline):
             tail = [l for l in (report or "").split("\n") if l.startswith("Source:")]
             text = " ".join(x for x in (first, body_of(report).replace("\n", " ").strip()) if x)
             report = text + ("\n\n" + "\n".join(tail) if tail else "")
-    return report
+    return keep_figure(report, written, dek, headline)
+
+
+def keep_figure(report, written, dek, headline):
+    """report with the one sentence of `written` that states the headline's figure, when the dek and report no longer do and state
+    another of the same kind: the repeat cuts took it for saying the headline again, and the page was then held for a figure
+    that "contradicts" the text (7 stories scoring 8 or more, 16 to 24 Dec 2026). desk.figure_conflicts decides, as at the hold."""
+    from . import desk
+    text = f"{dek} {body_of(report)}"
+    if not desk.figure_conflicts(headline, text, headline):
+        return report
+    lost = {k: v - desk._figures(text)[k] for k, v in desk._figures(headline).items()}
+    first = next((x for x in sentences(body_of(written))
+                  if any(lost[k] & v for k, v in desk._figures(x).items()) and not LEANS.search(x)), "")
+    if not first:
+        return report
+    tail = [l for l in (report or "").split("\n") if l.startswith("Source:")]
+    text = " ".join(x for x in (first, body_of(report).replace("\n", " ").strip()) if x)
+    return text + ("\n\n" + "\n".join(tail) if tail else "")
+
+
+def leans_alone(first, dek):
+    """True when a report's first sentence points at something the reader was not told. A pronoun after ", and" or ";" points
+    back inside the sentence, and "The three new fabs" under a dek that says "three" has its three (16 and 19 Dec 2026)."""
+    head_ = re.split(r", and |; ", first or "")[0]
+    counted = re.match(r"The (two|three)\b", head_)
+    if counted and re.search(rf"\b{counted[1]}\b", dek or "", re.I):
+        head_ = head_[counted.end():]
+    return bool(LEANS.search(head_))
 
 
 def apply(stories, reply_rows):
