@@ -1,23 +1,5 @@
 {
  "cache": {
-  "0519ff9f6e86b352977e": {
-   "ok": true,
-   "why": "G20 South Africa 2025 leaders' group photo with readable banner; the G20 is the story's subject.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-14T12:22:19+00:00"
-  },
-  "ca58d5eb8febdbb17740": {
-   "ok": true,
-   "why": "Close portrait of Vladimir Putin per file title, who is named in the story.",
-   "file": "Vladimir Putin official photo 02.jpg",
-   "at": "2026-12-14T12:22:25+00:00"
-  },
-  "ca778e9ae3bda12798d3": {
-   "ok": true,
-   "why": "Formal studio portrait of a man in glasses, suit and burgundy tie, per file title Andy Burnham.",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
-   "at": "2026-12-14T12:22:29+00:00"
-  },
   "92e790d810c87a7538a7": {
    "ok": true,
    "why": "Portrait of Vladimir Putin per file title, who is named in the story.",
@@ -8999,6 +8981,24 @@
    "why": "Per file title, Donald Trump in the Oval Office, smiling in a suit and blue tie; story's named subject.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-28T19:14:19+00:00"
+  },
+  "669eb96fadb4cde47d54": {
+   "ok": true,
+   "why": "Old Trafford stadium interior with pitch and 'Old Trafford Manchester' sign, Manchester United's ground",
+   "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+   "at": "2026-12-28T19:21:30+00:00"
+  },
+  "8055053a17e3753527d5": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of President Trump, the named subject, at a desk in the Oval Office.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+   "at": "2026-12-28T19:21:48+00:00"
+  },
+  "b787ae3c4da482ad3bfb": {
+   "ok": true,
+   "why": "Portrait of a smiling man in dark jacket; file title names Masayoshi Son, the story's subject.",
+   "file": "Masayoshi Son (P066533-522034, cropped).jpg",
+   "at": "2026-12-28T19:21:53+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 59,
+   "calls": 62,
    "refused": 23,
    "error": 0
   }

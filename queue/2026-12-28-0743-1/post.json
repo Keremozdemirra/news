@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -34,10 +34,10 @@
   "launch"
  ],
  "topic": "World",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
  "score": 10.9,
  "figure": "",
  "company": "",
@@ -94,10 +94,19 @@
   "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
   "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2026-12-28T07:43:57+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg",
+  "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR)",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2026-12-28T19:21:48+00:00"
 }

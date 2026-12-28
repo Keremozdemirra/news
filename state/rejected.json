@@ -110,9 +110,9 @@
   "why": "repeats recent headline R3"
  },
  "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
-  "at": "2026-12-28T10:24:04+00:00",
+  "at": "2026-12-28T19:20:40+00:00",
   "n": 6,
-  "why": "repeats recent headline R4"
+  "why": "repeats recent headline R16"
  },
  "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group": {
   "at": "2026-12-28T10:57:54+00:00",
@@ -120,9 +120,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.koreaherald.com/article/10982145": {
-  "at": "2026-12-28T10:57:54+00:00",
+  "at": "2026-12-28T19:20:40+00:00",
   "n": 1,
-  "why": "repeats recent headline R7"
+  "why": "repeats recent headline R17"
  },
  "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues": {
   "at": "2026-12-28T10:58:52+00:00",
@@ -155,9 +155,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-28T12:45:12+00:00",
+  "at": "2026-12-28T19:21:41+00:00",
   "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/": {
   "at": "2026-12-28T13:17:11+00:00",
@@ -175,9 +175,9 @@
   "why": "repeats recent headline R26"
  },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html": {
-  "at": "2026-12-28T13:53:18+00:00",
-  "n": 1,
-  "why": "repeats recent headline R11"
+  "at": "2026-12-28T19:20:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
  },
  "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-celtics-nuggets-hornets-bucks-trail-blazers-heat-dec-28/": {
   "at": "2026-12-28T13:53:51+00:00",
@@ -220,9 +220,9 @@
   "why": "does not fit its slot"
  },
  "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction": {
-  "at": "2026-12-28T15:38:07+00:00",
-  "n": 2,
-  "why": "repeats recent headline R12"
+  "at": "2026-12-28T19:20:40+00:00",
+  "n": 3,
+  "why": "repeats recent headline R17"
  },
  "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/": {
   "at": "2026-12-28T15:38:07+00:00",
@@ -338,5 +338,10 @@
   "at": "2026-12-28T18:54:06+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html": {
+  "at": "2026-12-28T19:20:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
  }
 }
