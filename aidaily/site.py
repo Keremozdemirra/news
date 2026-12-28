@@ -2159,7 +2159,7 @@ def build(out=desk.HERE / "_site", page_cards=False):
     for key, title, fn, d in (("about", "About", about_page, "What BoardRead is and how the desk works."),
                               ("standards", "Editorial standards and corrections", standards_page, "What a BoardRead article promises and how corrections work."),
                               ("contact", "Contact", contact_page, "Corrections, tips and questions."),
-                              ("follow", "Follow BoardRead", follow_page, "The channels BoardRead is on and what they send."),
+                              ("follow", "Follow", follow_page, "The channels BoardRead is on and what they send."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
                               ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
         # the founder carries the @id keremozdemir.de declares for its Person, so engines join the operator's two sites (2026-12-11)

@@ -113,6 +113,8 @@ Instagram fetches each JPEG from its raw URL on the `media` branch, which is why
 | `scripts/media.sh` | the `media` branch: one commit of the JPEGs Instagram fetches and the thumbnails the pages show, pruned by age |
 | `queue/`, `state/` | every post, reply and weekly number, committed by the workflows |
 
+The front page (`aidaily/views.py`) leads with the main report of the biggest event of the last 24 hours and lists the other stories of that event under it; an event is stories whose headlines share a name and a second name or a word for what happened (`same_event`). "Latest" beside it is the newest stories by publication time.
+
 ## Test coverage
 
 `scripts/coverage.py` measures which lines of `aidaily/` the tests run, with the standard library alone. Every CI run merges its four shards and fails below the floor: 83% (measured 83.9% on 2026-11-30, [run](https://github.com/Keremozdemirra/news/actions/runs/46406704786); the per-module table is in each run's summary). Code the tests start in a subprocess is not counted, which is why `__main__.py` and the video tools read low.
