@@ -32,6 +32,7 @@ import urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from . import bigstory
 from . import cardvideo as CV
 from . import desk
 from . import ownshort
@@ -602,13 +603,14 @@ def candidates():
         from . import videodesk
         desk_clip = videodesk.pick(p)
         on_desk = bool(desk_clip)
+        big = bigstory.has_place(p)  # it stays a candidate without a card photo: the build finds its own pictures
 
         def drop(why, p=p, on_desk=on_desk):
             # a story the video desk holds footage of never leaves the Short lane without saying why (15 Dec 2026)
             if on_desk:
                 print(f"shorts: {p['id']} has its own clip but is no candidate: {why}")
         if not desk.video_allowed(p):
-            eligible = _desk_candidate(p, desk_clip)
+            eligible = _desk_candidate(p, desk_clip) or (p if big and _only_no_visual(p) else None)
             if not eligible:
                 drop("not allowed on video: " + "; ".join(desk.social_blocks(p))[:160])
                 continue
@@ -629,12 +631,12 @@ def candidates():
         if not when or when < (min(since, desk.now() - timedelta(hours=videodesk.WINDOW_HOURS)) if on_desk else since):
             drop(f"published {p.get('published')}, older than the window")
             continue
-        if not facts(p) or not (on_desk or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
+        if not facts(p) or not (on_desk or big or (p.get("photo_file") and V.photo_ok({"credit": p.get("credit", "")}))):
             drop("no facts to tell")
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
-        if not on_desk and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
+        if not on_desk and not big and not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
             continue
         # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
         # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
@@ -841,7 +843,7 @@ def plan_jobs(st=None):
     day = f"{desk.now():%Y-%m-%d}"
     avail = {}
     from . import narration
-    cands = narration.ready_first(candidates())
+    cands = sorted(narration.ready_first(candidates()), key=lambda p: not bigstory.has_place(p))
     if cands:
         from . import autoshort
         print("shorts: next stories: " + ", ".join(f"{p['id']}{' (footage)' if autoshort.footage_known(p['id']) else ''}" for p in cands[:4]))
@@ -944,7 +946,7 @@ def due():
     from . import videodesk
     with videodesk.quiet():
         first = (candidates() or [None])[0]
-    rush = bool(first and urgent(first))
+    rush = bool(first and (urgent(first) or bigstory.has_place(first)))
     if not in_window() and not rush:
         return False, "outside the posting windows"
     if today_count(st) >= min(per_day() + (URGENT_EXTRA if rush else 0), HARD_CAP):

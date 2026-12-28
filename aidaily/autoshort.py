@@ -20,6 +20,7 @@ import tempfile
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from . import bigstory
 from . import desk
 from . import entities
 from . import focus as FO
@@ -568,6 +569,23 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
         pics.append(pic)
         if len(pics) >= MAX_PICTURES:
             break
+    if not pics and fetch and bigstory.is_big(post):  # a big story: the person it names, then a place it names, even shown lately
+        got = bigstory.picture(post, post["headlines"][0])
+        if got:
+            _, _, file_, kind = got
+            try:
+                path, credit = N.fetch_photo(file_, tmp / "pic0.jpg")
+                meta = E2._commons_info(file_).get("extmetadata", {})
+                fx, fy = aim(post, post.get("person") if kind == "person" else "", file_, path)
+                pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", z=1.0,
+                           file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind)
+                pic.update(label_for(kind, post, file_, [n for n, _ in named]))
+                pic.setdefault("anchor_name", pic.get("who") or post.get("company") or "")
+                if kind == "person":
+                    mark_faces(pic, True)
+                pics.append(pic)
+            except Exception as e:  # noqa: BLE001
+                print(f"autoshort: {file_}: {str(e)[:100]}")
     # the named person first, a place next, then alternate: the hook is a face, the cut a place, and a face is never twice in a row
     people = [p for p in pics if p["kind"] == "person"]
     places = [p for p in pics if p["kind"] != "person"]

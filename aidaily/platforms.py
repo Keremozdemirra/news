@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-from . import desk, entities, metaguard, redact
+from . import bigstory, desk, entities, metaguard, redact
 from .feeds import CTX
 
 NAMES = ("threads", "facebook", "bluesky", "telegram")
@@ -550,7 +550,7 @@ def facebook_skip(post):
     """Why a post stays off the Facebook Page, or "": only the day's most important stories go there."""
     if (post.get("score") or 0) < desk.facebook_min_score_now():
         return "below facebook_min_score"
-    if desk.platform_sent_last_24h("facebook") >= desk.CONFIG["facebook_daily_max"]:
+    if desk.platform_sent_last_24h("facebook") >= desk.CONFIG["facebook_daily_max"] and not bigstory.has_place(post):
         return "above facebook_daily_max"
     return ""
 
