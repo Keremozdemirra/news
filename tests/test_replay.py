@@ -286,5 +286,17 @@ class V3Contract(unittest.TestCase):
                 self.assertNotIn(bad, page)
 
 
+class TheStorysOwnPhoto(unittest.TestCase):
+    """28 Dec 2026: this render went round the check every other video passes (autoshort.checked_pictures)."""
+
+    def test_a_photo_of_somebody_else_stops_the_render(self):
+        p = post(person="Paul Martin", photo_file="Mark Carney 2025.jpg", photo_kind="person")
+        with mock.patch.object(SH, "source_photo", return_value=("p.jpg", CREDIT)), mock.patch("aidaily.entities._commons_info", return_value={}), \
+                mock.patch("aidaily.entities._entity", return_value=("", {})), mock.patch("aidaily.entities._depicted_humans", return_value=[]), \
+                mock.patch("aidaily.cardvideo.build_sequence") as render:
+            with self.assertRaisesRegex(ValueError, "own subject"):
+                RP.build({"post": p}, "/tmp/never.mp4")
+            render.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()

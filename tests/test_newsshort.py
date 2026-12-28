@@ -562,6 +562,35 @@ class FlickrOwner(unittest.TestCase):
         self.assertEqual(plan[0]["pic"], 1)
 
 
+class Opening(unittest.TestCase):
+    """28 Dec 2026: a portrait that may not open the video took the place of an unclear one, in the last step that swaps pictures."""
+
+    def opening(self, *pics, text="Paul Martin has died at 88."):
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        spec = {"pics": list(pics), "sentences": [{"text": text}, {"text": "Mark Carney called him a great Canadian."}]}
+        plan = [{"pic": 0, "t0": 0, "t1": 2, "sentence": 0, "first": True}, {"pic": 1, "t0": 2, "t1": 5, "sentence": 1, "first": True}]
+        with mock.patch.object(N, "cached_cutout", return_value=None), mock.patch.object(N, "head_plan", return_value=("p", (1, 1, (.5, .5), (.5, .5)), False)):
+            plan = N.keep_opening(N.resolve_unclear(plan, spec, tmp), spec, 2, tmp)
+        return [spec["pics"][sh["pic"]] for sh in plan]
+
+    MARTIN = {"path": "a", "who": "Paul Martin", "kind": "person", "opens": True}   # no marked face: nobody can say which head is his
+    CARNEY = {"path": "b", "who": "Mark Carney", "kind": "person", "opens": False, "solo": True}
+
+    def test_a_portrait_that_may_not_open_never_replaces_an_unclear_one(self):
+        first, second = self.opening(dict(self.MARTIN), dict(self.CARNEY))
+        self.assertNotIn("who", first)
+        self.assertTrue(first["card"])
+        self.assertEqual(second["who"], "Mark Carney")
+
+    def test_a_picture_that_may_open_is_taken_first(self):
+        first = self.opening(dict(self.MARTIN), dict(self.CARNEY), {"path": "c", "kind": "place", "place": "Ottawa", "opens": True})[0]
+        self.assertEqual(first["path"], "c")
+
+    def test_pictures_without_the_mark_open_as_before(self):
+        self.assertEqual(self.opening({"path": "a", "who": "A", "solo": True}, {"path": "b", "who": "B", "solo": True})[0]["path"], "a")
+
+
 class NamedShots(unittest.TestCase):
     def _resolve(self, pics, order):
         import tempfile

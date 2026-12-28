@@ -68,11 +68,36 @@ class Metadata(unittest.TestCase):
 
     def test_title_and_description_limits(self):
         p = post(headlines=["<b>" + "word " * 40 + "</b>"], dek="é" * 6000)
-        self.assertLessEqual(len(SH.title(p)), 100)
-        self.assertNotIn("<", SH.title(p))
-        self.assertFalse(SH.title(p).endswith("…"))  # cut at a word, never an ellipsis (E065)
-        self.assertLessEqual(len(SH.title(p)), SH.TITLE_TARGET)
+        self.assertEqual(SH.short_title(p), "")   # over YouTube's 100 characters: held, not cut
+        self.assertRaises(ValueError, SH.metadata, p, CREDIT)
         self.assertLessEqual(len(SH.description(p, CREDIT).encode("utf-8")), 5000)
+
+
+class FinalTitle(unittest.TestCase):
+    def test_a_title_youtube_refuses_is_held_and_never_repaired(self):
+        from datetime import date
+        from aidaily import voicedbrief as VB
+        self.assertEqual(SH.final_title("a" * 100), "a" * 100)
+        self.assertRaises(ValueError, SH.final_title, "a" * 101)
+        low = post(headlines=["Fed says inflation <2% by 2028"])
+        self.assertEqual(SH.short_title(low), "")
+        self.assertRaises(ValueError, SH.metadata, low, CREDIT)
+        self.assertRaises(ValueError, SH._resource, "Inflation <2%", ["x"])
+        head = "Fed keeps its rate " + "a" * 90   # fits with no prefix only
+        self.assertRaises(ValueError, SH._resource, f"Markets today: {head[:90]}", ["x"])
+        info = {"scenes": [{"headline": head[:60]}]}
+        self.assertTrue(VB.title(info, date(2026, 12, 28)).endswith(head[:60]))
+        self.assertRaises(ValueError, VB.title, {"scenes": [{"headline": head[:90]}]}, date(2026, 12, 28))
+
+
+class RateDate(unittest.TestCase):
+    def test_a_rate_not_yet_in_force_is_not_called_unchanged(self):
+        from datetime import date
+        m = {"dfr": {"value": 2.75, "since": "2026-12-23"}, "series": {}}
+        row = lambda day: next(r for r in desk._close_rows(m, day)[2] if r[0] == "ECB deposit rate")
+        self.assertEqual(row(date(2026, 12, 18))[2:], ("set", "from 23 Dec"))
+        self.assertEqual(row(date(2026, 12, 23))[2:], ("set", "today"))
+        self.assertEqual(row(date(2026, 12, 28))[2:], ("unchanged", "since 23 Dec"))
 
 
 class TitleGate(unittest.TestCase):
@@ -88,30 +113,18 @@ class TitleGate(unittest.TestCase):
         self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar mines…"))
         self.assertTrue(SH.title_problems("x" * 70))
 
-    def test_a_long_headline_gives_its_card_headline_or_itself_never_a_stump(self):
-        long = "US Senate rejects bid to block Trump's nuclear deal with Saudi Arabia"
-        cover = "US Senate rejects bid to block Saudi nuclear deal"
-        self.assertEqual(SH.title(post(headlines=[long], cover=cover)), cover)
-        self.assertEqual(SH.title(post(headlines=[long], cover="")), long)  # "US Senate rejects bid" stopped the Shorts of 9 Dec 2026
-        states = "AI attacks hit at least 17 states' unemployment systems, US official says"
-        self.assertEqual(SH.title(post(headlines=[states], cover="")), states)
-        for p in (post(headlines=[long], cover=""), post(headlines=[states], cover="")):
-            self.assertTrue(SH.short_title(p))
-
-    def test_a_short_whole_headline_is_a_title_and_a_cut_never_ends_on_a_span(self):
-        self.assertEqual(SH.short_title(post(headlines=["Audi plans to cut 12,500 jobs"])), "Audi plans to cut 12,500 jobs")
-        h = "South Korea approves abortion pill seven years after court struck down ban"
-        self.assertEqual(SH.title(post(headlines=[h], cover="")), h)
-
-    def test_a_card_headline_that_names_someone_else_is_not_the_title(self):
-        h = "Judd Trump beats Wu Yize 10-6 to win a third UK Championship title in York"
-        self.assertNotEqual(SH.title(post(headlines=[h], cover="Trump beats Wu Yize 10-6 for third UK title")), "Trump beats Wu Yize 10-6 for third UK title")
-
-    def test_the_title_repeats_the_claim_when_it_passes(self):
-        p = post(headlines=["Spain holds snap election, its fifth general vote in over a decade, after budget defeat"])
-        self.assertEqual(SH.short_title(p, "Spain holds its fifth general vote in a decade"), "Spain holds its fifth general vote in a decade")
-        self.assertLessEqual(len(SH.title(p)), 50)
-        self.assertEqual(SH.short_title(p, "Spain votes"), SH.title(p))  # a claim that fails the gate gives way
+    def test_a_headline_is_never_shortened(self):
+        for h in ("Iran attacked US military bases, Pentagon officials told CNN",
+                  "Netanyahu says he ordered Iran strike in August 2024",
+                  "Netanyahu says he ordered Iran strike before Eisenkot took office",
+                  "Trump says Iran attacked US bases, Reuters reports he was mistaken",
+                  "South Korea approves abortion pill seven years after court struck down ban",
+                  "Judd Trump beats Wu Yize 10-6 to win a third UK Championship title in York",
+                  "Bennett rules out backing an Eisenkot minority government that relies on the Joint List",
+                  "Audi plans to cut 12,500 jobs"):
+            p = post(headlines=[h], cover="Iran attacked US military bases")
+            self.assertEqual((SH.title(p), SH.short_title(p), SH.metadata(p, CREDIT)["snippet"]["title"]), (h, h, h))
+        self.assertEqual(SH.short_title(post(headlines=["Bennett " + "rules out a deal " * 6])), "")   # over YouTube's 100: no Short, no cut
 
 
 class Original(unittest.TestCase):
@@ -472,16 +485,6 @@ class Windows(unittest.TestCase):
         at = lambda h: datetime(2026, 11, 28, h, 10, tzinfo=timezone.utc)  # noqa: E731
         with mock.patch.dict(desk.CONFIG, {"growth": {}}):
             self.assertEqual([h for h in range(24) if SH.in_window(at(h))], [0, 16, 17, 18, 22, 23])
-
-    def test_long_titles_drop_the_context_or_stay_whole(self):
-        self.assertEqual(SH.title(post(headlines=["Spain heads to early election Sunday as housing and immigration dominate debate"])),
-                         "Spain heads to early election Sunday")
-        self.assertEqual(SH.title(post(headlines=["South Korean banks' net profit rises 2.1% to 21.5 trillion won"])),
-                         "South Korean banks' net profit rises 2.1% to 21.5 trillion won")  # no clean break: the whole headline
-        self.assertEqual(SH.title(post(headlines=["India finds second unsafe Bisleri water sample, this time with bacteria"])),
-                         "India finds second unsafe Bisleri water sample")
-        self.assertEqual(SH.title(post(headlines=["Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli strike"])),
-                         "Hamas says Izzeldeen al-Hayya survived Israeli strike")
 
 
 class OutletsLine(unittest.TestCase):

@@ -508,9 +508,7 @@ def chapters(info):
 
 
 def title(info, day):
-    lead = shorts._clean(info["scenes"][0]["headline"])
-    t = f"BoardRead brief, {day:%-d %b}: {lead}"
-    return t if len(t) <= shorts.TITLE_MAX else t[:shorts.TITLE_MAX].rsplit(" ", 1)[0].rstrip(",;:")
+    return shorts.final_title(f"BoardRead brief, {day:%-d %b}: {info['scenes'][0]['headline']}")
 
 
 def metadata(info, day, posts):
