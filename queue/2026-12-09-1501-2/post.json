@@ -154,5 +154,27 @@
    "own_replies": 1,
    "at": "2026-12-14T06:00:38+00:00"
   }
+ },
+ "corrections": {
+  "38fd8c786c": {
+   "bluesky": {
+    "skipped": "no copy of the post there"
+   },
+   "threads": {
+    "id": "18208510225379139",
+    "at": "2026-12-28T21:06:31+00:00"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
+   },
+   "telegram": {
+    "skipped": "no copy of the post there"
+   },
+   "instagram": {
+    "id": "17950899444377754",
+    "at": "2026-12-28T21:06:31+00:00"
+   }
+  }
  }
 }
