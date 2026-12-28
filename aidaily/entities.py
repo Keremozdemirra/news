@@ -23,6 +23,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import border
+
 from .feeds import CTX, UA as UA_STRING
 
 CACHE = Path(__file__).resolve().parent.parent / "assets" / "cache"
@@ -349,6 +351,7 @@ def download_photo(p, info, name):
             continue
         if data[:2] == b"\xff\xd8" or not have:
             p.write_bytes(data)
+            border.trim(p)
             return
     if not have:
         raise last or OSError("no photo")
@@ -633,7 +636,7 @@ def look_ahead(files, width):
     for i in range(0, len(files), 30):
         part = files[i:i + 30]
         try:
-            q = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|sha1|extmetadata|metadata"
+            q = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|timestamp|size|sha1|extmetadata|metadata"
                      f"&iiurlwidth={width}&titles=" + urllib.parse.quote("|".join("File:" + f for f in part)))["query"]
             asked = {n["to"]: n["from"] for n in q.get("normalized", [])}
             for page in q["pages"].values():
@@ -650,7 +653,7 @@ def _commons_info(filename, width=None):
     extra = f"&iiurlwidth={width}" if width else ""
     t = urllib.parse.quote("File:" + filename)
     pages = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
-                 f"&iiprop=url|size|sha1|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
+                 f"&iiprop=url|timestamp|size|sha1|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
     return list(pages.values())[0]["imageinfo"][0]
 
 
@@ -2278,6 +2281,8 @@ def never_use():
     return _NEVER
 
 
+TOO_OLD_FOR_NOW, RECENT_YEARS = 10, 3
+PAST_ROLE = re.compile(r"\b(former|late|retired|historical|ex)\b", re.I)
 OLD_PORTRAIT_FROM = 2000  # a person's photo older than 2008 is the last resort; older than this, even a face has changed too much
 
 
@@ -2332,7 +2337,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
         place = mode in ("venue", "venue-exact") + FALLBACK_MODES
         if not text:
             continue
-        deferred, aged, small, passed = None, None, None, []
+        deferred, aged, small, passed, earlier = None, None, None, [], []
         try:
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
@@ -2435,6 +2440,14 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 _skip("archive scan", f, text)
                 continue
             old_photo = bool(year) and int(year.group(1)) < 2008
+            # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
+            # story about the manager (28 December). The capture year, else the upload year.
+            now = is_person and bool(role) and not PAST_ROLE.search(role)
+            taken = year or re.match(r"(20\d\d)", info.get("timestamp") or "")
+            age = datetime.now(timezone.utc).year - int(taken.group(1)) if now and taken else 0
+            if age >= TOO_OLD_FOR_NOW:
+                _skip("too old for a present role", f, text)
+                continue
             # ...but a person is recognisable across the years and a street is not: when nothing newer passes, a portrait
             # of this very person from 2000 on stands in (Thaksin Shinawatra: every file on Commons was 2006 or earlier)
             if old_photo and not (is_person and int(year.group(1)) >= OLD_PORTRAIT_FROM):
@@ -2468,11 +2481,14 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             # relevance first: the subject's candidates come best first, so only the first few that pass every
             # check are compared, and the strongest of them goes on the card (focus.visual_score)
+            if age > RECENT_YEARS:
+                earlier.append((info, credit, f))   # only when nothing from the last years passes
+                continue
             passed.append((info, credit, f))
             if len(passed) >= RANK_AMONG:
                 break
-        if passed:
-            return _remember(found_key, _strongest(passed))
+        if passed or earlier:
+            return _remember(found_key, _strongest(passed or earlier[:RANK_AMONG]))
         if deferred:
             return _fetched(*deferred)
         if small:

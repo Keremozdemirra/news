@@ -1,0 +1,72 @@
+"""A light or dark strip left along an edge of a source photo (a scanner's or an exporter's line) shows on a card as a white
+rule: it is cut off the downloaded file before anything crops it (2026-12-28-2138-1, "3 49 David Bedingham.jpg")."""
+import os
+import subprocess
+from pathlib import Path
+
+from . import focus
+
+MOST = 0.03        # a border is at most this share of the side; a longer run of one colour is sky, a wall or the night
+SAME = 24          # how far a pixel may sit from its line's middle and still be that colour
+STEP = 40          # how much lighter or darker the picture beside the border has to be
+
+
+def _line(px):
+    """(middle grey, nearly one light or dark colour) of one row or column of RGB bytes."""
+    grey = [(px[i] * 3 + px[i + 1] * 6 + px[i + 2]) // 10 for i in range(0, len(px), 3)]
+    mid = sorted(grey)[len(grey) // 2]
+    one = sum(abs(g - mid) <= SAME for g in grey) >= 0.98 * len(grey)
+    return mid, one and (mid >= 205 or mid <= 40)
+
+
+def _depth(lines, count):
+    """The border's depth on one side: `lines(i)` is the i-th row or column counted from that edge."""
+    first, border = _line(lines(0))
+    if not border:
+        return 0
+    most = int(count * MOST)
+    n = 1
+    while n <= most:
+        mid, one = _line(lines(n))
+        if not one or abs(mid - first) > SAME:
+            break
+        n += 1
+    if n > most:
+        return 0
+    inside = _line(lines(n + 2))[0]     # two lines on, past the soft edge JPEG leaves
+    if abs(inside - first) < STEP:
+        return 0
+    soft = _line(lines(n))[0]
+    return n + (abs(soft - first) < abs(soft - inside))
+
+
+def edges(raw, w, h):
+    """(left, top, right, bottom) pixels of border in a w x h RGB picture."""
+    row = lambda y: raw[y * w * 3:(y + 1) * w * 3]
+    col = lambda x: b"".join(raw[(y * w + x) * 3:(y * w + x) * 3 + 3] for y in range(h))
+    return (_depth(col, w), _depth(row, h), _depth(lambda i: col(w - 1 - i), w), _depth(lambda i: row(h - 1 - i), h))
+
+
+def trim(path):
+    """Cuts the borders off the JPEG at `path`, in place; a picture that cannot be read or cut stays as it is."""
+    path = Path(path)
+    size = focus.jpeg_size(path)
+    if not size:
+        return False
+    w, h = size
+    raw = focus._decode(path, w, h)
+    if raw is None:
+        return False
+    left, top, right, bottom = edges(raw, w, h)
+    if not (left or top or right or bottom):
+        return False
+    out = path.with_name(path.stem + ".trim.jpg")
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-noautorotate", "-i", str(path), "-vf",
+                        f"crop={w - left - right}:{h - top - bottom}:{left}:{top}", "-q:v", "2", str(out)],
+                       capture_output=True, timeout=60, check=True)
+        os.replace(out, path)
+    except (OSError, subprocess.SubprocessError):
+        out.unlink(missing_ok=True)
+        return False
+    return True
