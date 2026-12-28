@@ -23,6 +23,11 @@ class Faults(unittest.TestCase):
         html = explainers.value_html("copper", m)
         self.assertIn("$13,109</b><small>/t</small>", html)
 
+    def test_a_unit_that_is_a_word_keeps_its_space(self):
+        self.assertEqual("412.5" + markets.after("index"), "412.5 index")
+        self.assertEqual("3.10" + markets.after("$ per gallon"), "3.10 per gallon")
+        self.assertEqual("$93.05" + markets.after("$/bbl"), "$93.05/bbl")
+
     def test_a_headline_is_not_cut_inside_a_comparison(self):
         h = "Rayson Hi-Tech rises as much as 52% in Hong Kong debut"
         self.assertEqual(copy.trim_unsupported_cause(h, "The memory chip maker jumped in its listing.", ""), h)

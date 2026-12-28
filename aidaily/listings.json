@@ -418,9 +418,9 @@
    "listed_as": "HSBC Holdings, plc. Common Stock"
   },
   "Hyundai Motor": {
-   "exchange": "LSE",
-   "symbol": "HYUD",
-   "source": "https://www.londonstockexchange.com/stock/HYUD/hyundai-motor-company/our-story"
+   "exchange": "KRX",
+   "symbol": "005380",
+   "source": "https://kind.krx.co.kr/common/companysummary.do?method=searchCompanySummaryOvrvwDetail&strIsurCd=00538&isurCd=00538"
   },
   "IBM": {
    "exchange": "NYSE",

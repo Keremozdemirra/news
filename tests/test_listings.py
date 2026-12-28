@@ -46,6 +46,20 @@ class Listings(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, "Microsoft MSFT"):
             b.build(directory, {"companies": {}}, "2026-12-28")
 
+    def test_the_large_names_have_their_listing_and_names_that_are_something_else_do_not(self):
+        for name, symbol in (("Microsoft", "MSFT"), ("Google", "GOOGL"), ("Meta", "META"), ("TSMC", "TSM"), ("J.P. Morgan", "JPM")):
+            self.assertEqual(entities.listing(name)["symbol"], symbol, name)
+        for name in ("Compass", "Nasdaq", "Square", "OpenAI", "Megaspeed", "Samsung", "Foxconn", "YouTube"):
+            self.assertIsNone(entities.listing(name), name)
+
+    def test_a_foreign_company_shows_its_home_listing(self):
+        self.assertEqual(entities.listing("Hyundai Motor"), {"exchange": "KRX", "symbol": "005380"})
+
+    def test_a_ticker_comes_from_the_company_field_never_from_the_text(self):
+        p = post("", None, "Police set a price Target outside the Visa office in Block Square")
+        self.assertIsNone(site.ticker_of(p))
+        self.assertEqual(platforms.cashtag(p), "")
+
 
 if __name__ == "__main__":
     unittest.main()

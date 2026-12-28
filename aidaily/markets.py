@@ -514,7 +514,10 @@ def fmt(key, v):
 
 def after(unit):
     """The unit as printed behind a value fmt() wrote: "/bbl" for "$/bbl", since the value already has its dollar sign."""
-    return "" if unit in ("", "%") else unit.removeprefix("$")
+    if unit in ("", "%"):
+        return ""
+    rest = unit.removeprefix("$")
+    return rest if rest.startswith("/") else f" {rest.lstrip()}"  # "$93.05/bbl", but a word keeps its space
 
 
 def stat(m, key):
