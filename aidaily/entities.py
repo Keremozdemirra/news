@@ -2445,6 +2445,9 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
                 _skip("archive scan", f, text)
                 continue
+            if is_person and uniformed(text, role, f"{f} {desc} {raw_cats}".replace("|", " | ")):
+                _skip("in uniform, the role is civilian now", f, text)
+                continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.
@@ -2525,6 +2528,27 @@ def _remember(key, got):
 GROUND = re.compile(r"\b(stadi(?:um|a)|stade|estadio|stadion|arena|ground|oval|park|field|pitch|course|circuit|speedway|"
                     r"court|dome|coliseum|bowl|velodrome|ice rink|racecourse|lord'?s|wembley|anfield|old trafford)\b", re.I)
 RANK_AMONG = 3  # photos of one subject compared for strength; more would trade relevance for looks
+
+
+# a civilian is not shown in a uniform they have taken off (Gadi Eisenkot, prime minister, as chief of staff in 2016)
+_RANK = (r"(?:(?<!Attorney )(?<!Secretary )(?<!Secretary-)(?<!Surgeon )(?<!Solicitor )(?<!Director )(?<!Director-)(?<!Consul )"
+         r"(?<!Inspector )(?<!Postmaster )\bGen(?:\.|eral(?! Secretary| Manager| Assembly))|\b(?:Admiral|Adm\.|Brigadier|Colonel|Col\.|"
+         r"Sergeant)|\bChief of (?:the )?General Staff|\b(?:Army|Navy|Air Force|Defen[cs]e Forces?|IDF) Chief of (?:the )?Staff)")
+MILITARY_ROLE = re.compile(r"\b(general(?! secretary| manager)|admiral|brigadier|colonel|commander|chief of (the )?(general )?staff|"
+                           r"military|army|navy|air force|armed forces|soldier|marine)\b", re.I)
+
+
+def uniformed(person, role, text):
+    """True when the file's title, description or categories show `person` in military service while their present role is
+    civilian. Silent without a role, and for a person whose role is military or wholly past."""
+    present = [x for x in re.split(r"[,;]| and ", role or "") if x.strip() and not PAST_ROLE.search(x)]
+    if not present or any(MILITARY_ROLE.search(x) and not re.search(r"(?i)attorney|secretary|surgeon|director|minister", x)
+                          for x in present):
+        return False
+    names = "|".join(re.escape(w) for w in person.split() if len(w) > 2)
+    if names and re.search(rf"{_RANK}\.?\s+(?:[A-Z][\w.'-]*\s+){{0,2}}?(?i:{names})\b", text):
+        return True
+    return bool(re.search(r"(?i)\bin (?:military |army |navy )uniform\b", text))
 
 
 OFFICIAL_PORTRAIT = re.compile(r"\bofficial\b.{0,30}\b(portrait|photo)|\bportrait officiel\b", re.I)
