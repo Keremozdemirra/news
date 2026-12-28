@@ -2204,6 +2204,12 @@ def _published(hours):
                  or (p.get("status") == "web" and p["published"][:10] == day and _web_photo_post(p)))]
 
 
+def _unpictured_only(p):
+    """True when the one thing keeping a post off the platforms is that its cover shows no picture, and the judge has not failed it for good."""
+    blocks, q = list(social_blocks(p)), p.get("qa") or {}
+    return bool(blocks) and all(b.startswith("no visual:") for b in blocks) and not (q.get("verdict") == "fail" and q.get("final"))
+
+
 def _web_photo_post(p):
     """A web-tier post of today that carries its own licensed photo (the credit and licence rules of _photo): a story
     can show it even when its score sits under social_min_score or its card fell back to a type layout. 30 Nov 10:32
@@ -2978,6 +2984,7 @@ def _s_ranked(day, slot, label):
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
+SOFAR_ALWAYS = 10.0  # a story of this score is in "So far today", photo or not
 SOFAR_GAP_HOURS = 4  # a second fallback list closer than this to the last one is set as "Also today", not as "So far today" again
 
 
@@ -2999,7 +3006,13 @@ def _s_sofar(day, slot, label):
     nothing. Needs three; otherwise the slot stays empty."""
     shown = {r for q, _ in posts() if q.get("kind") == "story" and q.get("created", "")[:10] == day for r in q.get("refs", [])}
     pool = [p for p in _published(24) if p.get("published", "")[:10] == day and p["id"] not in shown]
+    # the day's biggest stories are in the list with or without a photo (28 Dec 2026: the strike on Cuba was left out of it)
+    must = sorted((p for p, _ in posts() if _score(p) >= SOFAR_ALWAYS and p.get("published", "")[:10] == day and p["id"] not in shown
+                   and p.get("status") in ("published", "web") and p.get("kind") not in NO_CROSSPOST and _unpictured_only(p)),
+                  key=lambda p: -_score(p))
+    must += sorted((p for p in pool if _score(p) >= SOFAR_ALWAYS), key=lambda p: -_score(p))
     top = _top(sorted(pool, key=lambda p: -_score(p)), 5)
+    top = (must + [p for p in top if p["id"] not in {m["id"] for m in must}])[:5]
     if len(top) < 3:
         return []
     top, lead = _led(top)
