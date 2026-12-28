@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R9"
  },
- "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/": {
-  "at": "2026-12-27T12:47:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live": {
-  "at": "2026-12-27T12:48:17+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-return-prosecutor-6738281": {
   "at": "2026-12-27T13:21:33+00:00",
   "n": 3,
@@ -150,9 +140,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-28T07:07:39+00:00",
+  "at": "2026-12-28T13:17:54+00:00",
   "n": 1,
-  "why": "does not fit its slot"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips": {
   "at": "2026-12-28T09:13:46+00:00",
@@ -228,5 +218,10 @@
   "at": "2026-12-28T12:45:12+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/": {
+  "at": "2026-12-28T13:17:11+00:00",
+  "n": 2,
+  "why": "repeats recent headline R10"
  }
 }

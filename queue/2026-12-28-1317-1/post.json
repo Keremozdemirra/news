@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-28-1317-1",
+ "batch": "2026-12-28-1317",
+ "n": 1,
+ "created": "2026-12-28T13:17:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sudan recalls envoy to Ethiopia\n\nSudan's foreign minister says the Gallabat-Metema border crossing will be closed, citing security concerns. The ambassador was called back for consultations, and the move follows an airstrike on Sudan's eastern border.\n\nReported by Al Jazeera; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-1317-1\n\nSend this on if you operate in Sudan or Ethiopia.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike"
+ ],
+ "headlines": [
+  "Sudan recalls envoy to Ethiopia"
+ ],
+ "share_for": "if you operate in Sudan or Ethiopia",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.526,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gallabat border crossing",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sudan's foreign minister says the Gallabat-Metema border crossing will be closed, citing security concerns.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ambassador was called back for consultations, and the move follows an airstrike on Sudan's eastern border.",
+ "supported": "9b130929e9b5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T00:30:38+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-28T08:55:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T13:17:31+00:00",
+ "story": ""
+}
