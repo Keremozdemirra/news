@@ -115,5 +115,26 @@
   "title": "Two iPhones (1091302)",
   "source": "wikimedia-commons"
  },
- "logo_meta": []
+ "logo_meta": [],
+ "corrections": {
+  "9664b5b25e": {
+   "bluesky": {
+    "skipped": "no copy of the post there"
+   },
+   "threads": {
+    "skipped": "no copy of the post there"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
+   },
+   "telegram": {
+    "skipped": "no copy of the post there"
+   },
+   "instagram": {
+    "error": "POST 18135603385666925/comments: HTTP 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '18135603385666925' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/doc",
+    "tries": 1
+   }
+  }
+ }
 }

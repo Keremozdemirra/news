@@ -581,6 +581,28 @@
    "numbers": ""
   }
  ],
+ "2026-11-27-1848-1": [
+  {
+   "at": "2026-11-27T20:12:05+00:00",
+   "sha": "ea81df2fd453449f30907cb9760727d89c781986",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "OpenAI countersues Apple for stealing trade secrets",
+   "dek": "OpenAI also accuses Apple of coercing and threatening suppliers that work with both companies.",
+   "body": "The legal battle between the two companies is escalating, the Financial Times reported. OpenAI is the maker of ChatGPT.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T10:18:36+00:00",
+   "sha": "6097edfb5d70baad3c6d5f8158ed6fb887ed1c9a",
+   "kind": "correction",
+   "reason": "OpenAI alleges in its countersuit that Apple stole its trade secrets. The reports checked on 28 December 2026 mention no ruling on that claim.",
+   "headline": "OpenAI countersues Apple, alleging it stole trade secrets",
+   "dek": "OpenAI also accuses Apple of coercing and threatening suppliers that work with both companies.",
+   "body": "The legal battle between the two companies is escalating, the Financial Times reported. OpenAI is the maker of ChatGPT.",
+   "numbers": ""
+  }
+ ],
  "2026-11-28-0736-1": [
   {
    "at": "2026-11-28T07:41:11+00:00",
@@ -904,6 +926,28 @@
    "headline": "New York Times agrees to buy film platform Letterboxd for $330 million",
    "dek": "Letterboxd projects about $15 million in 2026 earnings and will keep running as a standalone platform.",
    "body": "The New York Times agrees to pay $330 million for Letterboxd, with the deal set to close in early 2027. The Times says Letterboxd stays free to access, keeps its subscription options and retains the same leadership team. Letterboxd adds 35 million monthly users to the Times' products. The purchase expands the Times' portfolio of non-news operations and moves its business into film fandom. Print advertisers tied to film fans have found other channels to reach them besides newspapers and news sites.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-09-1501-2": [
+  {
+   "at": "2026-12-09T15:06:11+00:00",
+   "sha": "f218e2ed2d4d9c8aa39a78916283e3bd4822c004",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+   "dek": "The court issued the order on Wednesday.",
+   "body": "The order further complicates Legarda's possible participation in the impending vote. The senator has been absent from the trial since going on medical leave in August.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T10:34:53+00:00",
+   "sha": "6097edfb5d70baad3c6d5f8158ed6fb887ed1c9a",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: correction: OpenAI alleges Apple stole trade secrets; one text made exact",
+   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+   "dek": "The court issued the order on Wednesday.",
+   "body": "The order further complicates Legarda's possible participation in the impending vote. The senator has been absent from Vice President Sara Duterte's impeachment trial since going on medical leave in August.",
    "numbers": ""
   }
  ]
