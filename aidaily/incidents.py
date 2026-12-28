@@ -1,4 +1,4 @@
-"""An armed incident between two states that are not at war: a shoot-down, a missile or aircraft in another country's airspace, a
+"""Acts between states that reach the social bar on two newsrooms. An armed incident between two states that are not at war: a shoot-down, a missile or aircraft in another country's airspace, a
 seizure at sea, fire across a border. Such a story has no death toll and often only two newsrooms, so its score stayed under the
 social bar: the Russian cruise missile over Finland (23 Dec 2026) reached the website at 8.2 and, when Putin admitted it, at 8.0."""
 import re
@@ -36,10 +36,39 @@ def incident(headline):
     return len(named) >= 2 and not any(named <= pair for pair in AT_WAR)
 
 
+# A rupture is new each time, so it counts for states already in conflict too. More states than above: kept apart, so the
+# list of armed incidents does not widen with it.
+DIPLOMACY = dict(STATES, **{k: re.compile(rf"\b(?:{v})\b") for k, v in {
+    "sudan": r"Sudan(?:ese)?", "ethiopia": r"Ethiopian?", "somalia": r"Somalia|Somali", "uae": r"UAE|Emirati", "egypt": r"Egypt(?:ian)?",
+    "jordan": r"Jordan(?:ian)?", "iraq": r"Iraqi?", "qatar": r"Qatari?", "morocco": r"Morocc(?:o|an)", "algeria": r"Algerian?",
+    "argentina": r"Argentina|Argentine", "chile": r"Chile(?:an)?", "brazil": r"Brazil(?:ian)?", "peru": r"Peru(?:vian)?",
+    "ecuador": r"Ecuador(?:ian)?", "bolivia": r"Bolivian?", "nicaragua": r"Nicaraguan?", "honduras": r"Hondura(?:s|n)",
+    "spain": r"Spain|Spanish", "italy": r"Italy|Italian", "netherlands": r"Netherlands|Dutch", "belarus": r"Belarus(?:ian)?",
+    "serbia": r"Serbian?", "kosovo": r"Kosov(?:o|an)", "mali": r"Mali(?:an)?", "niger": r"Niger", "rwanda": r"Rwandan?",
+    "congo": r"Congo(?:lese)?", "south africa": r"South Africa(?:n)?",
+}.items()})
+BREAK = re.compile(
+    r"\b(?:(?:cuts?(?: off)?|breaks?(?: off)?|sever(?:s|ed)?|suspend(?:s|ed)?|br[oe]ke(?: off)?) (?:all |its |formal |official )?"
+    r"(?:(?:diplomatic )(?:ties|relations)|relations\b|ties with)|"
+    r"(?:close[sd]?|shut(?:s|ting)?(?: down)?) (?:its |the )?(?:\w+ )?embassy|"
+    r"expel(?:s|led)? (?:the )?(?:[\w.]+(?:'s)? )?ambassador)", re.I)
+# said, not done, or looking back
+NOT_YET = re.compile(r"\b(?:may|might|could|would|consider\w*|threat\w*|warns?|weighs?|mulls?|urges?|calls? (?:on|for)|demands?|to (?:cut|sever|break|"
+                     r"suspend|close|shut|expel)|anniversary|years? (?:after|since|ago)|temporar\w+|for the day|security)\b", re.I)
+
+
+def rupture(headline):
+    """True when a state breaks off relations with another, closes an embassy or expels the ambassador."""
+    if not BREAK.search(headline) or NOT_YET.search(headline):
+        return False
+    return len({k for k, rx in DIPLOMACY.items() if rx.search(headline)}) >= 2
+
+
 def lift(made, rooms, bar):
-    """A two-newsroom incident is scored up to the social bar, never past it; every gate after that is the same as for any story.
+    """A two-newsroom incident or diplomatic rupture is scored up to the social bar, never past it; every gate after that is the same as for any story.
     made: the written story, {"headline", "score"}; rooms: how many real newsrooms report it."""
-    if rooms >= 2 and incident(made.get("headline", "")) and 0 < (made.get("score") or 0) < bar:
+    head_ = made.get("headline", "")
+    if rooms >= 2 and (incident(head_) or rupture(head_)) and 0 < (made.get("score") or 0) < bar:
         made["score"] = bar
         return True
     return False

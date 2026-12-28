@@ -4235,9 +4235,9 @@ def queue(day_dir, batch=None, render=True):
     from . import insights  # weights count only for categories with enough measured posts behind them (insights.trusted_weights)
     picked = pick(manifest, stories, insights.trusted_weights())[:CONFIG["max_per_run"]]
     # importance decides who gets Instagram's room, not the order the cards were rendered in
-    for m, s in picked:  # an armed incident between states has no death toll and seldom more than two newsrooms (incidents.py)
+    for m, s in picked:  # an act between states has no death toll and seldom more than two newsrooms (incidents.py)
         if incidents.lift(m, len(_real_newsrooms(s)), CONFIG["social_min_score"]):
-            print(f"incident between states, scored to the social bar: {m['headline'][:80]}")
+            print(f"act between states, scored to the social bar: {m['headline'][:80]}")
     ranked = sorted(picked, key=lambda r: -rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")))
     # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
