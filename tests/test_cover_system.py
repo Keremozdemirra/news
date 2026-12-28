@@ -532,7 +532,8 @@ class CurrentRolePortrait(unittest.TestCase):
 class WordmarkAndFraming(unittest.TestCase):
     def test_a_photo_whose_head_reaches_the_wordmark_is_let_down_under_it(self):
         uri = "file:///x/p.jpg"
-        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1000, 1350)):
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1000, 1350)), \
+                mock.patch.object(cards, "_even_top", return_value="#9a9a9a"):   # an even top edge: the picture may be let down on it
             with mock.patch.object(cards.focus, "detect_face", return_value=(0.30, 0.04, 0.30)):   # a forehead at the card's top left
                 self.assertFalse(cards._wordmark_clear(uri, "person", "50% 0%", 0))
                 self.assertEqual(cards._headroom(uri, "person", "50% 0%"), cards.HEADROOMS[0] if cards._wordmark_clear(uri, "person", "50% 0%", cards.HEADROOMS[0]) else cards.HEADROOMS[-1])

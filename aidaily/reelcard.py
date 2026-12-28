@@ -293,23 +293,27 @@ LOGO_W_MAX, LOGO_W_MIN = 300, 190
 BRIGHT = 0.45
 
 
-def _fade(name):
-    """The fade the words stand on, and the wash under the mark and the foot: transparent layers laid over the picture."""
+def _fade(name, low=False):
+    """The fade the words stand on, and the wash under the mark and the foot: neutral black laid over the picture, only as deep as
+    the words need, so the picture stays readable on a phone (owner, 28 Dec 2026)."""
     if name == "top":
-        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:1100px;background:linear-gradient(to bottom,rgba(0,0,0,.92) 0%,'
-                'rgba(0,0,0,.88) 32%,rgba(0,0,0,.7) 50%,rgba(0,0,0,.34) 72%,rgba(0,0,0,0) 100%)"></div>'
-                '<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:820px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.85) 48%,'
-                'rgba(0,0,0,.55) 68%,rgba(0,0,0,0) 100%)"></div>')
+        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:1100px;background:linear-gradient(to bottom,rgba(0,0,0,.82) 0%,'
+                'rgba(0,0,0,.74) 32%,rgba(0,0,0,.56) 50%,rgba(0,0,0,.24) 72%,rgba(0,0,0,0) 100%)"></div>'
+                '<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(to top,rgba(0,0,0,.8) 0%,rgba(0,0,0,.72) 48%,'
+                'rgba(0,0,0,.42) 68%,rgba(0,0,0,0) 100%)"></div>')
+    elif low:  # under a chin: the upper half stays as photographed
+        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1080px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,'
+                'rgba(0,0,0,.84) 44%,rgba(0,0,0,.7) 68%,rgba(0,0,0,.38) 85%,rgba(0,0,0,0) 100%)"></div>')
     else:
-        # black at the very edges, thinning steadily toward the picture: the same two fades as newsshort.base_layer (owner, 10 Dec 2026)
-        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,#000 0%,'
-                'rgba(0,0,0,.9) 16%,rgba(0,0,0,.84) 42%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.34) 82%,rgba(0,0,0,0) 100%)"></div>'
-                '<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(to bottom,rgba(0,0,0,.9),rgba(0,0,0,.66) 30%,rgba(0,0,0,.4) 60%,rgba(0,0,0,.14) 82%,rgba(0,0,0,0))"></div>')
+        rise = ('<div class="c-grad" style="position:absolute;left:0;right:0;bottom:0;height:1400px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,'
+                'rgba(0,0,0,.86) 26%,rgba(0,0,0,.8) 48%,rgba(0,0,0,.66) 66%,rgba(0,0,0,.28) 84%,rgba(0,0,0,0) 100%)"></div>')
     return rise
 
 
-def _mark():
-    return f'<div class="fdmark c-meta" data-text style="left:{LEFT}px;top:{MARK_Y}px">{T.e(T.BRAND["name"])}</div>'
+def _mark(story=None):
+    x, ink, y = (story or {}).get("_mark") or (LEFT, "", MARK_Y)
+    paint = f";color:{ink};text-shadow:none" if ink else ""
+    return f'<div class="fdmark c-meta" data-text style="left:{x}px;top:{y}px{paint}">{T.e(T.BRAND["name"])}</div>'
 
 
 def _foot(story, extra_credit=""):
@@ -433,7 +437,7 @@ def overlay(story, name="lower"):
     name = LEGACY.get(name, name)
     img, logo_credit = logo(story, name)
     body = (f'<div class="fdtop c-meta" data-text>{T.e(_label(story))}</div>' + _headline(story))
-    return _page(_fade(name) + _mark() + img + _col(name, body) + _foot(story, logo_credit))
+    return _page(_fade(name, story.get("_face", False)) + _mark(story) + img + _col(name, body) + _foot(story, logo_credit))
 
 
 def layer(story, name, part):
@@ -444,7 +448,7 @@ def layer(story, name, part):
         return _legacy_layer(story, name, part)
     if part == "base":
         img, logo_credit = logo(story, name)
-        inner = _fade(name) + _mark() + img + _foot(story, logo_credit)
+        inner = _fade(name, story.get("_face", False)) + _mark(story) + img + _foot(story, logo_credit)
     elif part in ("meta", "head"):
         hide = ' style="visibility:hidden"' if part == "head" else ""
         label = f'<div class="fdtop c-meta" data-text{hide}>{T.e(_label(story))}</div>'

@@ -1408,7 +1408,7 @@ def story_today(logo_uris, label):
 
 # Market moves are the one place green and red appear (brand rule): the site's light-theme --up/--down/--soft
 # (assets-site/site.css), each above 4.5:1 on paper. The arrow or the word carries the direction too.
-UP, DOWN, FLAT = "#7be0a4", "#ff9b92", GREY   # a market move, on the black field (the same two the story frames use)
+UP, DOWN, FLAT = "#ffd84a", "#ffd84a", GREY   # a market move, on the black field (the same two the story frames use)
 PAPER_UP, PAPER_DOWN, PAPER_FLAT = UP, DOWN, FLAT
 
 

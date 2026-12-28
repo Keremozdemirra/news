@@ -272,7 +272,8 @@ class WordmarkWash(unittest.TestCase):
     def test_the_card_washes_are_the_shared_string(self):
         from pathlib import Path
         from aidaily import cards
-        self.assertEqual(Path(cards.__file__).read_text().count(cards.TOP_WASH[20:]), 3)
+        src = Path(cards.__file__).read_text()
+        self.assertEqual((src.count(cards.TOP_WASH[20:]), src.count("{TOP_WASH}")), (1, 0))
 
 
 if __name__ == "__main__":

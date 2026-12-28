@@ -149,17 +149,58 @@ class SilentDesign(unittest.TestCase):
         self.assertGreaterEqual(N.WORDMARK_TOP, 330)             # Instagram's account name and "Original audio", YouTube Shorts' top bar
         self.assertNotIn("top:112px", html)
 
-    def test_the_fades_are_black_at_both_edges_and_only_thin_toward_the_picture(self):
+    def test_the_fades_are_a_shallow_neutral_shade_that_only_thins_toward_the_picture(self):
         fades = re.findall(r"linear-gradient\(to (top|bottom),(.*?)\)\">", N.base_layer("Photo: X"))
-        self.assertEqual({d for d, _ in fades}, {"top", "bottom"})
+        self.assertEqual({d for d, _ in fades}, {"top"})   # one shade, running up from the bottom
         for _, stops in fades:
             dark = [1.0 if a == "#000" else float(a.rsplit(",", 1)[1][:-1]) for a in re.findall(r"#000|rgba\([^)]*\)", stops)]
-            self.assertGreaterEqual(dark[0], .9)
+            self.assertGreaterEqual(dark[0], .5)
+            self.assertLessEqual(dark[0], .85)
             self.assertEqual(dark, sorted(dark, reverse=True))
             self.assertEqual(dark[-1], 0)
 
     def test_a_code_drawn_card_has_no_fade_to_grey_the_figure(self):
         self.assertNotIn("linear-gradient", N.base_layer("", fade=False))
+
+
+class FacesStayClear(unittest.TestCase):
+    """Words and cards lie under the chin (owner, 28 Dec 2026)."""
+
+    def test_the_chin_ends_above_the_line_and_the_picture_stays_full_width(self):
+        for sw, sh, top, chin in ((1200, 1500, .10, .72), (1600, 2400, .05, .95), (3000, 2000, .15, .60), (900, 1600, .30, .45)):
+            for limit in (N.CHIN_MAX, N.CARD_CHIN):
+                x, y, w, h = N.face_place(sw, sh, (top, chin), .5, limit)
+                self.assertGreaterEqual(y, -min(top * h, N.MOVE_UP) - 1)   # the head is never cut
+                if chin * (h) - min(top * h, N.MOVE_UP) <= limit:
+                    self.assertLessEqual(y + chin * h, limit + 2, (sw, sh, top, chin, limit))
+                self.assertLessEqual(x, 0)
+                self.assertGreaterEqual(x + w, N.W)
+                self.assertLessEqual(y, 0)
+
+    def test_no_card_starts_above_the_chin_or_names_its_own_kind(self):
+        self.assertGreater(N.CARD_TOP, N.CARD_CHIN)
+        for html in (N.type_layer("A fact."), N.callout_layer("16%", "of firms")):
+            self.assertIn(f"top:{N.CARD_TOP}px", html)
+        src = Path(N.__file__).read_text()
+        for label in ("THE NUMBER", "THE CHANGE", "THE PLACE", "THE DETAIL", "WHAT HAPPENED"):
+            self.assertNotIn(label, src)
+
+
+class Wordmark(unittest.TestCase):
+    def test_near_black_on_a_light_corner_white_on_a_dark_one_and_no_shade(self):
+        self.assertEqual((N.ink_on(0.8), N.ink_on(0.02)), (N.NEAR_BLACK, "#fff"))
+        self.assertNotIn("gradient", N.mark_html(64, "#fff"))
+
+    def test_under_the_words_when_the_head_fills_both_corners(self):
+        with mock.patch("aidaily.focus.detect_face", return_value=(.5, .26, .75)), mock.patch.object(N, "luminance", return_value=.5):
+            self.assertEqual(N.mark_place("x.png")[2], N.MARK_BELOW)
+        with mock.patch("aidaily.focus.detect_face", return_value=(.75, .3, .25)), mock.patch.object(N, "luminance", return_value=.01):
+            self.assertEqual(N.mark_place("x.png"), (N.LEFT, "#fff", N.WORDMARK_TOP))
+
+    def test_a_hyphenated_name_never_breaks(self):
+        from aidaily import cards
+        self.assertIn("pro-\u2060Netanyahu", N.curly("a pro-Netanyahu rally"))
+        self.assertIn("pro-\u2060Netanyahu", cards.glue("a pro-Netanyahu rally"))
 
 
 class CodeDrawnBeats(unittest.TestCase):
@@ -221,7 +262,7 @@ class MotionGraphics(unittest.TestCase):
             for at_, ya, ym in fr:
                 self.assertGreater(ya, 8, at_)
                 self.assertGreater(ym, 200, at_)             # the wordmark and the figures are on every frame
-            self.assertLess(fr[0][1], fr[-1][1])             # the bars grow: the frame gets brighter
+            self.assertNotEqual(fr[0][1], fr[-1][1])          # the bars grow: the picture changes
 
     def test_the_bars_fill_the_lower_frame_and_the_small_one_stays_visible_with_an_extreme_ratio(self):
         import subprocess
@@ -234,12 +275,11 @@ class MotionGraphics(unittest.TestCase):
                 self.assertGreater(ym, 200, at_)
             last = Path(t) / "last.png"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.2", "-i", str(mp4), "-frames:v", "1", str(last)], check=True)
-            x0 = N.LEFT + (N.TEXT_W - (2 * N.BAR_W + N.BAR_GAP)) // 2
-            import re
-            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(last), "-vf", f"crop={N.BAR_W - 40}:30:{x0 + N.BAR_W + N.BAR_GAP + 20}:{N.BAR_BASE - 36},signalstats,metadata=print:file=-",
+            # a patch inside the small (new) bar, at the left of its row, is the data colour: a bar, not a sliver
+            r = subprocess.run(["ffmpeg", "-loglevel", "info", "-i", str(last), "-vf", f"crop={N.BAR_MIN - 20}:30:{N.LEFT + 6}:{N.BAR_ROWS[1] + 50},signalstats,metadata=print",
                                 "-frames:v", "1", "-f", "null", "-"], capture_output=True, text=True)
-            ymin = float(re.search(r"YMIN=([\d.]+)", r.stdout + r.stderr).group(1))
-            self.assertGreater(ymin, 200)                        # the whole patch inside the small bar is white: a bar, not a sliver
+            u = float(re.search(r"UAVG=([\d.]+)", r.stdout + r.stderr).group(1))
+            self.assertLess(u, 80)                               # yellow: little blue
             self.assertGreaterEqual(N.BAR_MIN, 60)
 
     def test_the_change_line(self):

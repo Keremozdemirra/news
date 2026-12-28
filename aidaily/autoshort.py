@@ -257,6 +257,9 @@ def callout_for(sentence):
             return f"{num}%", ""
         if unit in SUFFIX:
             return f"{cur}{num}{SUFFIX[unit]}", ""
+        short = re.match(r"(bn|tn|m|k)\b", sentence[m.end():]) if cur and not unit else None
+        if short:  # "a £45m move" stood on the card as "£45"
+            return f"{cur}{num}{ {'bn': 'B', 'tn': 'T', 'm': 'M', 'k': 'K'}[short.group(1)]}", ""
         if re.fullmatch(r"(?:19|20)\d\d", digits) and not cur:
             continue  # a year is a date, not a figure: "2028" stood in large type across a portrait (11 Dec 2026)
         if cur:
@@ -763,6 +766,8 @@ def change_of(sentence):
         return None
     a, b = a.strip().rstrip(".,").replace("percent", "%").replace(" %", "%"), b.strip().rstrip(".,").replace("percent", "%").replace(" %", "%")
     na, nb = N._number(a), N._number(b)
+    if all(re.fullmatch(r"(?:19|20)\d\d", x) for x in (a, b)):
+        return None  # "from 2010 to 2025" is a period, not a change
     return (a, b) if na and nb and na != nb else None
 
 
@@ -801,6 +806,37 @@ def key_point(sentence):
     return point if point and len(point) <= POINT_LIMIT and not DANGLING.match(point) else None
 
 
+SAID = r"(?:said|says|wrote|writes|told (?:reporters|journalists|[A-Z]\w+(?: News| TV)?)|added|declared|warned|vowed|insisted|argued)"
+RELAYED = re.compile(r"\b(?:according to|reportedly|reported|claims? that|quoted|recalled|told (?:him|her|them))\b", re.I)
+
+
+def direct_quote(sentence, post):
+    """The words for a quote card, or None. A card says "this person said this", so it needs all of: the story's own person as the
+    one speaking; the words introduced or closed by their name and a verb of saying, nothing in between that makes it a report of
+    somebody else; four words or more (shorter marks are labels or scare quotes); and the same words in the published copy."""
+    who = (post.get("person") or "").strip()
+    if not who or RELAYED.search(sentence):
+        return None
+    name = rf"(?:{re.escape(who)}|{re.escape(who.split()[-1])})"
+    words = r"[\"\u201c](?P<q>[^\"\u201c\u201d]{12,140})[\"\u201d]"
+    lead = rf"^(?:(?!\b{SAID}\b|\bthat\b)[^\"\u201c])*?\b{name}\b(?:,[^,\"\u201c]{{0,60}},)?\s+{SAID}(?:\s+(?:on \w+|in [A-Z]\w+|on X))?\s*[,:]?\s*{words}"
+    tail = rf"^{words},?\s+(?:{name}\s+{SAID}|{SAID}\s+{name})\b"
+    m = re.search(lead, sentence.strip()) or re.search(tail, sentence.strip())
+    if not m or len(m.group("q").split()) < 4:
+        return None
+    flat = lambda t: " ".join(re.sub(r"[^\w ]", " ", t.lower()).split())
+    copy_ = " ".join(str(post.get(k) or "") for k in ("headlines", "dek", "body", "caption", "context"))
+    return m.group("q").strip().rstrip(",") if flat(m.group("q")) in flat(copy_) else None
+
+
+def what_counts(sentence):
+    """The words that say what a figure is, for under it on the card: the sentence, or its clause with the number when it is long."""
+    text = sentence.strip().rstrip(".")
+    if len(text) > 90:
+        text = next((c.strip() for c in re.split(r"[;:]|, (?:and|but|while|as|which)\b", text) if re.search(r"\d", c)), text)
+    return text
+
+
 def card_candidates(sentences, post):
     """[(anchor sentence, kind, big, small)]: the code-drawn beats this story can have. A figure card for a number a line speaks (never the hook),
     a quote card for a quotation, and key-point cards: the dek's own sentences (key_point), set where the script says them."""
@@ -811,18 +847,15 @@ def card_candidates(sentences, post):
             continue
         ch = change_of(text)
         if ch and not fig:  # a bar for a number change, in place of the plain figure of the same line
-            out.append((i, "bars", (*ch, *(("PREVIOUS", "REVISED") if re.search(r"revis", text, re.I) else ("BEFORE", "NOW"))), ""))
+            out.append((i, "bars", (*ch, *(("PREVIOUS", "REVISED") if re.search(r"revis", text, re.I) else ("BEFORE", "NOW"))), what_counts(text)))
             fig = True
             continue
-        q = QUOTED.search(text)
-        if q and not quote:
-            # the name goes under the words only when this line is about that person and nobody else (a Trump quote was signed Mark Kelly, 11 Dec 2026)
-            others = [x for x, _ in named_people(text) if x.lower() != who.lower()] + re.findall(r"\b(?:President|Senator|Sen\.|Secretary|Minister|Chancellor) ([A-Z]\w+)", text)
-            mine = who and re.search(r"\b" + re.escape(who.split()[-1]) + r"\b", text) and not [x for x in others if x.split()[-1].lower() != who.split()[-1].lower()]
-            out.append((i, "quote", q.group(1).strip(), who if mine else ""))
+        said = direct_quote(text, post) if not quote else None
+        if said:
+            out.append((i, "quote", said, who))
             quote = True
         elif not fig and callout_for(text):
-            out.append((i, "figure", callout_for(text)[0], ""))
+            out.append((i, "figure", callout_for(text)[0], what_counts(text)))
             fig = True
     from . import spoken
     for sent in spoken.sentences(post.get("dek") or ""):
@@ -1046,13 +1079,13 @@ def make_card(tmp, kind, big, small):
     if kind == "figure":
         pic.update(figure=big, small=small)
     elif kind == "bars":
-        pic.update(bars=big)
+        pic.update(bars=big, small=small)
     elif kind == "map":
         pic.update(map=big, credit=N.MAP_CREDIT)
     elif kind == "quote":
-        pic.update(type_text="\u201c" + big + "\u201d", kicker="THE QUOTE" + (f" \u00b7 {small.upper()}" if small else ""))
+        pic.update(type_text="\u201c" + big + "\u201d", kicker=small.upper(), quote=True)
     else:
-        pic.update(type_text=big, kicker="THE DETAIL")
+        pic.update(type_text=big, kicker="")
     return pic
 
 
@@ -1096,7 +1129,7 @@ def silent_beats(post, pics, sentences, tmp):
         if pick is not None:
             used.add(pick)
         beats.append(dict(kind="text", pic=pick if pick is not None else black, text=text, step=f"{n} / {len(facts)}",
-                          kicker="WHAT HAPPENED" if n == 1 else "THE DETAIL"))
+                          kicker=""))
         for kind in ("bars", "figure", "map", "quote"):
             c = cards.get(kind)
             if c and c[0] == i:
