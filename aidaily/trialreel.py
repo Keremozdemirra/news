@@ -338,12 +338,6 @@ def send(client=None, now=None):
     if not desk.growth("trial_reels") or desk.paused() or not rec or rec.get("attempted"):
         print("trial: nothing to send")
         return None
-    from . import autoshort
-    if why := autoshort.refused(rec["post"]):  # refused as a Short after this Reel was built
-        print(f"trial: {rec['post']} is dropped, its video was refused: {why[:120]}")
-        st["pending"] = None
-        _save(st)
-        return None
     if desk.cooldown_until():
         print("trial: Instagram cooldown, not sent")
         return None

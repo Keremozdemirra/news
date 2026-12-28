@@ -362,6 +362,9 @@ class Refused(Env):
         autoshort.refuse("p", "wrong map")
         client = mock.Mock()
         self.assertIsNone(TR.send(client, at(8, 40)))
+        with mock.patch.object(desk, "now", return_value=desk.now() + timedelta(hours=30)):   # the story may come back, the file may not
+            self.assertEqual(autoshort.refused("p"), "")
+            self.assertIsNone(TR.send(client, desk.now()))
         client.reel.assert_not_called()
         self.assertIsNone(TR._state()["pending"])
         self.assertEqual(TR._state()["reels"], [])

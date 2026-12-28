@@ -178,6 +178,8 @@ class Choice(Tmp):
         with mock.patch.object(AS, "place_coords", side_effect=lambda n: (3.5, -73.0, n)):
             line = ["The court ruled against Meta over its cameras."]
             self.assertIsNone(AS.map_for({"company": "Meta", "orgs": []}, line))
+            self.assertIsNone(AS.map_for({"company": "Meta Platforms", "orgs": []}, line))
+            self.assertEqual(AS.map_for({"orgs": ["Iran Air"]}, ["Flights to Iran stopped."])[2], "Iran")
             self.assertEqual(AS.map_for({"company": "Acme"}, ["Soldiers entered Havana overnight."])[2], "Havana")
 
     def test_a_quiet_day_lowers_the_bar_and_a_recent_short_restores_it(self):
