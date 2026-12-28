@@ -973,6 +973,28 @@
    "numbers": ""
   }
  ],
+ "2026-12-27-0638-1": [
+  {
+   "at": "2026-12-27T06:38:15+00:00",
+   "sha": "f19bfaf89d71657f4931f6253582b9d5a6b2f707",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Caixin says an AI-powered hack hit",
+   "dek": "More than 50 Chinese payment firms were hit by the attack, according to the Caixin report.",
+   "body": "One of the affected companies lost millions of yuan, which is hundreds of thousands of dollars.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-28T23:23:12+00:00",
+   "sha": "d9551222a38612c6617b1cb61a9846601001234e",
+   "kind": "correction",
+   "reason": "Caixin says an AI-powered hack hit more than 50 Chinese payment firms.",
+   "headline": "Caixin says an AI-powered hack hit more than 50 Chinese payment firms",
+   "dek": "More than 50 Chinese payment firms were hit by the attack, according to the Caixin report.",
+   "body": "One of the affected companies lost millions of yuan, which is hundreds of thousands of dollars.",
+   "numbers": ""
+  }
+ ],
  "2026-12-28-0755-1": [
   {
    "at": "2026-12-28T07:55:31+00:00",
