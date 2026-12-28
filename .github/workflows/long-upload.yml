@@ -1,0 +1,62 @@
+# Manual only: publishes one hand-made video on YouTube from a draft release. The draft holds video.mp4, yt_meta.json (the
+# videos.insert body) and thumbnail.jpg; the run is given the release's tag and the video's sha256. The same file or title is
+# never sent twice (scripts/long_upload.py, state/long-uploads.json). Uses the Shorts credential (youtube.upload only).
+name: long-upload
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "tag of the draft release, e.g. long-upload-finland-short"
+        required: true
+      sha256:
+        description: "sha256 of video.mp4"
+        required: true
+      notify:
+        description: "notify subscribers (at most three uploads in 24 hours do)"
+        type: boolean
+        default: true
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: long-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    permissions:
+      contents: write  # read the draft release's assets and commit the record
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      RELEASE: ${{ inputs.release }}
+      SHA256: ${{ inputs.sha256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Fetch the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          case "$RELEASE" in *[!a-z0-9-]*) echo "bad release tag"; exit 1;; long-upload-?*) ;; *) echo "bad release tag"; exit 1;; esac
+          mkdir "$RUNNER_TEMP/in"
+          gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq ".[] | select(.draft and .tag_name == \"$RELEASE\") | .assets[] | [.id, .name] | @tsv" |
+            while IFS=$'\t' read -r id name; do
+              case "$name" in video.mp4|yt_meta.json|thumbnail.jpg) ;; *) continue;; esac
+              gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > "$RUNNER_TEMP/in/$name"
+            done
+      - name: Check and claim
+        env:
+          NOTIFY: ${{ inputs.notify }}
+        run: python3 scripts/long_upload.py claim "$RUNNER_TEMP/in"
+      - name: Record the claim
+        run: |
+          scripts/commit.sh "desk: upload claimed, $RELEASE"
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/long_upload.py upload "$RUNNER_TEMP/in"
+      - name: Record the upload
+        if: ${{ !cancelled() }}
+        run: |
+          scripts/commit.sh "desk: uploaded, $RELEASE"
