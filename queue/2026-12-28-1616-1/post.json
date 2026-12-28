@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-28-1616-1",
+ "batch": "2026-12-28-1616",
+ "n": 1,
+ "created": "2026-12-28T16:16:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Selhurst Park.JPG",
+   "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Pafcool2",
+    "licence": "Public domain",
+    "file": "Selhurst Park.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
+    "title": "Selhurst Park",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Raya says Arsenal must adapt after fifth draw in seven league games\n\nArsenal, David Raya · Sport\n\nPalace equalised in the 80th minute on Sunday, and Raya was fuming to concede. Arsenal lead Manchester City by four points, while Palace began the day bottom and rose to 19th.\n\nEarlier on BoardRead: BoardRead's 3rd report on Arsenal in seven days. On 28 Dec: Arteta says Arsenal must look in the mirror after Palace draw.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-28-1616-1\n\nSend this on if you follow Arsenal or Manchester City.\n\n#arsenal #davidraya #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence"
+ ],
+ "headlines": [
+  "Raya says Arsenal must adapt after fifth draw in seven league games"
+ ],
+ "share_for": "if you follow Arsenal or Manchester City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Selhurst Park.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Selhurst Park.JPG",
+ "score": 8.014,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "David Raya",
+ "person_role": "Spanish goalkeeper, Arsenal",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Selhurst Park",
+ "logo_names": [],
+ "dek": "Arsenal goalkeeper David Raya says last season's title counts for nothing after a fifth draw in seven league matches.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Palace equalised in the 80th minute on Sunday, and Raya was fuming to concede. Arsenal lead Manchester City by four points, while Palace began the day bottom and rose to 19th.",
+ "supported": "585b473fb715",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-28T13:00:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-28-0449-1/",
+  "ref": "2026-12-28-0449-1",
+  "text": "BoardRead's 3rd report on Arsenal in seven days. On 28 Dec: Arteta says Arsenal must look in the mirror after Palace draw."
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence"
+ ],
+ "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
+ "credit_file": "Selhurst Park.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Pafcool2",
+  "licence": "Public domain",
+  "file": "Selhurst Park.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
+  "title": "Selhurst Park",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T16:16:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

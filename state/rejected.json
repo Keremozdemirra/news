@@ -1,14 +1,4 @@
 {
- "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363": {
-  "at": "2026-12-27T15:42:04+00:00",
-  "n": 2,
-  "why": "repeats recent headline R16"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/": {
-  "at": "2026-12-27T15:42:57+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/college-football/news/malik-washington-qb-transfer-portal-maryland/": {
   "at": "2026-12-27T16:17:44+00:00",
   "n": 1,
@@ -278,5 +268,35 @@
   "at": "2026-12-28T15:38:07+00:00",
   "n": 2,
   "why": "repeats recent headline R29"
+ },
+ "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action": {
+  "at": "2026-12-28T16:13:58+00:00",
+  "n": 2,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html": {
+  "at": "2026-12-28T16:13:58+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1": {
+  "at": "2026-12-28T16:13:58+00:00",
+  "n": 3,
+  "why": "repeats recent headline R12"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928": {
+  "at": "2026-12-28T16:13:58+00:00",
+  "n": 1,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html": {
+  "at": "2026-12-28T16:13:58+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live": {
+  "at": "2026-12-28T16:16:04+00:00",
+  "n": 2,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

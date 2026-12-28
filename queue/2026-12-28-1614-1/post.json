@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-28-1614-1",
+ "batch": "2026-12-28-1614",
+ "n": 1,
+ "created": "2026-12-28T16:14:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Springer Nature websites stay offline for days after cyberattack\n\nSpringer Nature (Xetra: SPG) · Tech\n\nNature, BioMed Central and other sites have been unavailable for three days since the publisher detected the attack on December 24. The publisher says there is currently no evidence of any impact on research records.\n\nReported by The Verge; Forbes.\nFull article and sources: boardread.news/s/2026-12-28-1614-1\n\nSend this on if you publish in or read Nature journals.\n\n#springernature #nature #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+ ],
+ "links": [
+  "https://www.techmeme.com/261228/p10#a261228p10",
+  "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+ ],
+ "headlines": [
+  "Springer Nature websites stay offline for days after cyberattack"
+ ],
+ "share_for": "if you publish in or read Nature journals",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.103,
+ "figure": "",
+ "company": "Springer Nature",
+ "ticker": {
+  "exchange": "Xetra",
+  "symbol": "SPG"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "scientific journal",
+ "orgs": [
+  "Springer Nature",
+  "Nature",
+  "BioMed Central"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Springer Nature"
+ ],
+ "dek": "Nature, BioMed Central and other sites have been unavailable for three days since the publisher detected the attack on December 24.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The publisher says there is currently no evidence of any impact on research records.",
+ "supported": "70202503abc5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Forbes"
+ ],
+ "coverage": [
+  [
+   "Forbes",
+   "2026-12-28T11:20:00+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-28T15:46:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Springer Nature",
+   "file": "Springer Nature Logo.svg",
+   "licence": "Public domain",
+   "creator": "Springer Nature",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Springer_Nature_Logo.svg",
+   "retrieved": "2026-12-28"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-28T16:14:19+00:00",
+ "story": ""
+}

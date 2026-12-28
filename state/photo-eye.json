@@ -1,11 +1,5 @@
 {
  "cache": {
-  "53152aca51f81849669c": {
-   "ok": true,
-   "why": "Aerial view of Microsoft's Redmond campus, the company's own buildings, matching the story.",
-   "file": "Aerial Microsoft West Campus August 2009.jpg",
-   "at": "2026-12-14T11:31:44+00:00"
-  },
   "935fcb47e2855d948d99": {
    "ok": true,
    "why": "Thai Airways Airbus A340 on a tarmac, the company's own aircraft with logo",
@@ -8999,6 +8993,12 @@
    "why": "Generic Havana coastline skyline with rocky seawall; no person or airstrike subject, just a stand-in.",
    "file": "Skyline of Havana DSC01711 (37621328844).jpg",
    "at": "2026-12-28T15:03:48+00:00"
+  },
+  "52ca0cd417b126d75be7": {
+   "ok": true,
+   "why": "Seating plan sign at Selhurst Park, the named venue in the story",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-28T16:16:03+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 46,
+   "calls": 47,
    "refused": 20,
    "error": 0
   }
