@@ -79,6 +79,14 @@ jobs:
             ~/.npm
             ~/whisper
           key: tools-${{ runner.os }}-ffmpeg-claude-whisper-v3
+      # whisper.cpp and its models have a cache of their own. In the Tool cache above they were never stored: its key was
+      # first saved by a run that had built no whisper, and a hit is not saved again, so every video run compiled it anew
+      - name: Whisper cache
+        id: whisper
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/whisper
+          key: whisper-${{ runner.os }}-${{ hashFiles('scripts/ensure-tools.sh') }}
       # restyle (inside Publish) draws a queued card again in the current cover system and converts the PNG with ffmpeg (render.jpeg; this
       # runner has no sips). Without it every redraw failed with FileNotFoundError 'ffmpeg' and the post went back to the site
       # (2026-12-08-1806-1, the 20:00 Instagram slot). The cache above makes this a few seconds after the first run.
@@ -208,6 +216,17 @@ jobs:
       # Off unless desk.json growth.games_post is true. One post a day per platform with the three puzzle numbers, sent
       # once the day's puzzles are on the site; each platform's feed is checked first, so a second run sends nothing.
       # The same eight secrets the Publish step above holds, and no others.
+      - name: Whisper built
+        id: built
+        if: always() && steps.whisper.outputs.cache-hit != 'true'
+        run: if [ -x "$HOME/whisper/whisper-cli" ] && [ -s "$HOME/whisper/.pins" ]; then echo "yes=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Keep whisper
+        if: always() && steps.built.outputs.yes == '1'
+        continue-on-error: true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/whisper
+          key: whisper-${{ runner.os }}-${{ hashFiles('scripts/ensure-tools.sh') }}
       - name: Games post
         if: ${{ !cancelled() }}
         continue-on-error: true
