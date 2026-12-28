@@ -377,6 +377,9 @@ def social_blocks(item):
     # and the site is where it runs. (This replaces the rule of 1 Dec, "a missing photo changes the layout, never the
     # publish decision": a card without a photo went out as a typographic cover that day, and he called the result
     # "a very bad post" the next morning and took the type cards off his grid.)
+    # the card was drawn before the article took a newer death toll (tolls.py): an unsent post would go out with the old number
+    if item.get("updates") and item.get("status") == "web" and not item.get("platforms"):
+        yield "updated: the card shows the earlier death toll"
     if not item.get("kind") and item.get("cards") and card_photo_less(item) and not (item.get("video") or {}).get("footage"):
         yield "no visual: the cover shows no picture"
     # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
