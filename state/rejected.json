@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R15"
  },
- "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-vikings-commanders-nfl-ucf-minnesota-cfb/": {
-  "at": "2026-12-27T07:47:28+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.straitstimes.com/asia/australianz/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers": {
   "at": "2026-12-27T14:31:36+00:00",
   "n": 2,
@@ -145,7 +140,7 @@
   "why": "repeats recent headline R2"
  },
  "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/": {
-  "at": "2026-12-28T00:24:58+00:00",
+  "at": "2026-12-28T07:55:39+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -183,5 +178,15 @@
   "at": "2026-12-28T07:07:39+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips": {
+  "at": "2026-12-28T07:55:14+00:00",
+  "n": 5,
+  "why": "repeats recent headline R1"
+ },
+ "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss": {
+  "at": "2026-12-28T07:55:14+00:00",
+  "n": 1,
+  "why": "repeats recent headline R2"
  }
 }

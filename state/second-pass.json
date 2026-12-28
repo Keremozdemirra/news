@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T08:14:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T08:15:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T08:47:34+00:00",
    "checked": 4,
    "held": 4,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T07:54:51+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T07:55:39+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "headline": "Oil holds above $90",
-   "claim": "C",
-   "text": "Oil above $90 as Trump rules out immediate action",
-   "why": "Adds Trump ruling out action, absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T15:33:58+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "claim": "W",
-   "text": "Imperial Brands shareholders now have a takeover offer that the company provisionally supports.",
-   "why": "Adds shareholders and 'now'; sources state neither",
-   "verdict": "line dropped",
-   "at": "2026-12-24T15:33:58+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-   "headline": "MUFG's main brokerage arm aims to lift Japan revenue by more than 40%",
-   "claim": "C",
-   "text": "MUFG arm aims for more than 40% revenue growth",
-   "why": "Drops 'Japan operations', broadening the 40% growth claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T15:33:58+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
    "headline": "Oil holds above $90",
@@ -3757,6 +3730,32 @@
    "text": "Ten NGX companies face pressure to raise free float",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T07:43:14+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+   "headline": "Microsoft's Nadella says AI may not leave humanity better off",
+   "claim": "C",
+   "text": "Microsoft's Nadella says AI may not improve humanity",
+   "why": "'Improve humanity' is not the headline's 'better off' claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T07:54:51+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+   "headline": "Microsoft's Nadella says AI may not leave humanity better off",
+   "claim": "H",
+   "text": "In a Sunday X post, Nadella questioned whether AI will leave people better off and compared the boom to the Renaissance.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T07:54:51+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/ten-ngx-companies-face-shareholding-shake-up-over-free-float-rules/",
+   "headline": "Regulators press ten NGX companies to raise free float",
+   "claim": "H",
+   "text": "Regulators press ten NGX companies to raise free float",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T07:54:51+00:00"
   }
  ]
 }

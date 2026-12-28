@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f2380b885dd1a7d85f0d": {
-   "ok": false,
-   "why": "Generic Seoul skyline with Han River and jet skis; no link to SK Telecom, KT or Kakao.",
-   "file": "여의도에서 서울의 스카이 라인 Seoul Skyline from Hangang Park - panoramio.jpg",
-   "at": "2026-12-14T07:51:50+00:00"
-  },
   "ef136a32f35c04236702": {
    "ok": false,
    "why": "Generic night skyline of Seoul with Lotte World Tower; not tied to SK Telecom, KT or Kakao.",
@@ -8999,6 +8993,12 @@
    "why": "Sumitomo Mitsui Trust Bank branch with a Doutor café, a different company from the investor SMBC.",
    "file": "Sumitomo Mitsui Trust Bank Saga Branch.jpg",
    "at": "2026-12-28T06:33:43+00:00"
+  },
+  "2694c4ef22d0534299c2": {
+   "ok": true,
+   "why": "Microsoft's own campus building with the company sign, matching a story about Microsoft.",
+   "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "at": "2026-12-28T07:55:09+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 22,
+   "calls": 23,
    "refused": 11,
    "error": 0
   }

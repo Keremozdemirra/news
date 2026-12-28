@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-28-0755-1",
+ "batch": "2026-12-28-0755",
+ "n": 1,
+ "created": "2026-12-28T07:55:31+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+   "credit": "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jiaqian AirplaneFan",
+    "licence": "CC BY 3.0",
+    "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+    "title": "Building 92 of Microsoft Redmond Campus - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Microsoft's Nadella says AI may not leave humanity better off\n\nMicrosoft, Satya Nadella · AI\n\nIn a Sunday X post, Nadella questioned whether AI will leave people better off and compared the boom to the Renaissance. Nadella cited a 2025 book by author Ada Palmer in the post.\n\nReported by Business Insider.\nFull article and sources: boardread.news/s/2026-12-28-0755-1\n\nSend this on if you invest in AI or build AI products.\n\n#microsoft #nadella #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+  "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
+ ],
+ "headlines": [
+  "Microsoft's Nadella says AI may not leave humanity better off"
+ ],
+ "share_for": "if you invest in AI or build AI products",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "score": 8.003,
+ "figure": "",
+ "company": "Microsoft",
+ "ticker": null,
+ "person": "Satya Nadella",
+ "person_role": "Indian-American business executive, Microsoft chief executive",
+ "image_query": "Microsoft Redmond campus",
+ "orgs": [
+  "Microsoft"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Microsoft"
+ ],
+ "dek": "In a Sunday X post, Nadella questioned whether AI will leave people better off and compared the boom to the Renaissance.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nadella cited a 2025 book by author Ada Palmer in the post.",
+ "supported": "5322751a0857",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-27T21:44:31+00:00"
+  ],
+  [
+   "Benzinga",
+   "2026-12-28T06:51:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
+ ],
+ "credit": "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+ "logo_meta": [
+  {
+   "name": "Microsoft",
+   "file": "Microsoft logo (2012).svg",
+   "licence": "Public domain",
+   "creator": "Microsoft Corporation — Jason Wells",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_%282012%29.svg",
+   "retrieved": "2026-12-28"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Jiaqian AirplaneFan",
+  "licence": "CC BY 3.0",
+  "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Building_92_of_Microsoft_Redmond_Campus_-_panoramio.jpg",
+  "title": "Building 92 of Microsoft Redmond Campus - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T07:55:31+00:00",
+ "story": ""
+}
