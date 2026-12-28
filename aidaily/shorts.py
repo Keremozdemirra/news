@@ -575,14 +575,39 @@ def _places(post):
     return {m.group(0).lower() for m in E.PLACES.finditer(post["headlines"][0])} - HOME
 
 
+# words too common in headlines to show that two of them tell the same event
+COMMON = {"about", "after", "against", "amid", "before", "could", "from", "government", "minister", "over", "president", "report",
+          "says", "their", "they", "trump", "which", "will", "with", "would", "first", "more", "than", "year", "years"}
+# a cyber-attack is not one of these, and neither is the word "missile" alone
+BLOODY = re.compile(r"\b(?:(?<!cyber[- ])attack\w*|strikes? on|air ?strikes?|bomb\w*|invad\w*|invasion|war|killed|kills|dies|dead|death)\b", re.I)
+
+
+def _words(post, but):
+    return {w for w in re.findall(r"[a-z][a-z'-]{3,}", post["headlines"][0].lower()) if w not in COMMON and w not in but}
+
+
+def same_event(post, newer):
+    """True when the newer story tells what became of this one. A person or a place alone is not enough: Trump, China or Israel have
+    several unrelated stories a day. The same person or the same place needs a second shared sign (a shared place, two words of the
+    headline), or the newer story is an attack, war or death at that place."""
+    a, b = _places(post), _places(newer)
+    shared, person = a & b, bool(post.get("person") and newer.get("person") == post.get("person"))
+    if not (shared or person):
+        return False
+    named = {w for name in [*a, *b, (post.get("person") or "").lower()] for w in name.split()}
+    words = len(_words(post, named) & _words(newer, named)) >= 2
+    if person and (shared or words):
+        return True
+    return bool(shared) and (len(shared) > 1 or words or bool(BLOODY.search(newer["headlines"][0])))
+
+
 def overtaken(post):
-    """The newer, higher-scored story on the site about the same person or place, or None. 28 Dec 2026: a Short built before the strike
-    on Cuba went out two hours after the site reported it, saying the US "is conducting exercises near Cuba"."""
-    who, where, when = post.get("person"), _places(post), post.get("published") or ""
+    """The newer, higher-scored story on the site that tells what became of this one, or None. 28 Dec 2026: a Short built before the
+    strike on Cuba went out two hours after the site reported it, saying the US "is conducting exercises near Cuba"."""
+    when = post.get("published") or ""
     for q, _ in desk.posts():
         if (q.get("status") in ("published", "web") and q.get("headlines") and not q.get("kind") and q.get("id") != post.get("id")
-                and (q.get("published") or "") > when and (q.get("score") or 0) > (post.get("score") or 0)
-                and ((who and q.get("person") == who) or where & _places(q))):
+                and (q.get("published") or "") > when and (q.get("score") or 0) > (post.get("score") or 0) and same_event(post, q)):
             return q
     return None
 
@@ -710,21 +735,50 @@ def rank(post):
     """The order of preference among stories that may all be a Short: urgent, with footage of its own event, then power, war, government and
     security before company and product news. An order only: nothing is dropped and no check changes."""
     from . import videodesk
-    # footage stays above the topic (owner, 13 Dec 2026): a confirmed desk clip, or footage of the event this run already found
-    return (not urgent(post), not (videodesk.pick(post) or _CLIPS.get(post["id"])), not power(post))
+    # footage stays above the grade (owner, 13 Dec 2026): a confirmed desk clip, or footage of the event this run already found
+    return (not urgent(post), not (videodesk.pick(post) or _CLIPS.get(post["id"])), grade(post), grade(post) > 0 and not known(post), -(post.get("score") or 0), -newsrooms(post))
 
 
 # YouTube Studio, 30 Nov to 27 Dec 2026: 15 of the channel's 17 Shorts above 1,000 views were about leaders, wars, governments or state
-# security (2 about Nvidia); product and company items mostly stopped under 420. 46% of viewers are 65 or older.
-POWER = re.compile(r"\b(?:president|prime minister|chancellor|minister|government|parliament|congress|senat\w+|white house|kremlin|"
-                   r"pentagon|elect\w+|votes?|coup|impeach\w*|king|war|strikes?(?!\s+(?:a\s+|an\s+)?(?:[\w-]+\s+)?(?:deal|agreement|pact|partnership))|airstrikes?|missiles?|drones?|troops|"
-                   r"military|army|navy|air force|nato|attack\w*|invad\w*|invasion|ceasefire|sanction\w*|nuclear|police|spy|spies|"
-                   r"espionage|intelligence agency|hack\w*|cyber\w*)\b", re.I)
+# security (2 about Nvidia); product and company items mostly stopped under 420. 46% of viewers are 65 or older. The topic alone does
+# not count: a budget, an appointment or a hearing is Politics too, and loses to company news.
+WAR = re.compile(r"\b(?:wars?|air ?strikes?|strikes? on|strikes (?!(?:a |an )?(?:[\w-]+ )?(?:deal|agreement|pact|partnership))|missiles?|drones?|"
+                 r"troops|invad\w*|invasion|ceasefire|coup|attack\w*|bomb\w*|killed|shot down|warship\w*|nuclear|cyber ?attack\w*|hack\w*|"
+                 r"spy|spies|espionage|coup|ousted|assassinat\w*|protest\w*|riots?|clash\w*|rall(?:y|ies) (?:over|against)|"
+                 r"(?:president|prime minister) (?:resigns|quits|steps down)|(?:resigns|quits|steps down) as (?:president|prime minister))\b", re.I)
+ACTION = re.compile(r"\b(?:threaten\w*|warns?|orders?|resign\w*|quits?|steps? down|ousted|arrest\w*|detain\w*|indict\w*|charged|"
+                    r"sanction\w*|expel\w*|seiz\w*|veto\w*|tariffs?|fined|fines|signs? (?:[\w-]+ ){0,4}(?:bill|law|order)|fires|fired|impeach\w*|will run|to run for|runs? for|"
+                    r"cuts? (?:diplomatic )?ties|breaks? off|blocks?|deport\w*|bans )\b", re.I)
+# who an older American viewer knows at once (83.5% of the audience is 45 or older, 40.6% in the US): a foreign regulator or a
+# distant government's rule is not that
+KNOWN = re.compile(r"\b(?:Trump|Vance|US|U\.S\.|America\w*|White House|Pentagon|Congress|Senate|Supreme Court|Appeals court|Justice Department|"
+                   r"FBI|CIA|Fed|Putin|Russia\w*|Kremlin|Xi|China|Chinese|Iran\w*|Israel\w*|Netanyahu|Ukrain\w*|Zelensk\w*|North Korea\w*|"
+                   r"Kim Jong Un|NATO|EU|Pope|Cuba\w*|Canada\w*|Carney|Mexico)\b")
 
 
-def power(post):
-    """Leaders, wars, governments and state security: a Politics or World story, or a headline that says so."""
-    return post.get("topic") in ("Politics", "World") or bool(POWER.search(post["headlines"][0]))
+def known(post):
+    from . import people
+    head_ = post["headlines"][0]
+    listed = {n for sides in people.GROUPS.values() for names in sides.values() for n in names}
+    return bool(KNOWN.search(head_)) or (post.get("person") or "") in listed or any(n.split()[-1] in head_ for n in listed)
+
+
+PROCEDURE = re.compile(r"\b(?:budgets?|appoint\w*|nominat\w*|names? (?:\w+ ){0,3}(?:cardinals?|envoy|ambassador|chief|head|director)|"
+                       r"new cardinals|hearings?|testif\w*|confirmation|committee|bill advances|advances? .{0,30}bill|stopgap|start date|"
+                       r"sets? (?:\w+ ){0,3}(?:date|start)|into force|consultation|reviews? rules?)\b", re.I)
+
+
+def grade(post):
+    """0: a war or attack, or a leader or government doing something concrete to someone. 2: procedure, budgets, appointments and
+    hearings without conflict. 1: everything else, company and product news among it."""
+    head_ = post["headlines"][0]
+    if WAR.search(head_) or (known(post) and ACTION.search(head_)):
+        return 0
+    return 2 if PROCEDURE.search(head_) else 1
+
+
+def newsrooms(post):
+    return len({row[0] for row in post.get("coverage") or []})
 
 
 FOOTAGE_POOL = 6  # each look is several source searches; six keeps a run under about two minutes

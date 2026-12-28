@@ -20,12 +20,13 @@ class Overtaken(unittest.TestCase):
         with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]):
             return (shorts.overtaken(self.OLD) or {}).get("id")
 
-    def test_a_newer_higher_story_about_the_same_place_overtakes(self):
+    def test_an_attack_at_the_same_place_or_a_second_shared_sign_overtakes(self):
         self.assertEqual(self.newer(row("strike", "US launches strike on Cuba", 10.9, 1)), "strike")
+        self.assertEqual(self.newer(row("same", "Cuba calls the exercises near its coast a threat", 9.5, 1)), "same")
 
-    def test_older_weaker_held_or_elsewhere_does_not(self):
-        self.assertIsNone(self.newer(row("a", "Cuba speaks", 10, 5), row("b", "Cuba speaks", 8, 1),
-                                     row("c", "Cuba speaks", 11, 1, status="held"), row("d", "US tariffs on Japan", 11, 1)))
+    def test_older_weaker_held_elsewhere_or_the_place_alone_does_not(self):
+        self.assertIsNone(self.newer(row("a", "Cuba attack", 10, 5), row("b", "Cuba attack", 8, 1), row("c", "Cuba attack", 11, 1, status="held"),
+                                     row("d", "US tariffs on Japan", 11, 1), row("e", "Cuba opens a new airport", 11, 1)))
 
 
 class Sentences(unittest.TestCase):

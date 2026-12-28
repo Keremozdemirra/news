@@ -22,15 +22,26 @@ class Choice(Env):
     def ids(self):
         return [p["id"] for p in shorts.candidates()]
 
-    def test_power_news_goes_before_a_higher_scored_company_item_and_nothing_is_dropped(self):
+    def test_an_action_goes_before_a_higher_scored_company_item_and_nothing_is_dropped(self):
         self.story("product", "Acme puts a new phone on sale", score=10, layout="photo", photo_kind="person")
         self.story("war", "Russia fires missiles at the capital", score=8.9, layout="photo", photo_kind="person")
         self.assertEqual(self.ids(), ["war", "product"])
 
-    def test_a_company_deal_is_not_a_strike(self):
-        self.assertFalse(shorts.power(post(headlines=["Amazon strikes deal with an AI agent maker"], topic="Business")))
-        self.assertTrue(shorts.power(post(headlines=["Israel strikes targets in Lebanon"], topic="Business")))
-        self.assertTrue(shorts.power(post(headlines=["A quiet announcement"], topic="Politics")))
+    def test_grades_action_first_company_news_next_procedure_last(self):
+        grade = lambda h, **kw: shorts.grade(post(**{"headlines": [h], "topic": "Politics", "person": "", **kw}))
+        for h in ("Israel strikes targets in Lebanon", "Trump threatens to cut aid to Kenya", "South Korean students plan rally over court ruling",
+                  "Canada's ethics commissioner fines Carney", "Japan's prime minister resigns"):
+            self.assertEqual(grade(h), 0, h)
+        for h in ("Amazon strikes deal with an AI agent maker", "Oracle forecasts revenue growth of 36%"):
+            self.assertEqual(grade(h, topic="Business"), 1, h)
+        for h in ("SEC approves $349.9 million 2027 budget", "Pope Leo names seven new cardinals", "Lutnick faces Senate hearing",
+                  "Senegal's president puts 2027 budget into force"):
+            self.assertEqual(grade(h), 2, h)
+
+    def test_inside_a_grade_the_score_decides(self):
+        self.story("low", "Russia fires missiles at the capital", score=8.9, layout="photo", photo_kind="person")
+        self.story("high", "Iran attacks a tanker in the strait", score=9.4, layout="photo", photo_kind="person")
+        self.assertEqual(self.ids(), ["high", "low"])
 
     def test_a_card_without_a_picture_stays_a_candidate_when_the_story_names_its_subject(self):
         bare = {"layout": "type", "photo_file": "", "person": "", "company": ""}
