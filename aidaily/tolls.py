@@ -9,14 +9,25 @@ from datetime import timedelta
 
 from . import copy, desk, publicevents
 
-_N = r"(\d[\d,]*|" + "|".join(publicevents._WORDS) + r")"
-_AT = r"(?:(?:at least|more than|over|past|nearly) )?"
+_N = r"(?P<n>\d[\d,]*\d|\d|" + "|".join(publicevents._WORDS) + r")"
+_Q = r"(?P<q>(?:at least|more than|over|past|nearly|almost|about|around|some|up to|as many as|an estimated) )?"
 TOLL = [re.compile(p, re.I) for p in (
-    rf"\bkill(?:s|ed|ing)? {_AT}{_N}\b",
-    rf"\b(?:death toll|deaths|toll)\b[^.;]{{0,60}}?\b(?:to|at|top|tops|past|pass|passes|reach|reaches|hits?|is) {_AT}{_N}\b",
-    rf"\b{_N} (?:people |workers |miners |passengers )?(?:are |were |have been )?(?:dead|killed|dies?|died)\b")]
+    rf"\bkill(?:s|ed|ing)? {_Q}{_N}\b",
+    rf"\b(?:death toll|deaths|toll)\b[^.;]{{0,60}}?\b(?P<verb>to|at|top|tops|past|pass|passes|reach|reaches|hits?|is) {_Q}{_N}\b",
+    rf"\b{_Q}{_N} (?:people |workers |miners |passengers |women |men |soldiers |civilians |residents |peacekeepers |staff )?"
+    r"(?:are |were |have been )?(?:dead|killed|dies?|died)\b")]
 # only a story that says the number moved: two attacks on one city a day apart are two events, not a higher toll
 ROSE = re.compile(r"\b(?:death toll|toll)\b|\b(?:rises?|rose|risen|climbs?|climbed) to\b", re.I)
+# a number for a war, a year, a season or a ministry's running count is not the toll of the event the article is about
+TOTAL = re.compile(r"\b(?:since|total|totals|overall|cumulative|so far|to date|war|wars|conflict|campaign|offensive|uprising|crackdown|"
+                   r"season|monsoon|summer|winter|this (?:year|month|week)|in (?:19|20)\d\d|years?|months|weeks|across|nationwide|countrywide)\b|\bministry\b.*\btoll\b|"
+                   r"\btoll\b.*\bministry\b", re.I)
+EPIDEMIC = re.compile(r"\b(?:epidemic|outbreak|pandemic|ebola|cholera|mpox|measles|dengue|covid|virus|disease|flu|mers|famine|"
+                      r"heatwave|heat wave)\b", re.I)
+# a toll that grows more than tenfold and by more than 100 is another count, unless the event is one of these and both name it
+DISASTERS = [re.compile(p, re.I) for p in (r"\b(?:earth)?quake\b", r"\btsunami\b", r"\b(?:cyclone|hurricane|typhoon)\b",
+                                           r"\bcollapse[ds]?\b")]
+ATTRIBUTED = re.compile(r"\b(?:says?|said|according to|reports?|reported|claims?|claimed|told|officials?|police|ministry|agency)\b", re.I)
 
 
 def _int(word):
@@ -24,33 +35,81 @@ def _int(word):
 
 
 def found(text):
-    """The death numbers of `text`, as (number, the digits or word as written, where it starts)."""
+    """The death numbers of `text`, as (number, start, end, qualifier). The span covers the qualifier and the number; the
+    qualifier is "", "at least", "more than" or "inexact" ("nearly 100" is not 100)."""
     out = []
     for rx in TOLL:
         for m in rx.finditer(text or ""):
-            out.append((_int(m.group(1)), m.group(1), m.start(1)))
+            q = (m["q"] or "").strip().lower()
+            if not q and (m.groupdict().get("verb") or "").lower() in ("top", "tops", "past", "pass", "passes"):
+                q = "more than"
+            qual = {"": "", "at least": "at least", "more than": "more than", "over": "more than", "past": "more than"}.get(q, "inexact")
+            row = (_int(m["n"]), m.start("q") if m["q"] else m.start("n"), m.end("n"), qual)
+            if row[:3] not in [o[:3] for o in out]:
+                out.append(row)
     return out
 
 
-def newer(story, old):
-    """(number, two newsrooms) when two newsrooms of `story` give the same death number above `old`, else None."""
-    rooms = publicevents.newsroom_texts(story)
-    if not any(ROSE.search(t) for t in rooms.values()):
+def _sentences(text):
+    return [s for s in re.split(r"(?<=[.!?])\s+", (text or "").strip()) if s]
+
+
+def _texts(story):
+    """{newsroom: [the sentences of its own titles and summaries]}."""
+    rows = {}
+    for r in [{"outlet": story.get("source", ""), "title": story.get("title", ""), "summary": story.get("summary", "")},
+              *(story.get("reports") or [])]:
+        name = desk.outlet(r.get("outlet") or "")
+        if name and name not in desk.CONFIG["not_sources"]:
+            rows.setdefault(name, []).extend(_sentences(r.get("title")) + _sentences(r.get("summary")))
+    return rows
+
+
+def newer(story, post, old):
+    """(number, qualifier, two newsrooms) when two newsrooms of `story` give the same exact death number above `old` for this
+    event, else None."""
+    rooms = _texts(story)
+    said = " ".join(s for rows in rooms.values() for s in rows)
+    about = f"{story.get('title', '')} {post['headlines'][0]}"
+    if not ROSE.search(said) or EPIDEMIC.search(f"{said} {post['headlines'][0]} {post.get('dek', '')} {post.get('body', '')}"):
         return None
     by = {}
-    for name, text in rooms.items():
-        for n, _, _ in found(text):
-            if n > old and name not in by.setdefault(n, []):
-                by[n].append(name)
-    best = max((n for n, who in by.items() if len(who) >= 2), default=None)
-    return None if best is None else (best, sorted(by[best])[:2])
+    for name, sentences in rooms.items():
+        for sentence in sentences:
+            for n, _, _, qual in found(sentence):
+                if n > old:
+                    by.setdefault(n, []).append((name, qual, sentence))
+    for new in sorted(by, reverse=True):
+        names = sorted({name for name, _, _ in by[new]})
+        if len(names) < 2:
+            continue
+        # the highest number two newsrooms give is judged; when it is refused, no lower one is taken in its place
+        quals = [q for _, q, _ in by[new]]
+        if "inexact" in quals or any(TOTAL.search(s) for _, _, s in by[new]):
+            return None
+        same_disaster = any(d.search(story.get("title", "")) and d.search(post["headlines"][0]) for d in DISASTERS)
+        if new > 10 * old and new - old > 100 and not same_disaster:
+            return None
+        qual = ("at least" if "at least" in quals else "more than" if all(q == "more than" for q in quals)
+                else "at least" if "more than" in quals else "")
+        return new, qual, names[:2]
+    return None
 
 
-def _swap(text, old, new):
-    for n, word, at in found(text):
+def _swap(text, old, new, qual):
+    """`text` with every death toll equal to `old` written as the new one."""
+    for n, start, end, _ in sorted(found(text), key=lambda r: -r[1]):
         if n == old:
-            return text[:at] + f"{new:,}" + text[at + len(word):]
+            said = f"{qual} {new:,}".strip()
+            if text[start].isupper():
+                said = said[0].upper() + said[1:]
+            text = text[:start] + said + text[end:]
     return text
+
+
+def _still_says(text, old):
+    words = "|".join(w for w, v in publicevents._WORDS.items() if v.replace(",", "") == str(old))
+    return bool(re.search(rf"(?<![\d,.])(?:{old}|{old:,})(?!\d|[,.]\d)" + (rf"|\b(?:{words})\b" if words else ""), text, re.I))
 
 
 def _same(story, post):
@@ -60,28 +119,47 @@ def _same(story, post):
 
 
 def updated(post, story, t):
-    """The post with the story's newer toll, or None when there is nothing to change."""
+    """The post with the story's newer toll, or None when there is nothing to change or it cannot be written truthfully."""
     head_, dek = post["headlines"][0], post.get("dek") or ""
-    have = [n for n, _, _ in found(head_) or found(dek)]
+    have = [n for n, _, _, _ in found(head_) or found(dek)]
     if not have:
         return None
     old = max(have)
-    got = newer(story, old)
+    got = newer(story, post, old)
     if not got:
         return None
-    new, (a, b) = got
-    line = f"The death toll has risen to {new:,}, according to {a} and {b}."
+    new, qual, (a, b) = got
+    heads = post["headlines"] + ([post["cover"]] if post.get("cover") else [])
+    # "police say 12" must not become "police say 40": an attributed headline is left alone, an attributed sentence goes
+    if any(ATTRIBUTED.search(h) and old in [n for n, _, _, _ in found(h)] for h in heads):
+        return None
+
+    def rewrite(text):
+        kept = []
+        for s in _sentences(text):
+            if old not in [n for n, _, _, _ in found(s)]:
+                kept.append(s)
+            elif not ATTRIBUTED.search(s):
+                kept.append(_swap(s, old, new, qual))
+        return " ".join(kept)
     trial = json.loads(json.dumps(post))
     was = {k: post.get(k) for k in ("headlines", "cover", "dek", "body", "supported")}
-    trial["headlines"] = [_swap(h, old, new) for h in post["headlines"]]
+    trial["headlines"] = [_swap(h, old, new, qual) for h in post["headlines"]]
     if post.get("cover"):
-        trial["cover"] = _swap(post["cover"], old, new)
-    if found(dek):
-        trial["dek"] = line
-        trial["body"] = post.get("body") or ""
-    else:
-        trial["body"] = "\n".join(x for x in (line, post.get("body")) if x)
-    trial["supported"] = copy.fingerprint(trial["headlines"][0], trial.get("dek", ""), trial.get("body", ""))
+        trial["cover"] = _swap(post["cover"], old, new, qual)
+    if dek:
+        trial["dek"] = rewrite(dek)
+        if not trial["dek"]:
+            return None
+    body = "\n".join(x for x in (rewrite(p) for p in (post.get("body") or "").split("\n")) if x)
+    said = f"{qual} {new:,}".strip()
+    # the old number anywhere else on the page would stand beside the new one
+    shown = [*trial["headlines"], trial.get("cover") or "", trial.get("dek") or "", body, post.get("so_what") or "",
+             post.get("consequence") or "", str(post.get("figure") or "")]
+    if any(_still_says(x, old) for x in shown):
+        return None
+    trial["body"] = "\n".join(x for x in (f"The death toll has risen to {said}, according to {a} and {b}.", body) if x)
+    trial["supported"] = copy.fingerprint(trial["headlines"][0], trial.get("dek", ""), trial["body"])
     trial.setdefault("updates", []).append({"at": t.isoformat(timespec="seconds"), "toll": new, "newsrooms": [a, b], "was": was})
     return trial
 
