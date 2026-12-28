@@ -368,7 +368,7 @@ def metadata(job, credit=""):
     tail = f"\n\n{SH.AI_LINE}"  # always: a Checked Short is a machine's reading of named newsrooms
     while len((text + tail).encode("utf-8")) > SH.DESCRIPTION_MAX:
         text = text[:-50]
-    title = SH.title(post)
+    title = SH.final_title(SH.title(post))
     tags = ["BoardRead Checked", post.get("topic"), "business news", "news"]
     return {"snippet": {"title": title, "description": text + tail, "categoryId": SH.NEWS_CATEGORY, "tags": [x for x in tags if x],
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},

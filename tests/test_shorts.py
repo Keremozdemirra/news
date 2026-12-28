@@ -69,8 +69,25 @@ class Metadata(unittest.TestCase):
     def test_title_and_description_limits(self):
         p = post(headlines=["<b>" + "word " * 40 + "</b>"], dek="é" * 6000)
         self.assertEqual(SH.short_title(p), "")   # over YouTube's 100 characters: held, not cut
-        self.assertNotIn("<", SH.title(p))
+        self.assertRaises(ValueError, SH.metadata, p, CREDIT)
         self.assertLessEqual(len(SH.description(p, CREDIT).encode("utf-8")), 5000)
+
+
+class FinalTitle(unittest.TestCase):
+    def test_a_title_youtube_refuses_is_held_and_never_repaired(self):
+        from datetime import date
+        from aidaily import voicedbrief as VB
+        self.assertEqual(SH.final_title("a" * 100), "a" * 100)
+        self.assertRaises(ValueError, SH.final_title, "a" * 101)
+        low = post(headlines=["Fed says inflation <2% by 2028"])
+        self.assertEqual(SH.short_title(low), "")
+        self.assertRaises(ValueError, SH.metadata, low, CREDIT)
+        self.assertRaises(ValueError, SH._resource, "Inflation <2%", ["x"])
+        head = "Fed keeps its rate " + "a" * 90   # fits with no prefix only
+        self.assertRaises(ValueError, SH._resource, f"Markets today: {head[:90]}", ["x"])
+        info = {"scenes": [{"headline": head[:60]}]}
+        self.assertTrue(VB.title(info, date(2026, 12, 28)).endswith(head[:60]))
+        self.assertRaises(ValueError, VB.title, {"scenes": [{"headline": head[:90]}]}, date(2026, 12, 28))
 
 
 class RateDate(unittest.TestCase):

@@ -365,7 +365,16 @@ def title(post):
     """The whole headline, never shortened: it is the sentence that was checked against the sources. Every rule for a safe cut had a gap:
     "Netanyahu says he ordered Iran strike before Eisenkot took office" went up without its last four words (21 Dec 2026), and a list
     of source words misses "Pentagon officials told CNN". Of 1,126 headlines of Nov and Dec 2026 two pass 80 characters, none 100."""
-    return _clean(post["headlines"][0])
+    return post["headlines"][0].strip()
+
+
+def final_title(t):
+    """The title as it is sent. One YouTube would refuse is held, not repaired: a cut or a dropped sign changes what it says
+    ("inflation <2%" would read "inflation 2%")."""
+    t = (t or "").strip()
+    if len(t) > TITLE_MAX or re.search("[<>]", t):
+        raise ValueError(f"title held: {len(t)} characters" + (", < or > in it" if re.search("[<>]", t) else ""))
+    return t
 
 
 def title_problems(t, source=""):
@@ -374,6 +383,8 @@ def title_problems(t, source=""):
     out = []
     if not TITLE_RANGE[0] <= len(t) <= TITLE_RANGE[1]:
         out.append(f"title has {len(t)} characters, not {TITLE_RANGE[0]}-{TITLE_RANGE[1]}")
+    if re.search("[<>]", t):
+        out.append("title has < or >, which YouTube refuses")
     if t.endswith(("…", "...")) or re.search(r"\b(?:and|or|of|to|the|a|an|in|on|for|with|by|as|at|from|than)$", t, re.I):
         out.append("title is cut mid-phrase")
     from . import spoken
@@ -452,7 +463,7 @@ def metadata(post, credit, narrated=False):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    return {"snippet": {"title": title(post), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": final_title(title(post)), "description": description(post, credit, narrated), "categoryId": NEWS_CATEGORY,
                         "tags": tags(post), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -486,7 +497,7 @@ def _status():
 
 def _resource(title_, lines):
     text = _fit_description("\n".join(lines).strip())
-    return {"snippet": {"title": _clean(title_)[:TITLE_MAX], "description": text, "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": final_title(title_), "description": text, "categoryId": NEWS_CATEGORY,
                         "tags": ["business news", "news", "markets"], "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -507,7 +518,7 @@ def metadata_job(job, credit=""):
         lines = [f"Full stories and sources: {home_url()}", ""]
         for i, p in enumerate(job["posts"][:3], start=1):
             lines += [f"{i}. {_clean(p['headlines'][0])}", f"   Reported by {outlets_line(p)}. {desk.story_url(p['id'], 'youtube')}"]
-        return _resource(f"{title_}: {_clean(job['posts'][0]['headlines'][0])}", lines + ["", "#Shorts #BusinessNews #Markets"])
+        return _resource(f"{title_}: {title(job['posts'][0])}", lines + ["", "#Shorts #BusinessNews #Markets"])
     if job["structure"] == "data":
         from . import shortforms as SF
         title_, caption, src, _ = SF.data_timeline(job["m"], job["series"], job["why"])
@@ -1239,6 +1250,8 @@ def run(http=_http, render=build):
                     mp4, info = mp4_g, info_g
                     credit = info.get("credit") or credit
                 _check_report_clip(post, info)
+                if not post:
+                    metadata_job(job)  # a title that is held stops the job here, before the judge and the upload
                 judged = QA_FAILS["n"]
                 gate = qa_gate(job, post, mp4)
                 if gate and post and QA_FAILS["n"] > judged:  # the judge saw a fault in this story's video
