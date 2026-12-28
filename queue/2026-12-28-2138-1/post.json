@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-28T21:38:17+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "3 49 David Bedingham.jpg",
-   "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Dave Morton",
-    "licence": "Public domain",
-    "file": "3 49 David Bedingham.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:3_49_David_Bedingham.jpg",
-    "title": "3 49 David Bedingham",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 11,
@@ -157,10 +143,35 @@
   "file": "3 49 David Bedingham.jpg",
   "file_page": "https://commons.wikimedia.org/wiki/File:3_49_David_Bedingham.jpg",
   "title": "3 49 David Bedingham",
-  "source": "wikimedia-commons"
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-28T22:41:09+00:00",
+  "commons_sha1": "5266146fa035df873b00ff7044585783e71f3ab3",
+  "source_sha256": "e05d741e493a03ecd2a3c9dc612727390a80fdba132ac312e04cbd07234a06eb",
+  "drawn_sha256": "ed85ef8b101fb08c9ee780f892efb983a5992289fc095188585a15d9c062ddda"
  },
  "status": "web",
  "published": "2026-12-28T21:38:17+00:00",
  "story": "",
- "web_reason": "Sport is a website-only topic and may not enter a social queue"
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "photo_truth": {
+  "at": "2026-12-28T22:41:25+00:00",
+  "files": {
+   "3 49 David Bedingham.jpg": {
+    "file": "3 49 David Bedingham.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Dave Morton",
+    "licence": "Public domain",
+    "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
+    "sha1": "5266146fa035df873b00ff7044585783e71f3ab3",
+    "checked_at": "2026-12-28T22:41:09+00:00"
+   }
+  },
+  "drawn_sha256": "ed85ef8b101fb08c9ee780f892efb983a5992289fc095188585a15d9c062ddda"
+ },
+ "photo_swapped": {
+  "was": "3 49 David Bedingham.jpg",
+  "now": "3 49 David Bedingham.jpg",
+  "at": "2026-12-28T22:41:25+00:00"
+ }
 }
