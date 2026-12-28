@@ -384,6 +384,14 @@ class Run(Choice):
         self.assertIn("a", SH._state()["refused"][f"{desk.now():%Y-%m-%d}"])     # set aside for today, the run did not stop
         self.assertNotIn("attempted", SH._state())                                # nothing was marked or uploaded
 
+    def test_no_build_is_started_that_the_job_has_no_time_for(self):
+        self.good()
+        with mock.patch.dict("os.environ", {**ENV, "DESK_JOB_END": str(SH.time.time() + SH.BUILD_SECONDS - 60)}), \
+                mock.patch.object(CV, "audit_file", return_value=[]):
+            self.assertIsNone(SH.run(Fake(), render=self.render))
+        self.assertNotIn("attempted", SH._state())     # nothing built, nothing marked: the next run makes it
+        self.assertNotIn("failures", {k: v for k, v in SH._state().items() if v})
+
     def test_no_new_story_is_started_once_the_run_has_spent_its_time(self):
         # 14 Dec 2026: refused stories tried one after another took the step to 14 minutes and the publish job was cut before Commit
         for i, score in enumerate((12.0, 11.0)):
