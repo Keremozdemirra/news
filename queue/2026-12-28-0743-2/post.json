@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-28-0743-2",
+ "batch": "2026-12-28-0743",
+ "n": 2,
+ "created": "2026-12-28T07:44:05+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Singapore gives Megaspeed eight more weeks before its next hearing\n\nProsecutors say the company conspired to move 576 servers worth $161.84 million that came from crime. The servers in the case are powered by Nvidia.\n\nReported by Bloomberg; CNBC.\nFull article and sources: boardread.news/s/2026-12-28-0743-2\n\nSend this on if you sell Nvidia chips or run a cloud business.\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+ ],
+ "headlines": [
+  "Singapore gives Megaspeed eight more weeks before its next hearing"
+ ],
+ "cover": "Singapore gives Megaspeed eight more weeks",
+ "share_for": "if you sell Nvidia chips or run a cloud business",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.152,
+ "figure": "$161.84M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU server",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prosecutors say the company conspired to move 576 servers worth $161.84 million that came from crime.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Megaspeed, a former Nvidia customer, asked for the extension, and the court in Singapore granted it. The servers in the case are powered by Nvidia.",
+ "supported": "d51ac9427957",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-28T04:04:59+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-28T04:16:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 46,
+    "s": "576",
+    "quote": "… was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 64,
+    "s": "$161.84 million",
+    "quote": "… to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T07:44:05+00:00",
+ "story": ""
+}

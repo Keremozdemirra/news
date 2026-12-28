@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-28-0743-1",
+ "batch": "2026-12-28-0743",
+ "n": 1,
+ "created": "2026-12-28T07:43:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says US launched precision strike on military sites in Cuba\n\nDonald Trump · World\n\nPresident Donald Trump said on social media the strike destroyed a military facility and naval shipyard in Havana's port. He wrote that the site is where the Cuban government built, assembled and tested attack drones, both amphibious and aerial.\n\nEarlier on BoardRead: BoardRead's 17th report on Donald Trump in seven days. On 27 Dec: Trump says Cuba is building more drones and missiles.\n\nReported by Bloomberg; Financial Times; CNBC; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-28-0743-1\n\nSend this on if you have operations or clients in Cuba.\n\n#donaldtrump #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+  "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+  "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+  "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+ ],
+ "headlines": [
+  "Trump says US launched precision strike on military sites in Cuba"
+ ],
+ "share_for": "if you have operations or clients in Cuba",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.9,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, President of the United States",
+ "image_query": "Port of Havana",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Donald Trump said on social media the strike destroyed a military facility and naval shipyard in Havana's port.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump said the strike is complete and was meant to eliminate Cuba's offensive drone and missile program. He wrote that the site is where the Cuban government built, assembled and tested attack drones, both amphibious and aerial. Days of military build-up came before it.",
+ "supported": "4ed04ded4976",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Financial Times",
+  "CNBC",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-28T07:17:41+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-28T07:21:25+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-28T07:24:35+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-28T07:25:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-27-2202-1/",
+  "ref": "2026-12-27-2202-1",
+  "text": "BoardRead's 17th report on Donald Trump in seven days. On 27 Dec: Trump says Cuba is building more drones and missiles."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+  "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+  "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+  "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T07:43:57+00:00",
+ "story": ""
+}
