@@ -1,5 +1,5 @@
 # One long BoardRead video per push to a long-upload/* branch: the video, metadata and thumbnail come from a draft
-# release named after the branch (28 Dec 2026: the Cuba ties Short, public at once). Uses the Shorts credential (youtube.upload only); no other secret.
+# release named after the branch (28 Dec 2026: the Cuba drones Short, public at once). Uses the Shorts credential (youtube.upload only); no other secret.
 name: long-upload
 on:
   push:
