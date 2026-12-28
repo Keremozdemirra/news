@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-28-2104-1",
+ "batch": "2026-12-28-2104",
+ "n": 1,
+ "created": "2026-12-28T21:04:53+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bill Gates puts more than $10 billion into new nonprofit\n\nGates Global Philanthropy Inc., Bill Gates · Business\n\nMicrosoft founder Bill Gates seeded Gates Global Philanthropy Inc. with more than $10 billion last year, a tax filing shows. The Times puts his giving to the new nonprofit at $10 billion at minimum.\n\nReported by Mint; The New York Times.\nFull article and sources: boardread.news/s/2026-12-28-2104-1\n\nSend this on if you follow global philanthropy or health policy.\n\n#billgates #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+  "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html"
+ ],
+ "headlines": [
+  "Bill Gates puts more than $10 billion into new nonprofit"
+ ],
+ "share_for": "if you follow global philanthropy or health policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Bill Gates July 2014.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Bill Gates July 2014.jpg",
+ "score": 8.096,
+ "figure": "",
+ "company": "Gates Global Philanthropy Inc.",
+ "ticker": null,
+ "person": "Bill Gates",
+ "person_role": "American businessman, Microsoft co-founder, philanthropist",
+ "image_query": "Gates Foundation Visitor Center",
+ "orgs": [
+  "Gates Global Philanthropy Inc.",
+  "Microsoft"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Microsoft founder Bill Gates seeded Gates Global Philanthropy Inc. with more than $10 billion last year, a tax filing shows.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Times puts his giving to the new nonprofit at $10 billion at minimum.",
+ "supported": "d6617108501c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-28T19:38:43+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-28T20:34:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "$10 billion",
+    "quote": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "$10 billion",
+    "quote": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 50,
+    "s": "$10 billion",
+    "quote": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Bill Gates puts more than $10 billion into new nonprofit",
+  "figure": "$10 billion",
+  "rows": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+    "span": "and seeded it with more than $10 billion last year",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
+    "span": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit.",
+    "figure": "$10 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+  "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html"
+ ],
+ "credit": "Photo: DFID - UK Department for International Development, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bill Gates July 2014.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "DFID - UK Department for International Development",
+  "licence": "CC BY 2.0",
+  "file": "Bill Gates July 2014.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bill_Gates_July_2014.jpg",
+  "title": "Bill Gates July 2014",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T21:04:53+00:00",
+ "story": ""
+}

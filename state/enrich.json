@@ -156,6 +156,16 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-28T21:01:18+00:00",
+   "url": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
+   "urls": [
+    "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
+    "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
