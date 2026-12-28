@@ -2399,6 +2399,86 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-28": {
+   "at": "2026-12-28T23:11:51+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 1,
+     "followers": 23,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 2,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 18,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 2,
+     "followers": 13,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 3,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 3,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 1,
+     "narrated": 1,
+     "views": 1143,
+     "likes": 25,
+     "comments": 6,
+     "shares": null,
+     "followers": 40,
+     "source": "api"
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -4738,10 +4818,15 @@
     "views_72h": {
      "hours": 83,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 179,
+     "source": "api"
     }
    },
    "views_48h": 187,
-   "views_72h": 188
+   "views_72h": 188,
+   "views_7d": 188
   },
   "QyjHlG-kL6s": {
    "at": "2026-12-21T15:18:05+00:00",
@@ -4764,10 +4849,15 @@
     "views_72h": {
      "hours": 79,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 175,
+     "source": "api"
     }
    },
    "views_48h": 1844,
-   "views_72h": 1925
+   "views_72h": 1925,
+   "views_7d": 1948
   },
   "HUhky7YDISM": {
    "at": "2026-12-21T17:55:28+00:00",
@@ -4790,10 +4880,15 @@
     "views_72h": {
      "hours": 77,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 173,
+     "source": "api"
     }
    },
    "views_48h": 2490,
-   "views_72h": 2606
+   "views_72h": 2606,
+   "views_7d": 2647
   },
   "vqEHtPDJ2Q0": {
    "at": "2026-12-21T19:12:37+00:00",
@@ -4816,10 +4911,15 @@
     "views_72h": {
      "hours": 75,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 171,
+     "source": "api"
     }
    },
    "views_48h": 3615,
-   "views_72h": 3711
+   "views_72h": 3711,
+   "views_7d": 3735
   },
   "r_RXDAn29b0": {
    "at": "2026-12-21T20:55:14+00:00",
@@ -4842,10 +4942,15 @@
     "views_72h": {
      "hours": 74,
      "source": "api"
+    },
+    "views_7d": {
+     "hours": 170,
+     "source": "api"
     }
    },
    "views_48h": 1127,
-   "views_72h": 1162
+   "views_72h": 1162,
+   "views_7d": 1165
   },
   "z4kfEdPqlVI": {
    "at": "2026-12-22T09:14:14+00:00",
@@ -5051,9 +5156,14 @@
     "views_48h": {
      "hours": 61,
      "source": "api"
+    },
+    "views_72h": {
+     "hours": 85,
+     "source": "api"
     }
    },
-   "views_48h": 883
+   "views_48h": 883,
+   "views_72h": 880
   }
  }
 }
