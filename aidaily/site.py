@@ -35,7 +35,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, diff, explainers, focus, history, markets, outlets, piccache, provenance, seo, trust
+from . import bigstory, desk, diff, explainers, focus, history, markets, outlets, piccache, provenance, seo, trust
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -316,6 +316,16 @@ BUSINESS_ANGLE = re.compile(
     r"|insurer|retailer|bankrupt\w*|layoffs?|jobs)\b", re.I)
 
 
+MAJOR_ROOMS = 4  # this many newsrooms make a story news for any reader, whatever its section
+
+
+def major(p):
+    """True for a story at the desk's big-story mark (aidaily/bigstory.py) or reported by MAJOR_ROOMS newsrooms. It needs no business
+    angle to reach search: BoardRead covers the large world events too, and on 28 Dec 2026 the US strike on Cuba, four newsrooms,
+    was noindex. The other conditions of indexable() stand."""
+    return len(outlets.newsrooms(p)) >= MAJOR_ROOMS or bigstory.is_big(p)
+
+
 def business_angle(p):
     """True for a business section, or for another section's article with a listed company (a ticker) or whose headline or dek
     carries a money figure, a market, a company word or a regulation. The post's company field is no signal here: it names
@@ -327,10 +337,10 @@ def business_angle(p):
 
 def indexable(p):
     """True when the article is built from at least MIN_SOURCES distinct newsrooms and links as many sites, carries MIN_WORDS
-    words of its own, has a business angle, and is not marked short (copy.short: a dek and one report sentence). The rest are
+    words of its own, has a business angle or is major(), and is not marked short (copy.short: a dek and one report sentence). The rest are
     for readers only: on the site and on social, noindex and out of both sitemaps."""
     return (len(outlets.newsrooms(p)) >= MIN_SOURCES and linked_sources(p) >= MIN_SOURCES and own_words(p) >= MIN_WORDS
-            and not p.get("short") and business_angle(p))
+            and not p.get("short") and (business_angle(p) or major(p)))
 
 
 def index_blockers(p, min_words=None):
@@ -345,7 +355,7 @@ def index_blockers(p, min_words=None):
         out.append("own words")
     if p.get("short"):
         out.append("short")
-    if not business_angle(p):
+    if not (business_angle(p) or major(p)):
         out.append("business angle")
     return out
 
