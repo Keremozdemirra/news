@@ -171,7 +171,9 @@ def _search(query, limit=50):
 THROTTLED = {}   # host (and "search" for the search index) -> monotonic time until which it is left alone
 THROTTLE_REST = 60    # seconds a host that refused four times in a row is not asked at all
 SLEPT = {"s": 0.0}    # seconds this process has waited for Wikimedia, all lookups together
-SLEEP_BUDGET = 180    # and the most it may wait: two full pauses and the tries around them: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
+SLEEP_BUDGET = 90    # and the most it may wait: four tries each for ninety files would sleep for 46 minutes, a publish job has 15
+SIT_OUT = {"on": False}   # only the daily run sits a host's pause out (patient); every other job takes "busy" for an answer
+PATIENT_BUDGET = 180      # its budget: two full pauses and the tries around them
 PHOTO_SECONDS = 240   # the most a video build may spend in these requests and waits, every subject and every story of the run together
 CLOCK = {"on": False, "spent": 0.0}
 
@@ -231,6 +233,19 @@ def _nap(seconds):
     return True
 
 
+@contextlib.contextmanager
+def patient():
+    """Inside it a pause the host asked for is waited out, within PATIENT_BUDGET. For the daily run: the publish job, which
+    holds the desk's group, keeps the short budget and never waits a pause out (28 Dec 2026, two publish runs hit 15 minutes)."""
+    global SLEEP_BUDGET
+    before = SLEEP_BUDGET, SIT_OUT["on"]
+    SLEEP_BUDGET, SIT_OUT["on"] = PATIENT_BUDGET, True
+    try:
+        yield
+    finally:
+        SLEEP_BUDGET, SIT_OUT["on"] = before
+
+
 def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
@@ -238,7 +253,7 @@ def _get_live(url, raw=False):
     # a pause the host was given is sat out, not turned into "no picture": one busy answer failed every later name for a minute
     # (28 Dec 2026, the strike on Cuba among them). Without time left for it, nothing is asked.
     rest = THROTTLED.get(where, 0) - time.monotonic()
-    if rest > 0 and not _nap(rest):
+    if rest > 0 and not (SIT_OUT["on"] and _nap(rest)):
         raise SearchBusy(f"{where} refused a moment ago")
     THROTTLED.pop(where, None)
     # after a pause the host gets one question, not the four tries again

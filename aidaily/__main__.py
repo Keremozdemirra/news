@@ -787,7 +787,7 @@ def daily(args):
     out = run(args)
     digest = json.loads((out / "digest.json").read_text())
     from . import entities
-    with entities.keep_answers(desk.STATE / "pictures.json"):   # this run's lookups are read back by the next ones
+    with entities.patient(), entities.keep_answers(desk.STATE / "pictures.json"):   # this run's lookups are read back by the next ones
         _daily(args, desk, out, digest)
     return 0
 

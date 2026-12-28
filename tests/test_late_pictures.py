@@ -27,6 +27,7 @@ class Pause(unittest.TestCase):
         self.enterContext(mock.patch.dict(E.FB_CACHE, {"on": False}))
         self.nap = self.enterContext(mock.patch.object(E.time, "sleep"))
         self.where = "commons.wikimedia.org search"
+        self.enterContext(E.patient())
 
     def test_the_pause_is_sat_out_and_the_next_name_gets_an_answer(self):
         E.THROTTLED[self.where] = time.monotonic() + 40
@@ -37,6 +38,13 @@ class Pause(unittest.TestCase):
     def test_a_pause_that_does_not_fit_the_budget_asks_nothing(self):
         E.THROTTLED[self.where] = time.monotonic() + E.SLEEP_BUDGET + 60
         with mock.patch.object(E.urllib.request, "urlopen") as net:
+            self.assertEqual(E._search("x"), [])
+        net.assert_not_called()
+        self.nap.assert_not_called()
+
+    def test_outside_the_daily_run_a_pause_is_not_waited_out(self):
+        E.THROTTLED[self.where] = time.monotonic() + 40
+        with mock.patch.dict(E.SIT_OUT, {"on": False}), mock.patch.object(E.urllib.request, "urlopen") as net:
             self.assertEqual(E._search("x"), [])
         net.assert_not_called()
         self.nap.assert_not_called()
