@@ -503,6 +503,29 @@ def drop_reason(headline, s, repeat=False, risk=True):
             or (risk_hold_of(headline, s) if risk else ""))
 
 
+GRAVE_HOURS = 24  # a death toll is updated many times a day: one post of such an event in this long
+
+
+def grave_repeat(headline, dek, earlier):
+    """True when a story with deaths reports an event that already has a post from the last GRAVE_HOURS. earlier: posts and
+    stories of this run, as {"headline", "dek"}. The section is left out: the same war runs under World and Politics."""
+    if not SKIP.search(f"{headline} {dek}"):
+        return False
+
+    def names(h, d):
+        return event_entities({"headline": h}, {"dek": d}), re.split("['\u2019]", (h.split() or [""])[0].lower())[0]
+    mine, first = names(headline, dek)
+    for e in earlier:
+        theirs, theirs_first = names(e["headline"], e["dek"])
+        # a headline often opens with the place ("Nepal flood kills 20"): an opening word counts when the other side names it
+        ours, other = mine | ({first} & theirs), theirs | ({theirs_first} & mine)
+        # "China earthquake kills 39" and "Earthquake in China kills 62": one big country and the same event word
+        worded = ours & other and len(copy._stems(headline) & copy._stems(e["headline"])) >= 2
+        if SKIP.search(f"{e['headline']} {e['dek']}") and (same_event(("", ours), ("", other)) or worded):
+            return True
+    return False
+
+
 def pick(manifest, stories, weights):
     """Cards in rank order, minus repeats and topics the brand does not post about; a learned weight can
     lift a category a few places, never to the top on its own."""
@@ -510,6 +533,9 @@ def pick(manifest, stories, weights):
     recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
               for p in _recent_posts(CONFIG["repeat_window_days"])
               for i, u in enumerate(p.get("urls", []))]
+    cut = now() - timedelta(hours=GRAVE_HOURS)
+    lately = [{"headline": p["headlines"][0], "dek": p.get("dek") or ""} for p, _ in posts() if p.get("headlines") and not p.get("kind")
+              and p.get("status") in ("queued", "published", "web") and (_stamp(p.get("created", "")) or cut) > cut]
     rows, taken, dropped, thin_rows, big_rows = [], [], [], [], []
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
@@ -519,6 +545,7 @@ def pick(manifest, stories, weights):
         # a repeat without a line in the log. It still repeats an earlier post that announced the death itself.
         announces = death_step(m["headline"], s.get("dek", ""))
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
+        repeat = repeat or grave_repeat(m["headline"], s.get("dek", ""), lately)
         why = drop_reason(m["headline"], s, repeat)
         if why:
             dropped.append((why, m["headline"]))
@@ -527,6 +554,7 @@ def pick(manifest, stories, weights):
                 thin_rows.append((m["url"], len(_newsrooms(s))))
             continue
         taken.append(mine)
+        lately.append({"headline": m["headline"], "dek": s.get("dek", "")})
         rows.append((i / max(weights.get(m["category"], 1.0), 0.5), m, s))
     # the drops were silent: a day of "no new story passed the checks" could not say which check (2026-11-28)
     if dropped:
@@ -1382,7 +1410,9 @@ DEMONYMS = {"spanish": "spain", "swiss": "switzerland", "israeli": "israel", "ir
             "british": "britain", "ukrainian": "ukraine", "korean": "korea", "turkish": "turkey", "dutch": "netherlands",
             "italian": "italy", "polish": "poland", "greek": "greece", "brazilian": "brazil", "mexican": "mexico",
             "canadian": "canada", "australian": "australia", "american": "america", "saudi": "saudi", "yemeni": "yemen",
-            "pakistani": "pakistan", "indonesian": "indonesia", "philippine": "philippines", "taiwanese": "taiwan"}
+            "pakistani": "pakistan", "indonesian": "indonesia", "philippine": "philippines", "taiwanese": "taiwan",
+            "afghan": "afghanistan", "serbian": "serbia", "colombian": "colombia", "cameroonian": "cameroon", "ecuadorian": "ecuador",
+            "nigerian": "nigeria", "nepali": "nepal", "nepalese": "nepal", "lebanese": "lebanon", "syrian": "syria"}
 MEGA_ENTITIES = frozenset({"trump", "us", "america", "china", "russia", "iran", "israel", "ukraine", "eu", "europe", "india",
                            "japan", "britain", "uk", "gaza", "congress", "senate", "washington", "beijing", "moscow",
                            "european", "union", "united", "states", "white", "house", "pentagon", "nato", "un"})

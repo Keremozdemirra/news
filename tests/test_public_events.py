@@ -53,6 +53,13 @@ class Events(unittest.TestCase):
         self.assertEqual(photoeye.refuses("p", "Olembe Stadium.jpg", s), "")
         self.assertEqual(photoeye.refuses("p", "Funeral home sign.jpg", {"headline": "Shares rise"}), "")
 
+    def test_a_new_death_toll_is_not_a_second_post(self):
+        first = [{"headline": "Nepal flood kills 20 as rivers burst", "dek": ""}]
+        self.assertTrue(desk.grave_repeat("Death toll from Nepal floods rises to 40", "", first))
+        self.assertFalse(desk.grave_repeat("Fire at Brazil retirement home kills 12", "", first))
+        self.assertFalse(desk.grave_repeat("Nepal raises interest rates after floods", "", first))
+        self.assertFalse(desk.grave_repeat("Death toll from Nepal floods rises to 40", "", []))
+
 
 if __name__ == "__main__":
     unittest.main()
