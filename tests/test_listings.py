@@ -1,4 +1,5 @@
 """A ticker on the site or in a caption belongs to the company it stands beside (/c/microsoft/ showed AMZN, 28 Dec 2026)."""
+import importlib.util
 import json
 import unittest
 from pathlib import Path
@@ -35,6 +36,15 @@ class Listings(unittest.TestCase):
         rows = json.loads((Path(entities.__file__).with_name("listings.json")).read_text())["companies"]
         self.assertTrue(all(r["source"].startswith("http") for r in rows.values()))
         self.assertEqual(len(rows), len({(r["exchange"], r["symbol"]) for r in rows.values()}))
+
+    def test_the_generator_stops_when_a_symbol_no_longer_carries_the_checked_name(self):
+        spec = importlib.util.spec_from_file_location("build_listings", Path(__file__).resolve().parent.parent / "scripts" / "build_listings.py")
+        b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(b)
+        directory = {("NASDAQ", sym): begins + " - Common Stock" for sym, begins in b.US.values()}
+        directory[("NASDAQ", "MSFT")] = "Another Company - Common Stock"
+        with self.assertRaisesRegex(SystemExit, "Microsoft MSFT"):
+            b.build(directory, {"companies": {}}, "2026-12-28")
 
 
 if __name__ == "__main__":

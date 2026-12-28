@@ -2,12 +2,6 @@
  "read": "2026-12-28",
  "about": "The only tickers BoardRead shows: each row is one company and its own listing, checked against the source named. A name not here shows no ticker.",
  "companies": {
-  "AT&T": {
-   "exchange": "NYSE",
-   "symbol": "T",
-   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
-   "listed_as": "AT&T Inc."
-  },
   "Accenture": {
    "exchange": "NYSE",
    "symbol": "ACN",
@@ -19,11 +13,23 @@
    "symbol": "ADS",
    "source": "https://www.boerse-frankfurt.de/equity/adidas-ag/company-details"
   },
+  "Adobe": {
+   "exchange": "NASDAQ",
+   "symbol": "ADBE",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Adobe Inc. - Common Stock"
+  },
   "Affirm": {
    "exchange": "NASDAQ",
    "symbol": "AFRM",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Affirm Holdings, Inc. - Class A Common Stock"
+  },
+  "Alibaba": {
+   "exchange": "NYSE",
+   "symbol": "BABA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share"
   },
   "Allstate": {
    "exchange": "NYSE",
@@ -31,11 +37,44 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Allstate Corporation (The) Common Stock"
   },
+  "Alphabet": {
+   "exchange": "NASDAQ",
+   "symbol": "GOOGL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Alphabet Inc. - Class A Common Stock",
+   "also": [
+    "Google"
+   ]
+  },
+  "Altria": {
+   "exchange": "NYSE",
+   "symbol": "MO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Altria Group, Inc."
+  },
   "Amazon": {
    "exchange": "NASDAQ",
    "symbol": "AMZN",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Amazon.com, Inc. - Common Stock"
+  },
+  "AMD": {
+   "exchange": "NASDAQ",
+   "symbol": "AMD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Advanced Micro Devices, Inc. - Common Stock"
+  },
+  "American Airlines": {
+   "exchange": "NASDAQ",
+   "symbol": "AAL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "American Airlines Group, Inc. - Common Stock"
+  },
+  "American Express": {
+   "exchange": "NYSE",
+   "symbol": "AXP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "American Express Company Common Stock"
   },
   "Anglo American": {
    "exchange": "LSE",
@@ -54,17 +93,86 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Apple Inc. - Common Stock"
   },
+  "Applied Materials": {
+   "exchange": "NASDAQ",
+   "symbol": "AMAT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Applied Materials, Inc. - Common Stock"
+  },
+  "Arista Networks": {
+   "exchange": "NYSE",
+   "symbol": "ANET",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Arista Networks, Inc. Common Stock"
+  },
   "Arm": {
    "exchange": "NASDAQ",
    "symbol": "ARM",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Arm Holdings plc - American Depositary Shares"
   },
-  "BP": {
-   "exchange": "NYSE",
-   "symbol": "BP",
+  "Array Technologies": {
+   "exchange": "NASDAQ",
+   "symbol": "ARRY",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
-   "listed_as": "BP p.l.c. Common Stock"
+   "listed_as": "Array Technologies, Inc. - Common Stock"
+  },
+  "ASML": {
+   "exchange": "NASDAQ",
+   "symbol": "ASML",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "ASML Holding N.V. - New York Registry Shares"
+  },
+  "AstraZeneca": {
+   "exchange": "NYSE",
+   "symbol": "AZN",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "AstraZeneca PLC Ordinary Shares"
+  },
+  "AT&T": {
+   "exchange": "NYSE",
+   "symbol": "T",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "AT&T Inc."
+  },
+  "Baidu": {
+   "exchange": "NASDAQ",
+   "symbol": "BIDU",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Baidu, Inc. - American Depositary Shares, each representing 8 ordinary share"
+  },
+  "Bank of America": {
+   "exchange": "NYSE",
+   "symbol": "BAC",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Bank of America Corporation Common Stock",
+   "also": [
+    "BofA"
+   ]
+  },
+  "Bank of Montreal": {
+   "exchange": "NYSE",
+   "symbol": "BMO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Bank Of Montreal Common Stock"
+  },
+  "Berkshire Hathaway": {
+   "exchange": "NYSE",
+   "symbol": "BRK.B",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Berkshire Hathaway Inc. New Common Stock"
+  },
+  "BHP": {
+   "exchange": "NYSE",
+   "symbol": "BHP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)"
+  },
+  "Bitmine": {
+   "exchange": "NYSE",
+   "symbol": "BMNR",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "BitMine Immersion Technologies, Inc. Common Stock"
   },
   "BlackRock": {
    "exchange": "NYSE",
@@ -72,17 +180,29 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "BlackRock, Inc. Common Stock"
   },
+  "Block": {
+   "exchange": "NYSE",
+   "symbol": "XYZ",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Block, Inc. Class A Common Stock,"
+  },
+  "Boeing": {
+   "exchange": "NYSE",
+   "symbol": "BA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Boeing Company (The) Common Stock"
+  },
+  "BP": {
+   "exchange": "NYSE",
+   "symbol": "BP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "BP p.l.c. Common Stock"
+  },
   "Broadcom": {
    "exchange": "NASDAQ",
    "symbol": "AVGO",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Broadcom Inc. - Common Stock"
-  },
-  "CRH": {
-   "exchange": "NYSE",
-   "symbol": "CRH",
-   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
-   "listed_as": "CRH PLC Ordinary Shares"
   },
   "Capital One": {
    "exchange": "NYSE",
@@ -95,23 +215,62 @@
    "symbol": "0293",
    "source": "https://www.hkex.com.hk/eng/invest/company/profile_page_e.asp?WidCoID=293"
   },
+  "Celestica": {
+   "exchange": "NYSE",
+   "symbol": "CLS",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Celestica, Inc. Common Stock"
+  },
   "Cerebras": {
    "exchange": "NASDAQ",
    "symbol": "CBRS",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Cerebras Systems Inc. - Class A Common Stock"
   },
+  "Charter Communications": {
+   "exchange": "NASDAQ",
+   "symbol": "CHTR",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Charter Communications, Inc. - Class A Common Stock"
+  },
+  "Chevron": {
+   "exchange": "NYSE",
+   "symbol": "CVX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Chevron Corporation Common Stock"
+  },
+  "Chipotle": {
+   "exchange": "NYSE",
+   "symbol": "CMG",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Chipotle Mexican Grill, Inc. Common Stock"
+  },
+  "Cisco": {
+   "exchange": "NASDAQ",
+   "symbol": "CSCO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Cisco Systems, Inc. - Common Stock"
+  },
   "Citigroup": {
    "exchange": "NYSE",
    "symbol": "C",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
-   "listed_as": "Citigroup, Inc. Common Stock"
+   "listed_as": "Citigroup, Inc. Common Stock",
+   "also": [
+    "Citi"
+   ]
   },
   "Cloudflare": {
    "exchange": "NYSE",
    "symbol": "NET",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Cloudflare, Inc. Class A Common Stock"
+  },
+  "Coca-Cola": {
+   "exchange": "NYSE",
+   "symbol": "KO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Coca-Cola Company (The) Common Stock"
   },
   "Coinbase": {
    "exchange": "NASDAQ",
@@ -124,21 +283,156 @@
    "symbol": "CBK",
    "source": "https://www.boerse-frankfurt.de/equity/commerzbank-ag/company-details"
   },
+  "CoreWeave": {
+   "exchange": "NASDAQ",
+   "symbol": "CRWV",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "CoreWeave, Inc. - Class A Common Stock"
+  },
   "Costco": {
    "exchange": "NASDAQ",
    "symbol": "COST",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Costco Wholesale Corporation - Common Stock"
   },
+  "CRH": {
+   "exchange": "NYSE",
+   "symbol": "CRH",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "CRH PLC Ordinary Shares"
+  },
+  "CrowdStrike": {
+   "exchange": "NASDAQ",
+   "symbol": "CRWD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "CrowdStrike Holdings, Inc. - Class A Common Stock"
+  },
+  "Dell": {
+   "exchange": "NYSE",
+   "symbol": "DELL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Dell Technologies Inc. Class C Common Stock "
+  },
+  "Delta Air Lines": {
+   "exchange": "NYSE",
+   "symbol": "DAL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Delta Air Lines, Inc. Common Stock"
+  },
+  "Disney": {
+   "exchange": "NYSE",
+   "symbol": "DIS",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Walt Disney Company (The) Common Stock"
+  },
+  "DraftKings": {
+   "exchange": "NASDAQ",
+   "symbol": "DKNG",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "DraftKings Inc. - Class A Common Stock"
+  },
+  "Eli Lilly": {
+   "exchange": "NYSE",
+   "symbol": "LLY",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Eli Lilly and Company Common Stock"
+  },
+  "Exxon": {
+   "exchange": "NYSE",
+   "symbol": "XOM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "ExxonMobil Holdings Corporation Common Stock",
+   "also": [
+    "ExxonMobil"
+   ]
+  },
+  "Ferrari": {
+   "exchange": "NYSE",
+   "symbol": "RACE",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Ferrari N.V. Common Shares"
+  },
+  "Flowers Foods": {
+   "exchange": "NYSE",
+   "symbol": "FLO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Flowers Foods, Inc. Common Stock"
+  },
+  "Ford": {
+   "exchange": "NYSE",
+   "symbol": "F",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Ford Motor Company Common Stock"
+  },
+  "Gap": {
+   "exchange": "NYSE",
+   "symbol": "GAP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Gap, Inc. (The) Common Stock"
+  },
+  "GE Vernova": {
+   "exchange": "NYSE",
+   "symbol": "GEV",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "GE Vernova Inc. Common Stock"
+  },
+  "General Motors": {
+   "exchange": "NASDAQ",
+   "symbol": "GM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "General Motors Company - Common Stock"
+  },
+  "Gold Fields": {
+   "exchange": "NYSE",
+   "symbol": "GFI",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Gold Fields Limited American Depositary Shares"
+  },
+  "Goldman Sachs": {
+   "exchange": "NYSE",
+   "symbol": "GS",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Goldman Sachs Group, Inc. (The) Common Stock"
+  },
+  "GRAIL": {
+   "exchange": "NASDAQ",
+   "symbol": "GRAL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "GRAIL, Inc. - Common Stock"
+  },
   "Hanwha Aerospace": {
    "exchange": "KRX",
    "symbol": "012450",
    "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250317000990"
   },
+  "Home Depot": {
+   "exchange": "NYSE",
+   "symbol": "HD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Home Depot, Inc. (The) Common Stock"
+  },
+  "HSBC": {
+   "exchange": "NYSE",
+   "symbol": "HSBC",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "HSBC Holdings, plc. Common Stock"
+  },
   "Hyundai Motor": {
    "exchange": "LSE",
    "symbol": "HYUD",
    "source": "https://www.londonstockexchange.com/stock/HYUD/hyundai-motor-company/our-story"
+  },
+  "IBM": {
+   "exchange": "NYSE",
+   "symbol": "IBM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "International Business Machines Corporation Common Stock"
+  },
+  "Icahn Enterprises": {
+   "exchange": "NASDAQ",
+   "symbol": "IEP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Icahn Enterprises L.P. - Depositary Units representing Limited Partner Interests"
   },
   "Infosys": {
    "exchange": "NYSE",
@@ -146,11 +440,63 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Infosys Limited American Depositary Shares"
   },
+  "Intel": {
+   "exchange": "NASDAQ",
+   "symbol": "INTC",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Intel Corporation - Common Stock"
+  },
+  "JFrog": {
+   "exchange": "NASDAQ",
+   "symbol": "FROG",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "JFrog Ltd. - Ordinary shares"
+  },
+  "Johnson & Johnson": {
+   "exchange": "NYSE",
+   "symbol": "JNJ",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Johnson & Johnson Common Stock"
+  },
+  "JPMorgan": {
+   "exchange": "NYSE",
+   "symbol": "JPM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "JP Morgan Chase & Co. Common Stock",
+   "also": [
+    "J.P. Morgan",
+    "JPMorgan Chase"
+   ]
+  },
   "Kodak": {
    "exchange": "NYSE",
    "symbol": "KODK",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Eastman Kodak Company Common New"
+  },
+  "L3Harris Technologies": {
+   "exchange": "NYSE",
+   "symbol": "LHX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "L3Harris Technologies, Inc. Common Stock"
+  },
+  "Lam Research": {
+   "exchange": "NASDAQ",
+   "symbol": "LRCX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Lam Research Corporation - Common Stock"
+  },
+  "Lennar": {
+   "exchange": "NYSE",
+   "symbol": "LEN",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Lennar Corporation Class A Common Stock"
+  },
+  "Lionsgate": {
+   "exchange": "NYSE",
+   "symbol": "LION",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Lionsgate Studios Corp Common Shares"
   },
   "Lockheed Martin": {
    "exchange": "NYSE",
@@ -158,10 +504,58 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Lockheed Martin Corporation Common Stock"
   },
+  "Lowe's": {
+   "exchange": "NYSE",
+   "symbol": "LOW",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Lowe's Companies, Inc. Common Stock"
+  },
+  "Lululemon": {
+   "exchange": "NASDAQ",
+   "symbol": "LULU",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "lululemon athletica inc. - Common Stock"
+  },
+  "Macy's": {
+   "exchange": "NYSE",
+   "symbol": "M",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Macy's Inc Common Stock"
+  },
+  "Manchester United": {
+   "exchange": "NYSE",
+   "symbol": "MANU",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Manchester United Ltd. Class A Ordinary Shares"
+  },
+  "Marsh": {
+   "exchange": "NYSE",
+   "symbol": "MRSH",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Marsh Common Stock"
+  },
+  "Mastercard": {
+   "exchange": "NYSE",
+   "symbol": "MA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Mastercard Incorporated Common Stock"
+  },
+  "McDonald's": {
+   "exchange": "NYSE",
+   "symbol": "MCD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "McDonald's Corporation Common Stock"
+  },
   "Meituan": {
    "exchange": "HKEX",
    "symbol": "3690",
    "source": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sym=3690&sc_lang=en"
+  },
+  "Meta": {
+   "exchange": "NASDAQ",
+   "symbol": "META",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Meta Platforms, Inc. - Class A Common Stock"
   },
   "MetLife": {
    "exchange": "NYSE",
@@ -175,16 +569,64 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Microchip Technology Incorporated - Common Stock"
   },
+  "Micron": {
+   "exchange": "NASDAQ",
+   "symbol": "MU",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Micron Technology, Inc. - Common Stock"
+  },
+  "Microsoft": {
+   "exchange": "NASDAQ",
+   "symbol": "MSFT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Microsoft Corporation - Common Stock"
+  },
+  "Mobility Global": {
+   "exchange": "NYSE",
+   "symbol": "MBGL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Mobility Global Inc. Common Stock"
+  },
+  "Moderna": {
+   "exchange": "NASDAQ",
+   "symbol": "MRNA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Moderna, Inc. - Common Stock"
+  },
   "Morgan Stanley": {
    "exchange": "NYSE",
    "symbol": "MS",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Morgan Stanley Common Stock"
   },
+  "Netflix": {
+   "exchange": "NASDAQ",
+   "symbol": "NFLX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Netflix, Inc. - Common Stock"
+  },
+  "Nike": {
+   "exchange": "NYSE",
+   "symbol": "NKE",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Nike, Inc. Common Stock"
+  },
   "Nissan": {
    "exchange": "TSE Tokyo",
    "symbol": "7201",
    "source": "http://www2.tse.or.jp/tseHpFront/StockSearch.do?callJorEFlg=1&method=&topSearchStr=7201"
+  },
+  "Northrop Grumman": {
+   "exchange": "NYSE",
+   "symbol": "NOC",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Northrop Grumman Corporation Common Stock"
+  },
+  "Novo Nordisk": {
+   "exchange": "NYSE",
+   "symbol": "NVO",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Novo Nordisk A/S Common Stock"
   },
   "Nvidia": {
    "exchange": "NASDAQ",
@@ -192,11 +634,26 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "NVIDIA Corporation - Common Stock"
   },
+  "Okta": {
+   "exchange": "NASDAQ",
+   "symbol": "OKTA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Okta, Inc. - Class A Common Stock"
+  },
   "Oracle": {
    "exchange": "NYSE",
    "symbol": "ORCL",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Oracle Corporation Common Stock"
+  },
+  "Palantir": {
+   "exchange": "NASDAQ",
+   "symbol": "PLTR",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Palantir Technologies Inc. - Class A Common Stock",
+   "also": [
+    "Palantir Technologies"
+   ]
   },
   "Palo Alto Networks": {
    "exchange": "NASDAQ",
@@ -204,22 +661,94 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Palo Alto Networks, Inc. - Common Stock"
   },
+  "PayPal": {
+   "exchange": "NASDAQ",
+   "symbol": "PYPL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "PayPal Holdings, Inc. - Common Stock"
+  },
+  "PDD Holdings": {
+   "exchange": "NASDAQ",
+   "symbol": "PDD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "PDD Holdings Inc. - American Depositary Shares"
+  },
+  "PepsiCo": {
+   "exchange": "NASDAQ",
+   "symbol": "PEP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "PepsiCo, Inc. - Common Stock"
+  },
+  "Pfizer": {
+   "exchange": "NYSE",
+   "symbol": "PFE",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Pfizer, Inc. Common Stock"
+  },
+  "Pinterest": {
+   "exchange": "NYSE",
+   "symbol": "PINS",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Pinterest, Inc. Class A Common Stock"
+  },
   "Principal Financial Group": {
    "exchange": "NASDAQ",
    "symbol": "PFG",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Principal Financial Group Inc - Common Stock"
   },
+  "Qualcomm": {
+   "exchange": "NASDAQ",
+   "symbol": "QCOM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "QUALCOMM Incorporated - Common Stock"
+  },
+  "Reddit": {
+   "exchange": "NYSE",
+   "symbol": "RDDT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Reddit, Inc. Class A Common Stock"
+  },
+  "Rivian": {
+   "exchange": "NASDAQ",
+   "symbol": "RIVN",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Rivian Automotive, Inc. - Class A Common Stock"
+  },
+  "Robinhood": {
+   "exchange": "NASDAQ",
+   "symbol": "HOOD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Robinhood Markets, Inc. - Class A Common Stock"
+  },
+  "Roblox": {
+   "exchange": "NYSE",
+   "symbol": "RBLX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Roblox Corporation Class A Common Stock"
+  },
+  "RTX": {
+   "exchange": "NYSE",
+   "symbol": "RTX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "RTX Corporation Common Stock"
+  },
+  "Ryanair": {
+   "exchange": "NASDAQ",
+   "symbol": "RYAAY",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares"
+  },
+  "S&P Global": {
+   "exchange": "NYSE",
+   "symbol": "SPGI",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "S&P Global Inc. Common Stock"
+  },
   "S-Oil": {
    "exchange": "KRX",
    "symbol": "010950",
    "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319000503"
-  },
-  "SK Telecom": {
-   "exchange": "NYSE",
-   "symbol": "SKM",
-   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
-   "listed_as": "SK Telecom Co., Ltd. Common Stock"
   },
   "Salesforce": {
    "exchange": "NYSE",
@@ -227,16 +756,118 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Salesforce, Inc. Common Stock"
   },
+  "SAP": {
+   "exchange": "NYSE",
+   "symbol": "SAP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "SAP  SE ADS"
+  },
+  "Shell": {
+   "exchange": "NYSE",
+   "symbol": "SHEL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) "
+  },
+  "Shopify": {
+   "exchange": "NASDAQ",
+   "symbol": "SHOP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Shopify Inc. - Class A Subordinate Voting Shares"
+  },
+  "SK Hynix": {
+   "exchange": "NASDAQ",
+   "symbol": "SKHY",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "SK hynix Inc. - American Depositary Shares"
+  },
+  "SK Telecom": {
+   "exchange": "NYSE",
+   "symbol": "SKM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "SK Telecom Co., Ltd. Common Stock"
+  },
+  "Skydance": {
+   "exchange": "NYSE",
+   "symbol": "SKYD",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Skydance Corporation Class B Common Stock"
+  },
+  "Snap": {
+   "exchange": "NYSE",
+   "symbol": "SNAP",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Snap Inc. Class A Common Stock"
+  },
+  "Snowflake": {
+   "exchange": "NYSE",
+   "symbol": "SNOW",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Snowflake Inc. Common Stock"
+  },
+  "Sony": {
+   "exchange": "NYSE",
+   "symbol": "SONY",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Sony Group Corporation American Depositary Shares "
+  },
+  "SpaceX": {
+   "exchange": "NASDAQ",
+   "symbol": "SPCX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Space Exploration Technologies Corp. - Class A Common Stock"
+  },
+  "Spotify": {
+   "exchange": "NYSE",
+   "symbol": "SPOT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Spotify Technology S.A. Ordinary Shares"
+  },
   "Springer Nature": {
    "exchange": "Xetra",
    "symbol": "SPG",
    "source": "https://www.deutsche-boerse.com/dbg-de/media/news-stories/media-releases/Springer-Nature-neu-im-Prime-Standard-der-Frankfurter-Wertpapierb-rse-4134136"
+  },
+  "Starbucks": {
+   "exchange": "NASDAQ",
+   "symbol": "SBUX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Starbucks Corporation - Common Stock"
+  },
+  "Stellantis": {
+   "exchange": "NYSE",
+   "symbol": "STLA",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Stellantis N.V. Common Shares"
+  },
+  "STMicroelectronics": {
+   "exchange": "NYSE",
+   "symbol": "STM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "STMicroelectronics N.V. Common Stock"
+  },
+  "Summit Therapeutics": {
+   "exchange": "NASDAQ",
+   "symbol": "SMMT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Summit Therapeutics Inc.  - Common Stock"
+  },
+  "Super Micro Computer": {
+   "exchange": "NASDAQ",
+   "symbol": "SMCI",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Super Micro Computer, Inc. - Common Stock"
   },
   "Target": {
    "exchange": "NYSE",
    "symbol": "TGT",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Target Corporation Common Stock"
+  },
+  "Telesat": {
+   "exchange": "NASDAQ",
+   "symbol": "TSAT",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Telesat Corporation - Class A Common Shares and Class B Variable Voting Shares"
   },
   "Tencent": {
    "exchange": "HKEX",
@@ -249,11 +880,56 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Tesla, Inc.  - Common Stock"
   },
+  "Texas Instruments": {
+   "exchange": "NASDAQ",
+   "symbol": "TXN",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Texas Instruments Incorporated - Common Stock"
+  },
+  "Toyota": {
+   "exchange": "NYSE",
+   "symbol": "TM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Toyota Motor Corporation Common Stock"
+  },
   "Trump Media & Technology Group": {
    "exchange": "NASDAQ",
    "symbol": "DJT",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Trump Media & Technology Group Corp. - Common Stock"
+  },
+  "TSMC": {
+   "exchange": "NYSE",
+   "symbol": "TSM",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Taiwan Semiconductor Manufacturing Company Ltd."
+  },
+  "Uber": {
+   "exchange": "NYSE",
+   "symbol": "UBER",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Uber Technologies, Inc. Common Stock",
+   "also": [
+    "Uber Technologies"
+   ]
+  },
+  "UBS": {
+   "exchange": "NYSE",
+   "symbol": "UBS",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "UBS Group AG Registered Ordinary Shares"
+  },
+  "United Airlines": {
+   "exchange": "NASDAQ",
+   "symbol": "UAL",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "United Airlines Holdings, Inc. - Common Stock"
+  },
+  "UnitedHealth Group": {
+   "exchange": "NYSE",
+   "symbol": "UNH",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "UnitedHealth Group Incorporated Common Stock (DE)"
   },
   "Verizon": {
    "exchange": "NYSE",
@@ -267,6 +943,12 @@
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Versant Media Group, Inc. - Class A Common Stock"
   },
+  "Visa": {
+   "exchange": "NYSE",
+   "symbol": "V",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Visa Inc."
+  },
   "Vodafone": {
    "exchange": "NASDAQ",
    "symbol": "VOD",
@@ -278,6 +960,18 @@
    "symbol": "WMT",
    "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
    "listed_as": "Walmart Inc. - Common Stock"
+  },
+  "Wells Fargo": {
+   "exchange": "NYSE",
+   "symbol": "WFC",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Wells Fargo & Company Common Stock"
+  },
+  "Xerox": {
+   "exchange": "NASDAQ",
+   "symbol": "XRX",
+   "source": "https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs",
+   "listed_as": "Xerox Holdings Corporation - Common Stock"
   },
   "Xpeng": {
    "exchange": "NYSE",
