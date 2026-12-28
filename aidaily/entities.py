@@ -2430,7 +2430,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                     continue
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
-            year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
+            year = re.search(r"\b(1[5-9]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))   # "circa 1790": a bishop for the Fed's John Williams
             if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
                 _skip("archive scan", f, text)
                 continue
