@@ -8,6 +8,7 @@ A person in no group gets no portrait quiz, and nobody outside these lists is ev
 Roles and names checked 2026-11-27; a former office holder stays in the group of the role readers know them for.
 Review once a year: governments and boards change.
 """
+import re
 import unicodedata
 
 # role -> {"f": [...], "m": [...]}
@@ -44,6 +45,27 @@ GROUPS = {
         "m": ["Bob Iger", "Doug McMillon", "Kelly Ortberg", "Jim Farley", "Oliver Blume", "Bernard Arnault"],
     },
 }
+
+
+# other usual forms of listed names; the endings of names in -sky are met by surname_key
+ALSO = {
+    "Luiz Inácio Lula da Silva": ["Lula da Silva", "Inácio Lula", "President Lula"],
+    "Recep Tayyip Erdoğan": ["Tayyip Erdogan", "Recep Erdogan"],
+    "JD Vance": ["J D Vance", "James Vance"],
+    "JB Pritzker": ["J B Pritzker"],
+    "Jerome Powell": ["Jay Powell"],
+    "Sarah Huckabee Sanders": ["Sarah Sanders"],
+    "Bob Iger": ["Robert Iger"],
+    "Jim Farley": ["James Farley"],
+    "Doug McMillon": ["Douglas McMillon"],
+    "Steve Witkoff": ["Steven Witkoff"],
+    "Volodymyr Zelensky": ["Vladimir Zelensky", "Wolodymyr Selenskyj"],
+}
+
+
+def surname_key(word):
+    """One form of a Slavic family name in its transliterations: Zelensky, Zelenskyy, Zelenskiy, Zelenskyi and Zelenski."""
+    return re.sub(r"(?<=sk)(?:y|yy|iy|yi|i|ij|yj)$", "y", word.lower())
 
 
 def norm(name):

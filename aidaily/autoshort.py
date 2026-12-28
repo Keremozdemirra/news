@@ -84,7 +84,8 @@ def voice_wanted():
 # the modules the build draws with: newsshort (layout, beats, captions), this file (the plan), briefmotion (camera, canvas, screenshots),
 # cardvideo (layer rendering), focus and cutout (head finding, mattes). Raw bytes, so any edit to them (a comment too) makes the old files
 # stale: a rebuild costs one render, a stale file costs a post. templates and video are left out: the build uses only their escape and CSS helpers.
-DESIGN_FILES = ("newsshort.py", "autoshort.py", "clipshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py")
+DESIGN_FILES = ("newsshort.py", "autoshort.py", "clipshort.py", "briefmotion.py", "cardvideo.py", "focus.py", "cutout.py",
+                "footage.py", "people.py")   # what may stand for a story (stands_for): a video built under another rule is built again
 
 
 def design_stamp(root=None, files=DESIGN_FILES):
@@ -597,7 +598,8 @@ def checked_clip(post, c):
 def same_person(a, b):
     """Two spellings of one person's name. The family name alone is not enough: Mark Kelly is not John Kelly."""
     from . import entities as E
-    x, y = (E._fold(n or "").lower().replace(".", " ").replace("-", " ").split() for n in (a, b))
+    from . import people
+    x, y = ([people.surname_key(w) for w in E._fold(n or "").replace(".", " ").replace("-", " ").split()] for n in (a, b))
     if not x or not y:
         return False
     if x[-1] == y[-1]:
@@ -618,6 +620,8 @@ def portrait_of(file_, people):
         said = E._fold(title).split()
         if len(n_.split()) > 1 and any(same_person(" ".join(said[i:i + k]), n) for k in (2, 3) for i in range(len(said) - k + 1)):
             return n
+        if any(F.names_person(k, title) and not same_person(k, n) for k in F.known_people()):
+            continue   # the title says somebody else of that family name: Jensen Huang is not Alice Huang
         first, last, _ = E.split_name(n_)
         if E.namesake(first, last, E._fold(title), name_words=n_.split()):
             continue
@@ -641,7 +645,7 @@ def checked_pictures(post, pics, tmp):
     say it shows the person, and a place or company picture whose file names somebody else, fall away. `opens` marks what may open the video: a story about a person opens on that
     person, on somebody its headline names, or on a picture of no person. With faces of other people only, a plain ground opens it."""
     from . import footage as F
-    main, mine = (post.get("person") or "").strip(), F.people_of(post)
+    main, mine = F.main_people(post), F.people_of(post)
     out = []
     for p in pics:
         name = re.sub(r"[_\-]+", " ", p.get("name") or "")

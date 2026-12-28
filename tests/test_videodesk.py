@@ -104,7 +104,7 @@ class OneName(unittest.TestCase):
         clip = dict(vid(title="Georgia National Guard / Argentina, State Partnership", creator="DVIDS", aliases=[],
                         desc="The visit builds ties between the nations of the Western Hemisphere and supports trade"), source="dvids")
         self.assertIsNone(V.queue_match(clip, rows))
-        self.assertIsNotNone(V.queue_match(dict(clip, title="India and US officials sign trade ties"), rows))
+        self.assertIsNotNone(V.queue_match(dict(clip, source="commons", title="India and US officials sign trade ties"), rows))
 
     def test_a_story_about_a_person_needs_that_person(self):
         """14 Dec 2026: Mark Carney's own post opened the Short on Paul Martin's death."""

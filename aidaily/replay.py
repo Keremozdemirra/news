@@ -326,6 +326,10 @@ def build(job, out_mp4, fetch=True, info=None):
         photo, credit = SH.source_photo(post, Path(tmp) / "photo.jpg", fetch)
         if not SH.V.photo_ok({"credit": credit}):
             raise ValueError("photo licence does not allow an edited video")
+        from . import autoshort
+        shown = dict(name=post.get("photo_file") or "", kind=post.get("photo_kind") or "place")
+        if not any(p.get("name") and p["opens"] for p in autoshort.checked_pictures(post, [shown], tmp)):
+            raise ValueError("the story's photo does not show the story's own subject")
         story = SH.story_from(post, photo, credit)
         pages, total = timeline(log, story)
         fx, fy = CV.reel_focus(story)[:2]
