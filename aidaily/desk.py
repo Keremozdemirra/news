@@ -4291,8 +4291,10 @@ def queue(day_dir, batch=None, render=True):
         # cards, and was held at the audit for a report it never had, under the wrong reason
         # urls and source_urls: site.dek_is_report reads them, and a probe without them held every strong story with a dek and no
         # report as "empty body" after the fix had landed (2026-12-08-2035-4, drawn 20:35 UTC, 9.1 on the score)
+        # sources: strong_post counts them, and without them a story that three newsrooms carry and that scores under STRONG_SCORE was held
+        # here as "empty body" although its page, which lists them, passes (2026-12-28-0025-1, and ten more since 14 Dec)
         probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
-                 "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
+                 "sources": outlets(m, s), "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
                  "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
                  "created": now().isoformat(timespec="seconds"), "coverage": s.get("timeline") or []}
         site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent

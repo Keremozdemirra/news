@@ -124,7 +124,7 @@ Fields:
   no quote marks, no "+". "" when the headline already fits in 55 characters
 - dek: one sentence, max 140 characters, the most useful extra fact (not a restatement of the headline); it
   sums up the story the headline names, so it never leads with a company or person the headline leaves out.
-  The headline's key figure or result (the number, the winner and score, the decision, the cause) is stated again
+  The headline's key figure or result (the number, the winner and score, the decision, the cause, who died) is stated again
   in the dek or in the report's first sentence, in other words and with the detail the source gives around it: the
   period, the earlier figure, the margin, who decided. "GDP falls 0.2%" becomes "Output shrank 0.2% in the third
   quarter after flat growth in the second". A reader who skips the headline still has the fact
@@ -2347,6 +2347,23 @@ def fall_back(s):
              cover="", share_for="")
 
 
+def keep_claim(report, written, dek, headline):
+    """report with the one sentence of `written` that states a death (or a bankruptcy) the headline claims, when neither it nor the dek
+    states it any more. The repeat cuts took it for saying the headline again, and the page was then held for never saying it
+    (2026-12-28-0023-3). Those two claims are the ones desk.headline_claims always reads in the dek and report (ALWAYS_CHECKED)."""
+    from . import desk
+    for kind in desk.ALWAYS_CHECKED:
+        said = desk.OUTCOMES[kind]
+        if not re.search(desk.HEAD_OUTCOME[kind], headline or "", re.I) or re.search(said, f"{dek} {body_of(report)}".lower()):
+            continue
+        first = next((x for x in sentences(body_of(written)) if re.search(said, x.lower()) and not LEANS.search(x)), "")
+        if first:
+            tail = [l for l in (report or "").split("\n") if l.startswith("Source:")]
+            text = " ".join(x for x in (first, body_of(report).replace("\n", " ").strip()) if x)
+            report = text + ("\n\n" + "\n".join(tail) if tail else "")
+    return report
+
+
 def apply(stories, reply_rows):
     """Merge the model's rows into the stories; numbers not in the source send a story back to its headline."""
     # the model sometimes quotes the id ("0"); a string id must still match its story
@@ -2407,6 +2424,7 @@ def apply(stories, reply_rows):
                 s["dek"] = ""
             s["linkedin_post"] = drop_offtopic(s["linkedin_post"], s["headline"], s.get("dek", ""),
                                                s.get("title", "") + " " + s.get("summary", ""))
+            written = s["linkedin_post"]
             s["linkedin_post"] = drop_restated_lead(s["linkedin_post"], s["headline"])
             # a dek about another subject than the headline's ("Separately, the Liberal Democrats ...") is no dek: the
             # story keeps its report, whose first sentence moves up below
@@ -2426,6 +2444,7 @@ def apply(stories, reply_rows):
                 if first and len(first[0]) <= 160 and not repeats(first[0], s["headline"], share=0.6) and not LEANS.search(first[0]):
                     s["dek"] = first[0]
                     s["linkedin_post"] = drop_repeats(s["linkedin_post"], [s["dek"]], s["headline"])
+            s["linkedin_post"] = keep_claim(s["linkedin_post"], written, s.get("dek", ""), s["headline"])
             # no cap here: the site article keeps every checked sentence; the Instagram slide caps its own text
             # (desk.detail_text, cap_report)
             # an unchecked sentence is never shown: any problem leaves the field empty and the story as it was
