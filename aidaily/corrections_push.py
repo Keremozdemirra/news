@@ -46,13 +46,18 @@ TEMPLATE = "This has been corrected: {url}"
 LEGACY_TEMPLATES = ("Thanks \u2014 this has been corrected: {url}",)
 
 
+def _page(post):
+    """Where the line leads: the article's own page, or the corrections page for a data card, which has no article (/s/<id>/ is a 404)."""
+    return f"{desk.CONFIG['site_url']}/corrections/" if post.get("kind") == "data" else P.story_page(post)
+
+
 def reply_text(post):
-    """The one line a correction may put on a channel: the template with the article's own page."""
-    return TEMPLATE.format(url=P.story_page(post))
+    """The one line a correction may put on a channel: the template with that page."""
+    return TEMPLATE.format(url=_page(post))
 
 
 def _accepted(post):
-    url = P.story_page(post)
+    url = _page(post)
     return {reply_text(post), *(t.format(url=url) for t in LEGACY_TEMPLATES)}
 
 
@@ -179,7 +184,7 @@ def _bluesky(client, post, text):
                        {"identifier": client.env["BSKY_HANDLE"], "password": client.env["BSKY_APP_PASSWORD"]})
     record = {"$type": "app.bsky.feed.post", "text": text, "langs": ["en"], "reply": {"root": (parent["value"].get("reply") or {}).get("root", ref), "parent": ref},
               "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")}
-    url = P.story_page(post)
+    url = _page(post)
     start = text.encode().find(url.encode())
     if start >= 0:
         record["facets"] = [{"index": {"byteStart": start, "byteEnd": start + len(url.encode())},
