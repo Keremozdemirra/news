@@ -1848,15 +1848,18 @@ def audit(post):
     if two:
         problems.append(f"headline: two stories in one ({two})")
     # a newsroom or this site never "announces" what an institution did: we report its statement (2026-11-30)
+    # the company the story is about is in `sources` when its own page is one of them; what it announces is its own news
+    subject = (post.get("company") or "").lower()
+    newsrooms = [x for x in post.get("sources") or [] if x.lower() != subject]
     for field, text in (("headline", head_), ("dek", post.get("dek")), ("body", post.get("body"))):
-        said = copy.newsroom_announces(text, post.get("sources"))
+        said = copy.newsroom_announces(text, newsrooms)
         if said:
             problems.append(f"{field} has a newsroom announce the news: {said!r}")
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
     if post.get("tier") != "web" or post.get("status") not in ("web", "held"):
         problems += list(social_blocks(post))  # each reason names the check that failed, not the topic rule for all of them
-    if post.get("topic") == "Culture" and not copy.CULTURE.search(head_ + " " + post.get("body", "")):
+    if post.get("topic") == "Culture" and not copy.CULTURE.search(" ".join((head_, post.get("dek", ""), post.get("body", "")))):
         problems.append("Culture label on a story with no culture in it")
     for n in post.get("logo_names", []):
         if not R.T.in_headline(n, head_.lower()):
@@ -1955,7 +1958,7 @@ def audit(post):
     for label, text in (("headline", head_), ("dek", post.get("dek", "")), ("body", post.get("body", "")), ("caption", post.get("caption", ""))):
         if copy.wrong_chamber(text):
             problems.append(f"{label} calls a chamber by another country's name: {copy.wrong_chamber(text)!r}")
-    if (post.get("body") or "").strip() and copy.LEANS.search(copy.sentences(post["body"])[0]):
+    if (post.get("body") or "").strip() and copy.leans_alone(copy.sentences(post["body"])[0], post.get("dek")):
         problems.append(f"report opens leaning on a sentence that is not there: {copy.sentences(post['body'])[0]!r}")
     if pf and not scene and (E.NOT_PHOTO.search(pf) or E.NATURE.search(pf) or E.ART.search(pf) or E.EVENT.search(pf)
                              or (not post.get("person") and E.CROWD.search(pf))):
@@ -4387,6 +4390,10 @@ def queue(day_dir, batch=None, render=True):
                  "sources": outlets(m, s), "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
                  "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
                  "created": now().isoformat(timespec="seconds"), "coverage": s.get("timeline") or []}
+        # a card figure the article does not state is left off before anything is drawn; it used to hold the whole story
+        # (DAZN at 10.4, 2026-12-23-1931-1)
+        if "figure" in copy.surface_gap(probe):
+            s["figure"] = probe["figure"] = ""
         site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent
         blocked = social_block(probe)
         draw = render and not site_why
