@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-28-1024-1",
+ "batch": "2026-12-28-1024",
+ "n": 1,
+ "created": "2026-12-28T10:24:21+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU halts all Russian LNG imports from January 1\n\nFrom January 1, the EU stops all liquefied natural gas imports from Russia, which will shift Russian supply toward Asia. The war in the Middle East had already rocked that market.\n\nReported by Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-28-1024-1\n\nSend this on if you trade LNG or sell energy to Europe.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html"
+ ],
+ "headlines": [
+  "EU halts all Russian LNG imports from January 1"
+ ],
+ "share_for": "if you trade LNG or sell energy to Europe",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.357,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "LNG tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "From January 1, the EU stops all liquefied natural gas imports from Russia, which will shift Russian supply toward Asia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The embargo could stoke tensions in the LNG market. The war in the Middle East had already rocked that market.",
+ "supported": "8f1cf428a214",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-28T09:28:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T10:24:21+00:00",
+ "story": ""
+}

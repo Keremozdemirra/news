@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T10:28:52+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T11:03:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T11:03:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T10:23:35+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T10:24:59+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T17:03:16+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-   "headline": "Rams keep Davante Adams on injured reserve for Seahawks game",
-   "claim": "H",
-   "text": "Adams will miss the Friday Christmas Day game, and Seattle is trying to hold the NFC's last playoff spot.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T17:39:51+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs US$38.5 billion Altria, Japan Tobacco bid",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs US$38.5 billion Altria, Japan Tobacco bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T18:13:06+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble-20261225-p61ofk.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "HBO reportedly spends $300 million on first Harry Potter season",
-   "claim": "H",
-   "text": "HBO reportedly spends $300 million on first Harry Potter season",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T18:13:06+00:00"
-  },
   {
    "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
    "headline": "Rams keep Davante Adams on injured reserve for Seahawks game",
@@ -3756,6 +3723,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T09:48:32+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+   "headline": "China's top legislature starts reviewing its first comprehensive AI law",
+   "claim": "C",
+   "text": "China's legislature reviews first comprehensive AI law",
+   "why": "Drops 'starts' and 'top'; copy no longer says review has just begun.",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T10:23:35+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamic-group",
+   "headline": "Indonesia officially recognizes successor to banned hardline Islamic group",
+   "claim": "H",
+   "text": "Indonesia officially recognizes successor to banned hardline Islamic group",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T10:23:35+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
+   "headline": "Thai court suspends 25 senators accused of vote rigging, media say",
+   "claim": "H",
+   "text": "Thailand's senate reviews bills passed by the lower house and picks the heads of key government bodies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T10:23:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
+   "claim": "H",
+   "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T10:23:35+00:00"
   }
  ]
 }

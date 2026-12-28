@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-28-1024-2",
+ "batch": "2026-12-28-1024",
+ "n": 2,
+ "created": "2026-12-28T10:24:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's top legislature starts reviewing its first comprehensive AI law\n\nThe draft goes to the Standing Committee of the National People's Congress and covers development, governance and cooperation. The draft leaves room for the technology's growth and application across industries.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-28-1024-2\n\nSend this on if you build or sell AI in China.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+  "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+ ],
+ "headlines": [
+  "China's top legislature starts reviewing its first comprehensive AI law"
+ ],
+ "share_for": "if you build or sell AI in China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.099,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "National People's Congress",
+ "logo_names": [],
+ "dek": "The draft goes to the Standing Committee of the National People's Congress and covers development, governance and cooperation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The draft leaves room for the technology's growth and application across industries.",
+ "supported": "2be1dfa29c5c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-28T02:28:57+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-28T09:55:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T10:24:26+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Forbidden City View of Great Hall of the People (9862818185).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Forbidden City View of Great Hall of the People (9862818185).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-28T10:24:35+00:00"
+ }
+}
