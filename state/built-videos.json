@@ -111,120 +111,6 @@
    ]
   }
  },
- "2026-12-24-2222-1": {
-  "file": "2026-12-24-2233-trial-2026-12-24-2222-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-24T22:38:18+00:00",
-  "design": "d-f2f49d9ebc",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 16.18,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.15,
-    "parts": {
-     "importance": 1.55,
-     "audience": 1.6
-    },
-    "threshold": 3.5,
-    "left": 9,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: Nightscream, CC BY 3.0, via Wikimedia Commons. Edited",
-    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
-    "Photo: andrew.napier, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Nightscream, CC BY 3.0, via Wikimedia Commons. Edited | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: andrew.napier, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     3.75,
-     0
-    ],
-    [
-     3.75,
-     5.79,
-     7
-    ],
-    [
-     5.79,
-     7.73,
-     2
-    ],
-    [
-     7.73,
-     10.28,
-     8
-    ],
-    [
-     10.28,
-     12.94,
-     3
-    ],
-    [
-     12.94,
-     16.18,
-     1
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:A six-month truce between the US and China lifted sentiment",
-    "photo:pic2.jpg",
-    "card:Gains in megacap stocks helped as well, and Wall Street closed higher at the end of the session",
-    "photo:pic3.jpg",
-    "photo:pic1.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "New York Stock Exchange building, 20231002 171816.jpg",
-     "kind": "company",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Wall Street (55314253740).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "New York Stock Exchange (10197531115).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    }
-   ]
-  }
- },
  "2026-12-25-2022-1": {
   "file": "2026-12-25-2213-trial-2026-12-25-2022-1/reel.mp4",
   "lane": "trial",
@@ -561,6 +447,123 @@
     {
      "file": "",
      "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-27-2239-2": {
+  "file": "2026-12-28-0606-trial-2026-12-27-2239-2/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-28T06:10:51+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 21.06,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.89,
+    "parts": {
+     "importance": 2.2,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited",
+    "Map: Natural Earth, public domain",
+    "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons | Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons. Edited | Map: Natural Earth, public domain | Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.85,
+     0
+    ],
+    [
+     3.85,
+     8.05,
+     2
+    ],
+    [
+     8.05,
+     11.98,
+     3
+    ],
+    [
+     11.98,
+     15.03,
+     1
+    ],
+    [
+     15.03,
+     17.94,
+     5
+    ],
+    [
+     17.94,
+     21.06,
+     0
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+    "photo:pic1.jpg",
+    "card:The president argued the United States already has the legal authority to protect advanced chips",
+    "photo:pic0.jpg"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Marine One on the South Lawn of the White House.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+     "kind": "person",
      "solo": true,
      "group": false
     }

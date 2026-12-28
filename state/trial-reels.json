@@ -4689,7 +4689,7 @@
    "permalink": "https://www.instagram.com/reel/DhOUE-atav_/",
    "published": "2026-12-21T20:15:16+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T09:38:27+00:00"
+   "metrics_at": "2026-12-28T06:11:01+00:00"
   },
   {
    "id": "2026-12-22-0608-trial-2026-12-21-1640-1",
@@ -4841,7 +4841,7 @@
    "permalink": "https://www.instagram.com/reel/DhPpNo7hdNW/",
    "published": "2026-12-22T08:38:33+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T20:10:57+00:00"
+   "metrics_at": "2026-12-28T06:11:01+00:00"
   },
   {
    "id": "2026-12-22-1053-trial-2026-12-22-0001-1",
@@ -5556,7 +5556,7 @@
    "permalink": "https://www.instagram.com/reel/DhUiJV7RHFw/",
    "published": "2026-12-24T06:13:35+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-24T09:38:27+00:00"
+   "metrics_at": "2026-12-28T06:11:01+00:00"
   },
   {
    "id": "2026-12-24-0933-trial-2026-12-24-0558-1",
@@ -6196,7 +6196,87 @@
    "mode": "normal",
    "media_id": "18119224559149109",
    "permalink": "https://www.instagram.com/reel/Dhd-wNrJvuv/",
-   "published": "2026-12-27T22:16:52+00:00"
+   "published": "2026-12-27T22:16:52+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-28T06:11:01+00:00"
+  },
+  {
+   "id": "2026-12-28-0606-trial-2026-12-27-2239-2",
+   "post": "2026-12-27-2239-2",
+   "built": "2026-12-28T06:06:14+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 6.89,
+    "parts": {
+     "importance": 2.2,
+     "people": 1.0,
+     "quotes": 1.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 12,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Trump says he won't sign China chip bill but will let it become law\n\nDonald Trump · Politics\n\nPresident Donald Trump said Sunday he will let the chip export bill become law without his signature, days after saying he would sign. Trump argued that the United States already has the legal authority to protect advanced chips.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 27 Dec: Trump says he will seek a ban on remittances to Somalia.\n\nReported by South China Morning Post; Axios; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-27-2239-2\nPhotos: Daniel Torok, Public domain, via Wikimedia Commons; Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons, edited; Map: Natural Earth, public domain; Dan McCue, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you sell advanced chips or work with China.\n\n#donaldtrump #semiconductors #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 21.06,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 21.06,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      3.85,
+      0
+     ],
+     [
+      3.85,
+      8.05,
+      2
+     ],
+     [
+      8.05,
+      11.98,
+      3
+     ],
+     [
+      11.98,
+      15.03,
+      1
+     ],
+     [
+      15.03,
+      17.94,
+      5
+     ],
+     [
+      17.94,
+      21.06,
+      0
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic2.jpg",
+     "card:(35.844722222222224, 103.45194444444445, \"People's Republic of China\")",
+     "photo:pic1.jpg",
+     "card:The president argued the United States already has the legal authority to protect advanced chips",
+     "photo:pic0.jpg"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-28T06:11:01+00:00",
+   "mode": "normal",
+   "media_id": "18461796265125269",
+   "permalink": "https://www.instagram.com/reel/Dhe1BVcBBO2/",
+   "published": "2026-12-28T06:11:01+00:00"
   }
  ],
  "set_aside": {
