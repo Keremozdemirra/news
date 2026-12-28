@@ -122,7 +122,7 @@ return [Math.round(b.height),s.backgroundColor,s.paddingTop,s.borderRadius]})))}
             f = Path(tmp) / "c.html"
             f.write_text(page)
             with tempfile.TemporaryDirectory() as profile:
-                dom = subprocess.run([render.CHROME, "--headless=new", "--disable-gpu", f"--user-data-dir={profile}",
+                dom = subprocess.run([render.CHROME, "--headless=new", "--use-mock-keychain", "--mute-audio", "--disable-gpu", f"--user-data-dir={profile}",
                                       "--virtual-time-budget=3000", "--dump-dom", f.as_uri()], capture_output=True, text=True,
                                      timeout=60).stdout
         rows = json.loads(re.search(r'data-r="([^"]+)"', dom).group(1).replace("&quot;", '"'))

@@ -735,7 +735,7 @@ def shoot(html_text, png, w, h):
             png.unlink(missing_ok=True)
             with tempfile.TemporaryDirectory() as profile:
                 try:
-                    subprocess.run([R.CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--disable-crash-reporter",
+                    subprocess.run([R.CHROME, "--headless=new", "--use-mock-keychain", "--mute-audio", "--disable-gpu", "--hide-scrollbars", "--disable-crash-reporter",
                                     "--disable-breakpad", f"--user-data-dir={profile}", f"--window-size={w},{h}",
                                     "--default-background-color=00000000", "--virtual-time-budget=6000", f"--screenshot={png}",
                                     f"file://{f.name}"], capture_output=True, timeout=120)

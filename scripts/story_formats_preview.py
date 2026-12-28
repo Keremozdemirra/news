@@ -120,7 +120,7 @@ def fixture_pool(media):
 def measure(html):
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html.replace("</body>", MEASURE + "</body>"))
-    out = subprocess.run([R.CHROME, "--headless=new", "--disable-gpu", "--window-size=1080,1920", "--virtual-time-budget=6000",
+    out = subprocess.run([R.CHROME, "--headless=new", "--use-mock-keychain", "--mute-audio", "--disable-gpu", "--window-size=1080,1920", "--virtual-time-budget=6000",
                           "--dump-dom", f"file://{f.name}"], capture_output=True, text=True, timeout=60).stdout
     Path(f.name).unlink()
     m = re.search(r"data-m='([^']*)'|data-m=\"([^\"]*)\"", out)
