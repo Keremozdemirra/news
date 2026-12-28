@@ -313,7 +313,6 @@ def build_case(name, frame=None):
     return s, layout, visual
 
 
-@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
 class WordmarkUnderTheWords(unittest.TestCase):
     def test_the_words_of_a_reel_stand_higher_when_the_wordmark_is_under_them(self):
         from aidaily import reelcard as RC
@@ -325,6 +324,7 @@ class WordmarkUnderTheWords(unittest.TestCase):
             self.assertEqual(height(dict(story, _mark=(RC.LEFT, "#fff", RC.MARK_Y)), part), height(story, part))
 
 
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
 class EdgeCovers(unittest.TestCase):
     """Each edge case is rendered once in Chrome and must pass every gate rule (margins, contrast, fonts, faces, credit, a visual)."""
 
