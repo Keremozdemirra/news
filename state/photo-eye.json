@@ -1,11 +1,5 @@
 {
  "cache": {
-  "3966e80199f5b9934190": {
-   "ok": true,
-   "why": "Woolworths headquarters building with 'more SAVINGS every day' Woolworths sign, the company's own building.",
-   "file": "Woolworths HQ - panoramio.jpg",
-   "at": "2026-12-14T07:15:33+00:00"
-  },
   "853535bf2e6ee91fa57a": {
    "ok": true,
    "why": "Ramada Plaza Jeju Hotel, now Maison Glad Jeju, the hotel in the story.",
@@ -8999,6 +8993,12 @@
    "why": "Seating diagram sign of Selhurst Park, Crystal Palace's ground, the story's named place.",
    "file": "Selhurst Park.JPG",
    "at": "2026-12-28T01:18:36+00:00"
+  },
+  "4e77913145ca7eb25413": {
+   "ok": true,
+   "why": "Bank of Japan's own Matsumoto branch building, exterior with entrance canopy, clearly visible.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-28T01:52:19+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 12,
+   "calls": 13,
    "refused": 6,
    "error": 0
   }
