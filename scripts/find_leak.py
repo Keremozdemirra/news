@@ -14,12 +14,11 @@ from pathlib import Path
 
 def main(shard, count):
     root = Path(__file__).resolve().parent.parent
-    sys.path.insert(0, str(root))
     sys.path.insert(0, str(root / "scripts"))
-    from ci_tests import config_leak, flatten
-    tests = list(flatten(unittest.defaultTestLoader.discover(str(root / "tests"), top_level_dir=str(root / "tests"))))
+    from ci_tests import config_leak, discovered, load_times, shards
+    tests = discovered(root)
     prev = config_leak(root)
-    for t in (t for i, t in enumerate(tests) if i % count == shard):
+    for t in shards(tests, count, load_times())[shard]:
         out, keep = io.StringIO(), (sys.stdout, sys.stderr)
         sys.stdout = sys.stderr = out
         try:

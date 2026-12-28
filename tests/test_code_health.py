@@ -1,6 +1,7 @@
 """Code health (scorecard 11a-11c, 2 Dec 2026): no test class defined after a __main__ guard, no test skipped for good, every
 third-party install checked by hash, and the end-of-shard guards of scripts/ci_tests.py. The checks live in
 scripts/scorecard_checks/k_code_health.py; here they run on the real files and on the real cases they were written for."""
+import json
 import os
 import re
 import subprocess
@@ -242,6 +243,37 @@ class ShardGuards(unittest.TestCase):
     def test_a_changed_environment_is_named_whether_set_or_removed(self):
         self.assertEqual(ci_tests.env_leaks({"A": "1", "B": "2"}, {"A": "1", "B": "3", "C": "x"}), ["B", "C"])
         self.assertEqual(ci_tests.env_leaks({"A": "1"}, {}), ["A"])
+
+
+class Shards(unittest.TestCase):
+    """The cut by time must lose no test and run none twice, whatever the timings file knows."""
+
+    def suite(self):
+        made = []
+        for name, n in (("Slow", 3), ("Middle", 2), ("New", 4), ("Quick", 1)):
+            methods = {f"test_{i}": lambda self: None for i in range(n)}
+            cls = type(name, (unittest.TestCase,), methods)
+            made += [cls(m) for m in methods]
+        return made
+
+    def test_every_test_lands_in_exactly_one_shard_in_discovery_order(self):
+        tests = self.suite()
+        times = {ci_tests.unit(t): [9.0, 3] for t in tests[:3]} | {"gone.Class": [50.0, 5]}
+        for known in (times, {}):
+            cut = ci_tests.shards(tests, 3, known)
+            self.assertEqual(sorted(map(id, (t for part in cut for t in part))), sorted(map(id, tests)))
+            for part in cut:
+                self.assertEqual(part, [t for t in tests if t in part])
+
+    def test_a_class_stays_whole_and_the_slowest_is_alone(self):
+        tests = self.suite()
+        times = {ci_tests.unit(tests[0]): [100.0, 3]}
+        cut = ci_tests.shards(tests, 2, times | {ci_tests.unit(t): [1.0, 1] for t in tests[3:]})
+        self.assertIn([ci_tests.unit(t) for t in tests[:3]], [[ci_tests.unit(t) for t in part] for part in cut])
+
+    def test_the_timings_file_is_read_back_from_a_log(self):
+        log = 'x\ttests\t2026 shard-times: {"a.B": [1.234, 2]}\nshard-times: {"c.D": [3, 1]}\n'
+        self.assertEqual(json.loads(ci_tests.times_from_log(log)), {"a.B": [1.23, 2], "c.D": [3, 1]})
 
 
 if __name__ == "__main__":
