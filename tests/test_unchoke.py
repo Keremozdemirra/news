@@ -56,13 +56,13 @@ class TitleScreen(Tmp):
         self.assertIn("select: dropped (format", log)
 
     def test_a_widely_carried_story_the_screen_removes_is_named_by_the_alarm(self):
-        self.kept("Russian strikes kill five in Kyiv", n=5)
+        self.kept("Gunmen kill five at Ohio mall", n=5)   # a crime: still skipped however many carry it (publicevents)
         got = json.loads((desk.STATE / "big-drops.json").read_text())
         self.assertEqual([r["why"] for r in got.values()], ["select: skip topic 'kill five'"])
         t = desk.now()
         alarms = liveness.big_story_dropped([], t)
         self.assertEqual([k for k, _ in alarms], ["big-story-dropped"])
-        self.assertIn("Russian strikes kill five in Kyiv (5 newsrooms, dropped as: select: skip topic", alarms[0][1])
+        self.assertIn("Gunmen kill five at Ohio mall (5 newsrooms, dropped as: select: skip topic", alarms[0][1])
 
     def test_low_ranked_titles_are_not_logged(self):
         kept, log = self.kept("Russian strikes kill five in Kyiv", score=1.0)

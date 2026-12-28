@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import bigstory, copy, github, leaders, photometa, provenance, rank, redact
+from . import bigstory, copy, github, leaders, photometa, provenance, publicevents, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -316,12 +316,13 @@ def solemn(post):
     return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "") or tribute(head, dek)
 
 
-def skip_topic(headline, dek="", newsrooms=0, person=""):
+def skip_topic(headline, dek="", newsrooms=0, person="", rooms=0, context=""):
     """The word that makes a story one the brand does not post (death and violence, desk.json skip_topics), or "". Only the
     headline and the dek are read: the source's own title and the body carry other stories' casualties (a Russian attack
     that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01). A named person's natural death
-    (obituary()) is not skipped."""
-    if obituary(headline, dek, newsrooms, person):
+    (obituary()) is not skipped, nor is a public event of war, disaster, accident or politics that `rooms` newsrooms
+    report (publicevents.event; `context`, the lead's title and summary, can only keep one out)."""
+    if obituary(headline, dek, newsrooms, person) or publicevents.event(headline, dek, rooms, context):
         return ""
     m = SKIP.search(headline or "")
     if m:
@@ -495,7 +496,8 @@ def drop_reason(headline, s, repeat=False, risk=True):
     if thin and strong(s) and (s.get("dek") or "").strip():
         thin = ""
     return (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
-            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "")
+            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "",
+                                           len(_real_newsrooms(s)), f"{s.get('title', '')} {s.get('summary', '')}") else "")
             or ("format" if FORMAT.search(s.get("title", "") + " " + headline) else "")
             or ("repeat" if repeat else "")
             or (risk_hold_of(headline, s) if risk else ""))
@@ -1978,7 +1980,8 @@ def audit(post):
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
             photo_problem(f"photo {pf!r} shows something of {subject}'s, not its premises")
     texts = (head_, post.get("dek", ""), post.get("body", ""))
-    word = skip_topic(head_, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or "")
+    word = skip_topic(head_, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or "",
+                      len(set(post.get("sources") or []) - set(CONFIG["not_sources"])))
     if word:
         problems.append(f"skipped topic {word!r}")
     for t in texts:
@@ -3540,7 +3543,8 @@ def _title_screen(s, sport=False):
     exemption pick() has), and "interview with" is a format only where the title is one (desk.json skip_formats)."""
     title = s["title"]
     m = SKIP.search(title)
-    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)):
+    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)) \
+            and not publicevents.event(title, "", len(_real_newsrooms(s)), s.get("summary", "")):
         return f"skip topic {m.group(0)!r}"
     m = FORMAT.search(title)
     if m:
