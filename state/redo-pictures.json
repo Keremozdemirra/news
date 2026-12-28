@@ -2,12 +2,12 @@
  "2026-12-27-0602-1": {
   "file": "Anfield, Liverpool (12969114725).jpg",
   "kind": "place",
-  "tries": 1
+  "tries": 2
  },
  "2026-12-28-1616-1": {
   "file": "Holmesdale Stand, Selhurst Park.jpg",
   "kind": "place",
-  "tries": 1
+  "tries": 2
  },
  "2026-12-28-0046-1": {
   "file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
@@ -15,6 +15,6 @@
   "set": {
    "person": "JD Vance"
   },
-  "tries": 1
+  "tries": 2
  }
 }
