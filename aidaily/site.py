@@ -382,8 +382,8 @@ def indexing(rows, now, hours=48):
 
 
 def modified(p):
-    """The article's last change: its publication time, or the newest correction when there is one (dateModified, sitemap lastmod)."""
-    return max([p["published"]] + [c["time"] for c in CORRECTIONS.get(p["id"], [])], key=dt)
+    """The article's last change: its publication time, or the newest correction or update (dateModified, sitemap lastmod)."""
+    return max([p["published"]] + [c["time"] for c in CORRECTIONS.get(p["id"], [])] + [u["at"] for u in p.get("updates") or []], key=dt)
 
 
 class BuildBlocked(RuntimeError):
@@ -1623,6 +1623,8 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     ctx = markets.context_for(p, MARKETS, BASE)
     notes = "".join(f'<aside class="corr" role="note"><b>Corrected</b> <time datetime="{iso(c["time"])}">{when(c["time"])}</time>. '
                     f'{E(correction_text(c))}</aside>' for c in CORRECTIONS.get(p["id"], []))
+    if ups := p.get("updates"):  # a newer number, not a correction: the time is shown, the earlier text stays on the record
+        notes = f'<p class="corr">Updated <time datetime="{iso(ups[-1]["at"])}">{when(ups[-1]["at"])}</time></p>' + notes
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}

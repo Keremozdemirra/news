@@ -806,6 +806,11 @@ def _daily(args, desk, out, digest):
         desk.data_carousel()
     except Exception as e:  # noqa: BLE001  same: an extra, never in the news's way
         print(f"data carousel failed: {e}")
+    try:
+        from . import tolls
+        tolls.update_articles(digest["stories"])  # a repeat with a higher death toll updates the article, it is not a new post
+    except Exception as e:  # noqa: BLE001  an extra, never in the news's way
+        print(f"toll update failed: {e}")
     picked = desk.select(digest["stories"])
     if picked:
         business_lane(args, out, digest, picked)
