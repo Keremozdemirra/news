@@ -8,6 +8,7 @@ whose metadata names a photo agency is skipped even when Commons lists it as
 free: on 2026-09-28 every TechCrunch photo of Dario Amodei on Commons said
 CC BY 2.0 while its EXIF said "2023 Getty Images".
 """
+import functools
 import contextlib
 import difflib
 import html
@@ -1050,6 +1051,29 @@ def ticker(name, fetch=True, home=None):
     else:
         miss.write_text("")
     return found
+
+
+LISTINGS = Path(__file__).with_name("listings.json")  # company name -> its own listing and the source that proves it
+
+
+@functools.lru_cache(maxsize=1)
+def _listings():
+    return {name.casefold(): {"exchange": r["exchange"], "symbol": r["symbol"]}
+            for name, r in json.loads(LISTINGS.read_text())["companies"].items()}
+
+
+def listing(name):
+    """The company's own listing from the table, or None. A ticker found on an article says nothing about another name on
+    it, and a lookup can return a subsidiary or a delisted line (/c/microsoft/ showed AMZN, "Foxconn" had FIH Mobile's
+    code, 28 Dec 2026), so only the table is shown."""
+    row = _listings().get((name or "").strip().casefold())
+    return dict(row) if row else None
+
+
+def proven(name, t):
+    """`t` when it is the listing the table has for `name`, else None."""
+    row = listing(name)
+    return t if row and t and (t.get("exchange"), t.get("symbol")) == (row["exchange"], row["symbol"]) else None
 
 
 def google_finance_url(t):

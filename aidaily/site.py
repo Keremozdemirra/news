@@ -1362,8 +1362,10 @@ def ticker_html(t):
 
 
 def ticker_of(p):
-    """The post's ticker, only while it still belongs to the company the page names."""
-    return p.get("ticker") if p.get("company") and p.get("company") == co_of(p) else None
+    """The post's ticker, only while it still belongs to the company the page names and the table proves it is that company's."""
+    if not p.get("company") or p.get("company") != co_of(p):
+        return None
+    return desk.R.T.entities.proven(p["company"], p.get("ticker"))
 
 
 def infer_companies(rows):

@@ -227,7 +227,9 @@ class SitePages(Tmp):
             self.write_post(pid, **d)
             (desk.MEDIA / pid).mkdir(parents=True, exist_ok=True)
         stub = lambda *a: a[-1].write_bytes(b"jpg") or True  # noqa: E731
-        with mock.patch.object(site, "og_image", side_effect=stub), mock.patch.object(site, "share_card", side_effect=stub):
+        table = {"nvidia": {"exchange": "NASDAQ", "symbol": "NVDA"}, "marsco": {"exchange": "Mars", "symbol": "ZZZ"}}  # an exchange with no Google code
+        with mock.patch.object(site, "og_image", side_effect=stub), mock.patch.object(site, "share_card", side_effect=stub), \
+                mock.patch.object(entities, "_listings", return_value=table):
             self.out = site.build(self.root / "_site")
 
     def test_story_links_the_ticker_to_google_finance(self):

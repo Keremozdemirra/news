@@ -235,14 +235,17 @@ class Text(Env):
 
     def test_bluesky_cashtag_facet_replaces_the_exchange_text(self):
         """E083, 2026-11-30: "(NYSE: MS)" as plain text; Bluesky stores a cashtag as a tag facet with its $."""
-        p = post(topic="Markets", ticker={"exchange": "NYSE", "symbol": "MS"}, company="Denny's")
+        p = post(topic="Markets", ticker={"exchange": "NYSE", "symbol": "MS"}, company="Morgan Stanley",
+                 headlines=["Morgan Stanley reshares an origin story"])
         for t, facets in (platforms.bluesky_text(p), platforms.bluesky_video_text(p)):
             self.assertNotIn("NYSE:", t)
             self.assertTrue(t.endswith("$MS #Markets"))
             tags = {f["features"][0]["tag"]: t.encode()[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode()
                     for f in facets if f["features"][0]["$type"].endswith("#tag")}
             self.assertEqual(tags, {"$MS": "$MS", "Markets": "#Markets"})
-        self.assertEqual(platforms.cashtag(post(ticker={"exchange": "NYSE", "symbol": "BRK.B"})), "")
+        odd = {"exchange": "NYSE", "symbol": "BRK.B"}
+        with mock.patch.object(platforms.entities, "listing", return_value=odd):  # listed, but no cashtag can hold a dot
+            self.assertEqual(platforms.cashtag(post(company="Berkshire Hathaway", ticker=odd)), "")
 
     def test_bluesky_text_leads_with_the_claim_whatever_the_body_says(self):
         """E055: "The company said it would..." under a link card names no one; since 2026-12-02 no body sentence leads."""
