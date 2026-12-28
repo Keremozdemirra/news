@@ -173,6 +173,20 @@ class Later(unittest.TestCase):
             self.assertFalse(desk._card_from_late_picture(post, self.path, datetime(2026, 12, 29, 14, tzinfo=timezone.utc)))
         draw.assert_not_called()
 
+    def strong(self, hours, **more):
+        born = datetime(2026, 12, 29, 7, tzinfo=timezone.utc)
+        post = {**self.post, "tier": "web", "cards": ["card.jpg"], "created": born.isoformat(), "score": 9.6, "topic": "Business",
+                "photo_file": "Sumitomo Mitsui building.jpg", "credit": "Photo: A, CC0", "visual": "photo", **more}
+        with mock.patch.object(desk, "audit", return_value=[]), mock.patch.object(restyle, "redraw", return_value=(True, "")), \
+                mock.patch.object(desk, "publish_age_hours", return_value=12):
+            return desk._card_from_late_picture(post, self.path, born + timedelta(hours=hours))
+
+    def test_a_strong_story_is_drawn_while_it_is_fresh_enough_to_be_sent(self):
+        self.assertTrue(self.strong(11))
+        self.assertFalse(self.strong(13))
+        self.assertFalse(self.strong(2, topic="Sport"))
+        self.assertFalse(self.strong(2, score=8.5))
+
     def test_tries_are_spaced_and_end(self):
         with mock.patch.object(covers, "cover_photo", return_value=None) as pick:
             desk.late_pictures(self.t)

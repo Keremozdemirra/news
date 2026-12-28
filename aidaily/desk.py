@@ -3984,12 +3984,18 @@ def late_pictures(t=None):
 
 
 def _card_from_late_picture(post, path, t):
-    """A big story without a picture is sent nowhere (bigstory.py). When the picture comes late, its card is drawn again with
-    it and the post waits on the site as a new one: the usual send steps, the QA judge and every gate decide. Once; a post
-    that was sent anywhere, or is older than BIG_LATE_HOURS, only gets the website picture. True when the card was drawn."""
+    """A story without a card picture is sent nowhere. When the picture of a big or strong one comes late, its card is drawn
+    again with it and the post waits on the site as a new one: the usual send steps, the QA judge and every gate decide. Once;
+    a post that was sent anywhere, or is older than BIG_LATE_HOURS (big) or publish_age_hours (strong: at social_min_score,
+    sport apart), only gets the website picture. True when the card was drawn."""
     from . import restyle
     born = _stamp(post.get("created", ""))
-    if not (born and t - born <= timedelta(hours=BIG_LATE_HOURS) and bigstory.is_big(post) and post.get("status") == "web"
+    big = bigstory.is_big(post)
+    # a strong story as much as a big one, while it is fresh enough to be sent at all (27 and 28 Dec 2026: the picture came
+    # late, reached only the page, and the card without one kept a 10.9 off every channel)
+    strong_ = post.get("topic") != "Sport" and (post.get("score") or 0) >= CONFIG["social_min_score"]
+    hours = BIG_LATE_HOURS if big else publish_age_hours()
+    if not (born and t - born <= timedelta(hours=hours) and (big or strong_) and post.get("status") == "web"
             and post.get("tier") == "web" and card_photo_less(post)
             and not any(post.get(k) for k in ("late_card", "platforms", "media_id", "permalink", "attempted"))):
         return False
@@ -3998,18 +4004,18 @@ def _card_from_late_picture(post, path, t):
                  render_version=R.T.RENDER_VERSION, gate_version=gate_version(), late_card=t.isoformat(timespec="seconds"))
     trial.pop("qa", None)   # new images: the judge looks again
     if found := audit(trial):
-        print(f"{post['id']}: big story, no card with its late picture: {str(found[0])[:120]}")
+        print(f"{post['id']}: no card with its late picture: {str(found[0])[:120]}")
         return False
     try:
         ok, why = restyle.redraw(trial, path)
     except Exception as e:  # noqa: BLE001  the website keeps its picture either way
         ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
     if not ok:
-        print(f"{post['id']}: big story, the card with the late picture was not drawn: {why}")
+        print(f"{post['id']}: the card with the late picture was not drawn: {why}")
         return False
     post.clear()
     post.update(trial)
-    print(f"{post['id']}: big story, card drawn with its late picture; it may go out now")
+    print(f"{post['id']}: card drawn with its late picture; it may go out now")
     return True
 
 
