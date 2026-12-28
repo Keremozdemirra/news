@@ -1,11 +1,5 @@
 {
  "cache": {
-  "718e7545a0b7f761f841": {
-   "ok": true,
-   "why": "Federal Reserve's Eccles Building in Washington, the institution's own headquarters, lit by evening sun.",
-   "file": "The Federal Reserve Building - Washington D.C..jpg",
-   "at": "2026-12-14T13:34:40+00:00"
-  },
   "65673942c5f9c5c14d49": {
    "ok": false,
    "why": "Fisheye view of a person working at generic data center server racks, unrelated to AJ Bell.",
@@ -8999,6 +8993,12 @@
    "why": "Aerial view of the Pentagon building, which the story names as an institution.",
    "file": "Aerial photograph of the Pentagon.jpg",
    "at": "2026-12-28T22:11:45+00:00"
+  },
+  "35b2a2388d5f2dd3f055": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of Trump, the named subject, leaning on a desk before flags.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-28T23:06:55+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 69,
+   "calls": 70,
    "refused": 25,
    "error": 0
   }

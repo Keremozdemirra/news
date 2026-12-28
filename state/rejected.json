@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
-  "at": "2026-12-27T22:39:41+00:00",
-  "n": 2,
-  "why": "same event as story 2"
- },
- "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions": {
-  "at": "2026-12-27T22:40:36+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap": {
   "at": "2026-12-27T23:46:29+00:00",
   "n": 1,
@@ -368,5 +358,15 @@
   "at": "2026-12-28T21:37:42+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-28/world-leaders-join-condemnation-of-us-strikes-on-cuba-video": {
+  "at": "2026-12-28T23:06:59+00:00",
+  "n": 4,
+  "why": "repeats recent headline R21"
+ },
+ "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/": {
+  "at": "2026-12-28T23:06:59+00:00",
+  "n": 2,
+  "why": "repeats recent headline R6"
  }
 }

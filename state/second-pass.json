@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T03:24:20+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T03:57:07+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T23:06:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "headline": "Oil slips on Thursday",
-   "claim": "C",
-   "text": "Oil slips after Trump rules out immediate Iran action",
-   "why": "adds Trump-ruling cause the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T02:53:18+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
-   "headline": "Imperial Brands is minded to recommend £30.2bn bid from Altria, Japan Tobacco",
-   "claim": "H",
-   "text": "The board extended the deadline for a firm offer to Jan. 15 so a deal can be struck, after turning down four earlier approaches.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T02:53:18+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
    "headline": "Oil slips on Thursday",
@@ -3754,6 +3736,24 @@
    "why": "Sources give 405-9; 'not bowled out' is inferred, not stated",
    "verdict": "line dropped",
    "at": "2026-12-28T21:37:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
+   "headline": "Defense experts question Trump's claim that Cuba's drones endanger the US",
+   "claim": "S2",
+   "text": "The experts describe Cuba's drone program as fledgling.",
+   "why": "source attributes no 'fledgling' description to experts",
+   "verdict": "line dropped",
+   "at": "2026-12-28T23:06:47+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
+   "headline": "Defense experts question Trump's claim that Cuba's drones endanger the US",
+   "claim": "H",
+   "text": "Trump ordered predawn airstrikes on a Cuban naval shipyard and warned of more if talks with Havana stall, while experts doubt the drone threat.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T23:06:47+00:00"
   }
  ]
 }

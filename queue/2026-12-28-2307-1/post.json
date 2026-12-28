@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-28-2307-1",
+ "batch": "2026-12-28-2307",
+ "n": 1,
+ "created": "2026-12-28T23:07:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29_%28cropped%29.jpg",
+    "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Defense experts question Trump's claim that Cuba's drones endanger the US\n\nDonald Trump · World\n\nTrump ordered predawn airstrikes on a Cuban naval shipyard and warned of more if talks with Havana stall, while experts doubt the drone threat.\n\nEarlier on BoardRead: BoardRead's 17th report on Donald Trump in seven days. On 28 Dec: Trump says US launched precision strike on military sites in Cuba.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-2307-1\n\nSend this on if you follow US foreign policy.\n\n#donaldtrump #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere",
+  "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
+ ],
+ "headlines": [
+  "Defense experts question Trump's claim that Cuba's drones endanger the US"
+ ],
+ "share_for": "if you follow US foreign policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "score": 9.126,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, 47th US president",
+ "image_query": "naval shipyard",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump ordered predawn airstrikes on a Cuban naval shipyard and warned of more if talks with Havana stall, while experts doubt the drone threat.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3ca1212827a0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T21:29:16+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-28T22:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-28-0743-1/",
+  "ref": "2026-12-28-0743-1",
+  "text": "BoardRead's 17th report on Donald Trump in seven days. On 28 Dec: Trump says US launched precision strike on military sites in Cuba."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
+  "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29_%28cropped%29.jpg",
+  "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T23:07:19+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
