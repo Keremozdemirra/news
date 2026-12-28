@@ -1,11 +1,5 @@
 {
  "cache": {
-  "fe8f972a6071424359d7": {
-   "ok": false,
-   "why": "Generic Seoul skyline across the Han River; no link to the AI service story.",
-   "file": "Han River Seoul skyline Pixabay 1214950.jpg",
-   "at": "2026-12-14T08:24:53+00:00"
-  },
   "768afc712feb05bf99f7": {
    "ok": false,
    "why": "Generic Seoul skyline with jet skis on the Han River; no link to the AI story.",
@@ -8999,6 +8993,12 @@
    "why": "Official presidential portrait of Trump, the named person in the story, in suit and flag pin.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2026-12-28T10:33:22+00:00"
+  },
+  "509fe9378b5e27de89c9": {
+   "ok": false,
+   "why": "Marble Judicial building of Georgia's Supreme Court, USA, not Thailand's court.",
+   "file": "The Judicial building which housed the Supreme Court of Georgia.jpg",
+   "at": "2026-12-28T10:58:06+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 32,
-   "refused": 11,
+   "calls": 33,
+   "refused": 12,
    "error": 0
   }
  }

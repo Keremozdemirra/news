@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-28-1058-1",
+ "batch": "2026-12-28-1058",
+ "n": 1,
+ "created": "2026-12-28T10:58:17+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's Supreme Court suspends 25 senators\n\nAccepting an Election Commission petition against 77 people effectively suspends 25 sitting senators from their duties, the court said.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-28-1058-1\n\nSend this on if you follow Thai politics or invest in Thailand.\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+  "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
+  "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case"
+ ],
+ "headlines": [
+  "Thailand's Supreme Court suspends 25 senators"
+ ],
+ "share_for": "if you follow Thai politics or invest in Thailand",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.608,
+ "figure": "25",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Thai Parliament House",
+ "orgs": [
+  "Supreme Court",
+  "Election Commission",
+  "Senate"
+ ],
+ "venue": "Supreme Court of Thailand",
+ "logo_names": [],
+ "dek": "Accepting an Election Commission petition against 77 people effectively suspends 25 sitting senators from their duties, the court said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7643b65a91b4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-28T09:51:40+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-28T10:33:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "25",
+    "quote": "Thai court suspends 25 senators in vote rigging case.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 50,
+    "s": "77",
+    "quote": "… ⁠the Election Commission ⁠on Monday against 77 people ⁠accused of manipulating the …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 81,
+    "s": "25",
+    "quote": "Thai court suspends 25 senators in vote rigging case.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+  "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
+  "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T10:58:17+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

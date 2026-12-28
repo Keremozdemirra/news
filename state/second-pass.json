@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T11:03:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T11:38:29+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T12:13:44+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T10:57:35+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T10:58:43+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-   "headline": "Rams keep Davante Adams on injured reserve for Seahawks game",
-   "claim": "H",
-   "text": "Adams will miss Friday's Christmas Day game, and Seattle is trying to hold the NFC's last playoff spot against Los Angeles.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T18:13:39+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "headline": "Oil slips on Thursday",
-   "claim": "C",
-   "text": "Oil slips as Trump eases Iran supply concerns",
-   "why": "Adds Trump causation and Iran framing not in headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T18:48:54+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261224/p21#a261224p21",
    "headline": "Trump says he will sign chip export controls bill despite misgivings",
@@ -3757,6 +3739,23 @@
    "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T10:23:35+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+   "headline": "Thailand's Supreme Court suspends 25 senators",
+   "claim": "C",
+   "text": "Thai court suspends 25 senators over 2024 vote case",
+   "why": "adds '2024 vote case' detail the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T10:57:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
+   "claim": "H",
+   "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T10:57:35+00:00"
   }
  ]
 }
