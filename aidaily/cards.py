@@ -413,6 +413,9 @@ def inked(html_text, height):
         try:
             render.shoot(html_text.replace(MARK_TAG, MARK_TAG + "visibility:hidden;"), png, W, height)
             x0, y0, x1, y1 = WORDMARK
+            at = re.search(re.escape(MARK_TAG) + r"left:(\d+)px;top:(\d+)px", html_text)   # the reel cover's sits lower than a card's
+            if at:
+                x0, y0, x1, y1 = int(at[1]), int(at[2]), int(at[1]) + x1 - x0, int(at[2]) + y1 - y0
             ink, calm = N.corner(png, (x0 / W, y0 / height, x1 / W, y1 / height))
         except Exception:  # noqa: BLE001  no browser or no picture: the mark stays white, and the gate still judges the card
             return html_text
