@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-28-0449-1",
+ "batch": "2026-12-28-0449",
+ "n": 1,
+ "created": "2026-12-28T04:49:38+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arteta says Arsenal must look in the mirror after Palace draw\n\nArsenal, Mikel Arteta · Sport\n\nArsenal drew 1-1 at Selhurst Park after Kai Havertz scored 19 minutes from time and Axel Disasi equalized for Palace. Crystal Palace manager Thomas Frank said the opening goal should have been disallowed for handball.\n\nReported by ESPN; Sky Sports; The Guardian; The Telegraph.\nFull article and sources: boardread.news/s/2026-12-28-0449-1\n\nSend this on if you follow Arsenal or Crystal Palace.\n\n#arsenal #mikelarteta #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+  "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/",
+  "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league"
+ ],
+ "headlines": [
+  "Arteta says Arsenal must look in the mirror after Palace draw"
+ ],
+ "cover": "Arteta says Arsenal must look in mirror after draw",
+ "share_for": "if you follow Arsenal or Crystal Palace",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.078,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Mikel Arteta",
+ "person_role": "Spanish football manager, Arsenal head coach",
+ "image_query": "Selhurst Park",
+ "orgs": [],
+ "venue": "Selhurst Park",
+ "logo_names": [],
+ "dek": "Arsenal drew 1-1 at Selhurst Park after Kai Havertz scored 19 minutes from time and Axel Disasi equalized for Palace.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Crystal Palace manager Thomas Frank said the opening goal should have been disallowed for handball. Mikel Arteta said Arsenal only had themselves to blame: \"We didn't defend well enough and they scored.\" Arsenal lead the table by four points.",
+ "supported": "4e2c671f7c29",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "The Guardian",
+  "The Telegraph"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-27T21:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-27T22:43:46+00:00"
+  ],
+  [
+   "The Telegraph",
+   "2026-12-27T22:45:55+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-28T01:01:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 59,
+    "s": "19",
+    "quote": "Kai Havertz opened the scoring 19 minutes from time with a controversial …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+  "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/",
+  "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T04:49:38+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

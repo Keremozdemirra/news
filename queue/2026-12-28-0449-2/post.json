@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-28-0449-2",
+ "batch": "2026-12-28-0449",
+ "n": 2,
+ "created": "2026-12-28T04:49:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Popovic quits as Socceroos coach for a club job\n\nFootball Australia, Tony Popovic · Sport\n\nThe Socceroos next play in March, and World Cup qualifying starts in September. The Asian Cup, first set for January and February in Saudi Arabia, is postponed to next December because of instability in the region.\n\nReported by ESPN; The Guardian.\nFull article and sources: boardread.news/s/2026-12-28-0449-2\n\nSend this on if you follow the Socceroos or the Asian Cup.\n\n#tonypopovic #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+  "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football"
+ ],
+ "headlines": [
+  "Popovic quits as Socceroos coach for a club job"
+ ],
+ "share_for": "if you follow the Socceroos or the Asian Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.604,
+ "figure": "",
+ "company": "Football Australia",
+ "ticker": null,
+ "person": "Tony Popovic",
+ "person_role": "Australian football coach, Socceroos head coach",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Football Australia confirmed on Monday that Tony Popovic, the Socceroos coach, is leaving for a job in club football.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Football Australia now has to find a replacement. The Socceroos next play in March, and World Cup qualifying starts in September. The Asian Cup, first set for January and February in Saudi Arabia, is postponed to next December because of instability in the region. Popovic called the role the \"greatest honor of my coaching career.\"",
+ "supported": "58a03461c762",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-27T23:24:49+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-28T01:01:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+  "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T04:49:44+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "fb09d6897402b3331c88": {
-   "ok": false,
-   "why": "Generic Seoul skyline of Yeouido finance district; not the named person or a relevant place.",
-   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
-   "at": "2026-12-14T07:51:12+00:00"
-  },
   "b8c8410a9df687ecf7b0": {
    "ok": true,
    "why": "Bunnings Warehouse store exterior with sign, a company named in the story",
@@ -8999,6 +8993,12 @@
    "why": "Federal Reserve headquarters building facade in Washington with inscription, the institution's own building",
    "file": "The Federal Reserve - Washington DC.jpg",
    "at": "2026-12-28T04:13:17+00:00"
+  },
+  "827ded83ed82b60d4da1": {
+   "ok": false,
+   "why": "A venue seating diagram sign for Selhurst Park, a plan/drawing rather than the ground itself.",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-28T04:49:10+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 19,
-   "refused": 9,
+   "calls": 20,
+   "refused": 10,
    "error": 0
   }
  }

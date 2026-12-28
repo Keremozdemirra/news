@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T04:05:19+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T04:37:15+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T04:37:30+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T04:47:43+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T04:48:59+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-   "headline": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
-   "claim": "C",
-   "text": "Richarlison to join Trabzonspor from Tottenham",
-   "why": "Drops the 'up to £10m' qualifier the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T13:46:13+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-   "headline": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
-   "claim": "H",
-   "text": "Richarlison to join Trabzonspor from Tottenham in deal worth up to £10m",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T13:46:13+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
    "headline": "CSB Bank detects unauthorized transactions",
@@ -3758,6 +3741,24 @@
    "text": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T04:12:41+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/africa/article/3379502/sudan-declares-neighbouring-ethiopia-aggressor-state",
+   "headline": "Sudan calls Ethiopia an aggressor state",
+   "claim": "C",
+   "text": "Sudan calls Ethiopia aggressor over alleged attacks",
+   "why": "adds 'over alleged attacks', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T04:47:43+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/africa/article/3379502/sudan-declares-neighbouring-ethiopia-aggressor-state",
+   "headline": "Sudan calls Ethiopia an aggressor state",
+   "claim": "H",
+   "text": "Sudan's army says RSF fighters crossed from Ethiopia and hit its positions near Gallabat, and thousands have fled the clashes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T04:47:43+00:00"
   }
  ]
 }

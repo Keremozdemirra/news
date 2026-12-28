@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-28-0448-1",
+ "batch": "2026-12-28-0448",
+ "n": 1,
+ "created": "2026-12-28T04:48:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Alkaidsemi and XTX lead Hong Kong share sales in final trading week\n\nAlkaidsemi Technologies Corp. · Markets\n\nAlkaidsemi Technologies Corp. and XTX Technology Inc. are the chip suppliers leading the initial public offerings. First-time share sales in Hong Kong have had a blowout year, according to Bloomberg.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-0448-1\n\nSend this on if you invest in Hong Kong listings or AI chips.\n\n#alkaidsemi #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush"
+ ],
+ "headlines": [
+  "Alkaidsemi and XTX lead Hong Kong share sales in final trading week"
+ ],
+ "cover": "Alkaidsemi and XTX lead Hong Kong share sales",
+ "share_for": "if you invest in Hong Kong listings or AI chips",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.144,
+ "figure": "",
+ "company": "Alkaidsemi Technologies Corp.",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Alkaidsemi Technologies Corp.",
+  "XTX Technology Inc."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The two chip suppliers head a pack of AI supply chain firms listing in Hong Kong.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Alkaidsemi Technologies Corp. and XTX Technology Inc. are the chip suppliers leading the initial public offerings. First-time share sales in Hong Kong have had a blowout year, according to Bloomberg.",
+ "supported": "7e4954d0ce27",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T03:49:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T04:48:15+00:00",
+ "story": ""
+}
