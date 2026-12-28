@@ -288,6 +288,10 @@ class Kremlin(unittest.TestCase):
         self.assertEqual(F.credit(c), "Video: kremlin.ru, CC BY 4.0. Cropped and edited.")
         self.assertEqual(F.overlay_meta(c)["tag"], "Video \u00b7 Kremlin \u00b7 12 Dec")
 
+    def test_a_name_with_particles_is_no_evidence_of_its_own(self):
+        p = post("Von der Leyen speaks in Belgrade with Serbian Acting President", person="Ursula von der Leyen")
+        self.assertFalse(F.relevance(p, "Ursula von der Leyen receives Volodymyr Zelensky", "")[0])
+
     def test_a_story_that_does_not_name_the_president_gets_nothing_and_no_page_is_read(self):
         with mock.patch.object(F, "_get_ua", side_effect=AssertionError("read")):
             c, _ = F.match(post("Modi visits Moscow for a trade summit"), NOW, sources=("kremlin",))

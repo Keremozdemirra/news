@@ -554,6 +554,64 @@ class RunPath(unittest.TestCase):
                 A.build(POST, "/tmp/never.mp4", script="One sentence here. Another sentence here.")
 
 
+class StandsForTheStory(unittest.TestCase):
+    """28 Dec 2026: three Shorts opened on somebody else. Each case goes through every way a clip can reach a video."""
+    INDIA = {"id": "i", "headlines": ["India builds trade ties with Western nations to counter China"]}
+    BELGRADE = {"id": "b", "headlines": ["Von der Leyen speaks in Belgrade with Serbian Acting President \u010cupi\u0107"], "person": "Ursula von der Leyen"}
+    MARTIN = {"id": "m", "headlines": ["Canada's Paul Martin, who ended the federal deficit, dies at 88"], "person": "Paul Martin"}
+    CASES = [
+        (INDIA, dict(source="dvids", title="Georgia National Guard / Argentina, State Partnership", desc="It builds trade ties between Western nations")),
+        (BELGRADE, dict(source="ecav", title="Ant\u00f3nio Costa and Ursula von der Leyen receive Volodymyr Zelensky, President of Ukraine", desc="Arrival in Brussels")),
+        (MARTIN, dict(source="bluesky", title="Paul Martin was a Prime Minister who ended the federal deficit. A great Canadian.", desc="", aliases=["Carney", "Canada"])),
+    ]
+
+    def clip(self, c):
+        return dict(c, id="x", age="event", date="2026-12-20", said=f"{c['title']} {c['desc']}")
+
+    def test_the_wrong_clips_are_left_out_on_every_path(self):
+        for post, c in self.CASES:
+            clip = self.clip(c)
+            for desk, found in ((clip, None), (None, clip)):
+                with self.subTest(post["id"], desk=bool(desk)), mock.patch("aidaily.videodesk.pick", return_value=desk), \
+                        mock.patch.object(A, "discover", return_value=found), mock.patch("aidaily.broll.fetch") as fetch, mock.patch("aidaily.broll.record"):
+                    self.assertIsNone(A.footage_of(post))
+                    self.assertIsNone(A.story_clip(post, tempfile.mkdtemp()))
+                    fetch.assert_not_called()
+
+    def test_the_right_clip_stays(self):
+        for post, c in ((self.INDIA, dict(source="dvids", title="India and US officials sign a trade pact", desc="")),
+                        (self.BELGRADE, dict(source="ecav", title="President von der Leyen in Belgrade: press statement", desc="")),
+                        (self.MARTIN, dict(source="commons", title="Paul Martin at the House of Commons", desc=""))):
+            self.assertIsNotNone(A.checked_clip(post, self.clip(c)), post["id"])
+
+    def pictures(self, post, *pics):
+        with mock.patch("aidaily.entities._commons_info", return_value={}), mock.patch("aidaily.entities._entity", return_value=("", {})), \
+                mock.patch("aidaily.entities._depicted_humans", return_value=[]), mock.patch.object(A, "make_card", side_effect=lambda *a: dict(card=True, kind="card")):
+            return A.checked_pictures(post, list(pics), None)
+
+    def test_a_portrait_shows_who_its_record_names(self):
+        kelly = {"id": "k", "headlines": ["Mark Kelly announces a run"], "person": "Mark Kelly"}
+        self.assertEqual(self.pictures(kelly, dict(name="John Kelly official portrait.jpg", kind="person", who="Mark Kelly")), [])
+        self.assertEqual(self.pictures(kelly, dict(name="IMG 2231.jpg", kind="person")), [])
+        self.assertEqual(self.pictures(kelly, dict(name="Mark Kelly official portrait.jpg", kind="person"))[0]["who"], "Mark Kelly")
+        self.assertEqual(len(self.pictures({"headlines": ["Eisenkot forms a government"], "person": "Gadi Eisenkot"}, dict(name="Gadi Eizenkot (2016).jpg", kind="person"))), 1)
+
+    def test_somebody_else_never_opens_the_video(self):
+        carney = dict(name="Mark Carney 2025.jpg", kind="person", who="Mark Carney", anchor_name="Mark Carney")
+        got = self.pictures(self.MARTIN, carney, dict(name="Parliament Hill.jpg", kind="place"))
+        self.assertEqual([p["opens"] for p in got], [False, True])
+        only = self.pictures(self.MARTIN, carney)
+        self.assertEqual([p["kind"] for p in only], ["ground", "person"])
+        text = ["Paul Martin has died at 88.", "Mark Carney called him a great Canadian.", "He ended the federal deficit in the 1990s."]
+        for pics in (got, only):
+            shots, _ = A.plan_beats(text, self.MARTIN, pics)
+            self.assertNotEqual(pics[shots[0][1][0]["pic"]].get("who"), "Mark Carney")
+            with mock.patch.object(A, "make_card", side_effect=lambda *a: dict(card=True, kind="card")):
+                silent = [dict(p) for p in pics]
+                beats = A.silent_beats(self.MARTIN, silent, text, tempfile.mkdtemp())
+            self.assertNotEqual(silent[beats[0]["pic"]].get("who"), "Mark Carney")
+
+
 class StoryClipAge(unittest.TestCase):
     """13 Dec 2026: a 2025 bill-signing clip matched a 2026 stopgap story; a Short draws no archive tag, so only event clips play."""
 
@@ -564,7 +622,8 @@ class StoryClipAge(unittest.TestCase):
             fetch.assert_not_called()
 
     def test_event_clip_is_fetched(self):
-        clip = {"id": "bluesky-x", "age": "event", "date": "2026-12-10", "source": "bluesky"}
+        clip = {"id": "bluesky-x", "age": "event", "date": "2026-12-10", "source": "bluesky", "aliases": ["Carney", "Canada"],
+                "said": "Prime Minister Carney: Canada will have its own foreign intelligence agency"}
         with mock.patch("aidaily.broll.discover", return_value=clip), mock.patch("aidaily.broll.fetch", side_effect=RuntimeError("stop")) as fetch:
             self.assertIsNone(A.story_clip({"headlines": ["Carney says Canada will launch a spy agency"]}, tempfile.mkdtemp()))
             fetch.assert_called_once()

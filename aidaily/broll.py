@@ -98,7 +98,7 @@ def discover(post, now=None, log=None):
             "file": c["id"].removeprefix("File:"), "licence": c["licence"] if c["source"] != "archive" else "public domain",
             "author": who, "page": c["page"], "date": c["date"].date().isoformat(), "start": start, "seconds": seconds, "people": official,
             "match": ".", "dynamic": True, "for": [post["headlines"][0]], "age": c.get("age", ""), "audio": False,
-            "alt": c["title"], "checked": (now or __import__("datetime").datetime.now()).date().isoformat()}
+            "alt": c["title"], "said": f"{c['title']} {F._strip(c.get('desc') or '')}"[:1500], "own": bool(c.get("own")), "aliases": c.get("aliases"), "checked": (now or __import__("datetime").datetime.now()).date().isoformat()}
     record(clip)
     return clip
 
