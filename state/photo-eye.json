@@ -1,11 +1,5 @@
 {
  "cache": {
-  "bceec8f02faf6afc8002": {
-   "ok": true,
-   "why": "Oil tanker at sea, clearly visible, fits a story on the oil market.",
-   "file": "Oil Tanker in North Sea 3928.jpg",
-   "at": "2026-12-14T09:04:49+00:00"
-  },
   "8c5c681bfc327c3e6116": {
    "ok": true,
    "why": "Itochu Corporation's headquarters building in Osaka, with company logo visible on top.",
@@ -8999,6 +8993,12 @@
    "why": "A US one-dollar bill, the currency the story says gained against others.",
    "file": "One dollar bill by the wall (Unsplash).jpg",
    "at": "2026-12-28T12:44:15+00:00"
+  },
+  "3ec5c3a6db947af98256": {
+   "ok": false,
+   "why": "A seating plan diagram of Selhurst Park on a wall sign, not a match photo.",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-28T14:28:04+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 40,
-   "refused": 14,
+   "calls": 41,
+   "refused": 15,
    "error": 0
   }
  }

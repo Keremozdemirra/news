@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T15:54:57+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T16:22:50+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T16:23:26+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T14:27:13+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T14:27:36+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T21:08:26+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-   "headline": "KPMG's global leaders approve bailout of Australian business",
-   "claim": "H",
-   "text": "KPMG's global leaders approve bailout of Australian business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T21:08:26+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
    "headline": "Ukrainian rights leader says Christmas ceasefire shows no sign of peace",
@@ -3757,6 +3741,22 @@
    "text": "Record stock rally tests investor risk appetite in 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T13:53:18+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+   "headline": "US equity futures slip on geopolitical tension worries",
+   "claim": "H",
+   "text": "US equity futures slip on geopolitical tension worries",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T14:27:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "headline": "Record stock rally and oil disruptions shaped 2026 for investors",
+   "claim": "H",
+   "text": "Record stock rally and oil disruptions shaped 2026 for investors",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T14:27:13+00:00"
   }
  ]
 }

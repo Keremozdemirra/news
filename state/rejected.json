@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R9"
  },
- "https://www.lemonde.fr/en/international/article/2026/12/27/hundred-arrested-in-israeli-anti-government-riots-against-eisenkot-s-government_6814084_4.html": {
-  "at": "2026-12-27T13:56:55+00:00",
-  "n": 2,
-  "why": "repeats recent headline R5"
- },
  "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363": {
   "at": "2026-12-27T15:42:04+00:00",
   "n": 2,
@@ -243,5 +238,20 @@
   "at": "2026-12-28T13:53:51+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data": {
+  "at": "2026-12-28T14:27:13+00:00",
+  "n": 2,
+  "why": "repeats recent headline R46"
+ },
+ "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike": {
+  "at": "2026-12-28T14:27:13+00:00",
+  "n": 2,
+  "why": "repeats recent headline R47"
+ },
+ "https://www.channelnewsasia.com/asia/cuba-us-strikes-airspace-bans-safety-concerns-6739671": {
+  "at": "2026-12-28T14:27:13+00:00",
+  "n": 1,
+  "why": "repeats recent headline R11"
  }
 }
