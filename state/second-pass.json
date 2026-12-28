@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T05:12:56+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T05:52:42+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T05:57:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-   "headline": "FCC bans imports and sales of products it says are rebranded DJI gear",
-   "claim": "H",
-   "text": "The FCC barred sales of Xtra cameras and gear from eight drone makers that it says are DJI products under other names.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T14:17:49+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
    "headline": "Oil holds above $90",
@@ -3759,6 +3750,15 @@
    "why": "source says 'joining a growing list'; 'latest' not stated",
    "verdict": "line dropped",
    "at": "2026-12-28T05:22:35+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
+   "headline": "Elizabeth Holmes switches lawyers before August halfway house move",
+   "claim": "H",
+   "text": "Her longtime lawyers withdrew days before a hearing on her claim that the government hid evidence, and a new attorney who once represented Trump takes over.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T05:57:14+00:00"
   }
  ]
 }
