@@ -249,7 +249,7 @@ def _held_high(uri, pos):
             worst = max(gate.skin_share(uri, drawn, box) for box in TEXT_BOXES)
             if worst <= gate.SKIN_UNDER_TEXT:
                 return f"{x:.1f}% {y:.1f}%"
-            if best is None or worst < best[0]:
+            if x == x_ and (best is None or worst < best[0]):   # sideways only when it clears the words; else it just cuts
                 best = (worst, x, y)
     return f"{best[1]:.1f}% {best[2]:.1f}%"
 
