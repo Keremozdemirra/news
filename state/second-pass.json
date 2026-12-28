@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T02:53:18+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T02:54:44+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T03:27:57+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,50 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T03:02:34+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T03:03:26+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/china-chemical-plant-blast-missing-6735666",
-   "headline": "Shanxi chemical plant blast kills at least two, five missing",
-   "claim": "H",
-   "text": "Shanxi chemical plant blast kills at least two, five missing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T10:12:57+00:00"
-  },
-  {
-   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "headline": "Claude organizes AI conference of more than 1,600 for a Johns Hopkins professor",
-   "claim": "H",
-   "text": "Louis Hyman was at a Maryland beach with his son last August while Anthropic's Claude handled the planning of the event.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-24T10:54:07+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-   "headline": "Singapore to file criminal charges against Megaspeed on December 28",
-   "claim": "H",
-   "text": "Singapore to file criminal charges against Megaspeed on December 28",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T12:04:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-   "headline": "US sanctions a privately owned Cuban company for the first time",
-   "claim": "H",
-   "text": "US sanctions a privately owned Cuban company for the first time",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T12:04:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-   "headline": "Bitcoin climbs above $48,000",
-   "claim": "H",
-   "text": "Bitcoin climbs above $48,000",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T12:04:09+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
    "headline": "Google turns to AI chips for sales growth",
@@ -3752,6 +3711,49 @@
    "text": "Chiefs beat 49ers in NFL game",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T02:27:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/",
+   "headline": "Japan's life insurers rework policies to win household savings",
+   "claim": "C",
+   "text": "Japan's life insurers rework policies to win savings",
+   "why": "Drops the qualifier 'household' from the cover headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T03:02:34+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+   "headline": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
+   "claim": "W",
+   "text": "The 619 companies in Hong Kong's IPO queue face regulators seeking tighter oversight of new listings.",
+   "why": "Sources don't say queued companies will face the tighter oversight.",
+   "verdict": "line dropped",
+   "at": "2026-12-28T03:02:34+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/",
+   "headline": "Japan's life insurers rework policies to win household savings",
+   "claim": "H",
+   "text": "Higher interest rates let insurers offer better yen policy returns after years of low yields, as tax-free investment accounts draw more savers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T03:02:34+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+   "headline": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
+   "claim": "H",
+   "text": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T03:02:34+00:00"
+  },
+  {
+   "url": "https://businessday.ng/business-economy/article/weak-project-readiness-investor-concerns-undermine-states-bid-to-attract-fdi/",
+   "headline": "Weak project preparation hurts Nigerian states' bid for foreign investment",
+   "claim": "H",
+   "text": "Weak project preparation hurts Nigerian states' bid for foreign investment",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T03:02:34+00:00"
   }
  ]
 }

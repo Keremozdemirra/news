@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-28-0303-1",
+ "batch": "2026-12-28-0303",
+ "n": 1,
+ "created": "2026-12-28T03:03:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chiefs beat the 49ers in NFL game\n\nThe Chiefs won against the 49ers, and the Jets beat the Patriots in the other game in the round-up.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-28-0303-1\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers"
+ ],
+ "links": [
+  "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
+  "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores"
+ ],
+ "headlines": [
+  "Chiefs beat the 49ers in NFL game"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.296,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Chiefs won against the 49ers, and the Jets beat the Patriots in the other game in the round-up.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "e2bce0e40092",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-27T18:05:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-28T00:37:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
+  "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T03:03:48+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again; no report under the dek"
+}

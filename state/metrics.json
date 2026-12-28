@@ -3739,16 +3739,16 @@
    "alarms": []
   },
   "2026-12-28": {
-   "attempted": 22,
-   "rejected": 8,
+   "attempted": 27,
+   "rejected": 10,
    "voice_rejected": 1,
-   "copied_cut": 4,
+   "copied_cut": 5,
    "rejected_by": {
-    "other": 7,
+    "other": 9,
     "voice_tells": 1
    },
    "models": {
-    "claude-sonnet-5-5": 22
+    "claude-sonnet-5-5": 27
    }
   }
  },
