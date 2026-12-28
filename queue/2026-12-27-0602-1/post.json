@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-27T06:03:06+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Anfield Road, Liverpool (12969738395).jpg",
-   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Daniel from Glasgow, United Kingdom",
-    "licence": "CC BY 2.0",
-    "file": "Anfield Road, Liverpool (12969738395).jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
-    "title": "Anfield Road, Liverpool (12969738395)",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 11,
@@ -47,10 +33,10 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "photo_file": "Anfield, Liverpool (12969114725).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "photo_alt_file": "Anfield, Liverpool (12969114725).jpg",
  "score": 7.015,
  "figure": "",
  "company": "Liverpool",
@@ -88,19 +74,44 @@
   "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
   "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win"
  ],
- "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Anfield Road, Liverpool (12969738395).jpg",
+ "credit": "Photo: Daniel from Melrose, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Anfield, Liverpool (12969114725).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Daniel from Glasgow, United Kingdom",
+  "creator": "Daniel from Melrose, United Kingdom",
   "licence": "CC BY 2.0",
-  "file": "Anfield Road, Liverpool (12969738395).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Anfield_Road%2C_Liverpool_%2812969738395%29.jpg",
-  "title": "Anfield Road, Liverpool (12969738395)",
-  "source": "wikimedia-commons"
+  "file": "Anfield, Liverpool (12969114725).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anfield%2C_Liverpool_%2812969114725%29.jpg",
+  "title": "Anfield, Liverpool (12969114725)",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-28T22:21:44+00:00",
+  "commons_sha1": "d490383c4d4ecfce87f3c365c893deb25b3ac775",
+  "source_sha256": "a4c72b45a29db1b43245f82352e4d1bef00d546e9dee53f7021dc1d0ff1519c8",
+  "drawn_sha256": "42aa552e4d41e3e7d502edb70d7086c4b5b337fe1ed6c76a9bd2291d16657c9e"
  },
  "status": "web",
  "published": "2026-12-27T06:03:06+00:00",
  "story": "",
- "web_reason": "Sport is a website-only topic and may not enter a social queue"
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "photo_truth": {
+  "at": "2026-12-28T22:21:52+00:00",
+  "files": {
+   "Anfield, Liverpool (12969114725).jpg": {
+    "file": "Anfield, Liverpool (12969114725).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Daniel from Melrose, United Kingdom",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Daniel from Melrose, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "d490383c4d4ecfce87f3c365c893deb25b3ac775",
+    "checked_at": "2026-12-28T22:21:44+00:00"
+   }
+  },
+  "drawn_sha256": "42aa552e4d41e3e7d502edb70d7086c4b5b337fe1ed6c76a9bd2291d16657c9e"
+ },
+ "photo_swapped": {
+  "was": "Anfield Road, Liverpool (12969738395).jpg",
+  "now": "Anfield, Liverpool (12969114725).jpg",
+  "at": "2026-12-28T22:21:52+00:00"
+ }
 }

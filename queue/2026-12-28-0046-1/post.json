@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-28T00:47:16+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Scott Bessent 2025 Official Portrait.jpg",
-   "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Treasury Department",
-    "licence": "Public domain",
-    "file": "Scott Bessent 2025 Official Portrait.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
-    "title": "Scott Bessent 2025 Official Portrait",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 11,
@@ -47,15 +33,15 @@
   "statement"
  ],
  "topic": "Politics",
- "photo_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "photo_file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
  "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "photo_alt_file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
  "score": 8.117,
  "figure": "",
  "company": "",
  "ticker": null,
- "person": "",
+ "person": "JD Vance",
  "person_role": "",
  "image_query": "United States Department of the Treasury building",
  "orgs": [],
@@ -88,18 +74,43 @@
   "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
   "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
  ],
- "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
- "credit_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Treasury Department",
+  "creator": "Daniel Torok",
   "licence": "Public domain",
-  "file": "Scott Bessent 2025 Official Portrait.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
-  "title": "Scott Bessent 2025 Official Portrait",
-  "source": "wikimedia-commons"
+  "file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+  "title": "January 2025 Official Vice Presidential Portrait of JD Vance",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-28T22:21:58+00:00",
+  "commons_sha1": "6c0d517b1b163aa22573f122e4e9ff7323c4e32d",
+  "source_sha256": "222a4730eb2625667db341ffe91149ebb2c3047b29bbc7f12d2c5a252c9e4804",
+  "drawn_sha256": "a1c563e31bfd000348bbebb1651146f96e4f3542d06069766155520826d312bc"
  },
  "status": "web",
  "published": "2026-12-28T00:47:16+00:00",
- "story": ""
+ "story": "",
+ "photo_truth": {
+  "at": "2026-12-28T22:22:09+00:00",
+  "files": {
+   "January 2025 Official Vice Presidential Portrait of JD Vance.jpg": {
+    "file": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+    "sha1": "6c0d517b1b163aa22573f122e4e9ff7323c4e32d",
+    "checked_at": "2026-12-28T22:21:58+00:00"
+   }
+  },
+  "drawn_sha256": "a1c563e31bfd000348bbebb1651146f96e4f3542d06069766155520826d312bc"
+ },
+ "photo_swapped": {
+  "was": "Scott Bessent 2025 Official Portrait.jpg",
+  "now": "January 2025 Official Vice Presidential Portrait of JD Vance.jpg",
+  "at": "2026-12-28T22:22:09+00:00"
+ }
 }
