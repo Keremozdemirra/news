@@ -2443,8 +2443,13 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.
             now = is_person and bool(role) and not PAST_ROLE.search(role)
-            taken = year or re.match(r"(20\d\d)", info.get("timestamp") or "")
-            age = datetime.now(timezone.utc).year - int(taken.group(1)) if now and taken else 0
+            # a camera clock can be wrong (a 2026 game stamped 2011): a later year the title gives stands. With no capture
+            # date the title's year is the date (a 2010 premiere uploaded in 2026), and only then the upload year
+            titled = [int(y) for y in re.findall(r"(?<!\d)20[0-4]\d(?!\d)", re.sub(r"\(\d{6,}\)", "", f))]
+            dated = [int(year.group(1))] + titled if year else titled
+            if not dated and (info.get("timestamp") or "")[:2] == "20":
+                dated = [int(info["timestamp"][:4])]
+            age = datetime.now(timezone.utc).year - max(dated) if now and dated else 0
             if age >= TOO_OLD_FOR_NOW:
                 _skip("too old for a present role", f, text)
                 continue
