@@ -353,5 +353,20 @@
   "at": "2026-12-28T21:04:12+00:00",
   "n": 1,
   "why": "repeats recent headline R18"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-28/how-us-strike-shifts-balance-for-cuba-congress-and-china": {
+  "at": "2026-12-28T21:36:51+00:00",
+  "n": 1,
+  "why": "repeats recent headline R19"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-nfl-week-16-monday-night-football/": {
+  "at": "2026-12-28T21:37:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/": {
+  "at": "2026-12-28T21:37:42+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -35,10 +35,10 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "Mikel Arteta 1 (6141592619).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "Mikel Arteta 1 (6141592619).jpg",
  "score": 9.078,
  "figure": "",
  "company": "Arsenal",
@@ -104,11 +104,20 @@
   "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/",
   "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: Ronnie Macdonald from Chelmsford, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Mikel Arteta 1 (6141592619).jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2026-12-28T04:49:38+00:00",
  "story": "",
- "web_reason": "Sport is a website-only topic and may not enter a social queue"
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "photo_meta": {
+  "creator": "Ronnie Macdonald from Chelmsford, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Mikel Arteta 1 (6141592619).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mikel_Arteta_1_%286141592619%29.jpg",
+  "title": "Mikel Arteta 1 (6141592619)",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2026-12-28T21:38:39+00:00"
 }

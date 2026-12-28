@@ -1,17 +1,5 @@
 {
  "cache": {
-  "008871b937c78d80f4e8": {
-   "ok": false,
-   "why": "Scenic Jeju coastal inlet with red pavilion; generic landscape, not the hotel or companies.",
-   "file": "Jeju City - Jejusi2522.jpg",
-   "at": "2026-12-14T12:55:27+00:00"
-  },
-  "c7bbbcbd066859d0d5c5": {
-   "ok": true,
-   "why": "Close-up portrait of Donald Trump, named in story, per file title, smiling in suit and blue tie",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-14T12:55:46+00:00"
-  },
   "528fa40b3c76ecc154d0": {
    "ok": true,
    "why": "Aerial of the European Commission's Sofia representation building, a glass-faceted block centred among city rooftops.",
@@ -8999,6 +8987,18 @@
    "why": "Smiling man in glasses, suit and patterned tie; file title names Bill Gates, the story's subject.",
    "file": "Bill Gates July 2014.jpg",
    "at": "2026-12-28T21:04:05+00:00"
+  },
+  "15316cf8ab50743053fc": {
+   "ok": true,
+   "why": "Batter in cricket kit, file title names David Bedingham, the story's named player.",
+   "file": "3 49 David Bedingham.jpg",
+   "at": "2026-12-28T21:38:00+00:00"
+  },
+  "383f27151595ca2ccc6b": {
+   "ok": true,
+   "why": "Arsenal player in red and white taking a corner; file title names Mikel Arteta, who is named in the story.",
+   "file": "Mikel Arteta 1 (6141592619).jpg",
+   "at": "2026-12-28T21:38:39+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 66,
+   "calls": 68,
    "refused": 25,
    "error": 0
   }
