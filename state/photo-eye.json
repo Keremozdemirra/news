@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f6d07dbfd48949ff887c": {
-   "ok": true,
-   "why": "Official portrait of Kaja Kallas, the named subject, in front of an EU flag.",
-   "file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
-   "at": "2026-12-14T09:04:33+00:00"
-  },
   "bceec8f02faf6afc8002": {
    "ok": true,
    "why": "Oil tanker at sea, clearly visible, fits a story on the oil market.",
@@ -8999,6 +8993,12 @@
    "why": "Microsoft's own campus building, brick office block with snow, per the file title",
    "file": "Microsoft campus, ice and slush.jpg",
    "at": "2026-12-28T12:34:41+00:00"
+  },
+  "197510cd14bb4bfdb2a2": {
+   "ok": true,
+   "why": "A US one-dollar bill, the currency the story says gained against others.",
+   "file": "One dollar bill by the wall (Unsplash).jpg",
+   "at": "2026-12-28T12:44:15+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 39,
+   "calls": 40,
    "refused": 14,
    "error": 0
   }

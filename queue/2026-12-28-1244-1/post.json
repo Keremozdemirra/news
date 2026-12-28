@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-28-1244-1",
+ "batch": "2026-12-28-1244",
+ "n": 1,
+ "created": "2026-12-28T12:44:32+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hamilton cancels China and Hong Kong tour dates after approvals fall through\n\nJeffrey Seller · Culture\n\nLead producer Jeffrey Seller says local partners told producers the approvals for the 2027 shows did not come through. The cancellation removes three cities from the show's new world tour, which Seller says began in December.\n\nReported by South China Morning Post; Variety.\nFull article and sources: boardread.news/s/2026-12-28-1244-1\n\nSend this on if you follow touring shows in China.\n\n#seller #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/lifestyle/arts/article/3379510/hamilton-tour-dates-cancelled-hong-kong-and-mainland-china"
+ ],
+ "links": [
+  "https://variety.com/2026/theater/news/hamilton-china-hong-kong-tour-dates-canceled-approvals-1236984948/",
+  "https://www.scmp.com/lifestyle/arts/article/3379510/hamilton-tour-dates-cancelled-hong-kong-and-mainland-china"
+ ],
+ "headlines": [
+  "Hamilton cancels China and Hong Kong tour dates after approvals fall through"
+ ],
+ "share_for": "if you follow touring shows in China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.084,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jeffrey Seller",
+ "person_role": "American theater producer, Hamilton lead producer",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lead producer Jeffrey Seller says local partners told producers the approvals for the 2027 shows did not come through.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The cancellation removes three cities from the show's new world tour, which Seller says began in December. Seller says the producers have not been given a specific reason.",
+ "supported": "19bde7511cd1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-28T05:23:15+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-28T12:10:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/lifestyle/arts/article/3379510/hamilton-tour-dates-cancelled-hong-kong-and-mainland-china",
+  "https://variety.com/2026/theater/news/hamilton-china-hong-kong-tour-dates-canceled-approvals-1236984948/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T12:44:32+00:00",
+ "story": ""
+}

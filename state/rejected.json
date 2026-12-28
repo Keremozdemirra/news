@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R9"
  },
- "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window": {
-  "at": "2026-12-27T12:12:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/": {
   "at": "2026-12-27T12:47:56+00:00",
   "n": 1,
@@ -90,9 +85,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement": {
-  "at": "2026-12-28T06:34:14+00:00",
+  "at": "2026-12-28T12:45:12+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton": {
   "at": "2026-12-27T20:56:01+00:00",
@@ -208,5 +203,30 @@
   "at": "2026-12-28T11:33:16+00:00",
   "n": 1,
   "why": "repeats recent headline R8"
+ },
+ "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/": {
+  "at": "2026-12-28T12:44:16+00:00",
+  "n": 7,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html": {
+  "at": "2026-12-28T12:44:16+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html": {
+  "at": "2026-12-28T12:44:16+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid": {
+  "at": "2026-12-28T12:45:12+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-28T12:45:12+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
