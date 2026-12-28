@@ -4,21 +4,7 @@
  "n": 1,
  "created": "2026-12-28T16:16:17+00:00",
  "layout": "photo",
- "photos": [
-  {
-   "file": "Selhurst Park.JPG",
-   "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Pafcool2",
-    "licence": "Public domain",
-    "file": "Selhurst Park.JPG",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
-    "title": "Selhurst Park",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 11,
@@ -45,10 +31,10 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Selhurst Park.JPG",
- "photo_kind": "place",
+ "photo_file": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "Selhurst Park.JPG",
+ "photo_alt_file": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
  "score": 8.014,
  "figure": "",
  "company": "Arsenal",
@@ -87,19 +73,44 @@
  "source_urls": [
   "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence"
  ],
- "credit": "Photo: Pafcool2, Public domain, via Wikimedia Commons",
- "credit_file": "Selhurst Park.JPG",
+ "credit": "Photo: Supporterhéninois, CC0, via Wikimedia Commons",
+ "credit_file": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Pafcool2",
-  "licence": "Public domain",
-  "file": "Selhurst Park.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park.JPG",
-  "title": "Selhurst Park",
-  "source": "wikimedia-commons"
+  "creator": "Supporterhéninois",
+  "licence": "CC0",
+  "file": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Arsenal_FC_%2803-10-2023%29_21_%28cropped%29.jpg",
+  "title": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped)",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-28T22:21:53+00:00",
+  "commons_sha1": "ce45c5f92815b810a1ff0812dde839f56a4313f9",
+  "source_sha256": "d3017881cde7e4e5ba9facd4873697fb51d7cd723437f114694cc98e6fe719ce",
+  "drawn_sha256": "1048108b58919f265f3bf00da6d6592955a102a672c542d5096536e5694eece7"
  },
  "status": "web",
  "published": "2026-12-28T16:16:17+00:00",
  "story": "",
- "web_reason": "Sport is a website-only topic and may not enter a social queue"
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "photo_truth": {
+  "at": "2026-12-28T22:21:58+00:00",
+  "files": {
+   "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg": {
+    "file": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Supporterhéninois",
+    "licence": "CC0",
+    "credit": "Photo: Supporterhéninois, CC0, via Wikimedia Commons",
+    "sha1": "ce45c5f92815b810a1ff0812dde839f56a4313f9",
+    "checked_at": "2026-12-28T22:21:53+00:00"
+   }
+  },
+  "drawn_sha256": "1048108b58919f265f3bf00da6d6592955a102a672c542d5096536e5694eece7"
+ },
+ "photo_swapped": {
+  "was": "Selhurst Park.JPG",
+  "now": "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
+  "at": "2026-12-28T22:21:58+00:00"
+ }
 }
