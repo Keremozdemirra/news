@@ -379,9 +379,11 @@ WHEN = re.compile(r"\b(?:before|until|in (?:19|20)\d\d|years? ago|months? ago|la
 
 
 def drops_meaning(short, whole):
-    """True when a shortened title loses who said it, or a word that tells the reader it is not happening now: "Netanyahu says he
-    ordered Iran strike before Eisenkot took office" went up as "Netanyahu says he ordered Iran strike" (21 Dec 2026)."""
-    return bool(SAID.search(whole) and not SAID.search(short)) or bool(WHEN.search(whole) and not WHEN.search(short))
+    """True when a shorter title loses any word that says who said it, or that it is not happening now: "Netanyahu says he ordered Iran
+    strike before Eisenkot took office" went up as "Netanyahu says he ordered Iran strike" (21 Dec 2026). Every such word counts: of
+    "A says ..., Reuters reports he was mistaken" the first half alone tells the opposite."""
+    from collections import Counter
+    return any(Counter(m.lower() for m in rx.findall(whole)) - Counter(m.lower() for m in rx.findall(short)) for rx in (SAID, WHEN))
 
 
 def title(post):
@@ -456,7 +458,7 @@ def short_title(post, claim=""):
     """The claim on frame 0 when it passes the title gate (E067: the title repeats it), else the shortened headline,
     else "" (the Short is not made)."""
     for t in (_clean(claim), title(post)):
-        if t and not title_problems(t, post["headlines"][0]):
+        if t and not title_problems(t, post["headlines"][0]) and not drops_meaning(t, _clean(post["headlines"][0])):
             return t
     return ""
 
@@ -695,14 +697,6 @@ def candidates():
         # E063: a Short should say what the story means for someone (the checked so_what line). It ranks first below;
         # without one a story can still be the Short, since YouTube's cadence comes first (2026-11-30)
         rows.append(p)
-    # a story the desk has since overtaken: "Trump says Cuba is building more drones" went up 79 minutes after the strike on Cuba (28 Dec 2026)
-    recent = [(q, _dt(q["published"])) for q, _ in desk.posts() if q.get("published") and not q.get("kind")
-              and _dt(q["published"]) > desk.now() - timedelta(hours=24)]
-    for p in list(rows):
-        newer = next((q for q, at in recent if at > _dt(p["published"]) and overtakes(q, p)), None)
-        if newer:
-            print(f"shorts: {p['id']} is no candidate: {newer['id']} is newer on the same subject")
-            rows.remove(p)
     # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
     from . import videodesk
     for p in rows:
@@ -786,17 +780,6 @@ PERSONNEL = re.compile(r"\b(?:appoints?|appointed|names? .{0,30}(?:as|chief|head
 
 
 COMPANY_ONLY = {"board", "governance", "strategy"}  # in politics these words name policy: a Pentagon cyber strategy is news
-
-
-def overtakes(newer, older):
-    """True when `newer` is the bigger story on the same subject: at least two names shared by the headlines, and no lower score."""
-    from . import entities as E
-
-    def names(x):
-        lead = [x["person"]] if x.get("person") and E.surname_named(x["person"], x["headlines"][0]) else []   # "Trump" alone is no headline name
-        return {n.lower() for n in E.headline_names(x["headlines"][0]) + lead}
-    a, b = names(newer), names(older)
-    return len(a & b) >= 2 and (newer.get("score") or 0) >= (older.get("score") or 0)
 
 
 def personnel(post):
