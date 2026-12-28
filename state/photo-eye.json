@@ -1,35 +1,5 @@
 {
  "cache": {
-  "ffa04eb645e7ca53188f": {
-   "ok": false,
-   "why": "Night skyline of Seoul with Lotte World Tower; generic city stand-in, not tied to the AI story.",
-   "file": "Seoul Skyline Night 2018.jpg",
-   "at": "2026-12-14T08:24:58+00:00"
-  },
-  "66f029fd251f7a653e56": {
-   "ok": false,
-   "why": "Generic Seoul skyline of Yeouido towers across a river; not the ministry, companies or event.",
-   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
-   "at": "2026-12-14T08:25:06+00:00"
-  },
-  "61bfceafb6fffd9aa365": {
-   "ok": true,
-   "why": "Volkswagen's own plant with its sign clearly visible, matching the company in the story.",
-   "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 04.jpg",
-   "at": "2026-12-14T08:25:22+00:00"
-  },
-  "5a8d83eab39b9e601052": {
-   "ok": true,
-   "why": "Volkswagen's own plant building with its name visible above the entrance, under a clear sky.",
-   "file": "Volkswagen Chattanooga Assembly Plant in Tennessee 01.jpg",
-   "at": "2026-12-14T08:25:45+00:00"
-  },
-  "771a5281a48066f8af9f": {
-   "ok": true,
-   "why": "Nvidia's own corporate sign on Scott Blvd, clearly legible; company is in the story",
-   "file": "Nvidia sign.jpg",
-   "at": "2026-12-14T09:04:17+00:00"
-  },
   "f6d07dbfd48949ff887c": {
    "ok": true,
    "why": "Official portrait of Kaja Kallas, the named subject, in front of an EU flag.",
@@ -8999,6 +8969,36 @@
    "why": "Aerial view of Google's own data center in Council Bluffs, Iowa, at sunset.",
    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
    "at": "2026-12-28T12:08:34+00:00"
+  },
+  "b7c985513f2ec6ff5905": {
+   "ok": true,
+   "why": "Aerial view of Microsoft's own West Campus, per the file title, matching the company in the story.",
+   "file": "Aerial Microsoft West Campus August 2009.jpg",
+   "at": "2026-12-28T12:33:56+00:00"
+  },
+  "4cc5c9167b88f650ceb7": {
+   "ok": false,
+   "why": "Old woodcut engraving of a Renaissance Lyon street scene, an archive drawing on current news.",
+   "file": "La perspective du Change - Lyon à la Renaissance.jpg",
+   "at": "2026-12-28T12:34:09+00:00"
+  },
+  "a75f8f12153f9eff344f": {
+   "ok": false,
+   "why": "Marble statue of David by Michelangelo; not Nadella or Microsoft, only a loose Renaissance link.",
+   "file": "'David' by Michelangelo JBU04.JPG",
+   "at": "2026-12-28T12:34:15+00:00"
+  },
+  "a488f731df9d4a618f68": {
+   "ok": true,
+   "why": "Microsoft's own office building entrance with steps, per file title; the story's company.",
+   "file": "Microsoft building 17 front door.jpg",
+   "at": "2026-12-28T12:34:34+00:00"
+  },
+  "ea8c881b1a1c5aee00d9": {
+   "ok": true,
+   "why": "Microsoft's own campus building, brick office block with snow, per the file title",
+   "file": "Microsoft campus, ice and slush.jpg",
+   "at": "2026-12-28T12:34:41+00:00"
   }
  },
  "days": {
@@ -9093,8 +9093,8 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 34,
-   "refused": 12,
+   "calls": 39,
+   "refused": 14,
    "error": 0
   }
  }

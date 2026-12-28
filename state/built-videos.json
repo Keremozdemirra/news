@@ -656,5 +656,121 @@
     }
    ]
   }
+ },
+ "2026-12-28-0755-1": {
+  "file": "2026-12-28-1232-trial-2026-12-28-0755-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-28T12:38:07+00:00",
+  "design": "d-f2f49d9ebc",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 16.73,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.2,
+    "parts": {
+     "importance": 1.5,
+     "people": 1.0,
+     "audience": 1.7000000000000002
+    },
+    "threshold": 13.5,
+    "left": 8,
+    "late": false,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: OFFICIAL LEWEB PHOTOS, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: Jelson25, Public domain, via Wikimedia Commons",
+    "Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons. Edited",
+    "Photo: Derrick Coetzee, Public domain, via Wikimedia Commons",
+    "Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: OFFICIAL LEWEB PHOTOS, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Jelson25, Public domain, via Wikimedia Commons | Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons. Edited | Photo: Derrick Coetzee, Public domain, via Wikimedia Commons | Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.26,
+     0
+    ],
+    [
+     2.26,
+     4.84,
+     1
+    ],
+    [
+     4.84,
+     6.97,
+     2
+    ],
+    [
+     6.97,
+     10.03,
+     3
+    ],
+    [
+     10.03,
+     13.31,
+     4
+    ],
+    [
+     13.31,
+     16.73,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic1.jpg",
+    "photo:pic0.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "photo:pic4.jpg",
+    "card:That book was written by the author Ada Palmer"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Satya Nadella.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Aerial Microsoft West Campus August 2009.jpg",
+     "kind": "company",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Microsoft building 17 front door.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "Microsoft campus, ice and slush.jpg",
+     "kind": "place",
+     "solo": false,
+     "group": false
+    },
+    {
+     "file": "",
+     "kind": "card",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
  }
 }
