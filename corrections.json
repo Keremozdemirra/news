@@ -92,5 +92,21 @@
    "refute": "Searched for Bennett ruling out any Eisenkot-led government: none found; Times of Israel notes his statement did not mention Ra'am.",
    "at": "2026-12-08T14:34:49+00:00"
   }
+ },
+ {
+  "id": "2026-11-27-1848-1",
+  "time": "2026-12-28T10:18:36+00:00",
+  "wrong": "The headline said OpenAI countersues Apple for stealing trade secrets, which read as an established fact.",
+  "right": "OpenAI alleges in its countersuit that Apple stole its trade secrets. The reports checked on 28 December 2026 mention no ruling on that claim.",
+  "checked": {
+   "sources": [
+    "https://www.aljazeera.com/economy/2026/11/28/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up",
+    "https://9to5mac.com/2026/11/27/openai-countersues-apple/",
+    "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims"
+   ],
+   "latest": "Al Jazeera (Reuters), 27 Nov 2026: the theft is OpenAI's accusation in counterclaims filed in a federal court in California.",
+   "refute": "Looked on 28 Dec 2026 for a ruling on the countersuit: none of the three reports has one; the rulings they mention concern Apple's own case.",
+   "at": "2026-12-28T10:18:36+00:00"
+  }
  }
 ]
