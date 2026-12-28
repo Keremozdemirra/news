@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R9"
  },
- "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video": {
-  "at": "2026-12-27T09:17:36+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window": {
   "at": "2026-12-27T12:12:42+00:00",
   "n": 1,
@@ -183,5 +178,10 @@
   "at": "2026-12-28T09:14:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video": {
+  "at": "2026-12-28T09:47:23+00:00",
+  "n": 7,
+  "why": "repeats recent headline R3"
  }
 }

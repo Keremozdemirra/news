@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-28-0947-1",
+ "batch": "2026-12-28-0947",
+ "n": 1,
+ "created": "2026-12-28T09:47:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Taiwan rejects Trump's remark that the island is part of China\n\nDonald Trump · Politics\n\nTaiwan's Foreign Ministry says its identity is separate from China's, after President Donald Trump called the island China. Trump referred to Taiwan as China while warning that a bill tightening controls on advanced AI chip sales to China would be dangerous.\n\nEarlier on BoardRead: BoardRead's 18th report on Donald Trump in seven days. On 28 Dec: Trump calls the Federal Reserve America's most dangerous enemy.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-28-0947-1\n\nSend this on if you sell AI chips or work with Taiwan.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+ ],
+ "headlines": [
+  "Taiwan rejects Trump's remark that the island is part of China"
+ ],
+ "cover": "Taiwan rejects Trump's remark it is part of China",
+ "share_for": "if you sell AI chips or work with Taiwan",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.062,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, President of the United States",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Taiwan's Foreign Ministry says its identity is separate from China's, after President Donald Trump called the island China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump referred to Taiwan as China while warning that a bill tightening controls on advanced AI chip sales to China would be dangerous.",
+ "supported": "49102df2a49c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-28T08:31:13+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-28T09:06:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-28-0413-2/",
+  "ref": "2026-12-28-0413-2",
+  "text": "BoardRead's 18th report on Donald Trump in seven days. On 28 Dec: Trump calls the Federal Reserve America's most dangerous enemy."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T09:47:41+00:00",
+ "story": ""
+}
