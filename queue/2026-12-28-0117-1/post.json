@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-28-0117-1",
+ "batch": "2026-12-28-0117",
+ "n": 1,
+ "created": "2026-12-28T01:18:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's education minister Yoshihiro Seki resigns\n\nYoshihiro Seki · Politics\n\nJapan's Education Minister Yoshihiro Seki gave Prime Minister Sanae Takaichi his resignation after criticism of his fundraising. Seki told reporters on Monday that he had submitted his resignation.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-0117-1\n\nSend this on if you follow Japan's government.\n\n#seki #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+  "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi"
+ ],
+ "headlines": [
+  "Japan's education minister Yoshihiro Seki resigns"
+ ],
+ "share_for": "if you follow Japan's government",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.107,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Yoshihiro Seki",
+ "person_role": "Japanese politician, education minister",
+ "image_query": "Kantei building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Japan's Education Minister Yoshihiro Seki gave Prime Minister Sanae Takaichi his resignation after criticism of his fundraising.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Seki told reporters on Monday that he had submitted his resignation. He is the second minister to leave Takaichi's cabinet, which is a year old.",
+ "supported": "5b50df3b06cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T00:41:46+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-28T00:53:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+  "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T01:18:09+00:00",
+ "story": ""
+}

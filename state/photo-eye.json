@@ -1,17 +1,5 @@
 {
  "cache": {
-  "7492268b4f81f18b94dc": {
-   "ok": true,
-   "why": "Bondi Beach with sunbathers and seaside buildings, the place named in the headline",
-   "file": "Bondi Beach in January 2023.jpg",
-   "at": "2026-12-14T06:42:23+00:00"
-  },
-  "b944ab262d80db2732aa": {
-   "ok": true,
-   "why": "Hotel building in Jeju, the property sold, formerly Ramada Plaza Jeju, now Maison Glad Jeju.",
-   "file": "Ramada Plaza Jeju Hotel.JPG",
-   "at": "2026-12-14T06:42:30+00:00"
-  },
   "3966e80199f5b9934190": {
    "ok": true,
    "why": "Woolworths headquarters building with 'more SAVINGS every day' Woolworths sign, the company's own building.",
@@ -8999,6 +8987,18 @@
    "why": "A stadium seating plan diagram of Selhurst Park, a plan rather than a match photo.",
    "file": "Selhurst Park.JPG",
    "at": "2026-12-28T00:48:05+00:00"
+  },
+  "2e3a0559c7300e6deb3f": {
+   "ok": true,
+   "why": "Bank of Japan's Matsumoto branch building, the institution's own premises, clearly visible.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-28T01:17:49+00:00"
+  },
+  "991800a07508899cbc88": {
+   "ok": true,
+   "why": "Seating diagram sign of Selhurst Park, Crystal Palace's ground, the story's named place.",
+   "file": "Selhurst Park.JPG",
+   "at": "2026-12-28T01:18:36+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 10,
+   "calls": 12,
    "refused": 6,
    "error": 0
   }
