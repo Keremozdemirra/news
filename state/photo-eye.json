@@ -1,11 +1,5 @@
 {
  "cache": {
-  "528fa40b3c76ecc154d0": {
-   "ok": true,
-   "why": "Aerial of the European Commission's Sofia representation building, a glass-faceted block centred among city rooftops.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-14T13:34:27+00:00"
-  },
   "718e7545a0b7f761f841": {
    "ok": true,
    "why": "Federal Reserve's Eccles Building in Washington, the institution's own headquarters, lit by evening sun.",
@@ -8999,6 +8993,12 @@
    "why": "Arsenal player in red and white taking a corner; file title names Mikel Arteta, who is named in the story.",
    "file": "Mikel Arteta 1 (6141592619).jpg",
    "at": "2026-12-28T21:38:39+00:00"
+  },
+  "58e9c7dc87f11290e485": {
+   "ok": true,
+   "why": "Aerial view of the Pentagon building, which the story names as an institution.",
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "at": "2026-12-28T22:11:45+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 68,
+   "calls": 69,
    "refused": 25,
    "error": 0
   }

@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-28-2211-1",
+ "batch": "2026-12-28-2211",
+ "n": 1,
+ "created": "2026-12-28T22:12:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "Aerial photograph of the Pentagon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "title": "Aerial photograph of the Pentagon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US removes CXMT from Pentagon's Chinese military list\n\nCXMT · Politics\n\nA Monday Federal Register notice cites an August 18 appeals court ruling as the reason for dropping the memory chipmaker from the list. ChangXin Memory Technologies, known as CXMT, is one of Beijing's leading chipmakers.\n\nReported by South China Morning Post; Reuters.\nFull article and sources: boardread.news/s/2026-12-28-2211-1\n\nSend this on if you buy memory chips or trade with China.\n\n#cxmt #pentagon #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+  "https://www.techmeme.com/261228/p17#a261228p17"
+ ],
+ "headlines": [
+  "US removes CXMT from Pentagon's Chinese military list"
+ ],
+ "share_for": "if you buy memory chips or trade with China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Aerial photograph of the Pentagon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial photograph of the Pentagon.jpg",
+ "score": 9.004,
+ "figure": "",
+ "company": "CXMT",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "DRAM memory chip",
+ "orgs": [
+  "CXMT",
+  "Pentagon",
+  "Hesai"
+ ],
+ "venue": "The Pentagon",
+ "logo_names": [],
+ "dek": "A Monday Federal Register notice cites an August 18 appeals court ruling as the reason for dropping the memory chipmaker from the list.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "ChangXin Memory Technologies, known as CXMT, is one of Beijing's leading chipmakers. The Pentagon list names companies accused of aiding China's military. CXMT sued earlier this year. The appeals court held that the Pentagon breached the rights of Hesai, a Chinese lidar maker, when it added that company to the list. The removal gives CXMT a win as the US government works to put tighter limits on who can get advanced technology.",
+ "supported": "43074af57ca7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-28T15:40:01+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-28T21:09:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Aerial photograph of the Pentagon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "Aerial photograph of the Pentagon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+  "title": "Aerial photograph of the Pentagon",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-28T22:12:07+00:00",
+ "story": ""
+}
