@@ -18,6 +18,18 @@ POST = {"id": "2026-12-01-0700-1", "status": "published", "headlines": ["Prices 
 FIX = {"id": POST["id"], "time": "2026-12-01T08:30:00+00:00", "wrong": "It said 4.2.", "right": "The rate was 4.4 percent, not 4.2."}
 
 
+class NoPage(unittest.TestCase):
+    def test_a_data_card_has_no_article_so_its_line_leads_to_the_corrections_page(self):
+        post = {**POST, "kind": "data"}
+        line = f"This has been corrected: {desk.CONFIG['site_url']}/corrections/"
+        self.assertEqual(cp.reply_text(post), line)
+        self.assertTrue(cp.is_template(post, cp.drafts_text(post, FIX)))
+        b = Bsky()
+        cp._bluesky(b, post, line)
+        self.assertEqual(b.created[0]["facets"][0]["features"][0]["uri"], f"{desk.CONFIG['site_url']}/corrections/")
+        self.assertIn(f"/s/{POST['id']}/", cp.reply_text(POST))
+
+
 class Bsky:
     APPVIEW, host, env = "https://appview", "https://pds", {"BSKY_HANDLE": "h", "BSKY_APP_PASSWORD": "p"}
 
