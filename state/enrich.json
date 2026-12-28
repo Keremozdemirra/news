@@ -116,6 +116,16 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-28T05:21:18+00:00",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+   "urls": [
+    "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+    "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

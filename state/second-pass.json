@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T04:37:30+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T05:12:56+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,18 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T05:22:35+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
-   "headline": "CSB Bank detects unauthorized transactions",
-   "claim": "C",
-   "text": "CSB Bank finds unauthorized transactions, suspects hack",
-   "why": "adds 'hack'; sources say only 'suspected cyber incident'",
-   "verdict": "cover dropped",
-   "at": "2026-12-24T14:17:49+00:00"
-  },
   {
    "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
    "headline": "FCC bans imports and sales of products it says are rebranded DJI gear",
@@ -3759,6 +3750,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T04:47:43+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+   "headline": "Axis Bank reports a cybersecurity incident",
+   "claim": "S1",
+   "text": "Other Indian lenders have disclosed similar incidents over the past few weeks, and Axis is the latest to join them.",
+   "why": "source says 'joining a growing list'; 'latest' not stated",
+   "verdict": "line dropped",
+   "at": "2026-12-28T05:22:35+00:00"
   }
  ]
 }

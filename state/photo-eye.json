@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b8c8410a9df687ecf7b0": {
-   "ok": true,
-   "why": "Bunnings Warehouse store exterior with sign, a company named in the story",
-   "file": "Bunnings Warehouse Dunedin, 12 Dec 2025.jpg",
-   "at": "2026-12-14T07:51:37+00:00"
-  },
   "d328f8b2a6dc919ef6a3": {
    "ok": false,
    "why": "Generic Seoul skyline across the Han River; no company, ministry or AI link.",
@@ -8999,6 +8993,12 @@
    "why": "A venue seating diagram sign for Selhurst Park, a plan/drawing rather than the ground itself.",
    "file": "Selhurst Park.JPG",
    "at": "2026-12-28T04:49:10+00:00"
+  },
+  "a334f799bffb44bd58ea": {
+   "ok": true,
+   "why": "Beach soccer match on sand, matching the sport of the story's named player",
+   "file": "Euro Beach Soccer Challenge Cup 2010 Scheveningen (4826259221).jpg",
+   "at": "2026-12-28T05:23:03+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 20,
+   "calls": 21,
    "refused": 10,
    "error": 0
   }
