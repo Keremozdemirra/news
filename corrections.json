@@ -153,5 +153,35 @@
    "refute": "Looked for a rate of 2.75% in force before 23 Dec 2026: the ECB series has none.",
    "at": "2026-12-28T14:15:00+00:00"
   }
+ },
+ {
+  "id": "2026-12-28-1024-1",
+  "time": "2026-12-28T19:00:00+00:00",
+  "wrong": "The headline said the EU halts all Russian LNG imports from 1 January, and the summary said it stops all of them.",
+  "right": "Russian LNG under short-term contracts has been banned since 25 April 2026. From 1 January 2027 the ban also covers long-term contracts.",
+  "checked": {
+   "sources": [
+    "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1885505",
+    "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+   ],
+   "latest": "European Parliament legislative record, read on 28 Dec 2026: short-term LNG contracts signed before 17 June 2025 are banned from 25 April 2026, long-term LNG contracts from 1 January 2027.",
+   "refute": "Looked for a text that leaves one of the two dates open for LNG: the Council's own notice gives a full LNG ban from the beginning of 2027.",
+   "at": "2026-12-28T19:00:00+00:00"
+  }
+ },
+ {
+  "id": "2026-12-28-0755-1",
+  "time": "2026-12-28T19:00:00+00:00",
+  "wrong": "The headline said Nadella says AI may not leave humanity better off.",
+  "right": "Nadella wrote that he sometimes catches himself wondering whether any of this will actually leave people better off.",
+  "checked": {
+   "sources": [
+    "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+    "https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/"
+   ],
+   "latest": "Business Insider and Fortune, read on 28 Dec 2026: Nadella wrote \"I sometimes catch myself wondering whether any of this will actually leave people better off.\"",
+   "refute": "Looked for a sentence in which Nadella states that AI will not leave people better off: both reports quote a question he asks himself and an ambition, no such statement.",
+   "at": "2026-12-28T19:00:00+00:00"
+  }
  }
 ]

@@ -145,8 +145,12 @@ Fields:
 - figure: the single key figure as written in the source, digits only, like "$36M", "40%" or "77,000" ("" if
   none, if it is a word like "a quarter", or if the source qualifies it with "more than", "up to", "about")
 - x_post: max 240 characters, headline plus one fact, no hashtags, no link
-- linkedin_post: the report, printed under the headline and the dek. Two sentences when one newsroom reported the
-  story (nothing under "also reported"); three to five when two or more newsrooms each add a fact the others lack.
+- linkedin_post: the report, printed under the headline and the dek. It is the article: a reader should learn from it
+  who did what, when and where, how much, why it matters and what is still unknown, as far as the sources say. Why it
+  matters is only what a source says it changes or who it affects, with the speaker named when it is someone's view;
+  what is unknown is only what a source says is undecided, unconfirmed or not disclosed. Skip what no source holds.
+  Two to four sentences when one newsroom reported the story (nothing under "also reported"), one for each separate
+  fact its title and summary hold; three to five when two or more newsrooms each add a fact the others lack.
   A business story (topic AI, Tech, Business, Markets or Economy) that two or more newsrooms reported gets a report
   of 80 to 120 words, built only from what the sources say: the context they give, the earlier or comparable figure,
   who is affected, what happens next. No padding and no background the sources do not give: when they hold fewer
@@ -2108,13 +2112,16 @@ def thin(s):
 # A story several newsrooms carry, or one that ranks 9 or more, is not dropped for a thin report: the writer is asked once
 # more, with the newsrooms' own titles and summaries, for a dek and one or two facts (desk.rewrite_thin). Everything the
 # rewrite returns goes through apply() again on a scratch copy, so a number or name outside the sources still fails it.
-BRIEF_PROMPT = """You rewrite the dek and report of news stories whose first draft had too little to stand on. Each story lists
-the lead newsroom's title and summary, and what other newsrooms reported. Those texts are the only facts allowed.
+BRIEF_PROMPT = """You rewrite the dek and report of news stories whose first draft had too little to stand on, or lost
+sentences because they used a source's own wording. Each story lists the lead newsroom's title and summary, and what
+other newsrooms reported. Those texts are the only facts allowed.
 For each story return:
 - dek: one sentence, max 140 characters, a fact the headline does not state (who, how much, when, where, what was
   said, what happens next, as the sources state it)
-- report: one or two sentences, each a fact that is in neither the headline nor the dek, taken from what the
-  newsrooms add to each other
+- report: one to five sentences, one for each separate fact the sources hold that is in neither the headline nor
+  the dek: who, what, how much, when, where, why it matters and what is still unknown, only as the sources state them.
+  Where a story lists sentences "cut for copying", their facts are wanted: tell each again with a different sentence
+  shape and your own words. Keep the sentences listed as "kept" unless yours say the same better
 The headline is fixed. Say each fact in your own words: never copy a run of seven words or more from a source, no quote,
 no number or name that no source holds, no opinion, no background of your own, no "reportedly". The first sentence names
 its subject: never open with "It", "This" or "They". When the sources hold no fact beyond the headline, return "" for
@@ -2127,7 +2134,11 @@ Return a JSON array only: [{{"id": 0, "dek": "...", "report": "..."}}]
 def brief_block(stories):
     out = []
     for i, s in enumerate(stories):
-        out.append(block([s]).replace("id: 0", f"id: {i}", 1) + f"\nheadline (fixed): {s.get('headline', '')}")
+        kept = body_of(s.get("linkedin_post")).strip() if s.get("copied") else ""
+        out.append(block([s]).replace("id: 0", f"id: {i}", 1) + f"\nheadline (fixed): {s.get('headline', '')}"
+                   + (f"\ndek (fixed): {s['dek']}" if s.get("copied") and s.get("dek") else "")
+                   + (f"\nkept: {kept}" if kept else "")
+                   + "".join(f"\ncut for copying: {x}" for x in s.get("copied") or []))
     return "\n\n".join(out)
 
 
@@ -2163,8 +2174,9 @@ def _stands(trial):
 
 
 def rewrite_thin(stories, ask=None, tries=REWRITE_TRIES):
-    """Asks the writer for a dek and report of the stories given (copy_status "ok", too thin) and keeps what passes
-    apply() again. A draft that does not stand (_stands) is asked for again, up to `tries` calls, each told why the last
+    """Asks the writer for a dek and report of the stories given (copy_status "ok": too thin, or with sentences cut for
+    copying) and keeps what passes apply() again. A story that was not thin is asked once, keeps its dek, and takes the
+    new report only when it is longer than what the cut left. A draft that does not stand (_stands) is asked for again, up to `tries` calls, each told why the last
     one was refused: one call used to rewrite 9 of 15 stories (11-12 Dec 2026) and the rest went to the site with an empty
     body. Returns the urls that now have a dek and a report. A failed call or an empty answer changes nothing; when no try
     stands, a dek the checks passed is still kept (desk.pick keeps a strong story with a dek)."""
@@ -2173,6 +2185,7 @@ def rewrite_thin(stories, ask=None, tries=REWRITE_TRIES):
         return []
     fixed, fallback, notes = [], {}, {}
     todo = list(range(len(stories)))
+    spare = {i for i, s in enumerate(stories) if not thin(s)}   # publishable as they are: a longer report or nothing
     import time
     began = time.monotonic()
     for attempt in range(tries):
@@ -2195,16 +2208,25 @@ def rewrite_thin(stories, ask=None, tries=REWRITE_TRIES):
             r = by_id.get(k) or {}
             dek, rep = (r.get("dek") or "").strip(), (r.get("report") or "").strip()
             if not dek and not rep:
-                notes[i] = "nothing was returned; the sources hold more than the headline, so write the dek and report from them"
-                left.append(i)
+                if i not in spare:
+                    notes[i] = "nothing was returned; the sources hold more than the headline, so write the dek and report from them"
+                    left.append(i)
                 continue
             trial = _copy.deepcopy(s)
             row = {k2: s.get(k2, "") for k2 in ("headline", "company", "company_domain", "backer", "person", "person_role", "figure",
                                                  "x_post", "image_query", "topic", "venue")}
+            if i in spare and s.get("dek"):
+                dek = ""   # the checked dek stands
             row.update(id=0, dek=dek or s.get("dek", ""), orgs=list(s.get("orgs") or []), _model=s.get("copy_model", ""),
                        linkedin_post=(rep + "\n\n" if rep else "") + f"Source: {s.get('source', '')}")
             rejected = [p for _t, ps in apply([trial], [row]) for p in ps]
             ok = trial.get("copy_status") == "ok" and trial.get("headline") == s.get("headline") and (trial.get("dek") or "").strip()
+            if i in spare:
+                if ok and len(body_of(trial.get("linkedin_post")).split()) > len(body_of(s.get("linkedin_post")).split()):
+                    for k2 in ("dek", "linkedin_post", "supported"):
+                        s[k2] = trial.get(k2, s.get(k2))
+                    fixed.append(s["url"])
+                continue
             if ok and _stands(trial):
                 for k2 in ("dek", "linkedin_post", "supported", "copied_cut"):
                     s[k2] = trial.get(k2, s.get(k2))
@@ -2353,7 +2375,8 @@ def apply(stories, reply_rows):
             strip_attributions(s, c)
             fix_conversions(c)
             strip_ungrounded(s, c)
-            s["copied_cut"] = len(strip_copied(s, c))  # a rising count is the writer copying its sources more
+            s["copied"] = strip_copied(s, c)
+            s["copied_cut"] = len(s["copied"])  # a rising count is the writer copying its sources more
             trim_periods(s, c)
             # hype the source used ("massive revision") is still hype in our voice: the intensifier goes, the fact stays
             for f in ("headline", "dek", "x_post", "linkedin_post"):
