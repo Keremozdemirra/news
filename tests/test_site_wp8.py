@@ -224,8 +224,9 @@ class Built(Tmp):
         self.assertTrue(in_rail)
         self.assertEqual(len(in_panel), len(set(in_panel)))
         self.assertEqual(len(in_rail), len(set(in_rail)))
-        on_latest = re.findall(r'href="/s/([^/"]+)/"', self.pages()["latest/index.html"].split('<main', 1)[1])
-        self.assertEqual(in_rail, on_latest[:len(in_rail)])  # the same newest stories as /latest/, in the same order
+        on_latest = re.findall(r'<a class="row[^"]*" href="/s/([^/"]+)/"', self.pages()["latest/index.html"])
+        self.assertEqual(len(on_latest), self.PER)
+        self.assertEqual(in_rail[:self.PER], on_latest)  # the same newest stories as /latest/, in the same order
 
     def test_the_board_hero_has_no_empty_photo_block(self):
         h = self.pages()["board/index.html"]
