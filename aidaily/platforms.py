@@ -104,7 +104,8 @@ def _with_ticker(post, text, limit, measure=len):
     """Adds "(NASDAQ: NVDA)" right after the first mention of the story's company when the text still fits the
     platform's limit; otherwise the text is returned as it was. Only the company's full name is matched, so a
     headline that names "Norse" alone never gets the ticker of "Norse Atlantic"."""
-    tk, co = post.get("ticker"), (post.get("company") or "").strip()
+    co = (post.get("company") or "").strip()
+    tk = entities.proven(co, post.get("ticker"))
     if not tk or not co:
         return text
     label = entities.ticker_text(tk)
@@ -397,7 +398,7 @@ def cashtag(post):
     """"$NVDA" for a stock story, or "". Bluesky's own composer makes a tag facet of $ and 1-5 letters or digits,
     the first a letter, and stores the tag with its $ (atproto packages/api/src/rich-text/detection.ts, read
     2026-11-30); a symbol outside that, such as "BRK.B", gets none."""
-    sym = ((post.get("ticker") or {}).get("symbol") or "").upper()
+    sym = ((entities.proven(post.get("company"), post.get("ticker")) or {}).get("symbol") or "").upper()
     return f"${sym}" if re.fullmatch(r"[A-Z][A-Z0-9]{0,4}", sym) else ""
 
 

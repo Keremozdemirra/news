@@ -82,7 +82,7 @@ def _story(post, photo, logos, names):
              "photo_file": post.get("photo_file", ""), "photo_kind": post.get("photo_kind", ""),
              **({"cover": post["cover"]} if post.get("cover") else {}), **({"share_for": post["share_for"]} if post.get("share_for") else {}),
              "contribution": post.get("contribution"), "so_what": post.get("consequence", ""), "so_what_pass": post.get("so_what_pass", "")}
-    story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
+    story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": E.proven(post.get("company"), post.get("ticker")),
                         "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
                         "photo": photo.resolve().as_uri() if photo else "", "credit": post.get("credit", ""),
                         "file": post.get("photo_file", ""), "kind": post.get("photo_kind", ""), "alt": post.get("photo_alt", "")}

@@ -519,7 +519,7 @@ def assets(story, fetch=True):
         if not file_:
             ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
         # a ticker names a listed company, so it follows the logo rule: the story's own company, named in the headline
-        tk = entities.ticker(co, fetch=fetch, home=home) if co and co in names else None
+        tk = entities.proven(co, entities.ticker(co, fetch=fetch, home=home)) if co and co in names else None
         story["_assets"] = {"logo": lg.as_uri() if lg else "", "backer": bk.as_uri() if bk else "", "ticker": tk,
                             "logos": logos, "logo_names": logo_names, "logo_meta": logo_meta,
                             "photo": ph.as_uri() if ph else "",
