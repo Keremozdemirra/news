@@ -16,6 +16,7 @@ from pathlib import Path
 
 from . import templates as T
 from . import focus as F
+from . import relevance
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880  # the Reels/Shorts safe width (reelcard.py)
@@ -214,6 +215,17 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     # the story's own countries, as the card's lookup sets them: left unset, the last story's stayed and "Supreme Court"
     # in a Thai story drew Connecticut's (28 December)
     E.HOME["groups"] = frozenset(homeland.story_home(dict(post, headline=head_)))
+
+    def elsewhere(file_):
+        """A place or thing of another country than the story's and the company's: worse than no picture (Brno for
+        north-west England, Bangladesh's cooling towers for Nigeria's grid)."""
+        try:
+            want = set(E.HOME["groups"])
+            if want and co:
+                want |= set(T._company_home(co, E.HOME["groups"]))
+            return homeland.wrong_country(file_, relevance.categories(file_), E._commons_info(file_), want)
+        except Exception:  # noqa: BLE001  no answer is no evidence either way
+            return ""
     for tag, subject, leader in chances:
         if not subject[0]:
             continue
@@ -223,7 +235,8 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
                 found = E.fresh_photo([subject], set(avoid) | refused, fetch=True, allow=head_ + " " + co, teams=sport)
             except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
                 found = (None, "", "")
-            if not found[2] or not photoeye.refuses(found[0], found[2], dict(post, headline=head_)):
+            if not found[2] or (tag == "person" or not elsewhere(found[2])) and \
+                    not photoeye.refuses(found[0], found[2], dict(post, headline=head_)):
                 break
             refused.add(found[2])
             found = (None, "", "")
@@ -237,6 +250,8 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
             ph, credit, file_, _ = scenes.photo(head_ + " " + post.get("dek", ""), post.get("topic", ""), set(avoid), fetch=True,
                                                 data=FL._places_only(head_), sport=sport, title=head_)
             found, kind = (ph, credit, file_), "place"
+            if file_ and elsewhere(file_):
+                found = (None, "", "")
         except Exception:  # noqa: BLE001
             found = (None, "", "")
     from . import desk

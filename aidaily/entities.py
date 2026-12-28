@@ -23,6 +23,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import border
+
 from .feeds import CTX, UA as UA_STRING
 
 CACHE = Path(__file__).resolve().parent.parent / "assets" / "cache"
@@ -349,6 +351,7 @@ def download_photo(p, info, name):
             continue
         if data[:2] == b"\xff\xd8" or not have:
             p.write_bytes(data)
+            border.trim(p)
             return
     if not have:
         raise last or OSError("no photo")
@@ -633,7 +636,7 @@ def look_ahead(files, width):
     for i in range(0, len(files), 30):
         part = files[i:i + 30]
         try:
-            q = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|sha1|extmetadata|metadata"
+            q = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|timestamp|size|sha1|extmetadata|metadata"
                      f"&iiurlwidth={width}&titles=" + urllib.parse.quote("|".join("File:" + f for f in part)))["query"]
             asked = {n["to"]: n["from"] for n in q.get("normalized", [])}
             for page in q["pages"].values():
@@ -650,7 +653,7 @@ def _commons_info(filename, width=None):
     extra = f"&iiurlwidth={width}" if width else ""
     t = urllib.parse.quote("File:" + filename)
     pages = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
-                 f"&iiprop=url|size|sha1|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
+                 f"&iiprop=url|timestamp|size|sha1|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
     return list(pages.values())[0]["imageinfo"][0]
 
 
@@ -2137,7 +2140,7 @@ STRICT_NOT = re.compile(r"\b(walking|walks?|talk|talking|giving|speaking|speech|
 
 # a seating plan on a sign is a plan, not the ground: "Selhurst Park.JPG" (categories "Association football venue seating
 # diagrams", "Plans of sports venues") stood over an Arsenal draw on 28 Dec 2026
-PLAN = re.compile(r"\b(seating (?:plans?|diagrams?|charts?|maps?)|(?:site|floor|ground|stadium) plans?|plans of [a-z ]*venues)\b", re.I)
+PLAN = re.compile(r"\b(seating (?:plans?|diagrams?|charts?|maps?)|(?:site|floor|ground|stadium) plans?|plans of [a-z ]*venues|(?:architectural )?drawings? of [a-z]+|blueprints?|site maps?)\b", re.I)
 POSTCARD = re.compile(r"\bpost ?cards?\b", re.I)   # an old view sold as a card, not a photo of the place as it stands
 # what a ground's photo is filed under: "Celtic Cross at the Artillery Park 1.jpg" passed for Celtic's draw on its "Park"
 SPORTS_FILE = re.compile(r"\b(stadi(?:um|a)|arenas?|football|soccer|rugby|cricket|basketball|baseball|hockey|tennis|golf|motorsport|"
@@ -2151,7 +2154,9 @@ def street_of(subject, title):
     name = re.escape(_fold(subject).strip())
     if not name or re.search(rf"\b{STREET}$", _fold(subject).strip(), re.I):
         return False
-    return bool(re.search(rf"(?<![a-z0-9]){name}[ _]+{STREET}(?![a-z0-9])", _fold(title), re.I))
+    # a tram or bus stop named after the place is not the place either ("Federal Courthouse streetcar stop", Oklahoma)
+    return bool(re.search(rf"(?<![a-z0-9]){name}[ _]+(?:{STREET}|(?:streetcar|tram|bus|light rail|transit) (?:stop|station))(?![a-z0-9])",
+                          _fold(title), re.I))
 
 
 # a map, chart or logo is filed under a category that says so even when the file name does not ("2026 FIFA World cup.jpg")
@@ -2278,6 +2283,12 @@ def never_use():
     return _NEVER
 
 
+# a person in a present role: up to RECENT_YEARS is one group, to OLD_YEARS only when that group is empty. Older is refused
+# in sport, where kit and role change; elsewhere a face still carries the card, so it is the very last choice to LAST_YEARS
+RECENT_YEARS, OLD_YEARS, LAST_YEARS = 7, 10, 15
+SPORT_ROLE = re.compile(r"\b(football|soccer|tennis|golf|cricket|rugby|basketball|baseball|hockey|boxing|cycling|athlet|coach|"
+                        r"driver|player|captain|goalkeeper|striker|quarterback|sprinter|swimmer)", re.I)
+PAST_ROLE = re.compile(r"\b(former|late|retired|historical|ex)\b", re.I)
 OLD_PORTRAIT_FROM = 2000  # a person's photo older than 2008 is the last resort; older than this, even a face has changed too much
 
 
@@ -2332,7 +2343,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
         place = mode in ("venue", "venue-exact") + FALLBACK_MODES
         if not text:
             continue
-        deferred, aged, small, passed = None, None, None, []
+        deferred, aged, small, passed, earlier, last = None, None, None, [], [], []
         try:
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
@@ -2430,11 +2441,24 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                     continue
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
-            year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
+            year = re.search(r"\b(1[5-9]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))   # "circa 1790": a bishop for the Fed's John Williams
             if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
                 _skip("archive scan", f, text)
                 continue
             old_photo = bool(year) and int(year.group(1)) < 2008
+            # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
+            # story about the manager (28 December). The capture year, else the upload year.
+            now = is_person and bool(role) and not PAST_ROLE.search(role)
+            # a camera clock can be wrong (a 2026 game stamped 2011): a later year the title gives stands. With no capture
+            # date the title's year is the date (a 2010 premiere uploaded in 2026), and only then the upload year
+            titled = [int(y) for y in re.findall(r"(?<!\d)20[0-4]\d(?!\d)", re.sub(r"\(\d{6,}\)", "", f))]
+            dated = [int(year.group(1))] + titled if year else titled
+            if not dated and (info.get("timestamp") or "")[:2] == "20":
+                dated = [int(info["timestamp"][:4])]
+            age = datetime.now(timezone.utc).year - max(dated) if now and dated else 0
+            if age > (OLD_YEARS if teams or SPORT_ROLE.search(role or "") else LAST_YEARS):
+                _skip("too old for a present role", f, text)
+                continue
             # ...but a person is recognisable across the years and a street is not: when nothing newer passes, a portrait
             # of this very person from 2000 on stands in (Thaksin Shinawatra: every file on Commons was 2006 or earlier)
             if old_photo and not (is_person and int(year.group(1)) >= OLD_PORTRAIT_FROM):
@@ -2468,17 +2492,25 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             # relevance first: the subject's candidates come best first, so only the first few that pass every
             # check are compared, and the strongest of them goes on the card (focus.visual_score)
+            if age > OLD_YEARS:
+                last.append((info, credit, f))
+                continue
+            if age > RECENT_YEARS:
+                earlier.append((info, credit, f))   # only when nothing from the last years passes
+                continue
             passed.append((info, credit, f))
             if len(passed) >= RANK_AMONG:
                 break
-        if passed:
-            return _remember(found_key, _strongest(passed))
-        if deferred:
-            return _fetched(*deferred)
-        if small:
-            return _fetched(*small)
-        if aged:
-            return _remember(found_key, _fetched(*aged))
+        # a mounted picture (a poster, a print, a stamp: a plain light margin all round) never wins; the next one does
+        for tier in (passed, earlier[:RANK_AMONG]):
+            got = _strongest(tier) if tier else (None, "", "")
+            if got[2]:
+                return _remember(found_key, got)
+        for one, keep_it in ((deferred, False), (small, False), (aged, True), *((x, True) for x in last[:RANK_AMONG])):
+            if one:
+                got = _fetched(*one)
+                if not border.framed(got[0]):
+                    return _remember(found_key, got) if keep_it else got
     return None, "", ""
 
 
@@ -2495,6 +2527,10 @@ GROUND = re.compile(r"\b(stadi(?:um|a)|stade|estadio|stadion|arena|ground|oval|p
 RANK_AMONG = 3  # photos of one subject compared for strength; more would trade relevance for looks
 
 
+OFFICIAL_PORTRAIT = re.compile(r"\bofficial\b.{0,30}\b(portrait|photo)|\bportrait officiel\b", re.I)
+OFFICIAL_LEAD = 0.15
+
+
 def _strongest(passed):
     """The visually strongest of photos that all passed (the first on a tie: it ranked higher for relevance)."""
     from . import focus
@@ -2504,7 +2540,11 @@ def _strongest(passed):
             got = _fetched(info, credit, f)
         except Exception:  # noqa: BLE001  a file that will not load is skipped
             continue
-        score = focus.visual_score(got[0])
+        if border.framed(got[0]):
+            continue
+        # among photos of one person an official portrait stands before a candid that only scores a little higher: von der
+        # Leyen side on behind somebody's phone beat her portrait of 2020
+        score = focus.visual_score(got[0]) + (OFFICIAL_LEAD if OFFICIAL_PORTRAIT.search(f) else 0)
         if best is None or score > best_score + 0.05:
             best, best_score = got, score
     return best or (None, "", "")

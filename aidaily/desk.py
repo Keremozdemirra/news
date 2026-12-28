@@ -2121,7 +2121,7 @@ def swap_photo(post, path, chosen=None, more=None, refused=None):
         found = chosen or covers.cover_photo(ask, avoid={old})
     except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
         return no(f"the search failed: {str(e)[:120]}", True)
-    if not found or found[2] == old:
+    if not found or (found[2] == old and not chosen):
         return no("no other picture of its subject")
     ph, credit, file_, kind = found
     meta = photometa.build(file_, credit)
@@ -2169,7 +2169,7 @@ def swap_photo(post, path, chosen=None, more=None, refused=None):
 def redo_pictures():
     """Stored posts whose picture was found wrong after they were built: the pickers' rules only act on new picks.
     state/redo-pictures.json names each post and the Commons file that replaces its picture; the licence is read again, and the
-    card is drawn and audited as for any swap. What was sent to a channel stays as sent. A row goes when done, or after three
+    card is drawn and audited as for any swap. What was sent to a channel stays as sent. "again" draws the same file anew, for a file that is cut differently now. A row goes when done, or after three
     failures. Returns the posts redrawn."""
     from . import entities as E
     todo = STATE / "redo-pictures.json"
@@ -2177,7 +2177,7 @@ def redo_pictures():
     for pid, row in list(rows.items()):
         path = QUEUE / pid / "post.json"
         post = _load(path, {})
-        if not post or post.get("photo_file") == row["file"]:
+        if not post or (post.get("photo_file") == row["file"] and not row.get("again")):
             rows.pop(pid)
             continue
         if not (MEDIA / pid / "card.jpg").exists():

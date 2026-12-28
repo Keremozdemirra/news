@@ -96,5 +96,19 @@ class Redo(unittest.TestCase):
         self.assertEqual(self.redo(False, True)[2], {})
 
 
+
+
+class Old(unittest.TestCase):
+    def test_a_painting_from_before_1800_is_too_old(self):
+        info = {"extmetadata": {"DateTimeOriginal": {"value": "circa 1790"}}, "width": 3000, "height": 4000}
+        E.TRACE = []
+        self.addCleanup(setattr, E, "TRACE", None)
+        with mock.patch.object(E, "candidates", return_value=["Portrait of John Williams.jpg"]), \
+                mock.patch.object(E, "_commons_info", return_value=info), mock.patch.object(E, "photo_ok", return_value=(True, "c")), \
+                mock.patch.object(E, "derivative_blocked", return_value=False), mock.patch.object(E, "look_ahead"):
+            self.assertEqual(E.fresh_photo([("John Williams", True, None)], set())[2], "")
+        self.assertIn("too old", [why for _, _, why in E.TRACE])
+
+
 if __name__ == "__main__":
     unittest.main()
