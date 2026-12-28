@@ -198,5 +198,20 @@
    "refute": "Looked for a sentence in which Nadella states that AI will not leave people better off: both reports quote a question he asks himself and an ambition, no such statement.",
    "at": "2026-12-28T19:00:00+00:00"
   }
+ },
+ {
+  "id": "2026-12-18-0607-2",
+  "time": "2026-12-28T22:05:00+00:00",
+  "wrong": "The headline read \"Rayson Hi-Tech rises as much\": it stopped in the middle of the sentence and gave no figure.",
+  "right": "Rayson Hi-Tech jumps as much as 52% in Hong Kong debut.",
+  "checked": {
+   "sources": [
+    "https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
+    "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million"
+   ],
+   "latest": "CNA (Reuters), read on 28 Dec 2026: Rayson \"jumped 44 per cent in its Hong Kong market debut\" at the open and later rose further. The 52% intraday high is the South China Morning Post's, as quoted when the article was published; that page was not read again.",
+   "refute": "Looked in the CNA report for an intraday high above or below 52% that would contradict it: it gives the open, a later HK$319 and trading around HK$313 while the session was still running, no day high.",
+   "at": "2026-12-28T22:05:00+00:00"
+  }
  }
 ]

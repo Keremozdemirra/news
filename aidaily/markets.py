@@ -512,6 +512,11 @@ def fmt(key, v):
     return f"{v:.{nd}f}%" if unit == "%" else f"${v:,.{nd}f}" if unit.startswith("$") else f"{v:.{nd}f}"
 
 
+def after(unit):
+    """The unit as printed behind a value fmt() wrote: "/bbl" for "$/bbl", since the value already has its dollar sign."""
+    return "" if unit in ("", "%") else unit.removeprefix("$")
+
+
 def stat(m, key):
     """(label, last value, date, change, percent change, history) of a series, or None. Change is against the previous observation."""
     pts = (m or {}).get("series", {}).get(key)
@@ -632,7 +637,7 @@ def rows(m, keys=RAIL, today=None, fresh=False):
         if s:
             label, v, d, ch, pct, pts = s
             unit = SERIES[k][1]
-            out.append(dict(key=k, k=label, v=fmt(k, v), unit=unit if unit not in ("", "%") else "", chg=change_html(k, ch, pct), date=dlabel(k, d),
+            out.append(dict(key=k, k=label, v=fmt(k, v), unit=after(unit), chg=change_html(k, ch, pct), date=dlabel(k, d),
                             src=SOURCE_NAME[SERIES[k][3]], pts=pts, what=SERIES[k][4], d=ch))
     return out
 
@@ -815,7 +820,7 @@ def cards(m, keys=MARKET_CARDS):
         vs = f' <small class="vs">vs {date.fromisoformat(pts[-2][0]).strftime("%b")}</small>' if monthly and len(pts) > 1 and ch is not None else ""
         last90 = [x for _, x in pts[-(36 if monthly else 90):]]
         unit = SERIES[k][1]
-        out += (f'<article class="mcard" id="{k}"><h2>{E(label)}</h2><p class="mv"><b>{E(fmt(k, v))}</b>{f"<small>{E(unit)}</small>" if unit not in ("", "%") else ""} {change_html(k, ch, pct)}{vs}</p>'
+        out += (f'<article class="mcard" id="{k}"><h2>{E(label)}</h2><p class="mv"><b>{E(fmt(k, v))}</b>{f"<small>{E(after(unit))}</small>" if after(unit) else ""} {change_html(k, ch, pct)}{vs}</p>'
                 f'<div class="mch">{chart(pts, n=36, monthly=True) if monthly else chart(pts)}</div><p class="what">{E(SERIES[k][4])}</p>'
                 f'<p class="meta">Low {E(fmt(k, min(last90)))}, high {E(fmt(k, max(last90)))} over the last {len(last90)} {"monthly averages" if monthly else "weekly readings" if weekly else "readings"}. {E(dlabel(k, d)) if monthly else "As of " + dmy(d)}{", changes against the previous month" if monthly else ", change against the previous week" if weekly else ""}. {E(SOURCE_NAME[SERIES[k][3]])}.</p></article>')
     return f'<div class="mcards">{out}</div><p class="attr">{E(attribution(m, keys))}</p>' if out else ""
@@ -884,7 +889,7 @@ def context_for(p, m, base=""):
             return False
         label, v, d, ch, pct, pts = s
         unit = SERIES[key][1]
-        cells.append((label, fmt(key, v) + (f" {unit}" if unit not in ("", "%") else ""), f"{SOURCE_NAME[SERIES[key][3]]}, {dmy(d)}.", SRC_OF[SERIES[key][3]]))
+        cells.append((label, fmt(key, v) + after(unit), f"{SOURCE_NAME[SERIES[key][3]]}, {dmy(d)}.", SRC_OF[SERIES[key][3]]))
         return True
     if EURO.search(text):
         if m.get("dfr"):

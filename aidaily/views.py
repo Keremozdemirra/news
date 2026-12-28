@@ -233,9 +233,11 @@ def front(shown, cos, m, sport=()):
                  f'<span class="kick">{E(S.topic(lead))}</span><h2 class="h-xl">{E(lead["headlines"][0])}</h2>'
                  f'<p class="dek">{E(lead.get("dek", ""))}</p>{S.meta(S.row_time(lead), S.cover(lead))}{S.updated_line()}</div>'
                  f'{f"<div class=lp>{shot}{photo_cap(lead)}</div>" if shot else ""}</a>{also}</div>')
-    cells = "".join(f'<a class="story-link tcell" href="{S.href(p)}">{S.pic(p, thumb=True)}{photo_cap(p) if p.get("_thumb") else ""}'
-                    f'<span class="kick">{E(S.topic(p))}</span><h3 class="h-l">{E(p["headlines"][0])}</h3>'
-                    f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</a>' for p in tier)
+    # the words first and the picture under them, on rows the two cells share: a panel edge that cuts the tier then cuts
+    # pictures under their own headlines, never one beside the neighbour's (Putin beside Thailand's senators, 28 Dec 2026)
+    cells = "".join(f'<a class="story-link tcell" href="{S.href(p)}"><div><span class="kick">{E(S.topic(p))}</span><h3 class="h-l">{E(p["headlines"][0])}</h3>'
+                    f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</div>'
+                    f'<div>{S.pic(p, thumb=True)}{photo_cap(p) if p.get("_thumb") else ""}</div></a>' for p in tier)
     cells = f'<div class="tier">{cells}</div>' if cells else ""
     listed = f'<ol>{"".join(S.listing_row(p) for p in rows)}</ol>' if rows else ""
     inner = (f'<div class="topstories">{lead_html}{cells}{listed}'

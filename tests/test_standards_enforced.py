@@ -33,7 +33,11 @@ ENFORCED = {
         "test_photo_meta.Logos.test_a_logo_with_no_source_fails", "test_photo_meta.Logos.test_a_press_kit_source_passes",
         "test_photo_meta.Logos.test_public_domain_with_a_cc_by_licence_fails", "test_photo_meta.Logos.test_critical_stories_take_no_logo"],
     "Times are UTC.": ["test_review_site.Times.test_a_time_carries_its_date_unless_it_is_today"],
-    "The desk does not cover violence, abuse or deaths from accidents and disasters.": [
+    "A war, disaster, accident or political event is reported when four or more newsrooms carry it.": [
+        "test_public_events.Events.test_public_events_get_through_with_four_newsrooms"],
+    "That second exception never covers suicide, sexual or domestic violence, a crime against a private person or its trial, "
+    "or a child as the victim of a crime.": ["test_public_events.Events.test_what_stays_out"],
+    "The desk skips violence, abuse and death.": [
         "test_obituary.SkipTopic.test_violence_accidents_and_unnamed_deaths_stay_skipped",
         "test_accuracy.Buffett.test_the_same_words_about_an_unnamed_or_thinly_carried_death_stay_skipped"],
     "The death of a public figure is reported as news.": [
