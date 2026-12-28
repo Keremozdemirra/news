@@ -1,23 +1,5 @@
 {
  "cache": {
-  "ef136a32f35c04236702": {
-   "ok": false,
-   "why": "Generic night skyline of Seoul with Lotte World Tower; not tied to SK Telecom, KT or Kakao.",
-   "file": "Seoul Skyline Night 2018.jpg",
-   "at": "2026-12-14T07:51:53+00:00"
-  },
-  "b56da5c49b4441fb2253": {
-   "ok": false,
-   "why": "Generic Seoul skyline across a river; no company, product, or AI subject shown.",
-   "file": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
-   "at": "2026-12-14T07:52:00+00:00"
-  },
-  "f1647ade3265b8ad64b0": {
-   "ok": false,
-   "why": "New York Stock Exchange facade with flags; story is about Anthropic and NYC budget, generic stand-in.",
-   "file": "Wide-Angle New York Stock Exchange (51680640260).jpg",
-   "at": "2026-12-14T07:52:14+00:00"
-  },
   "58358f75a5af713e4866": {
    "ok": false,
    "why": "Black-and-white upward view of Wall Street buildings; generic skyscraper stand-in, not Anthropic or the city budget.",
@@ -8999,6 +8981,24 @@
    "why": "Microsoft's own campus building with the company sign, matching a story about Microsoft.",
    "file": "Building 92 of Microsoft Redmond Campus - panoramio.jpg",
    "at": "2026-12-28T07:55:09+00:00"
+  },
+  "c093dbe890337b3f7c22": {
+   "ok": true,
+   "why": "Sumitomo Mitsui Banking Corporation branch building with its SMBC signage in Japanese, the company's own premises.",
+   "file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+   "at": "2026-12-28T09:13:22+00:00"
+  },
+  "1ec0911cd1a9279c4ee4": {
+   "ok": true,
+   "why": "Woman in white shawl laying a floral wreath; file title identifies her as Sheikh Hasina.",
+   "file": "Sheikh Hasina Pays Respects To Bangabandhu Portrait 2015-03-07 (PID-0060372).jpg",
+   "at": "2026-12-28T09:13:44+00:00"
+  },
+  "dc35aaf009f5c225f60f": {
+   "ok": true,
+   "why": "Jack Leach (per file title) bowling mid-delivery in a cricket match; umpire behind, smaller.",
+   "file": "1 56 Jack Leach.jpg",
+   "at": "2026-12-28T09:14:24+00:00"
   }
  },
  "days": {
@@ -9093,7 +9093,7 @@
    "error": 0
   },
   "2026-12-28": {
-   "calls": 23,
+   "calls": 26,
    "refused": 11,
    "error": 0
   }

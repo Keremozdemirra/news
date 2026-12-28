@@ -1,23 +1,8 @@
 {
- "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
-  "at": "2026-12-27T08:57:10+00:00",
-  "n": 2,
-  "why": "repeats recent headline R15"
- },
  "https://www.straitstimes.com/asia/australianz/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers": {
   "at": "2026-12-27T14:31:36+00:00",
   "n": 2,
   "why": "repeats recent headline R9"
- },
- "https://www.scmp.com/opinion/world-opinion/article/3379021/chinese-car-ban-us-protectionism-disguised-national-security": {
-  "at": "2026-12-27T08:57:10+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern": {
-  "at": "2026-12-27T08:57:43+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video": {
   "at": "2026-12-27T09:17:36+00:00",
@@ -180,9 +165,9 @@
   "why": "does not fit its slot"
  },
  "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips": {
-  "at": "2026-12-28T07:55:14+00:00",
-  "n": 5,
-  "why": "repeats recent headline R1"
+  "at": "2026-12-28T09:13:46+00:00",
+  "n": 6,
+  "why": "repeats recent headline R2"
  },
  "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss": {
   "at": "2026-12-28T07:55:14+00:00",
@@ -191,6 +176,11 @@
  },
  "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": {
   "at": "2026-12-28T08:38:08+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026": {
+  "at": "2026-12-28T09:14:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

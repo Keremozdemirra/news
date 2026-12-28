@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-28-0913-1",
+ "batch": "2026-12-28-0913",
+ "n": 1,
+ "created": "2026-12-28T09:14:01+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+   "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Suikotei",
+    "licence": "CC BY 4.0",
+    "file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sumitomo_Mitsui_Banking_Corporation_Nishinomiya_Branch_%26_Koto_Branch.jpg",
+    "title": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sumitomo Mitsui set to buy controlling stake in India's Yes Bank\n\nYes Bank · Business\n\nThe Japanese bank would make the biggest purchase of a foreign lender by any Japanese financial firm, and it may invest more, Yes Bank said Monday.\n\nReported by The Straits Times; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-28-0913-1\n\nSend this on if you bank with Yes Bank or hold its shares.\n\n#yesbank #sumitomomitsui #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+  "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports"
+ ],
+ "headlines": [
+  "Sumitomo Mitsui set to buy controlling stake in India's Yes Bank"
+ ],
+ "cover": "Sumitomo Mitsui set to buy Yes Bank controlling stake",
+ "share_for": "if you bank with Yes Bank or hold its shares",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+ "score": 9.617,
+ "figure": "",
+ "company": "Yes Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Sumitomo Mitsui",
+  "Yes Bank"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Japanese bank would make the biggest purchase of a foreign lender by any Japanese financial firm, and it may invest more, Yes Bank said Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "803576706f17",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-28T05:21:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-28T08:52:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
+  "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sumitomo_Mitsui_Banking_Corporation_Nishinomiya_Branch_%26_Koto_Branch.jpg",
+  "title": "Sumitomo Mitsui Banking Corporation Nishinomiya Branch & Koto Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-28T09:14:01+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

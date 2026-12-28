@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T09:19:02+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T09:52:24+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T09:52:49+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T09:12:59+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T09:14:18+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "headline": "Oil holds above $90",
-   "claim": "H",
-   "text": "Oil holds above $90",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T15:57:43+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion bid from Altria, Japan Tobacco",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs $38.5 billion bid from Altria, Japan Tobacco",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T15:57:43+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-   "headline": "MUFG aims to lift Japan brokerage revenue by more than 40% in three years",
-   "claim": "H",
-   "text": "MUFG aims to lift Japan brokerage revenue by more than 40% in three years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T15:57:43+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
    "headline": "MUFG brokerage aims to lift Japan revenue more than 40% in three years",
@@ -3756,6 +3732,32 @@
    "text": "Philippine central bank weighs ending bond-loss relief for banks",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T08:37:56+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "headline": "Prysmian buys TKH Group's optical fibre business for $240 million",
+   "claim": "C",
+   "text": "Prysmian buys TKH optical fibre unit for $240 million",
+   "why": "source says pending acquisition; cover says completed purchase",
+   "verdict": "cover dropped",
+   "at": "2026-12-28T09:12:59+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+   "headline": "Prysmian buys TKH Group's optical fibre business for $240 million",
+   "claim": "H",
+   "text": "Prysmian buys TKH Group's optical fibre business for $240 million",
+   "why": "source says 'to acquire' (pending); headline says 'buys' (completed)",
+   "at": "2026-12-28T09:12:59+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
+   "headline": "Sumitomo Mitsui set to buy controlling stake in India's Yes Bank",
+   "claim": "H",
+   "text": "The Japanese bank would make the biggest purchase of a foreign lender by any Japanese financial firm, and it may invest more, Yes Bank said Monday.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T09:12:59+00:00"
   }
  ]
 }
