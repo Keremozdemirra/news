@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T16:23:26+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T16:52:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T16:53:54+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T15:03:24+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T15:05:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
-   "headline": "Ukrainian rights leader says Christmas ceasefire shows no sign of peace",
-   "claim": "H",
-   "text": "Ukrainian rights leader says Christmas ceasefire shows no sign of peace",
-   "why": "Source says 'no sign of lasting peace'; headline drops 'lasting'",
-   "at": "2026-12-24T21:13:09+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
-   "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "claim": "H",
-   "text": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T21:13:09+00:00"
-  },
   {
    "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
    "headline": "KPMG's global leadership approves a bailout of its Australian business",
@@ -3757,6 +3741,23 @@
    "text": "Record stock rally and oil disruptions shaped 2026 for investors",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-28T14:27:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
+   "headline": "Wolfe Research names Disney and GM",
+   "claim": "H",
+   "text": "Wolfe Research names Disney and GM",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T15:03:24+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+   "headline": "Tata Trusts get January 15 deadline to end feud",
+   "claim": "H",
+   "text": "The deadline to end the trusts' feud leaves Tata Sons unsure about its AGM, Chandrasekaran's term and an IPO.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-28T15:03:24+00:00"
   }
  ]
 }

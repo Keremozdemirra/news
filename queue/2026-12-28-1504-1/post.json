@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-28-1504-1",
+ "batch": "2026-12-28-1504",
+ "n": 1,
+ "created": "2026-12-28T15:05:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cuba cuts diplomatic ties with the US after airstrike on Havana\n\nMiguel Díaz-Canel · World\n\nCuban President Miguel Díaz-Canel says Cuba's military is ready to defend the country after Monday's US airstrikes on Havana. Díaz-Canel wrote on X on Monday that the attack was limited and completely unjustified.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-28-1504-1\n\n#diazcanel #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+  "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+ ],
+ "headlines": [
+  "Cuba cuts diplomatic ties with the US after airstrike on Havana"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.133,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Miguel Díaz-Canel",
+ "person_role": "Cuban president, head of state of Cuba",
+ "image_query": "Havana skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Cuban President Miguel Díaz-Canel says Cuba's military is ready to defend the country after Monday's US airstrikes on Havana.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cuba's government is ending diplomatic relations with the US after President Donald Trump's administration bombed a naval yard in Havana. The US government said the yard produced and stockpiled drones that posed a military threat. Díaz-Canel wrote on X on Monday that the attack was limited and completely unjustified.",
+ "supported": "25ee82c0b824",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T14:23:40+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-28T14:47:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+  "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-28T15:05:06+00:00",
+ "story": ""
+}
