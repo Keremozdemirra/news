@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-25T15:13:21+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-25T15:53:13+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-25T15:54:57+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T13:53:18+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-28T13:53:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
-   "headline": "Broncos LB Alex Singleton out until playoffs after ankle surgery, per report",
-   "claim": "H",
-   "text": "Broncos LB Alex Singleton out until playoffs after ankle surgery, per report",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T20:34:08+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
-   "headline": "Matviichuk says two-day Christmas ceasefire offers no sign of lasting peace",
-   "claim": "H",
-   "text": "Matviichuk says two-day Christmas ceasefire offers no sign of lasting peace",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-24T21:08:26+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-imperial-brands-provisionally-backs-altria-japan-tobacco-takeover-bid/",
    "headline": "Imperial Brands provisionally backs $38.5 billion Altria, Japan Tobacco bid",
@@ -3757,6 +3741,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-28T12:44:04+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+   "headline": "US equity futures slip on worries about geopolitical tensions",
+   "claim": "H",
+   "text": "US equity futures slip on worries about geopolitical tensions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T13:53:18+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "headline": "Record stock rally tests investor risk appetite in 2026",
+   "claim": "H",
+   "text": "Record stock rally tests investor risk appetite in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-28T13:53:18+00:00"
   }
  ]
 }
