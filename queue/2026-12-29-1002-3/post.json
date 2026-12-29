@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-29-1002-3",
+ "batch": "2026-12-29-1002",
+ "n": 3,
+ "created": "2026-12-29T10:02:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI adds live iPhone and iPad app previews to Codex Cloud\n\nOpenAI · AI\n\nUsers on ChatGPT Plus, Pro and Business can test apps in a browser without any Xcode setup. Installing an app still requires a Mac with Xcode.\n\nReported by The Decoder; 9to5Mac.\nFull article and sources: boardread.news/s/2026-12-29-1002-3\n\nSend this on if you build iPhone apps or use ChatGPT.\n\n#openai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+ ],
+ "links": [
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+  "https://www.techmeme.com/261228/p20#a261228p20"
+ ],
+ "headlines": [
+  "OpenAI adds live iPhone and iPad app previews to Codex Cloud"
+ ],
+ "share_for": "if you build iPhone apps or use ChatGPT",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.105,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "OpenAI",
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Users on ChatGPT Plus, Pro and Business can test apps in a browser without any Xcode setup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Interactive previews work on desktop and iPhone. Android and Apple Watch apps get no preview in Codex Cloud. Installing an app still requires a Mac with Xcode.",
+ "supported": "e23685e5f886",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "9to5Mac"
+ ],
+ "coverage": [
+  [
+   "9to5Mac",
+   "2026-12-28T19:05:20+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-29T09:35:14+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T10:02:58+00:00",
+ "story": ""
+}

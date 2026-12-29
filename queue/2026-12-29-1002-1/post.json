@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-29-1002-1",
+ "batch": "2026-12-29-1002",
+ "n": 1,
+ "created": "2026-12-29T10:02:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New Polymarket accounts bet on US Cuba attack hours before it\n\nPolymarket · Business\n\nAn analyst says the accounts then withdrew profits \"into the wind\", which has raised suspicion of insider trading. Missiles struck Cuba only hours after the new accounts placed their wagers on Polymarket.\n\nReported by NPR.\nFull article and sources: boardread.news/s/2026-12-29-1002-1\n\nSend this on if you trade on prediction markets.\n\n#polymarket #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+ ],
+ "headlines": [
+  "New Polymarket accounts bet on US Cuba attack hours before it"
+ ],
+ "share_for": "if you trade on prediction markets",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.458,
+ "figure": "",
+ "company": "Polymarket",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Polymarket"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "An analyst says the accounts then withdrew profits \"into the wind\", which has raised suspicion of insider trading.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Missiles struck Cuba only hours after the new accounts placed their wagers on Polymarket.",
+ "supported": "0c0b2c6acb43",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-29T09:43:37+00:00"
+  ]
+ ],
+ "weight": 8,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T10:02:35+00:00",
+ "story": ""
+}

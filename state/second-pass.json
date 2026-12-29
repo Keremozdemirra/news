@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T14:19:10+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T14:47:04+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,36 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T10:00:20+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-   "headline": "Rams face Seattle on Christmas Day with NFC wildcard hopes at stake",
-   "claim": "C",
-   "text": "Rams face Seattle with NFC wildcard spot at stake",
-   "why": "says the wildcard spot is at stake; headline says hopes",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T11:03:47+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/jensen-huang",
-   "headline": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia",
-   "claim": "C",
-   "text": "Huang affairs reports revive key-man risk at Nvidia",
-   "why": "Drops 'more' from the headline; sources say 'more' affairs",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T11:38:29+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
-   "headline": "North Koreans flee to South Korea by the shortest route despite crackdown",
-   "claim": "C",
-   "text": "North Koreans flee to South Korea by shortest route",
-   "why": "Drops 'despite crackdown', a qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T11:38:29+00:00"
-  },
   {
    "url": "https://www.businessinsider.com/jensen-huang",
    "headline": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia",
@@ -3761,6 +3734,33 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T09:28:32+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
+   "headline": "Kingdom Holding sells $2 billion of stocks including Citi, Meta and Uber",
+   "claim": "C",
+   "text": "Kingdom Holding sells $2 billion of global stocks",
+   "why": "adds 'global', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T10:00:20+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "headline": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+   "claim": "C",
+   "text": "OpenAI adds iPhone and iPad app previews to Codex",
+   "why": "drops 'live' and 'Cloud' from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T10:00:20+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+   "headline": "New Polymarket accounts bet on US Cuba attack hours before it",
+   "claim": "C",
+   "text": "Polymarket accounts bet on Cuba attack hours before",
+   "why": "drops 'New' qualifier from the accounts",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T10:00:20+00:00"
   }
  ]
 }

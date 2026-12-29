@@ -24,11 +24,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video": {
-  "at": "2026-12-28T09:47:23+00:00",
-  "n": 7,
-  "why": "repeats recent headline R3"
- },
  "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
   "at": "2026-12-29T08:17:36+00:00",
   "n": 5,
@@ -418,5 +413,15 @@
   "at": "2026-12-29T09:30:23+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
+  "at": "2026-12-29T10:01:51+00:00",
+  "n": 4,
+  "why": "repeats recent headline R45"
+ },
+ "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change": {
+  "at": "2026-12-29T10:01:51+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

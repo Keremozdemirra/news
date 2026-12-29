@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-29-1002-2",
+ "batch": "2026-12-29-1002",
+ "n": 2,
+ "created": "2026-12-29T10:02:47+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kingdom Holding sells $2 billion of stocks including Citi, Meta and Uber\n\nKingdom Holding · Markets\n\nSaudi Prince Alwaleed bin Talal's company trimmed its stakes in global firms to bring in the money. Kingdom Holding is changing the makeup of its portfolio while the Gulf nation pushes for more investment at home.\n\nReported by The National; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1002-2\n\n#kingdom #citi #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+  "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/"
+ ],
+ "headlines": [
+  "Kingdom Holding sells $2 billion of stocks including Citi, Meta and Uber"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.377,
+ "figure": "$2 billion",
+ "company": "Kingdom Holding",
+ "ticker": null,
+ "person": "",
+ "person_role": "Saudi prince, Kingdom Holding chairman",
+ "image_query": "Kingdom Centre Riyadh",
+ "orgs": [
+  "Kingdom Holding",
+  "Citi",
+  "Meta"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Saudi Prince Alwaleed bin Talal's company trimmed its stakes in global firms to bring in the money.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kingdom Holding is changing the makeup of its portfolio while the Gulf nation pushes for more investment at home.",
+ "supported": "756eedea417c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The National",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T05:24:21+00:00"
+  ],
+  [
+   "The National",
+   "2026-12-29T09:25:08+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$2 billion",
+    "quote": "Kingdom Holding sells $2 billion in global stocks including Citi …",
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Kingdom Holding sells $2 billion of stocks including Citi, Meta and Uber",
+  "figure": "$2 billion",
+  "rows": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
+    "span": "Kingdom Holding sells $2 billion in global stocks including Citi",
+    "figure": "$2 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+    "span": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta.",
+    "figure": "$2 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
+  "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T10:02:47+00:00",
+ "story": ""
+}

@@ -1,17 +1,5 @@
 {
  "cache": {
-  "28609d864100672b08ac": {
-   "ok": true,
-   "why": "Portrait of the story's named subject per file title, a man in suit before a flag.",
-   "file": "Vladimir Putin 17-11-2021 (cropped).jpg",
-   "at": "2026-12-14T19:23:20+00:00"
-  },
-  "0e49b00ce1311c152e1b": {
-   "ok": true,
-   "why": "TikTok headquarters building with visible TikTok signage, matching the story's named partner company.",
-   "file": "TikTok Headquarters.jpg",
-   "at": "2026-12-14T19:23:48+00:00"
-  },
   "f4fddebe85c591df364c": {
    "ok": false,
    "why": "Generic Apple MacBook Pro keyboard, a stand-in that shows nothing from OpenAI or ChatGPT.",
@@ -8999,6 +8987,18 @@
    "why": "Portrait of a man in black hat and suit; file title identifies him as Salva Kiir, the story's subject.",
    "file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
    "at": "2026-12-29T09:29:33+00:00"
+  },
+  "2a90c26a4763a8d6bc7e": {
+   "ok": false,
+   "why": "Cell tower antennas on a pole; generic stand-in, unrelated to OpenAI, Codex or Apple.",
+   "file": "Softbank-mobile-phone-base-station-Ingress 04.jpg",
+   "at": "2026-12-29T10:01:32+00:00"
+  },
+  "b50ad4c269ffd3f7f27b": {
+   "ok": false,
+   "why": "Blurred edge-on view of three iPhone backs; generic, not showing Codex, OpenAI, or app previews.",
+   "file": "IPhone 6s, iPhone 8 plus and iPhone X.jpg",
+   "at": "2026-12-29T10:01:45+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 57,
-   "refused": 39,
+   "calls": 59,
+   "refused": 41,
    "error": 1
   }
  }
