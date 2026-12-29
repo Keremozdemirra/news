@@ -38,9 +38,9 @@ class Eye(unittest.TestCase):
     def test_a_yes_passes(self):
         self.assertEqual(photoeye.refuses(FIX, "Mine.jpg", STORY, runner=says(True)), "")
 
-    def test_a_look_that_fails_keeps_the_photo_and_is_asked_again(self):
+    def test_a_look_that_fails_refuses_this_time_and_is_asked_again(self):
         broken = mock.Mock(return_value=SimpleNamespace(returncode=1, stdout="", stderr="x"))
-        self.assertEqual(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=broken), "")
+        self.assertEqual(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=broken), photoeye.UNSEEN)
         self.assertTrue(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=says(False)))
 
     def test_off_without_the_environment(self):

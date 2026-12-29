@@ -2455,6 +2455,11 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                     not recognisable(f, f"{desc} {raw_cats}".replace("|", " | "), text, mode, allow, teams):
                 _skip("a building nobody would recognise", f, text)
                 continue
+            # a building as it is now: not a building site, not undated, not as it stood decades ago
+            if not is_person and BUILDING.search(f) and (re.search(r"(?i)\bunder construction\b|\bconstruction site\b", f"{f} {desc} {raw_cats}")
+                                                        or not year or int(year.group(1)) < datetime.now().year - 20):
+                _skip("a building site, or a building as it was long ago", f, text)
+                continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.

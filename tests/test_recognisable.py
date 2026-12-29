@@ -2,7 +2,7 @@
 import unittest
 from unittest import mock
 
-from aidaily import entities as E, templates as T
+from aidaily import entities as E, homeland, photoeye, templates as T
 
 
 class Buildings(unittest.TestCase):
@@ -38,6 +38,22 @@ class Buildings(unittest.TestCase):
         self.assertFalse(T.about(("Bondi", True, None), story))
         self.assertTrue(T.about(("Neymar", True, "footballer"), story))
         self.assertTrue(T.about(("Pam Bondi", True, None), story))
+
+
+class Facts(unittest.TestCase):
+    def test_a_point_in_another_country_is_refused(self):
+        info = {"extmetadata": {"GPSLatitude": {"value": "24.07"}, "GPSLongitude": {"value": "89.05"}}}
+        story = {"headline": "Nigeria's national grid collapses", "dek": "Output fell in Lagos and Abuja"}
+        with mock.patch.object(E, "_commons_info", return_value=info), \
+                mock.patch.object(homeland, "point_country", return_value={"bangladesh"}):
+            self.assertTrue(photoeye.facts("Cooling Tower of Rooppur.jpg", story))
+        with mock.patch.object(E, "_commons_info", return_value=info), \
+                mock.patch.object(homeland, "point_country", return_value={"nigeria"}):
+            self.assertEqual(photoeye.facts("Cooling Tower.jpg", story), "")
+
+    def test_the_storys_own_person_is_not_judged_by_the_place(self):
+        with mock.patch.object(E, "_commons_info", side_effect=AssertionError("not read")):
+            self.assertEqual(photoeye.facts("Kim Jong Un in Vladivostok.jpg", {"person": "Kim Jong Un"}), "")
 
 
 if __name__ == "__main__":
