@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-29-0519-3",
+ "batch": "2026-12-29-0519",
+ "n": 3,
+ "created": "2026-12-29T05:19:29+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's regional output rises 4.4% in 2025, led by manufacturing\n\nThe Ministry of Data and Statistics released the figures on Tuesday. Nominal GRDP for the country totaled 2,680 trillion won, about $2 trillion, last year.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-29-0519-3\n\nSend this on if you track South Korea's economy.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10982939"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10982939"
+ ],
+ "headlines": [
+  "South Korea's regional output rises 4.4% in 2025, led by manufacturing"
+ ],
+ "share_for": "if you track South Korea's economy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "4.4%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Ministry of Data and Statistics"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Ministry of Data and Statistics measured the 4.4% gain against a year earlier, with the service sector contributing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Ministry of Data and Statistics released the figures on Tuesday. Nominal GRDP for the country totaled 2,680 trillion won, about $2 trillion, last year. That total grew by 112 trillion won from the previous year. Adjusted for prices, GRDP expanded 1.1 percent, with manufacturing, health and financial services pushing it up.",
+ "supported": "f2c90db8ca08",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-29T13:10:43+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "4.4%",
+    "quote": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10982939",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "4.4%",
+    "quote": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10982939",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 132,
+    "s": "$2 trillion",
+    "quote": "Total nominal GRDP came to 2 …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10982939",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 175,
+    "s": "112 trillion",
+    "quote": "… up 112 trillion won from the previous year …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10982939",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 251,
+    "s": "1.1 percent",
+    "quote": "… GRDP grew 1.1 percent …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10982939",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10982939"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T05:19:29+00:00",
+ "story": ""
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-29-0519-2",
+ "batch": "2026-12-29-0519",
+ "n": 2,
+ "created": "2026-12-29T05:19:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's Anwar drops Zahid as deputy PM, offers him a lesser post\n\nMalaysian Prime Minister Anwar Ibrahim offered Ahmad Zahid Hamidi a new cabinet post and ruled out reinstating him as deputy. Zahid, who leads Umno and chairs Barisan Nasional, set off that turmoil last week by announcing that both groups had withdrawn their support.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-0519-2\n\nSend this on if you do business in Malaysia.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt"
+ ],
+ "links": [
+  "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
+  "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role"
+ ],
+ "headlines": [
+  "Malaysia's Anwar drops Zahid as deputy PM, offers him a lesser post"
+ ],
+ "cover": "Anwar drops Zahid as deputy PM, offers lesser post",
+ "share_for": "if you do business in Malaysia",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.046,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian politician, Umno president, Barisan Nasional chairman",
+ "image_query": "",
+ "orgs": [
+  "Umno",
+  "Barisan Nasional"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Malaysian Prime Minister Anwar Ibrahim offered Ahmad Zahid Hamidi a new cabinet post and ruled out reinstating him as deputy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The reshuffle is meant to steady the government after a week of political turmoil. Zahid, who leads Umno and chairs Barisan Nasional, set off that turmoil last week by announcing that both groups had withdrawn their support. Analysts interpret the offer as an effort to extinguish the remaining rebellion.",
+ "supported": "7fa7508fb6cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-29T02:57:50+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-29T04:31:12+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
+  "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T05:19:26+00:00",
+ "story": ""
+}

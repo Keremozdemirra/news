@@ -2278,6 +2278,71 @@
 "File:Guy Lombardo Billboard 2.jpg",
 "File:Harry James Billboard 5.jpg"
 ]
+],
+"50 humanoid robot filetype:bitmap": [
+"2026-12-29",
+[
+"File:Ameca Generation 1.jpg",
+"File:Halodi Robotics' Perception Engineer With a Humanoid Collaborative Robot.jpg",
+"File:Humanoid Robot.webp",
+"File:Humanoider-Roboter-DASA.JPG",
+"File:TOCABI black 3200px.jpg",
+"File:Humanoid robot at Science Square Tsukuba 4.jpg",
+"File:3d-printed-humanoid-robot-manav-mumbai-techfest-2015.jpg",
+"File:Humanoid robot at Science Square Tsukuba.jpg",
+"File:Humanoid robot at Science Square Tsukuba 2.jpg",
+"File:Humanoid robot at Science Square Tsukuba 3.jpg",
+"File:REEM-A humanoid robot.jpg",
+"File:Virginia Tech's CHARLI humanoid robot on display at AAAI 2010.jpg",
+"File:Roboy Junior with the team.gif",
+"File:Cronos humanoid robot.jpg",
+"File:Humanoid robot boxing exhibition.png",
+"File:UBTECH Alpha 1PRO Humanoid Robot - hack4no 2016.jpg",
+"File:REEM-B humanoid robot.jpg",
+"File:AIX 2023, Hamburg (PEW37963).jpg",
+"File:Humanoid biped robot developed by me.jpg",
+"File:Humanoid robot is being programmed.jpg",
+"File:Humanoid Robot at International Exhibitions.jpg",
+"File:Cognitive Service Robot Cosero.jpg",
+"File:Mobile Manipulation Robot Momaro.jpg",
+"File:SARCOS humanoid.jpg",
+"File:Robots in Robot Dream Exhibition Hong Kong.JPG",
+"File:Robot FLASH.jpg",
+"File:Auto 2026, Zurich (20261104-P1109490).jpg",
+"File:JAC, Auto 2026, Zurich (20261104-P1099160).jpg",
+"File:Роботска рака (2).jpg",
+"File:Team ViGIR Robot Florian DARPA Robotics Challenge 2015.jpg",
+"File:Роботска рака (3).jpg",
+"File:Latest Tesla Optimus Humanoid Robot.jpg",
+"File:Роботска рака (4).jpg",
+"File:Humanoid Robot (2) ITB 2017.JPG",
+"File:EZ-Robot Humanoid software.jpg",
+"File:JAC, Auto 2026, Zurich (20261104-P1099158).jpg",
+"File:JAC, Auto 2026, Zurich (20261104-P1099165).jpg",
+"File:Robot in Technex'17.jpg",
+"File:Sophia humanoid robot - Word Investment Forum 2018 (44775984264).jpg",
+"File:Team ViGIR Robot Florian DARPA Robotics Challenge 2015 2.jpg",
+"File:George (robot).jpg",
+"File:We Welcome Our Humanoid Robot (8681665751).jpg",
+"File:Open-Source 3D printed Poppy humanoid robot (sit).jpg",
+"File:Open-Source 3D printed Poppy humanoid robot (knee).jpg",
+"File:Open-Source 3D printed Poppy humanoid robot (head).jpg",
+"File:Sophia humanoid robot - Word Investment Forum 2018 (45450218992).jpg",
+"File:Pepper humanoid robot - Japan - August 2014 .jpg",
+"File:Sophia humanoid robot - Word Investment Forum 2018 (44775983214).jpg",
+"File:Sophia humanoid robot - Word Investment Forum 2018 (45450217992).jpg",
+"File:Sophia humanoid robot - Word Investment Forum 2018 (45450227232).jpg"
+]
+],
+"50 intitle:\"Ministry of Data and Statistics\" filetype:bitmap": [
+"2026-12-29",
+[]
+],
+"50 intitle:\"colby donovan\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Odin Thiago Holm, Nicolas-Gerrit Kühn, and Colby Donovan.jpg"
+]
 ]
 },
 "found": {
@@ -2378,6 +2443,11 @@
 ],
 "person miguel diaz canel cuban president head of state of cuba": [
 "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
+],
+"thing humanoid robot object": [
+"Humanoid robot at Science Square Tsukuba 4.jpg",
+"Humanoid robot at Science Square Tsukuba 3.jpg",
+"UBTECH Alpha 1PRO Humanoid Robot - hack4no 2016.jpg"
 ]
 },
 "tries": {
@@ -2522,8 +2592,8 @@
 "2026-12-29T04:46:27+00:00"
 ],
 "2026-12-29-0416-1": [
-1,
-"2026-12-29T04:16:30+00:00"
+2,
+"2026-12-29T05:20:14+00:00"
 ],
 "2026-12-28-0413-1": [
 1,
@@ -2540,6 +2610,26 @@
 "2026-12-28-1133-1": [
 1,
 "2026-12-29T04:46:27+00:00"
+],
+"2026-12-29-0519-1": [
+1,
+"2026-12-29T05:20:14+00:00"
+],
+"2026-12-26-1738-1": [
+1,
+"2026-12-29T05:20:14+00:00"
+],
+"2026-12-27-1102-1": [
+1,
+"2026-12-29T05:20:14+00:00"
+],
+"2026-12-27-0303-2": [
+1,
+"2026-12-29T05:20:14+00:00"
+],
+"2026-12-26-1849-1": [
+1,
+"2026-12-29T05:20:14+00:00"
 ]
 }
 }
