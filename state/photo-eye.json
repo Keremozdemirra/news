@@ -1,11 +1,5 @@
 {
  "cache": {
-  "eff19fe5683537f5b507": {
-   "ok": true,
-   "why": "Close-up portrait of an older man in a trench coat and tie, file titled as Paul Martin.",
-   "file": "Paul Martin in 2011 crop.jpg",
-   "at": "2026-12-14T22:03:39+00:00"
-  },
   "fccaa366b08ca439e86c": {
    "ok": false,
    "why": "Laurier Monument statue and Parliament Hill building, not Martin; plants dominate foreground, statue small",
@@ -8999,6 +8993,12 @@
    "why": "Old black-and-white archive photo of Havana harbor sailing ships, on current news about US strikes.",
    "file": "Havana -- Harbor LOC 15370528247.jpg",
    "at": "2026-12-29T14:10:17+00:00"
+  },
+  "20a8e8ea8e8aafaa76b1": {
+   "ok": true,
+   "why": "Close portrait of a smiling man in a black hoodie, filed as Jahmyr Gibbs, the story's named player.",
+   "file": "JahmyrGibbs (cropped).jpg",
+   "at": "2026-12-29T14:49:45+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 86,
+   "calls": 87,
    "refused": 59,
    "error": 1
   }

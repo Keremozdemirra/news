@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-29-1449-1",
+ "batch": "2026-12-29-1449",
+ "n": 1,
+ "created": "2026-12-29T14:50:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "JahmyrGibbs (cropped).jpg",
+   "credit": "Photo: Ck18102006, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ck18102006",
+    "licence": "CC0",
+    "file": "JahmyrGibbs (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JahmyrGibbs_%28cropped%29.jpg",
+    "title": "JahmyrGibbs (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lions beat Giants 17-10 behind two Jahmyr Gibbs touchdowns\n\nDetroit Lions, Jahmyr Gibbs · Sport\n\nDetroit won 17-10 at home on Monday night for its fourth straight victory, and Jahmyr Gibbs ran for 94 yards. The Lions face the Bears on Sunday with first place in the NFC North at stake.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-29-1449-1\n\nSend this on if you follow the Lions or the Giants.\n\n#detroitlions #jahmyrgibbs #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/"
+ ],
+ "links": [
+  "https://www.cbssports.com/",
+  "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football"
+ ],
+ "headlines": [
+  "Lions beat Giants 17-10 behind two Jahmyr Gibbs touchdowns"
+ ],
+ "share_for": "if you follow the Lions or the Giants",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "JahmyrGibbs (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "JahmyrGibbs (cropped).jpg",
+ "score": 7.895,
+ "figure": "17-10",
+ "company": "Detroit Lions",
+ "ticker": null,
+ "person": "Jahmyr Gibbs",
+ "person_role": "American football running back, Detroit Lions",
+ "image_query": "Ford Field",
+ "orgs": [],
+ "venue": "Ford Field",
+ "logo_names": [],
+ "dek": "Detroit won 17-10 at home on Monday night for its fourth straight victory, and Jahmyr Gibbs ran for 94 yards.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Giants still lead their division, but only by one game over Washington. The Lions face the Bears on Sunday with first place in the NFC North at stake.",
+ "supported": "d3c805ef94fc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-29T04:43:08+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-29T13:03:02+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "17",
+    "quote": "Detroit win 17-10 at home for fourth straight victory Lions face Bears …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "17",
+    "quote": "Detroit win 17-10 at home for fourth straight victory Lions face Bears …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "94",
+    "quote": "… over Washington Jahmyr Gibbs ran for 94 yards and scored two touchdowns, …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cbssports.com/",
+  "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football"
+ ],
+ "credit": "Photo: Ck18102006, CC0, via Wikimedia Commons",
+ "credit_file": "JahmyrGibbs (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ck18102006",
+  "licence": "CC0",
+  "file": "JahmyrGibbs (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:JahmyrGibbs_%28cropped%29.jpg",
+  "title": "JahmyrGibbs (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T14:50:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

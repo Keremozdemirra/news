@@ -39,20 +39,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data": {
-  "at": "2026-12-28T14:27:13+00:00",
-  "n": 2,
-  "why": "repeats recent headline R46"
- },
  "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike": {
   "at": "2026-12-28T15:04:46+00:00",
   "n": 3,
   "why": "repeats recent headline R47"
- },
- "https://www.channelnewsasia.com/asia/cuba-us-strikes-airspace-bans-safety-concerns-6739671": {
-  "at": "2026-12-28T14:27:13+00:00",
-  "n": 1,
-  "why": "repeats recent headline R11"
  },
  "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss": {
   "at": "2026-12-28T15:04:46+00:00",
@@ -340,9 +330,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": {
-  "at": "2026-12-29T07:47:16+00:00",
+  "at": "2026-12-29T14:48:29+00:00",
   "n": 3,
-  "why": "repeats recent headline R36"
+  "why": "repeats recent headline R59"
  },
  "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-29T09:30:23+00:00",
@@ -398,5 +388,25 @@
   "at": "2026-12-29T14:12:53+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba": {
+  "at": "2026-12-29T14:48:29+00:00",
+  "n": 2,
+  "why": "repeats recent headline R55"
+ },
+ "http://www.africanews.com/2026/12/29/trump-warns-of-further-action-against-cuba-as-new-yorkers-protest-us-strikes/": {
+  "at": "2026-12-29T14:48:29+00:00",
+  "n": 2,
+  "why": "repeats recent headline R59"
+ },
+ "http://www.africanews.com/2026/12/29/shocking-somalis-fear-impact-of-us-ban-on-cash-transfers/": {
+  "at": "2026-12-29T14:48:29+00:00",
+  "n": 1,
+  "why": "repeats recent headline R77"
+ },
+ "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing": {
+  "at": "2026-12-29T14:49:48+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
