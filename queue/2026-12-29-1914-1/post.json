@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-29-1914-1",
+ "batch": "2026-12-29-1914",
+ "n": 1,
+ "created": "2026-12-29T19:15:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "credit": "Photo: Bruno Sanchez-Andrade Nuño from Washington, DC, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+    "licence": "CC BY 2.0",
+    "file": "Entrance to SpaceX headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+    "title": "Entrance to SpaceX headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpaceX seeks FCC approval for 605-satellite Lunarlink moon network\n\nSpaceX · Tech\n\nSpaceX filed after the company changed its priority from Mars to a self-growing city on the moon.\n\nReported by The Globe and Mail; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1914-1\n\nSend this on if you work in space or satellite communications.\n\n#spacex #fcc #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+  "https://www.techmeme.com/261229/p14#a261229p14",
+  "https://www.theglobeandmail.com/business/article-spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon/"
+ ],
+ "headlines": [
+  "SpaceX seeks FCC approval for 605-satellite Lunarlink moon network"
+ ],
+ "cover": "SpaceX asks FCC for 605-satellite moon network",
+ "share_for": "if you work in space or satellite communications",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Entrance to SpaceX headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Entrance to SpaceX headquarters.jpg",
+ "score": 9.056,
+ "figure": "605",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Starlink satellite",
+ "orgs": [
+  "SpaceX",
+  "FCC"
+ ],
+ "venue": "Federal Communications Commission",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "SpaceX filed after the company changed its priority from Mars to a self-growing city on the moon.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "07d35d7d9d42",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T16:51:30+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-29T18:29:43+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "605",
+    "quote": "… FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services …",
+    "outlet": "Bloomberg",
+    "url": "https://www.techmeme.com/261229/p14#a261229p14",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon/",
+  "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
+ ],
+ "credit": "Photo: Bruno Sanchez-Andrade Nuño from Washington, DC, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Entrance to SpaceX headquarters.jpg",
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+  "licence": "CC BY 2.0",
+  "file": "Entrance to SpaceX headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+  "title": "Entrance to SpaceX headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T19:15:08+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

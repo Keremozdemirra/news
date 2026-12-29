@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T22:52:13+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T22:58:21+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T23:31:45+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T19:14:03+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T19:16:09+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-   "headline": "Labour MPs fear government will miss its pledge to ban trail hunting",
-   "claim": "H",
-   "text": "Backbenchers think Andy Burnham sees a ban as a low priority and will pass no law before the election, as Boxing Day hunts meet.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T05:48:54+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas",
-   "headline": "New Zealand wildfire forces more than 600 people to evacuate on Christmas",
-   "claim": "H",
-   "text": "Strong winds and dry land drove the fire that sent over 600 people out on Christmas Day, and nearly 100 firefighters were deployed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T05:48:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-   "headline": "China plans to speed up rules on data for AI training",
-   "claim": "H",
-   "text": "State broadcaster CCTV said Beijing will hasten rules backing legally obtained data for AI training and inference.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T05:48:54+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "headline": "Wolves guard Donte DiVincenzo set to return eight months after Achilles tear",
-   "claim": "H",
-   "text": "Wolves guard Donte DiVincenzo set to return eight months after Achilles tear",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T05:50:58+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
    "headline": "Wembanyama scores 41 as Spurs beat Knicks 93-91 on Christmas Day",
@@ -3757,6 +3722,41 @@
    "text": "Tinubu says revenue shortfalls and debt service limited 2026 budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T18:25:01+00:00"
+  },
+  {
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "headline": "US bank agencies publish annual Community Reinvestment Act asset thresholds",
+   "claim": "H",
+   "text": "US bank agencies publish annual Community Reinvestment Act asset thresholds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T19:14:03+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+   "headline": "US agency widens Tesla door handle probe to nearly 3.7 million vehicles",
+   "claim": "H",
+   "text": "The inquiry into electronic door handles now takes in about 3.7 million Teslas, which is almost every one in the US.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T19:14:03+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+   "headline": "Warriors reportedly agree to acquire Anthony Davis from Wizards",
+   "claim": "H",
+   "text": "Golden State would get Davis for Green, Porziņģis, Moody and a 2032 first-round pick, ending Green's 14 years with the team.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T19:16:09+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
+   "headline": "Packers and Rams remain mathematically alive for NFC wild card",
+   "claim": "H",
+   "text": "Both teams are still alive for an NFC wild card, but no scenario sends the Packers and the Rams to the playoffs together.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T19:16:09+00:00"
   }
  ]
 }

@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-29-1917-1",
+ "batch": "2026-12-29-1917",
+ "n": 1,
+ "created": "2026-12-29T19:17:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Warriors reportedly agree to acquire Anthony Davis from Wizards\n\nGolden State Warriors, Anthony Davis · Sport\n\nGolden State would get Davis for Green, Porziņģis, Moody and a 2032 first-round pick, ending Green's 14 years with the team. The deal would end Green's 14-year run with Golden State, and ESPN relied on unnamed sources.\n\nReported by CBS Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-29-1917-1\n\nSend this on if you follow the Warriors or the Wizards.\n\n#davis #mergers #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+  "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal"
+ ],
+ "headlines": [
+  "Warriors reportedly agree to acquire Anthony Davis from Wizards"
+ ],
+ "cover": "Warriors reportedly agree to acquire Anthony Davis",
+ "share_for": "if you follow the Warriors or the Wizards",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.105,
+ "figure": "",
+ "company": "Golden State Warriors",
+ "ticker": null,
+ "person": "Anthony Davis",
+ "person_role": "American basketball player, NBA forward-center",
+ "image_query": "Chase Center",
+ "orgs": [],
+ "venue": "Chase Center",
+ "logo_names": [],
+ "dek": "Golden State would get Davis for Green, Porziņģis, Moody and a 2032 first-round pick, ending Green's 14 years with the team.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Davis is a 10-time NBA All-Star. He would be traded for the third time in less than two years. The deal would end Green's 14-year run with Golden State, and ESPN relied on unnamed sources.",
+ "supported": "b353d9497084",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-29T18:40:51+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-29T18:48:16+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 101,
+    "s": "14",
+    "quote": "Deal ends Green’s 14-year run with Golden State Wizards also land Porziņģis …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 122,
+    "s": "14",
+    "quote": "Deal ends Green’s 14-year run with Golden State Wizards also land Porziņģis …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+  "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T19:17:51+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

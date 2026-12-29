@@ -1,23 +1,5 @@
 {
  "cache": {
-  "3c76d4952c1cbbf74ec1": {
-   "ok": true,
-   "why": "Portrait of a bald man in a blue suit; file title names Stéphane Boujnah, the story's subject.",
-   "file": "Stéphane Boujnah - 2024 (cropped).jpg",
-   "at": "2026-12-15T07:30:54+00:00"
-  },
-  "3eb573d7606321ecce48": {
-   "ok": false,
-   "why": "Generic large office building on a street corner; no Euronext sign or visible link to story.",
-   "file": "LoksumstraatParochiaanstraat.jpg",
-   "at": "2026-12-15T07:31:10+00:00"
-  },
-  "fd42c139e6c315a00bd7": {
-   "ok": false,
-   "why": "Generic Samsung smartphone in a hand showing an app grid; not SK Telecom, its AI, or people.",
-   "file": "Smartphone Use.jpg",
-   "at": "2026-12-15T08:04:56+00:00"
-  },
   "b9e94c836afc3cf02468": {
    "ok": false,
    "why": "Generic stand-in: three unnamed people using smartphones at a railway station, unrelated to SK Telecom or Chey.",
@@ -8999,6 +8981,24 @@
    "why": "A county courthouse in Michigan, unrelated to Kalshi, Coinbase, Bitnomial or the federal judge's order.",
    "file": "Lenawee County Courthouse Adrian Michigan.JPG",
    "at": "2026-12-29T18:26:55+00:00"
+  },
+  "595c152f62d0be868115": {
+   "ok": true,
+   "why": "SpaceX headquarters building with large SpaceX sign, clearly legible, the company's own building.",
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "at": "2026-12-29T19:14:18+00:00"
+  },
+  "b590917ee218cb6d2a05": {
+   "ok": true,
+   "why": "A gray Tesla Model Y SUV, front three-quarter view, clearly the vehicle the probe concerns.",
+   "file": "2020 Tesla Model Y (United States) front view NHTSA.jpg",
+   "at": "2026-12-29T19:14:45+00:00"
+  },
+  "69a1e050bc8f53b68ffc": {
+   "ok": true,
+   "why": "Formal portrait of a man in glasses, suit and red tie; file title identifies Yoshihiro Seki, the story's subject.",
+   "file": "Official portrait of Yoshihiro Seki 2026.jpg",
+   "at": "2026-12-29T19:17:59+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 125,
+   "calls": 128,
    "refused": 81,
    "error": 1
   }

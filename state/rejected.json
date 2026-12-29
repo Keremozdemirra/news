@@ -49,36 +49,6 @@
   "n": 3,
   "why": "headline: title case headline, not relevant to the audience"
  },
- "https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml": {
-  "at": "2026-12-28T18:35:10+00:00",
-  "n": 5,
-  "why": "repeats recent headline R16"
- },
- "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html": {
-  "at": "2026-12-28T18:35:10+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
- "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": {
-  "at": "2026-12-28T18:35:10+00:00",
-  "n": 1,
-  "why": "headline: two stories in one (two actions joined by \"and\": 'AI agents on AWS'), does not fit its slot, not relevant to t"
- },
- "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/": {
-  "at": "2026-12-28T18:36:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/": {
-  "at": "2026-12-28T18:36:09+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://businessday.ng/news-2/article/adc-dismisses-phone-ban-at-polling-units-cites-inec-guidelines/": {
-  "at": "2026-12-28T18:54:06+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html": {
   "at": "2026-12-29T01:36:27+00:00",
   "n": 2,
@@ -380,9 +350,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
-  "at": "2026-12-29T18:26:57+00:00",
-  "n": 1,
-  "why": "repeats recent headline R12"
+  "at": "2026-12-29T19:14:48+00:00",
+  "n": 2,
+  "why": "repeats recent headline R13"
  },
  "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure": {
   "at": "2026-12-29T18:26:57+00:00",
@@ -390,8 +360,13 @@
   "why": "repeats recent headline R47"
  },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
-  "at": "2026-12-29T18:26:57+00:00",
+  "at": "2026-12-29T19:14:48+00:00",
+  "n": 3,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live": {
+  "at": "2026-12-29T19:17:10+00:00",
   "n": 1,
-  "why": "repeats recent headline R7"
+  "why": "headline: numbers not in source ['15', '8'], x_post: numbers not in source ['15', '8'], headline: title case headline, d"
  }
 }
