@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-29-0553-1",
+ "batch": "2026-12-29-0553",
+ "n": 1,
+ "created": "2026-12-29T05:54:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's Discos collect N216.60 billion in October, down 2.81%\n\nDiscos · Economy\n\nRevenue collection by the electricity distribution companies fell 2.81 per cent in October 2026 while total billing rose marginally. Challenges in revenue collection persist across Nigeria's power sector, This Day reports.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-29-0553-1\n\nSend this on if you invest in or supply Nigeria's power sector.\n\n#discos #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612290117.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612290117.html"
+ ],
+ "headlines": [
+  "Nigeria's Discos collect N216.60 billion in October, down 2.81%"
+ ],
+ "share_for": "if you invest in or supply Nigeria's power sector",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.203,
+ "figure": "N216.60 billion",
+ "company": "Discos",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electricity distribution lines",
+ "orgs": [
+  "Discos"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Revenue collection by the electricity distribution companies fell 2.81 per cent in October 2026 while total billing rose marginally.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Challenges in revenue collection persist across Nigeria's power sector, This Day reports.",
+ "supported": "1df2d3671959",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-29T05:16:05+00:00"
+  ]
+ ],
+ "weight": 1,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 58,
+    "s": "2.81%",
+    "quote": "… fell by 2.81 per cent to N216.60 billion in October 2026 …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612290117.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "2.81 per cent",
+    "quote": "… fell by 2.81 per cent to N216.60 billion in October 2026 …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612290117.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612290117.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T05:54:08+00:00",
+ "story": ""
+}

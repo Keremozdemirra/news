@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T10:07:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T10:42:24+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T10:42:54+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T05:53:02+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T05:54:37+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-   "headline": "Jaguars' Trevor Lawrence clears concussion protocol to face Cowboys",
-   "claim": "H",
-   "text": "Jaguars' Trevor Lawrence clears concussion protocol to face Cowboys",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T07:04:35+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "headline": "Wolves' DiVincenzo set to return eight months",
-   "claim": "H",
-   "text": "Wolves' DiVincenzo set to return eight months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T07:04:35+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-   "headline": "Eagles' Sirianni takes blame as Ertz gets no target in 17-13 loss to Texans",
-   "claim": "H",
-   "text": "Eagles' Sirianni takes blame as Ertz gets no target in 17-13 loss to Texans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T07:04:35+00:00"
-  },
-  {
-   "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
-   "headline": "Alabama cornerback Dijon Lee Jr. plans to enter transfer portal, sources say",
-   "claim": "H",
-   "text": "Alabama cornerback Dijon Lee Jr. plans to enter transfer portal, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T07:04:35+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
    "headline": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
@@ -3755,6 +3723,41 @@
    "text": "Bears, Broncos and Lions clinch NFL playoff berths",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T05:20:13+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612290117.html",
+   "headline": "Nigeria's Discos collect N216.60 billion in October, down 2.81%",
+   "claim": "C",
+   "text": "Nigeria's Discos collect N216.60 billion, down 2.81%",
+   "why": "drops 'in October' period qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
+   "headline": "UK Parliament will not invite China's Li Qiang to address MPs and peers",
+   "claim": "H",
+   "text": "Parliament is shutting Li out of an address during next month's visit, a response to Beijing's sanctions on several British legislators.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
+   "headline": "Private bankers say wealthy investors find alternatives more attractive",
+   "claim": "H",
+   "text": "Infrastructure and Singapore-dollar assets with currency hedges appeal more as AI-driven swings and bond yields change how they invest.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T05:53:02+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+   "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
+   "claim": "H",
+   "text": "Bears, Broncos and Lions clinch NFL playoff berths",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T05:54:37+00:00"
   }
  ]
 }

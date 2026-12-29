@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://allafrica.com/stories/202612280071.html": {
-  "at": "2026-12-28T05:23:05+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-28T13:17:54+00:00",
   "n": 1,
@@ -413,5 +408,10 @@
   "at": "2026-12-29T05:18:55+00:00",
   "n": 1,
   "why": "repeats recent headline R29"
+ },
+ "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html": {
+  "at": "2026-12-29T05:53:49+00:00",
+  "n": 3,
+  "why": "repeats recent headline R11"
  }
 }
