@@ -76,6 +76,12 @@
    "release": "long-upload-finland-long",
    "notify": false,
    "video_id": "o1pQfzKujb0"
+  },
+  "0b8837feb17c1816da4c8e9f6714b726e7c31456e4457293a65b6be6f4c2452d": {
+   "at": "2026-12-29T05:45:32+00:00",
+   "title": "U.S. Destroys Suspected Iranian Mine Drone in Hormuz",
+   "release": "long-upload-hormuz-sea-drone",
+   "notify": false
   }
  }
 }
