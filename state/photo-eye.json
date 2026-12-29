@@ -1,23 +1,5 @@
 {
  "cache": {
-  "a41477d66df1a3941a8e": {
-   "ok": true,
-   "why": "The Berlaymont building in Brussels, the European Commission's seat, where Kallas serves as Vice-President, with EU flags.",
-   "file": "Berlaymont building Brussels.jpg",
-   "at": "2026-12-14T17:38:04+00:00"
-  },
-  "9cf81c4054e3baab1ff9": {
-   "ok": true,
-   "why": "Berlaymont, European Commission headquarters, the institution Kallas represents as EU foreign policy chief.",
-   "file": "Berlaymont building in April of 2026.jpg",
-   "at": "2026-12-14T17:38:19+00:00"
-  },
-  "fa986a7908e50d1a90c2": {
-   "ok": true,
-   "why": "Close-up portrait of a woman, file title identifies her as Kaja Kallas, the story's subject.",
-   "file": "Kaja Kallas (36784407542) (cropped).jpg",
-   "at": "2026-12-14T17:38:24+00:00"
-  },
   "6dcb7a990c96cadb7ee0": {
    "ok": true,
    "why": "Berlaymont, European Commission headquarters in Brussels, with EU flags; Kallas is an EU Commission vice-president.",
@@ -8999,6 +8981,24 @@
    "why": "Distant rooftop of Berlin embassy building with cranes and a small flag; no protest, hard to recognise at phone size.",
    "file": "Penthouse of the US Embassy Berlin (north).jpg",
    "at": "2026-12-29T07:46:53+00:00"
+  },
+  "012bf4f06f428a4563a4": {
+   "ok": false,
+   "why": "Generic apartment blocks and lawn in Benghazi; no person, army, or military link to the story.",
+   "file": "602 Apartment Complex - Benghazi Libya.jpg",
+   "at": "2026-12-29T08:17:22+00:00"
+  },
+  "0ac45aa552656bcc1660": {
+   "ok": false,
+   "why": "Aerial view of a park lake and trees (Benghazi Zoo); generic scenery, not Saddam Haftar.",
+   "file": "Benghazi Tourist Park (Benghazi Zoo).JPG",
+   "at": "2026-12-29T08:17:27+00:00"
+  },
+  "22c2064087ff8bdbd85d": {
+   "ok": false,
+   "why": "Twin towers gate in Benghazi park; generic scenery, not Saddam Haftar or the army command.",
+   "file": "Benghazi Zoo6.JPG",
+   "at": "2026-12-29T08:17:34+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 43,
-   "refused": 31,
+   "calls": 46,
+   "refused": 34,
    "error": 1
   }
  }

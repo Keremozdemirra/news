@@ -3047,6 +3047,72 @@
 "File:Homeplus Chilgok branch 20161008 145054.jpg",
 "File:Homeplus Yeongdeungpo branch 20181121 092503.jpg"
 ]
+],
+"50 intitle:\"saddam haftar\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Jeremy Berndt, John Brennan, Saddam Haftar and Ronald Foy.jpg",
+"File:2026 Saddam Haftar (cropped).jpg",
+"File:Saddam Haftar 2.jpg",
+"File:Saddam Haftar.jpg",
+"File:Jeremy Berndt and Khalifa and Saddam Haftar.jpg",
+"File:John Brennan, Celeste Wallander, Khalifa Haftar, Jeremy Berndt and Saddam Haftar.jpg"
+]
+],
+"50 Benghazi filetype:bitmap": [
+"2026-12-29",
+[
+"File:Benghazi maisons italiennes.jpg",
+"File:Benghazi 1944.png",
+"File:The Old Town, Benghazi, Libya.jpg",
+"File:جزيرة الجعب, بنغازي, ليبيا.jpg",
+"File:Benghazi Libya Fiori Square AlFwayhat.jpg",
+"File:602 Apartment Complex - Benghazi Libya.jpg",
+"File:2012 Benghazi attack photo montage.jpg",
+"File:Emblem Apostolic Vicariate of Benghazi.jpg",
+"File:Benghazi 1911.jpg",
+"File:Uruba Road Benghazi Libya.jpg",
+"File:Military Parade in Victory Square, Benghazi (6815600466).jpg",
+"File:Benghazi 1900.jpg",
+"File:Adiy ibn Hatem mosque2.jpg",
+"File:Benghazi. Omar Mukhtar Street.jpg",
+"File:Benghazi Football Stadium Libya.jpg",
+"File:Benghazi Tourist Park (Benghazi Zoo).JPG",
+"File:Three llamas in Benghazi Zoo (2010-06-10).jpg",
+"File:Benghazi postcard.jpg",
+"File:Benghazi University.jpg",
+"File:Benghazi Highway - 3rd Ring Road.jpg",
+"File:Benghazi Municipality Square.jpg",
+"File:Benghazi Zoo6.JPG",
+"File:Venicia Street Benghazi - Omega Boutique.jpg",
+"File:Benghazi Zoo4.JPG",
+"File:Benghazi Zoo11.JPG",
+"File:Benghazi Zoo7.JPG",
+"File:BenghaziP.png",
+"File:Benghazi Waterfront.JPG",
+"File:Picnic in Benghazi Lake.jpg",
+"File:Benghazi Zoo1.JPG",
+"File:A Benghazi park2.jpg",
+"File:Benghazi Zoo5.JPG",
+"File:Benghazi Zoo3.JPG",
+"File:Benghazi, Victory st..jpg",
+"File:Benghazi night.jpg",
+"File:Benghazi war cemetary2.JPG",
+"File:Benghazi city centre.JPG",
+"File:Benghazi Central Station.jpg",
+"File:Benghazi shopping center.JPG",
+"File:Benghazi 1935 Panorama.jpg",
+"File:Benghazi Zoo12.JPG",
+"File:Benghazi 20.08955E 32.10942N.jpg",
+"File:Benghazi Zoo8.JPG",
+"File:Benghazi Zoo2.JPG",
+"File:The old covered market in Benghazi Libya.jpg",
+"File:Benghazi Zoo10.JPG",
+"File:Greek well, Benghazi.jpg",
+"File:Benghazi.massacre.jpg",
+"File:Benghazi Municipality Square Celebrations.jpg",
+"File:Benghazi war cemetary3.JPG"
+]
 ]
 },
 "found": {
@@ -3130,12 +3196,6 @@
 "thing stock exchange of hong kong venue": [
 "HK International Finance Centre 200809.jpg"
 ],
-"thing sanford stadium venue": [
-"Sanford Stadium south view.jpg"
-],
-"person miguel diaz canel cuban president head of state of cuba": [
-"24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
-],
 "thing humanoid robot object": [
 "Humanoid robot at Science Square Tsukuba 4.jpg",
 "Humanoid robot at Science Square Tsukuba 3.jpg",
@@ -3187,6 +3247,17 @@
 "thing military truck object": [
 "Zil-130 soviet military truck germany 2009.jpg",
 "Military truck vehicle deck HMS Albion.jpg"
+],
+"thing benghazi object": [
+"602 Apartment Complex - Benghazi Libya.jpg",
+"Benghazi Tourist Park (Benghazi Zoo).JPG",
+"Benghazi Zoo6.JPG"
+],
+"thing sanford stadium venue": [
+"Sanford Stadium south view.jpg"
+],
+"person miguel diaz canel cuban president head of state of cuba": [
+"24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
 ]
 },
 "tries": {
@@ -3319,12 +3390,12 @@
 "2026-12-29T07:04:28+00:00"
 ],
 "2026-12-28-0448-1": [
-2,
-"2026-12-29T04:46:27+00:00"
+3,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-26-1850-1": [
-2,
-"2026-12-29T04:46:27+00:00"
+3,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-29-0416-1": [
 2,
@@ -3339,8 +3410,8 @@
 "2026-12-29T05:54:38+00:00"
 ],
 "2026-12-28-1504-1": [
-1,
-"2026-12-29T04:46:27+00:00"
+2,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-28-1133-1": [
 1,
@@ -3371,16 +3442,16 @@
 "2026-12-29T07:48:34+00:00"
 ],
 "2026-12-29-0631-1": [
-1,
-"2026-12-29T06:31:45+00:00"
+2,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-29-0553-1": [
-1,
-"2026-12-29T06:31:45+00:00"
+2,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-29-0703-1": [
-1,
-"2026-12-29T07:04:28+00:00"
+2,
+"2026-12-29T08:17:38+00:00"
 ],
 "2026-12-29-0747-3": [
 1,
