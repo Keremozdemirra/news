@@ -365,6 +365,12 @@
    "kind": "healed",
    "source": "watchdog",
    "what": "ghost run cancelled: publish run 52470404953 had been queued for 30 min"
+  },
+  {
+   "at": "2026-12-29T15:50:22+00:00",
+   "kind": "failed",
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
   }
  ]
 }
