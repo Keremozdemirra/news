@@ -319,6 +319,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
         from . import photopool
         # the pool also holds companies' head offices, offered only when the headline names the company: the subject, not a stand-in
         hq = any(i["file"] == file_ and i["kind"] == "hq" for i in photopool.load()["photos"]) if file_ else False
+        if hq and not entities.recognisable(file_, alt or "", co or "", "hq"):
+            ph, credit, file_, alt, hq = None, "", "", "", False
         kind = "company" if hq else "scene" if file_ else ""
         if file_ and photoeye.refuses(ph, file_, dict(story, headline=title)):
             ph, credit, file_, kind, alt = None, "", "", "", ""   # no stand-in is better than one that shows something else

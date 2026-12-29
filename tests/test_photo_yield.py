@@ -200,7 +200,7 @@ class FreshPhoto(unittest.TestCase):
     def run_for(self, files, subject, used=(), **kw):
         for f, meta in files.items():
             self.net.files[f] = meta
-        with mock.patch.object(E, "candidates", return_value=list(files)):
+        with mock.patch.object(E, "candidates", return_value=list(files)), mock.patch.object(E, "recognisable", return_value=True):
             return E.fresh_photo([subject], set(used), allow="x", **kw)
 
     def test_used_files_do_not_eat_the_cap_of_thirty_lookups(self):

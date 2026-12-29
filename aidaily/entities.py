@@ -2451,6 +2451,10 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if not_the_subject(f, desc, allow + " " + text, is_person):
                 _skip("shows something the story does not name", f, text)
                 continue
+            if not is_person and mode not in ("object", "brand") and \
+                    not recognisable(f, f"{desc} {raw_cats}".replace("|", " | "), text, mode, allow, teams):
+                _skip("a building nobody would recognise", f, text)
+                continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.
@@ -2591,6 +2595,38 @@ def poor(path, file_, person):
     if not face:
         return size[0] > 1.1 * size[1]
     return 1.3 * face[2] * size[0] / size[1] < FACE_SHARE
+
+
+# a company's or an institution's building says nothing to a reader who cannot tell whose it is (29 December: a tower for
+# Tencent, Istanbul towers for a central bank, the old Senate chamber for a Supreme Court ruling)
+BUILDING = re.compile(r"\b(buildings?|headquarters|head office|hq|offices?|towers?|skyscraper|campus|capitol|courthouse|court|"
+                      r"parliament|ministry|embassy|chamber|cent(?:re|er)|factory|plant)\b", re.I)
+PORT = re.compile(r"\b(airport|harbou?r|port)\b", re.I)
+SIGNED = re.compile(r"\b(signs?|signage|logos?|lettering)\b", re.I)
+
+
+def main_pictures(name, mode=""):
+    """The files Wikidata gives the company, or the institution a venue or picture query names, as its own picture."""
+    try:
+        claims = venue_entity(name, mode == "venue-exact")[1] if mode else company_entity(name)[1]
+        return {x["mainsnak"]["datavalue"]["value"].replace("_", " ") for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]}
+    except Exception:  # noqa: BLE001  no entity, no picture of its own: the other two ways still stand
+        return set()
+
+
+def recognisable(file_, about, name, mode="", told="", sport=False):
+    """False for a company's or institution's building that carries no sign or logo, is not the item's own main picture,
+    and is not a landmark the headline names. A sports ground, an airport or a port is no such building."""
+    shown = f"{file_} {about}"
+    if SIGNED.search(shown) or (sport and mode == "venue") or GROUND.search(f"{name} {file_}") or PORT.search(f"{name} {file_}"):
+        return True
+    if mode != "hq" and not BUILDING.search(shown):
+        return True
+    if mode and mode != "hq":
+        words = [w for w in re.findall(r"\w{3,}", name.lower()) if w not in ("the", "and", "building", "headquarters")]
+        if words and all(re.search(rf"\b{re.escape(w)}\b", told.lower()) for w in words):
+            return True
+    return file_.replace("_", " ") in main_pictures(name, "" if mode == "hq" else mode)
 
 
 def _strongest(passed, person=False):
