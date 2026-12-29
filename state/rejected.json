@@ -1,8 +1,8 @@
 {
  "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement": {
-  "at": "2026-12-28T12:45:12+00:00",
+  "at": "2026-12-29T02:16:48+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/": {
   "at": "2026-12-28T03:38:46+00:00",
@@ -250,7 +250,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national": {
-  "at": "2026-12-28T19:52:39+00:00",
+  "at": "2026-12-29T02:16:48+00:00",
   "n": 3,
   "why": "headline: title case headline, not relevant to the audience"
  },
@@ -403,5 +403,10 @@
   "at": "2026-12-29T02:07:39+00:00",
   "n": 2,
   "why": "repeats recent headline R25"
+ },
+ "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls": {
+  "at": "2026-12-29T02:16:48+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

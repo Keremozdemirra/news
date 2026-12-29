@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-29-0216-1",
+ "batch": "2026-12-29-0216",
+ "n": 1,
+ "created": "2026-12-29T02:17:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Transfer portal window grows two weeks under Protect College Sports Act\n\nThe college football portal opens Jan. 4 with a window extended by two weeks to comply with the act. The Protect College Sports Act will change things in the portal, ESPN says.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-29-0216-1\n\nSend this on if you follow college football or the transfer portal.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50896663/transfer-portal-protect-college-sports-act-affects"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/",
+  "https://www.espn.com/college-football/story/_/id/50896663/transfer-portal-protect-college-sports-act-affects"
+ ],
+ "headlines": [
+  "Transfer portal window grows two weeks under Protect College Sports Act"
+ ],
+ "cover": "Transfer portal window grows two weeks under PCSA",
+ "share_for": "if you follow college football or the transfer portal",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.804,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The college football portal opens Jan. 4 with a window extended by two weeks to comply with the act.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Protect College Sports Act will change things in the portal, ESPN says.",
+ "supported": "1b8e9d90d122",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-28T19:25:45+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-28T20:07:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50896663/transfer-portal-protect-college-sports-act-affects",
+  "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T02:17:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
