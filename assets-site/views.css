@@ -395,14 +395,21 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .second img,.slead img,.fcard img,.leadrow .pic{margin-bottom:0}
 .pcap{display:block;font:500 12.5px/1.4 var(--f);color:var(--soft);margin:var(--s0) 0 var(--s1)}
 
-/* ---- the front page's news sits between two rules, as tall as its stories. It was a box of the window's height that scrolled
-   inside the page, and its lower edge cut through pictures and lines of text wherever it fell (29 Dec 2026). ---- */
-.newspanel{padding:0 var(--s2) var(--s4)}
+/* ---- the front page's news is one panel that scrolls inside the page, so the footer is a short scroll away ---- */
+.newspanel{overflow-y:auto;overscroll-behavior:auto;-webkit-overflow-scrolling:touch;padding:0 var(--s2) var(--s4);
+  scrollbar-width:thin;scrollbar-color:var(--soft) transparent;scroll-padding-top:56px}
+.newspanel::-webkit-scrollbar{width:8px}.newspanel::-webkit-scrollbar-thumb{background:var(--soft)}
+.newspanel:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+.newspanel{position:relative}
 .topstories .leadrow{padding-top:var(--s3)}
 .puzzles.inrow{display:block}.puzzles.inrow ul{display:flex;flex-wrap:wrap;gap:0 var(--s4)}.puzzles.inrow li{border-bottom:0}
 
-/* desktop: the panel with the Latest rail beside it. The rail is exactly as tall as the panel (its box takes the panel's row and no more);
-   a phone has the panel only */
+/* desktop: the panel with the Latest rail beside it. The rail is exactly as tall as the panel (its box takes the panel's row and no more) and
+   shows only the rows that fit; a phone has the panel only */
+:root{--ph:max(360px,72vh)}@supports(height:1dvh){:root{--ph:max(360px,72dvh)}}
+/* owner's decision of 27 Nov 2026, do not remove: the news scrolls inside its own panel, so the foot of the page stays close.
+   site.js sets the height so that the first view ends after a whole story; without the script it is --ph. */
+.newspanel{height:var(--ph)}
 .frontgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--gut);align-items:stretch}
 .frontgrid>:only-child{grid-column:1/-1}
 .frail.latest{margin-top:0}
@@ -454,6 +461,8 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .datacard .prevnext a,.datacard p a{display:inline-flex;align-items:center;min-height:44px}
 /* "Changed 1 time, last ...": a sentence under the correction, so it wraps (it took the price change's nowrap .chg, 28 Dec 2026) */
 .edits{margin:var(--s2) 0;font:500 14px/1.5 var(--f);color:var(--soft)}.edits a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+/* a phone reads the front page as one page: no scroll box inside it (QA 2026-11-30) */
+@media(max-width:1000px){.newspanel{height:auto;overflow:visible}}
 .diffbox{margin:var(--s3) 0 var(--s2);padding-top:var(--s1);border-top:2px solid var(--ink)}.diffbox h2{font:600 var(--t-h3,22px)/1.2 var(--serif);margin:0 0 var(--s1)}
 .diffbox .dm{font:600 14px/1.4 var(--f);margin:0 0 .4em}.diffbox ul{list-style:none;margin:0 0 var(--s2);padding:0}
 .diffbox li{display:grid;grid-template-columns:minmax(0,1fr);gap:.15em;margin:0 0 .8em;font:400 var(--t-body)/1.5 var(--serif)}
@@ -491,28 +500,33 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .tier .tcell{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;align-content:start;color:var(--ink)}.tier .h-l{margin:var(--s0) 0 var(--s1)}.tier .dek{margin:0 0 var(--s1)}
 .tier .tcell:hover .h-l,.tier .tcell:focus-visible .h-l{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 @media(max-width:700px){.tier{grid-template-columns:1fr}.tier .tcell+.tcell{border-top:1px solid var(--rule);padding-top:var(--s3)}}
-/* Desktop. The tier's picture is a thumbnail beside the headline; the headline's row takes the thumbnail's extra height, so the
-   kicker keeps the same distance with and without a picture. The rail takes whole rows only: a row that does not fit wraps into a
-   second column outside the box (and is hidden from the keyboard by a view timeline), and the rows that fit share the rest of the
-   height, so the rail ends level with the panel. */
+/* Desktop: the panel has a fixed height, so its lower edge falls anywhere. The tier's picture was a wide band under the words,
+   and the edge left a strip of it that looked like a broken page (28 Dec 2026). It is a thumbnail beside the headline here,
+   and a picture in the panel is drawn only while all of it is inside the panel (a view timeline; a browser without one shows it). */
 @media(min-width:1001px){
 .tier{grid-template-rows:none}
-.tier .tcell{grid-row:auto;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr) auto;grid-auto-flow:row;align-content:start}
+.tier .tcell{grid-row:auto;grid-template-rows:auto;grid-template-columns:minmax(0,1fr) auto;grid-auto-flow:row;align-content:start}
 .tier .tcell>div:first-child{display:contents}
 .tier .tcell>div:first-child>*{grid-column:1/-1}
 .tier .tcell>div:first-child>.kick,.tier .tcell>div:first-child>.h-l{grid-column:1}
 .tier .tcell>div+div{grid-column:2;grid-row:1/span 2;width:clamp(92px,8vw,128px);margin-left:var(--s2);align-self:start}
 .tier .tcell>div+div:empty{display:none}
 .tier .tcell .pic{margin:0}
+@supports (animation-timeline:view()){
+.newspanel .tier .tcell>div+div,.newspanel .rimg{visibility:hidden;animation:whole linear;animation-timeline:view(block);animation-range:contain}
+}}
+@keyframes whole{from,to{visibility:visible}}
+/* one distance from a kicker to its headline, for the lead and the stories under it */
+.topstories .leadrow .kick,.tier .kick{margin:0}.topstories .leadrow .h-xl,.tier .h-l{margin-top:var(--s1)}
+/* the tier headline's row takes a thumbnail's extra height, so the kicker keeps that distance with and without a picture.
+   The rail takes whole rows only: a row that does not fit wraps into a second column outside the box (hidden from the
+   keyboard by a view timeline), and the rows that fit share the rest of the height, so the rail ends level with the panel. */
+@media(min-width:1001px){
+.tier .tcell{grid-template-rows:auto 1fr}
 .frail ul{display:flex;flex-direction:column;flex-wrap:wrap;flex:1 1 0;overflow:hidden}
 .frail li{flex:1 0 auto;max-height:132px;width:calc(100% - 1px)}
 @supports (animation-timeline:view()){.frail li{visibility:hidden;animation:whole linear;animation-timeline:view(inline -4px);animation-range:contain}}
 }
-@keyframes whole{from,to{visibility:visible}}
-/* the rail's further rows only fill the height beside the panel; a phone shows the newest ones under it */
-@media(max-width:1000px){.frail li.fill{display:none}}
-/* one distance from a kicker to its headline, for the lead and the stories under it */
-.topstories .leadrow .kick,.tier .kick{margin:0}.topstories .leadrow .h-xl,.tier .h-l{margin-top:var(--s1)}
 /* the kicker leads: small capitals with air, so it is read before the headline and not mistaken for the timestamp */
 .kick{font:700 12px/1.3 var(--f);letter-spacing:.08em;text-transform:uppercase}
 /* "All data" keeps air on both sides inside the strip (the tape is not faded at its edges: the site has no colour ramps) */

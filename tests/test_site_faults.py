@@ -52,14 +52,24 @@ class Faults(unittest.TestCase):
         cell = re.search(r'<a class="story-link tcell".*?</a>', html, re.S).group(0)
         self.assertLess(cell.index('<h3 class="h-l">'), cell.rindex("<div>"))
 
-    def test_the_panel_has_no_lower_edge_that_cuts_and_the_tier_picture_sits_beside_its_headline(self):
+    def test_a_picture_in_the_panel_is_drawn_whole_or_not_at_all_on_a_desktop(self):
         css = (ROOT / "assets-site" / "views.css").read_text()
         # after the rules for every width: before them, the subgrid rule wins and the words are drawn on top of one another
         self.assertLess(css.index(".tier .tcell{display:grid;grid-row:span 2"), css.index("@media(min-width:1001px){\n.tier{"))
         desk_only = css.split("@media(min-width:1001px){\n.tier{")[1].split("@keyframes whole")[0]
-        self.assertIn(".tier .tcell>div+div{grid-column:2;grid-row:1/span 2;width:clamp(92px,8vw,128px)", desk_only)
-        self.assertIn("grid-template-rows:auto 1fr", desk_only)  # a picture's extra height goes under the headline, not the kicker
-        self.assertNotIn("max(360px", css)
+        self.assertIn(".tier .tcell>div+div{grid-column:2;grid-row:1/span 2;width:clamp(92px,8vw,128px)", desk_only)  # beside the headline
+        self.assertIn(".newspanel .tier .tcell>div+div,.newspanel .rimg{visibility:hidden;animation:whole linear;animation-timeline:view(block);"
+                      "animation-range:contain}", desk_only)
+        self.assertNotIn("animation-timeline", css.split("@media(min-width:1001px){\n.tier{")[0].split(".panelbox{")[1])  # a phone scrolls the page
+
+
+    def test_the_panel_keeps_its_own_scroll_and_ends_its_first_view_after_a_whole_story(self):
+        css = (ROOT / "assets-site" / "views.css").read_text()
+        self.assertIn("owner's decision of 27 Nov 2026, do not remove", css.split(".newspanel{height:var(--ph)}")[0][-260:])
+        js = (ROOT / "assets-site" / "site.js").read_text()
+        self.assertIn('".leadrow, .withlead li, .tier, ol > li"', js)
+        self.assertIn("0.64 * h), hi = Math.max(360, 0.8 * h)", js)
+        self.assertIn(".frail ul{display:flex;flex-direction:column;flex-wrap:wrap;", css)  # the rail shows whole rows
 
 if __name__ == "__main__":
     unittest.main()
