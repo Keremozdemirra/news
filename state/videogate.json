@@ -93,6 +93,15 @@
    "reasons": [
     "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
    ]
+  },
+  {
+   "at": "2026-12-29T15:59:58+00:00",
+   "lane": "trial",
+   "post": "2026-12-29-1135-1",
+   "outcome": "set_aside",
+   "reasons": [
+    "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
+   ]
   }
  ]
 }
