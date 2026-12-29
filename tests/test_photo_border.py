@@ -24,6 +24,11 @@ class Mounted(unittest.TestCase):
     def test_a_poster_in_a_white_mount_is_refused(self):
         self.assertTrue(self.framed(lambda x, y: busy(x, y) if 15 < x < W - 15 and 10 < y < H - 30 else 252))
 
+    def test_a_thing_photographed_on_white_is_not_a_mount(self):
+        # a tilted phone or chip: clear of every side, its outline reaching the far left and right only at its corners
+        self.assertFalse(self.framed(lambda x, y: busy(x, y) if abs(x - W // 2) / (W // 2 - 20) + abs(y - H // 2) / (H // 2 - 15) < 1
+                                     else 252))
+
     def test_a_portrait_cut_out_on_white_is_not_a_mount(self):
         self.assertFalse(self.framed(lambda x, y: busy(x, y) if 60 < x < 140 and y > 30 else 252))
 
