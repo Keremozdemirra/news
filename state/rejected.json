@@ -39,21 +39,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/videos/2026-12-28/world-leaders-join-condemnation-of-us-strikes-on-cuba-video": {
-  "at": "2026-12-28T23:06:59+00:00",
-  "n": 4,
-  "why": "repeats recent headline R21"
- },
- "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/": {
-  "at": "2026-12-28T23:06:59+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
- },
- "https://www.bloomberg.com/news/articles/2026-12-28/albanese-says-australia-deeply-concerned-by-us-strikes-on-cuba-my7v88ie": {
-  "at": "2026-12-28T23:42:22+00:00",
-  "n": 2,
-  "why": "repeats recent headline R22"
- },
  "https://www.straitstimes.com/asia/australia-does-not-support-us-strikes-on-cuba-pm-albanese-says": {
   "at": "2026-12-29T06:30:51+00:00",
   "n": 3,
@@ -378,5 +363,15 @@
   "at": "2026-12-29T23:02:37+00:00",
   "n": 1,
   "why": "same event as story 0"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-29/white-house-hails-cuba-strike-as-trump-hosts-regional-leaders": {
+  "at": "2026-12-29T23:47:47+00:00",
+  "n": 1,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-29T23:48:42+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

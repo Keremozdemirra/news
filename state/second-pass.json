@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T06:02:42+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T06:37:20+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T06:38:40+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T23:47:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T23:48:32+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas after US criticism of ban",
-   "claim": "H",
-   "text": "Maldives reassures tourists on Christmas after US criticism of ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T14:47:04+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alisha Palmowski, F1 Academy champion, prepares for Race of Champions",
-   "claim": "H",
-   "text": "After taking the F1 Academy title, Palmowski will race in Las Vegas at an event she used to watch as a fan when she was young.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T14:48:10+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
    "headline": "KPMG signs off funding for Australian business hit by audit scandal",
@@ -3763,6 +3746,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T23:19:20+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612290496.html",
+   "headline": "Rwanda targets more than $1 billion in annual tourism revenue by 2029",
+   "claim": "C",
+   "text": "Rwanda targets over $1 billion tourism revenue by 2029",
+   "why": "drops 'annual' from the revenue figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T23:47:41+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612290496.html",
+   "headline": "Rwanda targets more than $1 billion in annual tourism revenue by 2029",
+   "claim": "S1",
+   "text": "Rwanda's plan is to bring in more than $1 billion a year from tourism by 2029, according to New Times.",
+   "why": "source says ambition, copy says plan",
+   "verdict": "line dropped",
+   "at": "2026-12-29T23:47:41+00:00"
   }
  ]
 }

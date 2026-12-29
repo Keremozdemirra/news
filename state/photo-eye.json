@@ -1,23 +1,5 @@
 {
  "cache": {
-  "dc38089456779aa61653": {
-   "ok": true,
-   "why": "Large concrete office building identified by file title as the IMF headquarters, an institution named in the story.",
-   "file": "IMF building HR.jpg",
-   "at": "2026-12-15T12:57:17+00:00"
-  },
-  "7373a4b5edee0f61cce5": {
-   "ok": true,
-   "why": "Close-up of a DRAM memory chip on a circuit board, the product the story covers",
-   "file": "Raspberry Pi 4 8GB Memory Chip (50120709591).jpg",
-   "at": "2026-12-15T13:06:58+00:00"
-  },
-  "3e05110ef2f71c33ee70": {
-   "ok": false,
-   "why": "Volvo dealership in Chattanooga with car lot; a different company than Hyundai.",
-   "file": "A Volvo car dealership in Chattanooga, Tennessee.jpg",
-   "at": "2026-12-15T13:07:28+00:00"
-  },
   "706c625ba9d1312967d7": {
    "ok": true,
    "why": "Woolworths headquarters building with company 'more savings every day' logo, matching the story's company",
@@ -8999,6 +8981,24 @@
    "why": "Exterior of Hard Rock Stadium, Miami's home ground, with its canopy and masts clearly visible.",
    "file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
    "at": "2026-12-29T23:22:01+00:00"
+  },
+  "a0554c83a0e9994b501f": {
+   "ok": true,
+   "why": "USWNT player in team jacket at SheBelieves Cup press area; file title names Michelle Cooper, the story's subject.",
+   "file": "USWNT training at 2025 SheBelieves Cup 05.jpg",
+   "at": "2026-12-29T23:48:39+00:00"
+  },
+  "ad46e98f31d79dcd793d": {
+   "ok": true,
+   "why": "Formal portrait of a man in blue suit and red tie, file title names Trump, the story's subject.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-29T23:49:35+00:00"
+  },
+  "2c84f30025bdd2e4a47e": {
+   "ok": true,
+   "why": "Hill Dickinson Stadium exterior with readable sign, Everton's ground named in the story",
+   "file": "Hill Dickinson Stadium (east face).jpg",
+   "at": "2026-12-29T23:49:49+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 152,
+   "calls": 155,
    "refused": 92,
    "error": 1
   }
