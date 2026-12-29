@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-29-0416-1",
+ "batch": "2026-12-29-0416",
+ "n": 1,
+ "created": "2026-12-29T04:16:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Endowus reports hack of client data on Christmas Eve\n\nEndowus · Business\n\nThe investment platform had group assets under advice above S$17 billion ($13 billion) as of June. Endowus Singapore Pte has notified clients that part of their personal information was accessed.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-0416-1\n\nSend this on if you are an Endowus client.\n\n#endowus #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data"
+ ],
+ "headlines": [
+  "Endowus reports hack of client data on Christmas Eve"
+ ],
+ "share_for": "if you are an Endowus client",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.368,
+ "figure": "",
+ "company": "Endowus",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Singapore central business district",
+ "orgs": [
+  "Endowus Singapore Pte"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The investment platform had group assets under advice above S$17 billion ($13 billion) as of June.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Endowus Singapore Pte has notified clients that part of their personal information was accessed.",
+ "supported": "60fa6051bb18",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T03:23:14+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 62,
+    "s": "17 billion",
+    "quote": "… an investment platform with more than S$17 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 74,
+    "s": "$13 billion",
+    "quote": "… $13 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T04:16:15+00:00",
+ "story": ""
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T08:51:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T08:52:13+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T04:14:11+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-   "headline": "Thousands of Nepal flood families still lack proper housing",
-   "claim": "H",
-   "text": "More than three months after the late August floods, families remain in temporary homes while rebuilding funds barely cover clean-up costs.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T05:12:56+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
    "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
@@ -3756,6 +3747,14 @@
    "text": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T03:22:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
+   "headline": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
+   "claim": "H",
+   "text": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T04:14:11+00:00"
   }
  ]
 }

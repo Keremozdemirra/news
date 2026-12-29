@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/": {
-  "at": "2026-12-28T03:38:46+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/": {
   "at": "2026-12-28T07:55:39+00:00",
   "n": 1,
@@ -21,16 +16,6 @@
  },
  "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/": {
   "at": "2026-12-28T07:44:07+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum": {
-  "at": "2026-12-28T04:13:18+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bankofengland.co.uk/test-folder/test281226": {
-  "at": "2026-12-28T04:13:18+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -305,9 +290,9 @@
   "why": "repeats recent headline R23"
  },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
-  "at": "2026-12-28T19:52:06+00:00",
+  "at": "2026-12-29T04:15:45+00:00",
   "n": 2,
-  "why": "repeats recent headline R17"
+  "why": "repeats recent headline R26"
  },
  "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis": {
   "at": "2026-12-28T19:52:06+00:00",
@@ -403,5 +388,10 @@
   "at": "2026-12-29T02:16:48+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/east-asia/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift": {
+  "at": "2026-12-29T04:15:45+00:00",
+  "n": 3,
+  "why": "repeats recent headline R22"
  }
 }

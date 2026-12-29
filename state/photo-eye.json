@@ -1,47 +1,5 @@
 {
  "cache": {
-  "d2e9e72632b3ffc78b36": {
-   "ok": true,
-   "why": "Meta's (Facebook's) own Menlo Park office buildings beside a lagoon, per file title",
-   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
-   "at": "2026-12-14T16:06:14+00:00"
-  },
-  "6d6744c85369b2e0b362": {
-   "ok": false,
-   "why": "Rashmi Cement plant gate in Jhargram, a different company than UltraTech or Adani.",
-   "file": "Rashmi Cement plant at Jitusol village, Jhargram district 07.jpg",
-   "at": "2026-12-14T16:06:26+00:00"
-  },
-  "d36c41b939503bd71f4e": {
-   "ok": false,
-   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court's own building.",
-   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-   "at": "2026-12-14T16:06:41+00:00"
-  },
-  "d17081be287a9122c49d": {
-   "ok": false,
-   "why": "Old Senate Chamber interior, a different institution than the Supreme Court; not the story's subject.",
-   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
-   "at": "2026-12-14T16:06:44+00:00"
-  },
-  "7c4e1fe5ab6641b77b4a": {
-   "ok": true,
-   "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, per file title.",
-   "file": "Facebook Campus, Menlo Park, CA.jpg",
-   "at": "2026-12-14T16:07:31+00:00"
-  },
-  "c85f8f5fe66da897cc6b": {
-   "ok": true,
-   "why": "Tall dark office tower, file title says ASML headquarters Veldhoven, the company named in the story.",
-   "file": "ASML headquarters Veldhoven.jpg",
-   "at": "2026-12-14T16:17:06+00:00"
-  },
-  "aa099efabdc8ff2d1948": {
-   "ok": false,
-   "why": "Photo of a Dutch Wikipedia front page screen; generic stand-in, unrelated to Jetten, ASML or chips.",
-   "file": "Dutch Wikipedia frontpage of 9 May 2012.jpg",
-   "at": "2026-12-14T16:17:15+00:00"
-  },
   "6356354456d094de0b4d": {
    "ok": true,
    "why": "Smiling man in suit and blue tie, titled as Trump, who is named in the story.",
@@ -8999,6 +8957,48 @@
    "why": "Tokyo Stock Exchange building with JPX sign, clearly visible, matching the story's institution.",
    "file": "Tokyo Stock Exchange.JPG",
    "at": "2026-12-29T03:23:25+00:00"
+  },
+  "da5a49e4603af9a46260": {
+   "ok": false,
+   "why": "Generic Hong Kong harbourfront skyline with IFC tower; not the company or the exchange building.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-29T04:14:23+00:00"
+  },
+  "5f9c1976b27cfb58029c": {
+   "ok": false,
+   "why": "Abandoned office-style buildings in Lelystad, Netherlands; generic stand-in unrelated to OpenAI or its IPO.",
+   "file": "Former data center in Lelystad, 2026-12-21, 3.jpeg",
+   "at": "2026-12-29T04:14:57+00:00"
+  },
+  "42de9ebc2bbb9d9e415a": {
+   "ok": false,
+   "why": "Unmarked abandoned office-style building in Lelystad behind fences; generic stand-in, not OpenAI's.",
+   "file": "Former data center in Lelystad, 2026-12-21, 2.jpeg",
+   "at": "2026-12-29T04:15:07+00:00"
+  },
+  "d3adeb578bfa8aac5a4a": {
+   "ok": false,
+   "why": "Generic abandoned office-style building in Lelystad, Netherlands; not OpenAI's property or recognisable as related to it.",
+   "file": "Former data center in Lelystad, 2026-12-21, 4.jpeg",
+   "at": "2026-12-29T04:15:16+00:00"
+  },
+  "92084ebd74d06c7b4d3d": {
+   "ok": false,
+   "why": "Generic Singapore CBD skyline with towers and street; not Endowus's own building or identifiable to the story.",
+   "file": "Singapore Central Business District August 2023 - BugWarp.jpg",
+   "at": "2026-12-29T04:15:27+00:00"
+  },
+  "17054e0c9c486a453ce6": {
+   "ok": false,
+   "why": "Generic night skyline of Singapore's business district, not Endowus's own building or product.",
+   "file": "Central Business District skyline, Singapore, at night.jpg",
+   "at": "2026-12-29T04:15:34+00:00"
+  },
+  "c1d5b7814f8d8673f218": {
+   "ok": false,
+   "why": "Generic Singapore skyline with towers and construction cranes; not Endowus's own building or identifiable to the story.",
+   "file": "Skyline of the Central Business District, Singapore, featuring Asia Square - 20131121.jpg",
+   "at": "2026-12-29T04:15:40+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 17,
-   "refused": 11,
+   "calls": 24,
+   "refused": 18,
    "error": 0
   }
  }

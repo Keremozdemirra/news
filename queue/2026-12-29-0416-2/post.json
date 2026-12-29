@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-29-0416-2",
+ "batch": "2026-12-29-0416",
+ "n": 2,
+ "created": "2026-12-29T04:16:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong's MTR considers its first panda bond offering\n\nThe sale would join a growing list of offshore borrowers tapping China's debt market for cheaper funding. MTR Corp., the Hong Kong railway operator, is weighing a raise of roughly 15 billion yuan ($2.2 billion) say people familiar with the matter.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-0416-2\n\nSend this on if you issue offshore bonds or buy China's debt.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering"
+ ],
+ "headlines": [
+  "Hong Kong's MTR considers its first panda bond offering"
+ ],
+ "share_for": "if you issue offshore bonds or buy China's debt",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.049,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "MTR train Hong Kong",
+ "orgs": [
+  "MTR Corp."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The sale would join a growing list of offshore borrowers tapping China's debt market for cheaper funding.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "MTR Corp., the Hong Kong railway operator, is weighing a raise of roughly 15 billion yuan ($2.2 billion) say people familiar with the matter.",
+ "supported": "5146e4258dc6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T02:37:28+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 74,
+    "s": "15 billion",
+    "quote": "… MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 91,
+    "s": "$2.2 billion",
+    "quote": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T04:16:30+00:00",
+ "story": ""
+}
