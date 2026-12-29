@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap": {
-  "at": "2026-12-27T23:46:29+00:00",
-  "n": 1,
-  "why": "repeats recent headline R2"
- },
  "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/": {
   "at": "2026-12-28T07:55:39+00:00",
   "n": 1,
@@ -373,5 +368,15 @@
   "at": "2026-12-28T23:42:22+00:00",
   "n": 2,
   "why": "repeats recent headline R22"
+ },
+ "https://www.straitstimes.com/asia/australia-does-not-support-us-strikes-on-cuba-pm-albanese-says": {
+  "at": "2026-12-29T00:23:24+00:00",
+  "n": 3,
+  "why": "repeats recent headline R23"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps": {
+  "at": "2026-12-29T00:23:24+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
  }
 }

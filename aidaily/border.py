@@ -10,6 +10,7 @@ MOST = 0.03        # a border is at most this share of the side; a longer run of
 SAME = 24          # how far a pixel may sit from its line's middle and still be that colour
 STEP = 40          # how much lighter or darker the picture beside the border has to be
 MARGIN = 0.02      # a light margin this deep on both sides and the foot is a mount
+STRAIGHT = 0.5     # a mounted print has upright edges: this much of each side of what it holds is picture
 
 
 def _line(px):
@@ -65,7 +66,22 @@ def framed(path):
 
     sides = [(col, i) for i in (*range(0, int(w * MARGIN), 4), *range(w - 1, w - 1 - int(w * MARGIN), -4))]
     foot = [(row, i) for i in range(h - 1, h - 1 - int(h * MARGIN / 2), -4)]   # thinner: lettering sits close above
-    return all(plain(line(i)) for line, i in sides + foot)
+    return all(plain(line(i)) for line, i in sides + foot) and _upright(raw, w, h, _line(col(0))[0] - SAME)
+
+
+def _upright(raw, w, h, ground):
+    """True when what stands on the plain ground has a straight left and right edge, as a print has. A thing photographed
+    on white (a phone, a chip) touches the sides of its own outline only in places: both were refused as mounts."""
+    step = 2
+    dark = lambda x, y: (raw[(y * w + x) * 3] * 3 + raw[(y * w + x) * 3 + 1] * 6 + raw[(y * w + x) * 3 + 2]) // 10 < ground
+    cols = {x: [y for y in range(0, h, step) if dark(x, y)] for x in range(0, w, step)}
+    held = [x for x, ys in cols.items() if len(ys) > 1]
+    if not held:
+        return False
+    top, bottom = min(cols[x][0] for x in held), max(cols[x][-1] for x in held)
+    tall = max(1, (bottom - top) // step + 1)
+    near = max(4, w // 100)  # past a soft or slightly tilted edge
+    return all(max(len(cols[x]) for x in held if abs(x - edge) <= near) >= STRAIGHT * tall for edge in (held[0], held[-1]))
 
 
 def trim(path):

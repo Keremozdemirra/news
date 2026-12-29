@@ -1158,9 +1158,8 @@ def share_card(p, photo, dest):
 
 
 def photo_alt(p):
-    """Alt text for the photo on the page: its own description when one belongs to this file, else a portrait line or the
-    Commons file name without the camera numbers, dates and "(cropped)" tags that mean nothing read aloud. A stored
-    description written for an earlier photo is never used (photometa.own_alt)."""
+    """Alt text for the photo on the page (photometa.photo_description): never its file name. A stored description written
+    for an earlier photo is never used (photometa.own_alt)."""
     from . import photometa
     return photometa.photo_description(p)
 

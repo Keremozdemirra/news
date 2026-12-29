@@ -348,7 +348,8 @@ def own_alt(post):
 
 def photo_description(post):
     """What the photo on the card shows, for a screen reader: its own description when one belongs to it, a portrait line
-    for a named person whose surname the file carries, else the file's title behind an "Archive photo" label. "" with no photo."""
+    for a named person whose surname the file carries, else "Archive photo" with the story's company or venue when the file
+    names it. Never the file name itself (28 Dec 2026: a page read out a Commons title in Chinese and pinyin). "" with no photo."""
     if not post.get("photo_file"):
         return ""
     if a := own_alt(post):
@@ -356,11 +357,10 @@ def photo_description(post):
     person = (post.get("person") or "").strip()
     if person and person.split()[-1].lower() in post["photo_file"].lower():
         return f"Archive portrait of {person}"
-    t = Path(post["photo_file"]).stem.replace("_", " ")
-    t = re.sub(r"\([^)]*\)", " ", t)
-    t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{5,}\b|\b\d{8}\b|\b(19|20)\d{2}\b", " ", t)
-    t = re.sub(r"\s+", " ", t).strip(" -,.")
-    return f"Archive photo: {t}" if t else ""
+    for name in (post.get("company"), post.get("venue"), *(post.get("orgs") or [])):
+        if name and re.search(rf"\b{re.escape(name)}\b", post["photo_file"].replace("_", " "), re.I):
+            return f"Archive photo: {name}"
+    return "Archive photo"
 
 
 def platform_description(post):
