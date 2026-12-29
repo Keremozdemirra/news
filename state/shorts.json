@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-29-2105-1: old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread.\" sits low on the left over the chairs instead of at the top left, and \"boardread.news\" is missing from the ",
+ "build_error": "2026-12-29-2320-1: old_design: The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look.; old_design: The headline is in a white rectangular plate over the photo rather than as white type on the fade.; old_design: The headline is in a white boxed plate ",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1425,7 +1425,8 @@
    "2026-12-29-1619-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-29-1743-2": "qa gate: old_design: A yellow highlight sits behind \"$1.3B\", and the text is in a solid white boxed plate with the photo visible on both sides, which is not the approved full-bleed fade look.; old_des",
    "2026-12-29-1827-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-2105-1": "qa gate: old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread"
+   "2026-12-29-2105-1": "qa gate: old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread",
+   "2026-12-29-2320-1": "qa gate: old_design: The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look.; old_design: The headline is in a white rectangular pla"
   }
  }
 }

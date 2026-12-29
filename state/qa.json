@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 13,
+   "calls": 14,
    "pass": 6,
-   "fail": 8,
+   "fail": 9,
    "error": 0,
    "cached": 5,
    "deterministic": 1,
-   "cost_usd": 0.3114,
-   "seconds": 78.9,
+   "cost_usd": 0.3409,
+   "seconds": 86.6,
    "dry": 0
   }
  },
@@ -4428,6 +4428,43 @@
    "at": "2026-12-29T22:29:33+00:00",
    "version": "2",
    "source": "deterministic"
+  },
+  "47e8a9c55a5f1f6c62f32f0a": {
+   "key": "47e8a9c55a5f1f6c62f32f0a",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "short frame2",
+     "detail": "The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame3",
+     "detail": "The headline is in a white rectangular plate over the photo rather than as white type on the fade."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame5",
+     "detail": "The headline is in a white boxed plate with the photo showing at the right edge."
+    },
+    {
+     "code": "other",
+     "frame": "short frame4",
+     "detail": "The 'boardread.' wordmark sits at the lower left and collides with the caption text 'future society where'. It is not at the top left."
+    },
+    {
+     "code": "other",
+     "frame": "short frame1",
+     "detail": "'boardread.' appears below the headline at the bottom left instead of the top left, and 'boardread.news' is missing at the bottom right."
+    }
+   ],
+   "at": "2026-12-29T23:28:44+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0295,
+   "seconds": 7.7
   }
  }
 }
