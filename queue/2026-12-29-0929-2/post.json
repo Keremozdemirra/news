@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-29-0929-2",
+ "batch": "2026-12-29-0929",
+ "n": 2,
+ "created": "2026-12-29T09:30:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+   "credit": "Photo: Presidential Press and Information Office of Russia, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidential Press and Information Office of Russia",
+    "licence": "CC BY 4.0",
+    "file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_at_the_Kremlin_%282026-10-30%29_%28cropped%29.jpg",
+    "title": "Salva Kiir at the Kremlin (2026-10-30) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Sudan's Kiir launches campaign for another term\n\nSalva Kiir · Politics\n\nKiir has held power for more than 15 years, according to Al Jazeera. South Sudan's election is the setting for the campaign, in which Kiir seeks to extend his rule.\n\nReported by Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-29-0929-2\n\nSend this on if you follow South Sudan's election.\n\n#salvakiir #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
+ ],
+ "headlines": [
+  "South Sudan's Kiir launches campaign for another term"
+ ],
+ "share_for": "if you follow South Sudan's election",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+ "score": 8.242,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Salva Kiir",
+ "person_role": "South Sudanese politician, President of South Sudan",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kiir has held power for more than 15 years, according to Al Jazeera.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "South Sudan's election is the setting for the campaign, in which Kiir seeks to extend his rule.",
+ "supported": "0d59e74376d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-29T09:05:38+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "15",
+    "quote": "… his campaign for another term after more than 15 years in power.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
+ ],
+ "credit": "Photo: Presidential Press and Information Office of Russia, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidential Press and Information Office of Russia",
+  "licence": "CC BY 4.0",
+  "file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_at_the_Kremlin_%282026-10-30%29_%28cropped%29.jpg",
+  "title": "Salva Kiir at the Kremlin (2026-10-30) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T09:30:10+00:00",
+ "story": ""
+}

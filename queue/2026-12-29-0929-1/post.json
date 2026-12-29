@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-29-0929-1",
+ "batch": "2026-12-29-0929",
+ "n": 1,
+ "created": "2026-12-29T09:29:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Standard Chartered restores online and mobile banking after second outage\n\nStandard Chartered · Business\n\nThe bank said its investigation so far found the disruption had no link to a cyberattack, and the outage was the second this month.\n\nReported by CNA; Mint.\nFull article and sources: boardread.news/s/2026-12-29-0929-1\n\nSend this on if you bank with Standard Chartered.\n\n#banking #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+  "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html"
+ ],
+ "headlines": [
+  "Standard Chartered restores online and mobile banking after second outage"
+ ],
+ "share_for": "if you bank with Standard Chartered",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.098,
+ "figure": "",
+ "company": "Standard Chartered",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "bank branch",
+ "orgs": [
+  "Standard Chartered"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The bank said its investigation so far found the disruption had no link to a cyberattack, and the outage was the second this month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7c5dae0aad76",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-29T03:07:25+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-29T09:00:29+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+  "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T09:29:58+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

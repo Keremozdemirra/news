@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T13:07:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T14:17:57+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T14:19:10+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T09:28:32+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T09:30:23+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "headline": "Oil ends the week flat",
-   "claim": "C",
-   "text": "Oil ends week flat as Iran escalates ship attacks",
-   "why": "adds Iran escalation detail the headline does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T09:52:24+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
-   "headline": "Japan residents file first suit against GLP to halt data center project",
-   "claim": "H",
-   "text": "Japan residents file first suit against GLP to halt data center project",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T11:03:01+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
    "headline": "Rams face Seattle on Christmas Day with NFC wildcard hopes at stake",
@@ -3760,6 +3743,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T08:53:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+   "headline": "Standard Chartered restores online and mobile banking after second outage",
+   "claim": "C",
+   "text": "Standard Chartered restores banking after second outage",
+   "why": "Broadens 'online and mobile banking' to all banking; sources don't say that.",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T09:28:32+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
+   "headline": "Standard Chartered restores online and mobile banking after second outage",
+   "claim": "H",
+   "text": "The bank said its investigation so far found the disruption had no link to a cyberattack, and the outage was the second this month.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T09:28:32+00:00"
   }
  ]
 }

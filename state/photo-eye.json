@@ -1,47 +1,5 @@
 {
  "cache": {
-  "af81a50d178e5585ad49": {
-   "ok": true,
-   "why": "Wall Street with the NYSE building and flag, the place named in the headline and relevant to IPO listings.",
-   "file": "Wall Street (55314253740).jpg",
-   "at": "2026-12-14T17:57:03+00:00"
-  },
-  "e1f0b513455e89366e59": {
-   "ok": true,
-   "why": "The Moscow Kremlin's cathedral and palace, the institution named in the story, under a stormy sky.",
-   "file": "Moscow Kremlin (5193576413).jpg",
-   "at": "2026-12-14T18:30:27+00:00"
-  },
-  "c1360d5f5e2228919f41": {
-   "ok": true,
-   "why": "Exterior of RheinEnergieStadion, Köln's home ground, named in the story, shown at dusk.",
-   "file": "RheinEnergieStadion (Müngersdorfer Stadion) nordwestlicher Eckpfeiler HDR.jpg",
-   "at": "2026-12-14T18:31:03+00:00"
-  },
-  "f4da9b9458aff7b818b7": {
-   "ok": true,
-   "why": "Portrait of a woman in a yellow top, a headset mic, at a conference; file title names Claressa Shields.",
-   "file": "Claressa GWOAT Shields.jpg",
-   "at": "2026-12-14T18:31:09+00:00"
-  },
-  "b7655b961a45a0ff4b6c": {
-   "ok": true,
-   "why": "North Sea offshore oil and gas production platform, the kind of asset the sale covers",
-   "file": "Unocol Oil Production Platform P9 Horizon North Sea.jpg",
-   "at": "2026-12-14T19:22:44+00:00"
-  },
-  "4997eb45590ba6104bc9": {
-   "ok": false,
-   "why": "Covered wooden walkway beside glass wall and grasses; generic, no clear Apple or Health link.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-14T19:23:02+00:00"
-  },
-  "7b0df04010bc8eed3888": {
-   "ok": true,
-   "why": "Three Apple iPhone models shown from the back, the company's own product.",
-   "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
-   "at": "2026-12-14T19:23:10+00:00"
-  },
   "28609d864100672b08ac": {
    "ok": true,
    "why": "Portrait of the story's named subject per file title, a man in suit before a flag.",
@@ -8999,6 +8957,48 @@
    "why": "Aerial view of SoFi Stadium, an NFL venue named in the story, with signage visible.",
    "file": "Aerial view of SoFi Stadium (July 2022).jpg",
    "at": "2026-12-29T08:55:42+00:00"
+  },
+  "be0f079ab66fdc5a1143": {
+   "ok": true,
+   "why": "Official portrait of Ed Miliband, the named person in the story, in a suit and purple tie.",
+   "file": "Official portrait of Rt Hon Edward Miliband MP crop 2.jpg",
+   "at": "2026-12-29T09:28:38+00:00"
+  },
+  "eb55d3699aa8963d1c08": {
+   "ok": false,
+   "why": "A PNC Bank branch in Pittsburgh, a different bank than Standard Chartered.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01.jpg",
+   "at": "2026-12-29T09:29:01+00:00"
+  },
+  "78a89f5b362e39fdebff": {
+   "ok": false,
+   "why": "A PNC bank branch in Pittsburgh, a different bank than Standard Chartered.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01-2.jpg",
+   "at": "2026-12-29T09:29:06+00:00"
+  },
+  "2b401a0db0ec8086c6d4": {
+   "ok": false,
+   "why": "A PNC/Pittsburgh National Bank branch in Pittsburgh, a different bank and country than Standard Chartered.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01-1.jpg",
+   "at": "2026-12-29T09:29:11+00:00"
+  },
+  "c962a353e6111dbbfd8a": {
+   "ok": false,
+   "why": "Generic Havana waterfront skyline with sea and sun; a stand-in, not showing China-Cuba economic ties.",
+   "file": "Skyline of Havana DSC01713 (26560938869).jpg",
+   "at": "2026-12-29T09:29:18+00:00"
+  },
+  "dcf560436900327568d7": {
+   "ok": false,
+   "why": "Generic Havana skyline and rocky seafront; a stand-in, not the economy or strikes story.",
+   "file": "Skyline of Havana DSC01711 (37621328844).jpg",
+   "at": "2026-12-29T09:29:23+00:00"
+  },
+  "9ddcc3ea30396b8db5aa": {
+   "ok": true,
+   "why": "Portrait of a man in black hat and suit; file title identifies him as Salva Kiir, the story's subject.",
+   "file": "Salva Kiir at the Kremlin (2026-10-30) (cropped).jpg",
+   "at": "2026-12-29T09:29:33+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 50,
-   "refused": 34,
+   "calls": 57,
+   "refused": 39,
    "error": 1
   }
  }

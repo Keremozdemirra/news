@@ -14,11 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips": {
-  "at": "2026-12-28T09:13:46+00:00",
-  "n": 6,
-  "why": "repeats recent headline R2"
- },
  "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss": {
   "at": "2026-12-28T12:08:39+00:00",
   "n": 2,
@@ -26,11 +21,6 @@
  },
  "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": {
   "at": "2026-12-28T15:05:30+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026": {
-  "at": "2026-12-28T09:14:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -160,9 +150,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
-  "at": "2026-12-29T03:22:58+00:00",
-  "n": 4,
-  "why": "repeats recent headline R26"
+  "at": "2026-12-29T09:29:36+00:00",
+  "n": 3,
+  "why": "repeats recent headline R43"
  },
  "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action": {
   "at": "2026-12-28T16:13:58+00:00",
@@ -423,5 +413,10 @@
   "at": "2026-12-29T07:47:16+00:00",
   "n": 3,
   "why": "repeats recent headline R36"
+ },
+ "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-29T09:30:23+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
