@@ -67,16 +67,27 @@ def _key(file_, headline):
     return hashlib.sha256(f"{PROMPT}\x1f{file_}\x1f{headline}".encode()).hexdigest()[:20]   # a new question, a new look
 
 
+NATIONAL = re.compile(r"(?i)\b(assembly|parliament|congress|senate|ministry|supreme court|high court)\b")
+
+
 def facts(file_, story):
     """Why what Commons records about a file rules it out, or "": it was taken in another country than the story's. A picture
     of the story's own person is not judged by where it was taken."""
-    from . import entities, homeland, relevance
+    from . import entities, homeland, relevance, templates
     person = (story.get("person") or "").split()
     if person and person[-1].lower() in file_.lower():
         return ""
     try:
         info = entities._commons_info(file_, width=640)
-        return homeland.wrong_country(file_, relevance.cats_of(info), info, homeland.story_home(story))
+        want, company = set(homeland.story_home(story)), story.get("company") or ""
+        # the item's own picture on Wikidata is that item wherever it stands (the ICC in The Hague)
+        if any(n and not NATIONAL.search(n) and file_.replace("_", " ") in entities.main_pictures(n, mode)
+               for n, mode in ((company, ""), (story.get("venue"), "venue"))):
+            return ""
+        # a company's or an international body's own seat is where it is; a National Assembly is the story's country's
+        if want and company and not NATIONAL.search(company):
+            want |= set(templates._company_home(company, frozenset(want)))
+        return homeland.wrong_country(file_, relevance.cats_of(info), info, want)
     except Exception:  # noqa: BLE001  no record to read: the look below still judges the picture
         return ""
 
