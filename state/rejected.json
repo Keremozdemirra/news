@@ -49,26 +49,6 @@
   "n": 3,
   "why": "headline: title case headline, not relevant to the audience"
  },
- "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
-  "at": "2026-12-28T17:28:29+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss": {
-  "at": "2026-12-28T17:28:29+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-football/news/darian-mensah-miami-return-2027-season-nfl-draft-nil-payday/": {
-  "at": "2026-12-28T17:28:52+00:00",
-  "n": 1,
-  "why": "headline: drops the source's hedge ('Will Darian Mensah return to Miami? Why looming NIL payday may keep star QB with Ca"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-giants-vs-lions-nfl-week-16-monday-night-football/": {
-  "at": "2026-12-28T17:28:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml": {
   "at": "2026-12-28T18:35:10+00:00",
   "n": 5,
@@ -125,7 +105,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
-  "at": "2026-12-28T21:04:12+00:00",
+  "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -383,5 +363,15 @@
   "at": "2026-12-29T16:59:15+00:00",
   "n": 1,
   "why": "headline: 10 is provisional in the source and the copy does not say so, x_post: 10 is provisional in the source and the "
+ },
+ "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html": {
+  "at": "2026-12-29T17:43:14+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news": {
+  "at": "2026-12-29T17:43:58+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-29-data",
+ "kind": "data",
+ "batch": "2026-12-29-data",
+ "n": 1,
+ "created": "2026-12-29T17:37:05+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-29T17:37:05+00:00",
+ "render_version": 7,
+ "cards": [
+  "chart.jpg",
+  "close.jpg"
+ ],
+ "caption": "Markets close, 29 Dec 2026\n\nChart: US gasoline, down 25.7% since 28 Sep 2026. $4.465 on 28 Sep 2026, $3.318 on 28 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0662 (29 Dec), ▼ 0.0015 (0.1%)\nUSD/JPY: 162.79 (29 Dec), ▲ 0.22 (0.1%)\nGBP/USD: 1.2782 (29 Dec), ▲ 0.0001 (0.01%)\nEUR/GBP: 0.8341 (29 Dec), ▼ 0.0012 (0.1%)\nEUR/TRY: 55.0983 (29 Dec), ▼ 0.0463 (0.08%)\n\nRates\nECB deposit rate: 2.75%, unchanged since 23 Dec\nUS 2-year: 4.85% (28 Dec), unchanged\nUS 10-year: 5.04% (28 Dec), unchanged\n\nSource: ECB, U.S. Treasury, U.S. Energy Information Administration. USD/JPY, GBP/USD calculated from ECB reference rates.",
+ "urls": [],
+ "headlines": [
+  "Markets close, 29 Dec 2026"
+ ],
+ "topic": "Markets",
+ "series": "gasoline",
+ "story": "",
+ "chart_last": {
+  "date": "2026-12-28",
+  "value": 3.318
+ },
+ "asof": {
+  "eurusd": "2026-12-29",
+  "usdjpy": "2026-12-29",
+  "gbpusd": "2026-12-29",
+  "eurgbp": "2026-12-29",
+  "eurtry": "2026-12-29",
+  "dfr": "2026-12-23",
+  "ust2": "2026-12-28",
+  "ust10": "2026-12-28"
+ },
+ "alts": [
+  "Line chart of US gasoline over three months: Down 25.7% since 28 Sep 2026, from $4.465 · 28 Sep 2026 to $3.318 · 28 Dec 2026.",
+  "Markets close, 29 Dec 2026: EUR/USD 1.0662, ▼ 0.0015 (0.1%); USD/JPY 162.79, ▲ 0.22 (0.1%); GBP/USD 1.2782, ▲ 0.0001 (0.01%); EUR/GBP 0.8341, ▼ 0.0012 (0.1%); EUR/TRY 55.0983, ▼ 0.0463 (0.08%); ECB deposit rate 2.75%, unchanged; US 2-year 4.85%, unchanged; US 10-year 5.04%, unchanged."
+ ]
+}

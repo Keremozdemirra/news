@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T19:56:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T20:31:39+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T21:06:58+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T17:40:13+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T17:43:58+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-   "headline": "Russia fires ballistic missiles at Kyiv",
-   "claim": "C",
-   "text": "Russia fires ballistic missiles at Kyiv after truce",
-   "why": "adds 'after truce', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T02:07:09+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
-   "headline": "Japan raises its payments for hosting U.S. troops 57% to a record",
-   "claim": "S1",
-   "text": "The previous five-year deal was worth about 1.05 trillion yen, and the Straits Times puts the new payment at about $13 billion.",
-   "why": "source gives $13 billion flat; copy adds 'about'",
-   "verdict": "line dropped",
-   "at": "2026-12-26T02:07:09+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-   "headline": "US warship seen off Cuba",
-   "claim": "H",
-   "text": "US warship seen off Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T02:47:18+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
-   "headline": "76ers rout Lakers 126-104",
-   "claim": "H",
-   "text": "76ers rout Lakers 126-104",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T02:47:52+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
-   "headline": "ICC official urges states to build euro-based funding against US sanctions",
-   "claim": "C",
-   "text": "ICC official urges states to set up euro funding",
-   "why": "drops 'against US sanctions' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T03:22:45+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
    "headline": "US warship spotted off Cuba",
@@ -3757,6 +3714,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T16:58:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+   "headline": "Trump administration asks Supreme Court to allow homelessness program overhaul",
+   "claim": "W",
+   "text": "Grant recipients such as nonprofits and local governments wait on the court to learn whether housing subsidy money shifts to treatment.",
+   "why": "Recipients waiting on court is inferred; sources don't state it.",
+   "verdict": "line dropped",
+   "at": "2026-12-29T17:40:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+   "headline": "Regulator lets Tata Trust appoint three trustees by Jan. 15, sources say",
+   "claim": "C",
+   "text": "Tata Trust can appoint three trustees, sources say",
+   "why": "Drops 'by Jan. 15' deadline from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T17:40:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+   "headline": "Shares of small Cuba-linked commodity firms jump after US strikes",
+   "claim": "S1",
+   "text": "Several of the companies already have ventures in Cuba, while others see potential business there.",
+   "why": "Source lumps firms as ventures or potential; no split stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-29T17:40:13+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/",
+   "headline": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027",
+   "claim": "H",
+   "text": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T17:40:13+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/revenue-shortfalls-heavy-debt-service-constrained-2026-budget-implementation-tinubu/",
+   "headline": "Tinubu says revenue shortfalls, debt service limited Nigeria's 2026 budget",
+   "claim": "H",
+   "text": "Tinubu says revenue shortfalls, debt service limited Nigeria's 2026 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T17:40:13+00:00"
   }
  ]
 }

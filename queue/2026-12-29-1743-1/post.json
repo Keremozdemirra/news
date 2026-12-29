@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-29-1743-1",
+ "batch": "2026-12-29-1743",
+ "n": 1,
+ "created": "2026-12-29T17:43:32+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Regulator lets Tata Trust appoint three trustees by Jan. 15, sources say\n\nTata Trusts · Business\n\nThe approval, sources say, partly eases curbs stalling the vote on listing the holding company of the $185 billion conglomerate. The state regulator's permission covers one of the two principal Tata Trusts.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1743-1\n\nSend this on if you hold or track Tata group companies.\n\n#tatatrusts #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15"
+ ],
+ "headlines": [
+  "Regulator lets Tata Trust appoint three trustees by Jan. 15, sources say"
+ ],
+ "share_for": "if you hold or track Tata group companies",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.289,
+ "figure": "$185B",
+ "company": "Tata Trusts",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bombay House",
+ "orgs": [
+  "Tata Trusts"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The approval, sources say, partly eases curbs stalling the vote on listing the holding company of the $185 billion conglomerate.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The state regulator's permission covers one of the two principal Tata Trusts.",
+ "supported": "99cd365ddd0e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T16:17:53+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T17:43:32+00:00",
+ "story": ""
+}

@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-29-1743-2",
+ "batch": "2026-12-29-1743",
+ "n": 2,
+ "created": "2026-12-29T17:43:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_U.S._Supreme_Court_Building.jpg",
+    "title": "Flickr - USCapitol - U.S. Supreme Court Building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump administration asks Supreme Court to allow homelessness program overhaul\n\nThe Department of Housing and Urban Development wants to move roughly $1.3 billion, but a lower court said no. The Continuum of Care program, worth more than $4 billion, gives grants to nonprofits, states, local governments and tribes.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-29-1743-2\n\nSend this on if you run or fund homelessness programs.\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program"
+ ],
+ "headlines": [
+  "Trump administration asks Supreme Court to allow homelessness program overhaul"
+ ],
+ "cover": "Trump asks Supreme Court to allow homelessness overhaul",
+ "share_for": "if you run or fund homelessness programs",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "score": 9.569,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Department of Housing and Urban Development",
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The Department of Housing and Urban Development wants to move roughly $1.3 billion, but a lower court said no.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Continuum of Care program, worth more than $4 billion, gives grants to nonprofits, states, local governments and tribes. The grants pay for housing and mental health services for unhoused people. A judge in Rhode Island blocked the administration's effort to shift aid from housing subsidies to treatment for mental illness and addiction.",
+ "supported": "13f35989576f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-28T17:56:03+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-29T16:59:41+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+  "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_U.S._Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - U.S. Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T17:43:45+00:00",
+ "story": "",
+ "qa": {
+  "key": "7f074865e8b395bab2c1c216",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-29T17:44:23+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0223,
+  "attempts": 1,
+  "dry": false
+ }
+}

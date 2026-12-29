@@ -1,35 +1,5 @@
 {
  "cache": {
-  "6db76e9a26e36759a1fb": {
-   "ok": true,
-   "why": "CFTC's own building entrance with agency seal and CFTC sign, matching the story's subject.",
-   "file": "Commodity Futures Trading Commission entrance Washington DC 2026-03-15 08-47-48.jpg",
-   "at": "2026-12-15T00:59:25+00:00"
-  },
-  "4cf558bb5cb80f296c45": {
-   "ok": true,
-   "why": "Close-up of a Chipotle burrito in foil wrapper, the company's own product.",
-   "file": "Burrito, Chipotle Mexican Grill, Rue de Montfaucon, Paris 002.jpg",
-   "at": "2026-12-15T01:33:30+00:00"
-  },
-  "5980b723097607aea881": {
-   "ok": true,
-   "why": "Reserve Bank of Australia building facade with its name sign, Sydney",
-   "file": "RBA2.jpg",
-   "at": "2026-12-15T02:10:44+00:00"
-  },
-  "a3041d7433a23a110217": {
-   "ok": true,
-   "why": "Nvidia's own roadside sign with logo, clearly readable, at its Scott Blvd. headquarters.",
-   "file": "Nvidia sign.jpg",
-   "at": "2026-12-15T02:11:04+00:00"
-  },
-  "b32a649b9a74a7733a9d": {
-   "ok": true,
-   "why": "Tokyo Stock Exchange main building with JPX sign, the institution named in the story",
-   "file": "Tokyo Stock Exchange.JPG",
-   "at": "2026-12-15T02:44:51+00:00"
-  },
   "520e61a9b7ae33323184": {
    "ok": false,
    "why": "Firefighter in gear thumbs-up at a 9/11 stair climb; unnamed person, not Moore or football.",
@@ -8999,6 +8969,36 @@
    "why": "FAA-operated Beech 300 aircraft seen from below, large and clear; fits the FAA airspace story.",
    "file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
    "at": "2026-12-29T16:19:37+00:00"
+  },
+  "47ce1a52a66c0355b75a": {
+   "ok": true,
+   "why": "Exterior of the U.S. Supreme Court Building, the institution named in the story.",
+   "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+   "at": "2026-12-29T17:41:55+00:00"
+  },
+  "021b85846e8528818e1f": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of a plague house in Bombay street; unrelated to Tata Trusts news.",
+   "file": "Photograph; plague house in Bombay, anon, Wellcome L0013982.jpg",
+   "at": "2026-12-29T17:42:12+00:00"
+  },
+  "4fd8975d381f49d03ed5": {
+   "ok": false,
+   "why": "Bombay Natural History Society's Hornbill House building in Mumbai, unrelated to Tata Trusts.",
+   "file": "Bombay Natural History Society, Hornbill House, Mumbai.jpg",
+   "at": "2026-12-29T17:42:26+00:00"
+  },
+  "65d298d740d51cfc139a": {
+   "ok": false,
+   "why": "A house wren perched on a branch; unrelated to Tata Trusts or the story.",
+   "file": "House wren bombay hook nwr 6.3.20 DSC 6250.jpg",
+   "at": "2026-12-29T17:42:44+00:00"
+  },
+  "33095b3a0ae8fe5aedb4": {
+   "ok": false,
+   "why": "Brick street in Havana, Illinois, not Cuba; generic street scene, wrong place.",
+   "file": "Havana, Illinois brick street 2024-09-02.jpg",
+   "at": "2026-12-29T17:42:59+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 101,
-   "refused": 70,
+   "calls": 106,
+   "refused": 74,
    "error": 1
   }
  }
