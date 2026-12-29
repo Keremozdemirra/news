@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-29-1801-1",
+ "batch": "2026-12-29-1801",
+ "n": 1,
+ "created": "2026-12-29T18:02:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027\n\nNUPRC · Business\n\nThe upstream regulator targets other oil and gas projects for 2027 decisions, and Eyesan unveiled a one-year scorecard. Other major oil and gas projects are on the commission's list for final investment decisions in 2027.\n\nReported by BusinessDay Nigeria.\nFull article and sources: boardread.news/s/2026-12-29-1801-1\n\nSend this on if you invest in Nigerian oil and gas.\n\n#nuprc #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/"
+ ],
+ "links": [
+  "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/"
+ ],
+ "headlines": [
+  "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027"
+ ],
+ "share_for": "if you invest in Nigerian oil and gas",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.399,
+ "figure": "",
+ "company": "NUPRC",
+ "ticker": null,
+ "person": "",
+ "person_role": "Nigerian oil regulator, NUPRC chief executive",
+ "image_query": "oil platform",
+ "orgs": [
+  "NUPRC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The upstream regulator targets other oil and gas projects for 2027 decisions, and Eyesan unveiled a one-year scorecard.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Other major oil and gas projects are on the commission's list for final investment decisions in 2027.",
+ "supported": "1a4333d334c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria"
+ ],
+ "coverage": [
+  [
+   "BusinessDay Nigeria",
+   "2026-12-29T17:21:07+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T18:02:06+00:00",
+ "story": ""
+}

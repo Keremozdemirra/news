@@ -1,23 +1,5 @@
 {
  "cache": {
-  "ab600e24bbdd7c5f4191": {
-   "ok": true,
-   "why": "Airliners from SAS, Swiss and United on the apron at Narita airport, the named place.",
-   "file": "012 SAS Scandinavian Airlines, Swiss Air Lines, United Airlines at Tokyo Narita International Airport, Japan.JPG",
-   "at": "2026-12-15T05:46:59+00:00"
-  },
-  "b674a143ed22e86de5d9": {
-   "ok": true,
-   "why": "Nvidia's own office sign with logo on a brick wall, matching the story's company",
-   "file": "NVIDIATorontoOffice.jpg",
-   "at": "2026-12-15T06:19:39+00:00"
-  },
-  "1fe9fd30370682559d3d": {
-   "ok": true,
-   "why": "Woolworths Limited headquarters building with its 'more savings every day' sign, the company's own premises.",
-   "file": "Woolworths HQ - panoramio.jpg",
-   "at": "2026-12-15T06:19:46+00:00"
-  },
   "fd814f71522326ff603d": {
    "ok": true,
    "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, a company named in the story.",
@@ -8999,6 +8981,24 @@
    "why": "Front of the U.S. Supreme Court building, the institution named in the story",
    "file": "Supreme Court Of The United States (193413861).jpeg",
    "at": "2026-12-29T17:52:12+00:00"
+  },
+  "0ba9f4baec2ec7aaf898": {
+   "ok": false,
+   "why": "Offshore oil platform at Bombay High, India (ONGC), not Nigeria; wrong country.",
+   "file": "ONGC Oil Platform.jpg",
+   "at": "2026-12-29T18:00:40+00:00"
+  },
+  "8573cdfa320f6efcf1a1": {
+   "ok": true,
+   "why": "SpaceX headquarters building with large SpaceX sign, the company named in the story",
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "at": "2026-12-29T18:01:07+00:00"
+  },
+  "7049b85543b20ac76eac": {
+   "ok": true,
+   "why": "Close-up of an Nvidia GeForce2 MX GPU chip, clearly branded; Nvidia's own product.",
+   "file": "Nvidia GeForce2 MX GPU.jpg",
+   "at": "2026-12-29T18:01:42+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 118,
-   "refused": 77,
+   "calls": 121,
+   "refused": 78,
    "error": 1
   }
  }

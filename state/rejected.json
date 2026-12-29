@@ -373,5 +373,10 @@
   "at": "2026-12-29T17:43:58+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/": {
+  "at": "2026-12-29T18:02:16+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

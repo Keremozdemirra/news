@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T21:06:58+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T21:42:00+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T22:17:12+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T18:00:08+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T18:02:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-   "headline": "US warship spotted off Cuba",
-   "claim": "H",
-   "text": "US warship spotted off Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T03:22:45+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-   "headline": "South Korea's Lee says work on nuclear-powered submarine starts soon",
-   "claim": "H",
-   "text": "South Korea's Lee says work on nuclear-powered submarine starts soon",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T05:07:37+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
-   "headline": "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release",
-   "claim": "C",
-   "text": "Gary Trent Jr. plans to sign with Trail Blazers",
-   "why": "drops 'after Bucks release' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T05:08:55+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
-   "headline": "Gary Trent Jr. plans to sign with Trail Blazers after Bucks release",
-   "claim": "S2",
-   "text": "He would return to Portland.",
-   "why": "source says 'reportedly will return'; copy drops hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-26T05:08:55+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
    "headline": "Thunder beat Timberwolves on NBA's five-game Christmas slate",
@@ -3757,6 +3723,42 @@
    "text": "Tinubu says revenue shortfalls, debt service limited Nigeria's 2026 budget",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T17:40:13+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/",
+   "headline": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027",
+   "claim": "C",
+   "text": "NUPRC targets Zabazaba/Etan investment decision in 2027",
+   "why": "drops 'final' from 'final investment decisions'",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T18:00:08+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+   "headline": "Nvidia customers more open to Google and AMD alternatives, source says",
+   "claim": "W",
+   "text": "Google and AMD get a hearing with chip customers that Nvidia has long held.",
+   "why": "adds 'long held'; source only says grip is loosening",
+   "verdict": "line dropped",
+   "at": "2026-12-29T18:00:08+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/",
+   "headline": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027",
+   "claim": "H",
+   "text": "The upstream regulator targets other oil and gas projects for 2027 decisions, and Eyesan unveiled a one-year scorecard.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T18:00:08+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261229/p14#a261229p14",
+   "headline": "SpaceX asks FCC to approve Lunarlink, a 605-satellite moon network",
+   "claim": "H",
+   "text": "SpaceX wants US approval for a lunar satellite network that would relay communications for missions on the moon and in nearby space.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T18:00:08+00:00"
   }
  ]
 }
