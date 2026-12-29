@@ -97,6 +97,7 @@ Instagram fetches each JPEG from its raw URL on the `media` branch, which is why
 
 | Path | What it does |
 |---|---|
+| `scripts/short_crosspost.py` | the hand-run `short-crosspost` workflow: a hand-made Short already on YouTube goes once to Instagram, Threads, Bluesky and Telegram; a dry run by default; `social.json` in the draft release overrides the captions; a failed send stays claimed in `state/short-crossposts.json` |
 | `aidaily/feeds.py`, `rank.py` | fetch 138 feeds, cluster items into stories (weighting the words few titles share), score them by newsrooms, recency and hard-news terms |
 | `aidaily/copy.py` | the copy prompt and the checks against the source text |
 | `aidaily/templates.py`, `render.py` | 1080x1350 cards and the daily cover, rendered by headless Chrome, saved as JPEG |

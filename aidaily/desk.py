@@ -5819,7 +5819,7 @@ def lead_spacing(name):
 def _last_sent(name):
     """The newest send, or send attempt, to this platform on any post, mirrored or led."""
     stamps = [_stamp(((p.get("platforms") or {}).get(name) or {}).get(k) or "") for p, _ in posts() for k in ("at", "attempted")]
-    return max((s for s in stamps if s), default=None)
+    return max((s for s in stamps + short_crosspost_stamps(name) if s), default=None)
 
 
 def _lead_slot(name):
@@ -5979,7 +5979,16 @@ def last_ig_action():
     """The last time anything went to Instagram, feed post or story. Bursts trigger action blocks (2026-11-26), so every
     send keeps ig_gap_minutes from the one before, whatever its kind."""
     stamps = [_stamp(p.get("published", "")) for p, _ in posts() if p.get("status") == "published" and p.get("media_id", True)]
-    return max((s for s in stamps if s), default=None)
+    return max((s for s in stamps + short_crosspost_stamps("instagram") if s), default=None)
+
+
+def short_crosspost_stamps(name):
+    """When the hand-made Shorts lane (scripts/short_crosspost.py) sent, or started to send, to this platform: those
+    sends count against the same caps and spacing as the desk's own."""
+    videos = _load(STATE / "short-crossposts.json", {}).get("videos", {})
+    stamps = [_stamp(row.get("at") or row.get("attempted") or "") for v in videos.values()
+              if (row := v.get("platforms", {}).get(name))]
+    return [s for s in stamps if s]
 
 
 def ig_gap_wait():

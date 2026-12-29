@@ -128,6 +128,7 @@ def ig_total_24h():
     # the trial-Reel lane's Reels (trial or normal): published through the same API, so they count against the same cap
     lane = d._load(d.STATE / "trial-reels.json", {}).get("reels", [])
     cut = d.now() - timedelta(hours=24)
+    n += sum(1 for s in d.short_crosspost_stamps("instagram") if s > cut)  # hand-made Shorts, sent or claimed
     return n + sum(1 for r in lane if r.get("media_id") and _stamp(r.get("published")) and _stamp(r["published"]) > cut)
 
 

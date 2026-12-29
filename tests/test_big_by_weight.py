@@ -65,7 +65,9 @@ class ByWeight(Tmp):
     def test_an_ordinary_story_keeps_the_lanes_and_floors(self):
         p = self.post(weight=4)
         self.assertIn("outside", desk.platform_skip(p, "bluesky"))
-        self.assertEqual(platforms.facebook_skip(p), "below facebook_min_score")
+        # the Page takes lower scores once it is owed a post, which depends on the hour the tests run
+        with mock.patch.object(desk, "facebook_owed", return_value=False):
+            self.assertEqual(platforms.facebook_skip(p), "below facebook_min_score")
 
     def test_the_judge_looks_at_it_and_no_send_goes_before(self):
         p = self.post()
