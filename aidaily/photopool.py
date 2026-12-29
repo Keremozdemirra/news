@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from . import photofit, relevance, scenes
+from . import entities, photofit, relevance, scenes
 
 HERE = Path(__file__).resolve().parent
 DIR = HERE / "photopool"
@@ -75,7 +75,9 @@ def pick(headline, topic, used, last=None, batch=(), title=None, data=None, know
              and not (relevance.enabled() and relevance.problem(i["file"], headline, "scene", topic, alt=i.get("alt", ""),
                                                                 headline=title, owners=known))
              # a beat is a reason to look, never a reason to print: the photo itself must show a name the story holds
-             and photofit.depicts(i["file"], headline, known)]
+             and photofit.depicts(i["file"], headline, known)
+             # a head office nobody would know by sight needs its sign or to be the company's own picture (29 December)
+             and (i.get("kind") != "hq" or entities.recognisable(i["file"], i.get("alt", ""), i.get("company", "").split("|")[0], "hq"))]
     # the company's own premises before a beat's general view
     for group in ([i for i in items if i.get("kind") == "hq"], [i for i in items if i.get("kind") != "hq"]):
         for item in scenes.order(group, used, last, seed=headline):

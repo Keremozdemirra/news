@@ -2451,6 +2451,19 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if not_the_subject(f, desc, allow + " " + text, is_person):
                 _skip("shows something the story does not name", f, text)
                 continue
+            if not is_person and mode not in ("object", "brand") and \
+                    not recognisable(f, f"{desc} {raw_cats}".replace("|", " | "), text, mode, allow, teams):
+                _skip("a building nobody would recognise", f, text)
+                continue
+            # a building as it is now: not a building site, not undated, not as it stood decades ago
+            if not is_person and BUILDING.search(f) and (re.search(r"(?i)\bunder construction\b|\bconstruction site\b", f"{f} {desc} {raw_cats}")
+                                                        or not year or int(year.group(1)) < datetime.now().year - 20):
+                _skip("a building site, or a building as it was long ago", f, text)
+                continue
+            if not (is_person or strict or teams or mode) and other_organisation(text, f"{f} {desc} {raw_cats}") \
+                    and f.replace("_", " ") not in main_pictures(text):
+                _skip("another organisation that shares a word with the company", f, text)
+                continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.
@@ -2591,6 +2604,64 @@ def poor(path, file_, person):
     if not face:
         return size[0] > 1.1 * size[1]
     return 1.3 * face[2] * size[0] / size[1] < FACE_SHARE
+
+
+# a company's or an institution's building says nothing to a reader who cannot tell whose it is (29 December: a tower for
+# Tencent, Istanbul towers for a central bank, the old Senate chamber for a Supreme Court ruling)
+BUILDING = re.compile(r"\b(buildings?|bldg|headquarters|headquarter|head office|hq|offices?|towers?|skyscraper|campus|capitol|courthouse|court|"
+                      r"parliament|ministry|embassy|chamber|cent(?:re|er)|factory|plant)\b", re.I)
+PORT = re.compile(r"\b(airport|harbou?r|port)\b", re.I)
+# "park" is no ground: it let Apple Park and Menlo Park through
+OPEN_SITE = re.compile(r"\b(stadium|arena)\b", re.I)
+SIGNED = re.compile(r"\b(signs?|signage|logos?|lettering)\b", re.I)
+
+
+def _item(name, mode):
+    """Wikidata's claims for the company, or the institution or place a venue or picture query names; {} when nobody knows."""
+    try:
+        return venue_entity(name, mode == "venue-exact")[1] if mode else company_entity(name)[1]
+    except Exception:  # noqa: BLE001  no entity: the other ways of knowing a building still stand
+        return {}
+
+
+def other_organisation(name, shown):
+    """True when the file has a word of the company's name and not the name: Hyundai Motor drew a Hyundai store's doughnuts."""
+    words = [w for w in re.findall(r"\w+", _fold(name).lower()) if w not in ("the", "inc", "corp", "co", "ltd", "plc", "group", "holdings")]
+    have = " ".join(re.findall(r"\w+", _fold(shown.replace("_", " ")).lower()))
+    return len(words) > 1 and any(f" {w} " in f" {have} " for w in words) and f" {' '.join(words)} " not in f" {have} "
+
+
+def main_pictures(name, mode=""):
+    """The files Wikidata gives the item as its own picture, and those of its head office (P159) when that is a building."""
+    claims = [_item(name, mode)]
+    try:
+        for qid in _claim_ids(claims[0], "P159")[:2]:
+            seat = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid].get("claims", {})
+            if _is_venue(seat):   # a city's picture is a skyline
+                claims.append(seat)
+    except Exception:  # noqa: BLE001  the item's own picture still counts
+        pass
+    return {x["mainsnak"]["datavalue"]["value"].replace("_", " ") for c in claims for x in c.get("P18", []) if "datavalue" in x["mainsnak"]}
+
+
+def recognisable(file_, about, name, mode="", told="", sport=False):
+    """False for a company's or institution's building that carries no sign or logo, is not the item's or its head office's
+    own picture, and is not a landmark the headline names. A branch is not the institution. A sports ground is a building
+    like any other unless the story is about sport or the place itself; an airport or a port never is one."""
+    shown = f"{file_} {about}"
+    venue = bool(mode) and mode != "hq"
+    if re.search(r"(?i)\bbranch\b", file_):
+        return False
+    if (sport or venue) and (GROUND.search(f"{name} {file_}") or OPEN_SITE.search(f"{name} {file_}")) or PORT.search(f"{name} {file_}"):
+        return True
+    premises = mode == "hq" or BUILDING.search(shown) or OPEN_SITE.search(file_)
+    if not premises or SIGNED.search(shown):
+        return True
+    if venue:
+        words = [w for w in re.findall(r"\w{3,}", name.lower()) if w not in ("the", "and", "building", "headquarters")]
+        if words and all(re.search(rf"\b{re.escape(w)}\b", told.lower()) for w in words):
+            return True
+    return file_.replace("_", " ") in main_pictures(name, "" if mode == "hq" else mode)
 
 
 def _strongest(passed, person=False):

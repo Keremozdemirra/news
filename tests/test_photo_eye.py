@@ -24,7 +24,8 @@ class Eye(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         for x in (mock.patch.object(desk, "STATE", Path(self.tmp.name)), mock.patch.dict(os.environ, {"PHOTO_EYE": "1"}),
-                  mock.patch.dict(desk.CONFIG["growth"], {"photo_eye": True})):
+                  mock.patch.dict(desk.CONFIG["growth"], {"photo_eye": True}),
+                  mock.patch.object(photoeye, "facts", return_value="")):   # Commons' record is test_recognisable's; no network here
             x.start()
             self.addCleanup(x.stop)
 
@@ -38,9 +39,9 @@ class Eye(unittest.TestCase):
     def test_a_yes_passes(self):
         self.assertEqual(photoeye.refuses(FIX, "Mine.jpg", STORY, runner=says(True)), "")
 
-    def test_a_look_that_fails_keeps_the_photo_and_is_asked_again(self):
+    def test_a_look_that_fails_refuses_this_time_and_is_asked_again(self):
         broken = mock.Mock(return_value=SimpleNamespace(returncode=1, stdout="", stderr="x"))
-        self.assertEqual(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=broken), "")
+        self.assertEqual(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=broken), photoeye.UNSEEN)
         self.assertTrue(photoeye.refuses(FIX, "Rink.jpg", STORY, runner=says(False)))
 
     def test_off_without_the_environment(self):

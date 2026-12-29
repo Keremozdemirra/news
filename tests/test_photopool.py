@@ -45,9 +45,13 @@ class Picker(unittest.TestCase):
     def setUp(self):
         self.exists = mock.patch("pathlib.Path.exists", return_value=True)
         self.exists.start()
+        # the fake head office counts as one a reader knows; the rule itself is tested in test_recognisable
+        self.known = mock.patch.object(entities, "recognisable", return_value=True)
+        self.known.start()
 
     def tearDown(self):
         self.exists.stop()
+        self.known.stop()
 
     def test_switch_off_leaves_the_scene_picker_unchanged(self):
         with mock.patch.object(photopool, "enabled", return_value=False), mock.patch.object(photopool, "load", return_value=FAKE):

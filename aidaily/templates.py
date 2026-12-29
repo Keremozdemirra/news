@@ -388,6 +388,9 @@ def about(subject, story, sport=False):
     a company must be one Wikidata knows as a company: "Friend" drew a shop in a town of that name, "Bavaria" a bell tower."""
     name, person = subject[0], subject[1]
     mode = subject[3] if len(subject) > 3 else ""
+    # one word and no role is no one in particular: "Bondi gunmen" drew Pam Bondi
+    if person and len(name.split()) < 2 and not (len(subject) > 2 and subject[2]):
+        return False
     if person or mode in ("venue", "hq", "object", "brand"):
         return True
     if mode or (sport and name == story.get("image_query")):

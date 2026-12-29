@@ -95,6 +95,34 @@ def point_groups(lat, lon):
     return {g for g, (s, n, w, e) in BOXES.items() if s <= lat <= n and w <= lon <= e}
 
 
+def point_country(lat, lon):
+    """{the country at a GPS point} by the nearest Wikidata items that name theirs; empty when nobody can say. The boxes
+    below are rough (a Bangladeshi power station fell in "India or China") and know few countries."""
+    from . import entities
+    try:
+        near = entities._get("https://www.wikidata.org/w/api.php?action=query&format=json&list=geosearch&gslimit=20&gsradius=10000"
+                             f"&gscoord={lat:.5f}%7C{lon:.5f}")["query"]["geosearch"]
+        return _countries_of([n["title"] for n in near])
+    except Exception:  # noqa: BLE001  no answer: the boxes still stand
+        return set()
+
+
+def _countries_of(ids):
+    """The country most of the Wikidata items name (P17), as the group its name reads as, else the name in lower case."""
+    from . import entities
+    if not ids:
+        return set()
+    ents = entities._get("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids="
+                         + "%7C".join(ids[:40]))["entities"]
+    named = [q for e in ents.values() for q in entities._claim_ids(e.get("claims", {}), "P17")[:1]]
+    if not named:
+        return set()
+    top = max(set(named), key=named.count)
+    label = entities._get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids={top}"
+                          )["entities"][top]["labels"]["en"]["value"]
+    return set(relevance.countries(label)) or {label.lower()}
+
+
 def picture_groups(file_, cats="", info=None):
     """The countries a picture is of: its title and Commons categories, and its GPS point when Commons has one."""
     title = re.sub(r"\.\w+$", "", file_ or "")
@@ -103,7 +131,7 @@ def picture_groups(file_, cats="", info=None):
     try:
         lat = float((meta.get("GPSLatitude") or {}).get("value"))
         lon = float((meta.get("GPSLongitude") or {}).get("value"))
-        out |= point_groups(lat, lon)
+        out |= point_country(lat, lon) or point_groups(lat, lon)
     except (TypeError, ValueError):
         pass
     return out
