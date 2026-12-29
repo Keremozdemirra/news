@@ -78,7 +78,7 @@ class Defects(unittest.TestCase):
 
     def test_the_picker_passes_over_it(self):
         bad, good = "Capitol Building Stone Damage (1).jpg", "United States Capitol west front.jpg"
-        info = {"width": 3000, "height": 2000, "extmetadata": {}}
+        info = {"width": 3000, "height": 2000, "extmetadata": {"DateTimeOriginal": {"value": "2024-05-01"}}}
         with mock.patch.object(entities, "candidates", return_value=[bad, good]), mock.patch.object(entities, "never_use", return_value=set()), \
                 mock.patch.object(entities, "_commons_info", return_value=info), mock.patch.object(entities, "photo_ok", return_value=(True, "Photo: x")), \
                 mock.patch.object(entities, "edited_composite", return_value=False), mock.patch.object(entities, "derivative_blocked", return_value=False), \

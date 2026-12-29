@@ -41,6 +41,11 @@ class Buildings(unittest.TestCase):
 
 
 class Facts(unittest.TestCase):
+    def test_a_company_that_only_shares_a_word_is_another(self):
+        self.assertTrue(E.other_organisation("Hyundai Motor", "Hyundai Department Store doughnuts.jpg"))
+        self.assertFalse(E.other_organisation("Hyundai Motor", "Hyundai Motor headquarters Seoul.jpg"))
+        self.assertFalse(E.other_organisation("Morgan Stanley", "wide.jpg"))
+
     def test_a_point_in_another_country_is_refused(self):
         info = {"extmetadata": {"GPSLatitude": {"value": "24.07"}, "GPSLongitude": {"value": "89.05"}}}
         story = {"headline": "Nigeria's national grid collapses", "dek": "Output fell in Lagos and Abuja"}
