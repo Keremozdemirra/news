@@ -141,5 +141,22 @@
   "dry": false,
   "redrawn": "drawn again in the current look"
  },
- "restyled": "2026-12-29T16:21:00+00:00"
+ "restyled": "2026-12-29T16:21:00+00:00",
+ "platforms": {
+  "threads": {
+   "id": "17923826196521816",
+   "url": "https://www.threads.com/@boardread/post/DhirYt0FDyM",
+   "at": "2026-12-29T18:05:11+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17918792385576334"
+   }
+  },
+  "telegram": {
+   "id": "359",
+   "url": "https://t.me/boardread/359",
+   "at": "2026-12-29T18:05:19+00:00",
+   "format": "photo"
+  }
+ }
 }

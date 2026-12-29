@@ -150,6 +150,13 @@
    "url": "https://www.facebook.com/1508957942295455_122117795103564316",
    "at": "2026-12-29T17:01:08+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5taih3nrm2h",
+   "url": "https://bsky.app/profile/boardread.news/post/3n5taih3nrm2h",
+   "at": "2026-12-29T18:03:51+00:00",
+   "format": "image",
+   "alt": "US stocks open lower as Cuba strikes and chip law weigh"
   }
  }
 }
