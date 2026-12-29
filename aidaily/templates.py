@@ -378,6 +378,35 @@ def _company_home(name, home):
     return _COMPANY_HOME[key]
 
 
+# words of a place's name that a headline need not repeat
+_PLAIN = frozenset("the of and in at de la building downtown skyline console".split())
+
+
+def about(subject, story, sport=False):
+    """True when the story is about what this subject's picture would show. The story's venue is where it happens and needs
+    no naming; a searched phrase must be named in the headline or the dek, word for word ("data center" names no place), and
+    a company must be one Wikidata knows as a company: "Friend" drew a shop in a town of that name, "Bavaria" a bell tower."""
+    name, person = subject[0], subject[1]
+    mode = subject[3] if len(subject) > 3 else ""
+    if person or mode in ("venue", "hq", "object", "brand"):
+        return True
+    if mode or (sport and name == story.get("image_query")):
+        text = " ".join(str(story.get(k) or "") for k in ("headline", "cover", "dek", "summary"))
+        text = " ".join(story.get("headlines") or []) + " " + text
+        words = [w for w in re.findall(r"\w{3,}", name) if w.lower() not in _PLAIN]
+        named = [w for w in words if re.search(rf"(?i)\b{re.escape(w)}", text)]
+        return bool(named) and len(named) == len(words) and any(w[0].isupper() for w in words)
+    if len(name.split()) > 1:   # "Al Jazeera" is nobody's ordinary word; "Friend" and "Bavaria" can be
+        return True
+    try:
+        entities.company_for_story_id(name, homeland.story_home(story))
+    except LookupError:  # no company of that name
+        return False
+    except Exception:  # noqa: BLE001  no answer is no evidence either way; the file checks still stand
+        return True
+    return True
+
+
 def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     """(path, credit, file, kind, alt) of the first subject in `chances` with a photo not in `used` that passes the
     relevance and fit checks, else (None, "", "", "", "")."""
@@ -385,6 +414,8 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     home = homeland.story_home(story)
     ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
+        if subject[0] and not about(subject, story, sport):
+            continue
         fallback = len(subject) > 3 and subject[3] in entities.FALLBACK_MODES
         if fallback and time.monotonic() > _FB_UNTIL[0]:
             continue   # out of time for the extra lookups: the scene list and the type card are next

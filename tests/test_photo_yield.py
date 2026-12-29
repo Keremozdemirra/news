@@ -193,7 +193,7 @@ class FreshPhoto(unittest.TestCase):
             q = mock.patch.object(E, name, side_effect=lambda info, credit, f: ("path/" + f, credit, f))
             q.start()
             self.addCleanup(q.stop)
-        q = mock.patch.object(E, "_strongest", side_effect=lambda passed: ("path/" + passed[0][2], passed[0][1], passed[0][2]))
+        q = mock.patch.object(E, "_strongest", side_effect=lambda passed, *_: ("path/" + passed[0][2], passed[0][1], passed[0][2]))
         q.start()
         self.addCleanup(q.stop)
 
@@ -431,9 +431,12 @@ class Repeat(unittest.TestCase):
         def fake(subjects, used, **kw):
             seen.append(subjects[0])
             return None, "", ""
+        where = ("United States Capitol", False, None, "venue-exact")
         with mock.patch.object(E, "fresh_photo", side_effect=fake), mock.patch.object(T.scenes, "photo", return_value=(None, "", "", "")):
             T.pick_photo(self.story, "x", "")
-        self.assertIn(("United States Capitol", False, None, "venue-exact"), seen)
+            self.assertNotIn(where, seen)   # 29 December: a building stands only for a story whose words name it
+            T.pick_photo(dict(self.story, dek="Senators met at the United States Capitol."), "x", "")
+        self.assertIn(where, seen)
 
 
 if __name__ == "__main__":

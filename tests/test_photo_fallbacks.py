@@ -110,7 +110,7 @@ class Checks(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
         for name, fn in (("_fetched", lambda info, credit, f: ("path/" + f, credit, f)),
-                         ("_strongest", lambda passed: ("path/" + passed[0][2], passed[0][1], passed[0][2]))):
+                         ("_strongest", lambda passed, *_: ("path/" + passed[0][2], passed[0][1], passed[0][2]))):
             p = mock.patch.object(E, name, side_effect=fn)
             p.start()
             self.addCleanup(p.stop)

@@ -87,7 +87,7 @@ class Kept(unittest.TestCase):
     def test_a_file_that_passed_stands_by_when_the_search_is_busy(self):
         info = {"width": 3000, "height": 2000, "extmetadata": {"LicenseShortName": {"value": "CC0"}, "Artist": {"value": "A"}}}
         with mock.patch.object(E, "_commons_info", return_value=info), mock.patch.object(E, "download_photo"), \
-                mock.patch.object(E, "_strongest", side_effect=lambda rows: (Path("p"), rows[0][1], rows[0][2])):
+                mock.patch.object(E, "_strongest", side_effect=lambda rows, *_: (Path("p"), rows[0][1], rows[0][2])):
             with E.keep_answers(self.path), mock.patch.object(E, "candidates", return_value=["Port of Antwerp.jpg"]):
                 self.assertEqual(E.fresh_photo([("Port of Antwerp", False)], set())[2], "Port of Antwerp.jpg")
             with E.keep_answers(self.path), mock.patch.object(E, "candidates", side_effect=E.SearchBusy("busy")):
@@ -99,7 +99,7 @@ class NotTheSubject(unittest.TestCase):
         info = {"width": 3000, "height": 2000, "extmetadata": {"LicenseShortName": {"value": "CC0"}, "Artist": {"value": "A"},
                 "Categories": {"value": cats}, "ImageDescription": {"value": desc}}}
         with mock.patch.object(E, "candidates", return_value=[name]), mock.patch.object(E, "_commons_info", return_value=info), \
-                mock.patch.object(E, "download_photo"), mock.patch.object(E, "_strongest", side_effect=lambda r: (Path("p"), r[0][1], r[0][2])):
+                mock.patch.object(E, "download_photo"), mock.patch.object(E, "_strongest", side_effect=lambda r, *_: (Path("p"), r[0][1], r[0][2])):
             return E.fresh_photo([(subject, False, None, "venue")], set())[2]
 
     def test_a_seating_plan_is_not_the_ground(self):

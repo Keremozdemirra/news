@@ -2448,6 +2448,9 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if is_person and uniformed(text, role, f"{f} {desc} {raw_cats}".replace("|", " | ")):
                 _skip("in uniform, the role is civilian now", f, text)
                 continue
+            if not_the_subject(f, desc, allow + " " + text, is_person):
+                _skip("shows something the story does not name", f, text)
+                continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # a person in a present role is shown as they are now: a corner kick from Mikel Arteta's playing days stood on a
             # story about the manager (28 December). The capture year, else the upload year.
@@ -2506,13 +2509,13 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 break
         # a mounted picture (a poster, a print, a stamp: a plain light margin all round) never wins; the next one does
         for tier in (passed, earlier[:RANK_AMONG]):
-            got = _strongest(tier) if tier else (None, "", "")
+            got = _strongest(tier, is_person) if tier else (None, "", "")
             if got[2]:
                 return _remember(found_key, got)
         for one, keep_it in ((deferred, False), (small, False), (aged, True), *((x, True) for x in last[:RANK_AMONG])):
             if one:
                 got = _fetched(*one)
-                if not border.framed(got[0]):
+                if not poor(got[0], got[2], is_person):
                     return _remember(found_key, got) if keep_it else got
     return None, "", ""
 
@@ -2555,7 +2558,39 @@ OFFICIAL_PORTRAIT = re.compile(r"\bofficial\b.{0,30}\b(portrait|photo)|\bportrai
 OFFICIAL_LEAD = 0.15
 
 
-def _strongest(passed):
+# what a file shows that a headline's subject never is (29 December: a wooden post, a drawing of a ballroom, a statue of
+# another man, an empty footbridge), and a second named person beside the one the story is about
+NOT_THE_SUBJECT = re.compile(r"\b(statues?|busts?|memorials?|renderings?|artist'?s impression|drawings?|passerelle|footbridge|"
+                             r"walkway|lamp ?posts?|totem)\b|\bstation\b.{0,20}\bsign\b", re.I)
+SECOND_PERSON = re.compile(r"\bwith (?!the\b)[A-Z][\w'-]+ [A-Z][\w'-]+")
+FACE_SHARE = 0.08   # the head's height as a share of the picture's: below it a reader cannot tell who it is
+
+
+def not_the_subject(file_, about, text, person):
+    """True when the file shows something the story's words never name: judged on its title and description."""
+    if person:
+        return bool(SECOND_PERSON.search(re.sub(r"\.\w+$", "", file_)))
+    told = (text or "").lower()
+    return any(m.group(0).lower().split()[0] not in told for m in NOT_THE_SUBJECT.finditer(f"{file_} {about}"))
+
+
+def poor(path, file_, person):
+    """True when the downloaded picture cannot stand: a mounted print, or a person whose face is too small to recognise. The
+    skin finder misses most studio and close portraits, so a miss refuses only a wide picture (a driver far off on the grass);
+    an upright one is cut around its person. A file that calls itself a portrait is one."""
+    from . import focus
+    if border.framed(path):
+        return True
+    size = focus.jpeg_size(path)
+    if not person or not size or re.search(r"(?i)\bportrait\b|\bofficial\b", file_):
+        return False
+    face = focus.detect_face(path)
+    if not face:
+        return size[0] > 1.1 * size[1]
+    return 1.3 * face[2] * size[0] / size[1] < FACE_SHARE
+
+
+def _strongest(passed, person=False):
     """The visually strongest of photos that all passed (the first on a tie: it ranked higher for relevance)."""
     from . import focus
     best, best_score = None, None
@@ -2564,7 +2599,7 @@ def _strongest(passed):
             got = _fetched(info, credit, f)
         except Exception:  # noqa: BLE001  a file that will not load is skipped
             continue
-        if border.framed(got[0]):
+        if poor(got[0], f, person):
             continue
         # among photos of one person an official portrait stands before a candid that only scores a little higher: von der
         # Leyen side on behind somebody's phone beat her portrait of 2020

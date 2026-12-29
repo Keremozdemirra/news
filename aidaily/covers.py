@@ -227,7 +227,7 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
         except Exception:  # noqa: BLE001  no answer is no evidence either way
             return ""
     for tag, subject, leader in chances:
-        if not subject[0]:
+        if not subject[0] or not T.about(subject, dict(post, headline=head_), sport):
             continue
         refused = set()
         for _ in range(3):
