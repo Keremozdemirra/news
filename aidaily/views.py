@@ -249,8 +249,8 @@ def front(shown, cos, m, sport=()):
 
 def rail(latest):
     """Beside the panel on a desktop, under it on a phone: the newest stories with their age (front() chooses them), ending with
-    "All latest". The panel is in importance order, so the rail is only the clock. Where the window is too low for all of them,
-    the list scrolls."""
+    "All latest". The panel is in importance order, so the rail is only the clock. On a desktop it shows the rows
+    that fit whole."""
     return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
             f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if latest else "")
 

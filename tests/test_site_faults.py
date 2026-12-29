@@ -63,5 +63,13 @@ class Faults(unittest.TestCase):
         self.assertNotIn("animation-timeline", css.split("@media(min-width:1001px){\n.tier{")[0].split(".panelbox{")[1])  # a phone scrolls the page
 
 
+    def test_the_panel_keeps_its_own_scroll_and_ends_its_first_view_after_a_whole_story(self):
+        css = (ROOT / "assets-site" / "views.css").read_text()
+        self.assertIn("owner's decision of 27 Nov 2026, do not remove", css.split(".newspanel{height:var(--ph)}")[0][-260:])
+        js = (ROOT / "assets-site" / "site.js").read_text()
+        self.assertIn('".leadrow .story-link, .withlead li, .tier, ol > li"', js)
+        self.assertIn("0.64 * h), hi = Math.max(360, 0.8 * h)", js)
+        self.assertIn(".frail ul{display:flex;flex-direction:column;flex-wrap:wrap;", css)  # the rail shows whole rows
+
 if __name__ == "__main__":
     unittest.main()

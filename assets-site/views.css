@@ -407,6 +407,8 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 /* desktop: the panel with the Latest rail beside it. The rail is exactly as tall as the panel (its box takes the panel's row and no more) and
    shows only the rows that fit; a phone has the panel only */
 :root{--ph:max(360px,72vh)}@supports(height:1dvh){:root{--ph:max(360px,72dvh)}}
+/* owner's decision of 27 Nov 2026, do not remove: the news scrolls inside its own panel, so the foot of the page stays close.
+   site.js sets the height so that the first view ends after a whole story; without the script it is --ph. */
 .newspanel{height:var(--ph)}
 .frontgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--gut);align-items:stretch}
 .frontgrid>:only-child{grid-column:1/-1}
@@ -514,6 +516,20 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .newspanel .tier .tcell>div+div,.newspanel .rimg{visibility:hidden;animation:whole linear;animation-timeline:view(block);animation-range:contain}
 }}
 @keyframes whole{from,to{visibility:visible}}
+/* one distance from a kicker to its headline, for the lead and the stories under it */
+.topstories .leadrow .kick,.tier .kick{margin:0}.topstories .leadrow .h-xl,.tier .h-l{margin-top:var(--s1)}
+/* the tier headline's row takes a thumbnail's extra height, so the kicker keeps that distance with and without a picture.
+   The rail takes whole rows only: a row that does not fit wraps into a second column outside the box (hidden from the
+   keyboard by a view timeline), and the rows that fit share the rest of the height, so the rail ends level with the panel. */
+@media(min-width:1001px){
+.tier .tcell{grid-template-rows:auto 1fr}
+/* set by site.js where no story would end inside the panel's first view */
+.newspanel[data-dek] .tier .dek{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:3}
+.newspanel[data-dek="2"] .tier .dek{-webkit-line-clamp:2}
+.frail ul{display:flex;flex-direction:column;flex-wrap:wrap;flex:1 1 0;overflow:hidden}
+.frail li{flex:1 0 auto;max-height:132px;width:calc(100% - 1px)}
+@supports (animation-timeline:view()){.frail li{visibility:hidden;animation:whole linear;animation-timeline:view(inline -4px);animation-range:contain}}
+}
 /* the kicker leads: small capitals with air, so it is read before the headline and not mistaken for the timestamp */
 .kick{font:700 12px/1.3 var(--f);letter-spacing:.08em;text-transform:uppercase}
 /* "All data" keeps air on both sides inside the strip (the tape is not faded at its edges: the site has no colour ramps) */
