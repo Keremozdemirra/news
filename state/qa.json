@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 12,
+   "calls": 13,
    "pass": 6,
-   "fail": 6,
+   "fail": 7,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.2829,
-   "seconds": 72.0,
+   "cost_usd": 0.3114,
+   "seconds": 78.9,
    "dry": 0
   }
  },
@@ -4387,6 +4387,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0213,
    "seconds": 4.7
+  },
+  "19d33efdd8af295f269117e4": {
+   "key": "19d33efdd8af295f269117e4",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "short frame3",
+     "detail": "The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same."
+    },
+    {
+     "code": "other",
+     "frame": "short frame1",
+     "detail": "\"boardread.\" sits low on the left over the chairs instead of at the top left, and \"boardread.news\" is missing from the bottom right on every frame."
+    },
+    {
+     "code": "other",
+     "frame": "short frame3",
+     "detail": "The on-screen text breaks mid-sentence (\"Other world powers in criticism.\" follows \"found itself isolated,\") and reads as a fragment. Frame 4 repeats \"international law and demanded evidence\" from frame 3."
+    }
+   ],
+   "at": "2026-12-29T21:29:56+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0285,
+   "seconds": 6.9
   }
  }
 }

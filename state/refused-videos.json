@@ -1,8 +1,4 @@
 {
- "2026-12-28-0743-1": {
-  "at": "2026-12-28T19:17:46+00:00",
-  "why": "text_on_face: The headline 'Trump says US launched precision strike...' starts just below the eyes and runs over the nose, mouth and chin area of the close-up face."
- },
  "2026-12-29-1327-1": {
   "at": "2026-12-29T13:37:06+00:00",
   "why": "old_design: The headline sits in a solid white rectangle with the photo visible at its left and right edges, which is the rejected boxed-plate look, and there is no 'boardread.' mark at the top left.;"
@@ -18,5 +14,9 @@
  "2026-12-29-1743-2": {
   "at": "2026-12-29T18:13:49+00:00",
   "why": "old_design: A yellow highlight sits behind \"$1.3B\", and the text is in a solid white boxed plate with the photo visible on both sides, which is not the approved full-bleed fade look.; old_design: The "
+ },
+ "2026-12-29-2105-1": {
+  "at": "2026-12-29T21:30:03+00:00",
+  "why": "old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread.\" sits l"
  }
 }
