@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-29-0854-1",
+ "batch": "2026-12-29-0854",
+ "n": 1,
+ "created": "2026-12-29T08:55:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "SoFi Stadium (51133794105).jpg",
+   "credit": "Photo: Thank You (21 Millions+) views, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Thank You (21 Millions+) views",
+    "licence": "CC BY 2.0",
+    "file": "SoFi Stadium (51133794105).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium_%2851133794105%29.jpg",
+    "title": "SoFi Stadium (51133794105)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bears, Broncos and Lions clinch NFL playoff berths\n\nNFL · Sport\n\nThe three teams have secured postseason berths, and the Panthers sit above the Giants in the NFC standings. Super Bowl LXI is set for Inglewood, California.\n\nEarlier on BoardRead: BoardRead's 6th report on NFL in seven days. On 25 Dec: NFL Week 16 injury report: Jeremiyah Love set to return.\n\nReported by Sky Sports; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-29-0854-1\n\nSend this on if you follow the NFC playoff race.\n\n#nfl #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+  "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california"
+ ],
+ "headlines": [
+  "Bears, Broncos and Lions clinch NFL playoff berths"
+ ],
+ "share_for": "if you follow the NFC playoff race",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "SoFi Stadium (51133794105).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "SoFi Stadium (51133794105).jpg",
+ "score": 9.528,
+ "figure": "",
+ "company": "NFL",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SoFi Stadium",
+ "orgs": [],
+ "venue": "SoFi Stadium",
+ "logo_names": [],
+ "dek": "The three teams have secured postseason berths, and the Panthers sit above the Giants in the NFC standings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The updated standings show all seven seeds in both the AFC and the NFC, along with the teams still outside the field. Super Bowl LXI is set for Inglewood, California.",
+ "supported": "d77293d536c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-29T04:38:39+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-29T08:00:00+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-25-2238-1/",
+  "ref": "2026-12-25-2238-1",
+  "text": "BoardRead's 6th report on NFL in seven days. On 25 Dec: NFL Week 16 injury report: Jeremiyah Love set to return."
+ },
+ "source_urls": [
+  "https://www.skysports.com/nfl/news/12040/13623739/2026nfl-playoff-picture-afc-nfc-seedings-schedule-uk-times-and-how-to-watch-on-road-to-super-bowl-lxi-at-sofi-stadium-in-inglewood-california",
+  "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/"
+ ],
+ "credit": "Photo: Thank You (21 Millions+) views, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "SoFi Stadium (51133794105).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Thank You (21 Millions+) views",
+  "licence": "CC BY 2.0",
+  "file": "SoFi Stadium (51133794105).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium_%2851133794105%29.jpg",
+  "title": "SoFi Stadium (51133794105)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T08:55:08+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

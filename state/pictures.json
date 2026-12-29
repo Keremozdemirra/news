@@ -3113,6 +3113,87 @@
 "File:Benghazi Municipality Square Celebrations.jpg",
 "File:Benghazi war cemetary3.JPG"
 ]
+],
+"50 intitle:\"Sony Pictures\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Sony Pictures Studios Plattegrond.png",
+"File:Sony Pictures Entertainment banner.jpg",
+"File:Sony pictures classics.png",
+"File:Sony Pictures Television.jpg",
+"File:Sony Pictures Studios - Culver Boulevard Gate.jpg",
+"File:Sony Pictures Entertainment (51637461343).jpg",
+"File:Sony Pictures Entertainment Studio.jpg",
+"File:Sony Pictures Entertainment entrance 1.jpg",
+"File:Sony Pictures Studios Motor Gate.jpg",
+"File:Sony Pictures Entertainment Offices.jpg",
+"File:Architectural Detail with Sony Pictures Water Tower - Culver City - Los Angeles - California - USA (33296058728).jpg",
+"File:The Duke and Duchess of Cambridge at the Sony Pictures Studios.jpg",
+"File:Married … With Children (Sony Pictures Television series logo).png",
+"File:Jeopardy (Sony Pictures Television) logo.webp",
+"File:Sheena (Sony Pictures Television series) logo.png",
+"File:Sony-pictures 073.jpg",
+"File:Married … With Children (Sony Pictures Television series logo).webp",
+"File:Sony Pictures Animation 1995 logo.png",
+"File:Sony pictures logo.png",
+"File:Sony Pictures Animation logo.png",
+"File:Sony Pictures Television logo.jpg"
+]
+],
+"50 intitle:\"Sony\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Sony A77.jpg",
+"File:Sony A77 II.jpg",
+"File:2016 Sony DSLR-A700.jpg",
+"File:Sony Alpha 380 -- 2014 -- 0055A.jpg",
+"File:Sony Alpha 99 -- 2023 -- 8063-78.jpg",
+"File:Sony A77 II - rear.jpg",
+"File:2016 Sony DSLR-A700 z gripem N50.jpg",
+"File:Sony A77 II - top.jpg",
+"File:2016 Grip Sony N50 2.jpg",
+"File:2016 Wyzwalacz kablowy Sony.jpg",
+"File:Left Side Sony 50-150 GM Sep26 A7CR 12818-28 zsp.jpg",
+"File:Sony ICF-SW55 DSC 2602w.jpg",
+"File:2016 Grip Sony N50 1.jpg",
+"File:Sony Cybershot DSC W210.jpg",
+"File:2015 Sony Walkman NWZ-S765.JPG",
+"File:2015 Konsola Sony PSP-3004.jpg",
+"File:Angkor Thom Bayon relief of the Battle of Tonlé Sap.jpg",
+"File:Champassak.- Vat Phou statue du temple de la montagne.jpg",
+"File:Champassak, Site de Vat Phou relief au palais des Femmes .jpg",
+"File:Champassak.- Vat Phou statue 2 du temple de la montagne.jpg",
+"File:SONY Cyber-shot DSC W530.JPG",
+"File:Sony A6700 by Henry Söderlund.jpg",
+"File:Sony-Alpha-A700-Front.jpg",
+"File:Sony RMT-DSLR1 -- 2023 -- 0010-6.jpg",
+"File:Sony Alpha 380 -- 2014 -- 0055B.jpg",
+"File:Sony Alpha 99 und Sony Zeiss 85 mm F1,4 -- 2023 -- 8035-54.jpg",
+"File:Sony Alpha 7R IV body with Sony Zeiss 55mm lens.jpg",
+"File:Sony Zeiss 85 mm F1,4 -- 2023 -- 0041-51.jpg",
+"File:Sony Zeiss 85 mm F1,4 -- 2023 -- 0053-65.jpg",
+"File:Sony Zeiss 85 mm F1,4 -- 2023 -- 0027-39.jpg",
+"File:Sony Alpha 99 und Sony Zeiss 16-35 mm F2,8 -- 2023 -- 7994-14.jpg",
+"File:2026-07-26 Sony a7R VI HOF6994-HDR RAW-Export.png",
+"File:Sony Alpha 99 -- 2023 -- 8056-62.jpg",
+"File:Sony FE 70–200mm F4 Makro G OSSⅡ 20250109 HOF0823-HDR RAW-Export.png",
+"File:2026-01-16 Sony FE 16–35 mm F2.8 GM II HOF5011-HDR RAW-Export.png",
+"File:2026-01-16 Sony FE 16–35 mm F2.8 GM II HOF5046-HDR RAW-Export.png",
+"File:Sony FE 70–200mm F4 Makro G OSS II 20250109 HOF0811 RAW-Export.png",
+"File:Sony FE 20mm F1.8 G 20230506 HOF01543 RAW-Export.png",
+"File:Sony Alpha 9 II -- 2024 -- 8081.jpg",
+"File:2026-07-26 Sony BC-SAD1 mit gedocktem Akku HOF6958.png",
+"File:2026-07-25 Frontansicht der Sony a7R VI mit Focus Stacking HOF6832.png",
+"File:Sony ECM-CG50.jpg",
+"File:Sony NEX-5N and E-mount lens camera.JPG",
+"File:Sigma Art 24-105 mm F4 für Sony A -- 2023 -- 0016-25.jpg",
+"File:Sony FE 24-70mm F2.8 GM 20230506 HOF01555 RAW-Export 1.png",
+"File:2026-01-16 Sony FE 16–35 mm F2.8 GM II HOF4929-HDR RAW-Export.png",
+"File:2026-07-25 Display- und Tastenansicht der Sony a7R VI mit Focus Stacking HOF6553.png",
+"File:Sigma Art 24-105 mm F4 für Sony A -- 2023 -- 0001-7.jpg",
+"File:2026-01-16 Sony FE 16–35 mm F2.8 GM II HOF5006-HDR RAW-Export.png",
+"File:Sony NEX-5N with pencake 16.JPG"
+]
 ]
 },
 "found": {
@@ -3152,9 +3233,6 @@
 "thing australian securities exchange venue": [
 "Asx-39-martin-place-office-sydney.jpg",
 "Australian Securities Exchange entrance (cropped).jpg"
-],
-"thing selhurst park venue": [
-"Holmesdale Stand, Selhurst Park.jpg"
 ],
 "thing supermarket object": [
 "Friendly Express Supermarket El Socorro Main Road San Juan, Trinidad.jpg",
@@ -3258,28 +3336,35 @@
 ],
 "person miguel diaz canel cuban president head of state of cuba": [
 "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
+],
+"thing selhurst park venue": [
+"Holmesdale Stand, Selhurst Park.jpg"
+],
+"thing sofi stadium venue": [
+"SoFi Stadium (51133794105).jpg",
+"Aerial view of SoFi Stadium (July 2022).jpg"
 ]
 },
 "tries": {
 "2026-12-27-2239-1": [
-3,
-"2026-12-28T23:42:56+00:00"
+4,
+"2026-12-29T08:55:08+00:00"
 ],
 "2026-12-28-0023-1": [
-3,
-"2026-12-28T23:42:56+00:00"
+4,
+"2026-12-29T08:55:08+00:00"
 ],
 "2026-12-27-0303-1": [
-3,
-"2026-12-28T23:42:56+00:00"
+4,
+"2026-12-29T08:55:08+00:00"
 ],
 "2026-12-26-1152-1": [
-3,
-"2026-12-28T23:42:56+00:00"
+4,
+"2026-12-29T08:55:08+00:00"
 ],
 "2026-12-27-1849-1": [
-3,
-"2026-12-28T23:42:56+00:00"
+4,
+"2026-12-29T08:55:08+00:00"
 ],
 "2026-12-28-1058-1": [
 3,
@@ -3472,6 +3557,10 @@
 "2026-12-29-0747-6": [
 1,
 "2026-12-29T07:48:34+00:00"
+],
+"2026-12-29-0854-1": [
+1,
+"2026-12-29T08:55:08+00:00"
 ]
 }
 }

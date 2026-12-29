@@ -1,29 +1,5 @@
 {
  "cache": {
-  "6dcb7a990c96cadb7ee0": {
-   "ok": true,
-   "why": "Berlaymont, European Commission headquarters in Brussels, with EU flags; Kallas is an EU Commission vice-president.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-14T17:38:37+00:00"
-  },
-  "fef94533b629b5f4a9ab": {
-   "ok": false,
-   "why": "Berlaymont building lit in French colours after 2015 Paris attack; old, unrelated to Kallas, G20 Miami story.",
-   "file": "Berlaymont building lit in French colours after 2015 Paris attack (1).jpg",
-   "at": "2026-12-14T17:38:50+00:00"
-  },
-  "b399895c8db10313bf70": {
-   "ok": false,
-   "why": "Berlaymont building lit in French tricolour after Paris attack; unrelated to Kallas, Zelenskyy or the G20 summit.",
-   "file": "Berlaymont building lit in French colours after 2015 Paris attack (2).jpg",
-   "at": "2026-12-14T17:38:55+00:00"
-  },
-  "665525ea86516928b1e2": {
-   "ok": true,
-   "why": "Thai Airways Airbus A340 on tarmac, the company's own aircraft with logo clearly visible",
-   "file": "Thai Airways International Airbus A340-642 HS-TNF \"Mae Hong Son\" (23980433714).jpg",
-   "at": "2026-12-14T17:56:26+00:00"
-  },
   "af81a50d178e5585ad49": {
    "ok": true,
    "why": "Wall Street with the NYSE building and flag, the place named in the headline and relevant to IPO listings.",
@@ -8999,6 +8975,30 @@
    "why": "Twin towers gate in Benghazi park; generic scenery, not Saddam Haftar or the army command.",
    "file": "Benghazi Zoo6.JPG",
    "at": "2026-12-29T08:17:34+00:00"
+  },
+  "6d096c0e9f66b944b5e6": {
+   "ok": true,
+   "why": "SoFi Stadium exterior with name signage clearly visible, the venue named in the NFL story",
+   "file": "SoFi Stadium (51133794105).jpg",
+   "at": "2026-12-29T08:54:54+00:00"
+  },
+  "cd1a5528572fb4e9d798": {
+   "ok": true,
+   "why": "Smiling man in dark jacket, portrait; file title names Masayoshi Son, the story's named subject.",
+   "file": "Masayoshi Son (P066533-522034, cropped).jpg",
+   "at": "2026-12-29T08:55:14+00:00"
+  },
+  "d88c2da7f3f0f08e060d": {
+   "ok": true,
+   "why": "Night view of Selhurst Park's Holmesdale Stand and pitch, Palace's ground, venue for the match.",
+   "file": "Holmesdale Stand, Selhurst Park.jpg",
+   "at": "2026-12-29T08:55:30+00:00"
+  },
+  "a3066534c69a0208ffc9": {
+   "ok": true,
+   "why": "Aerial view of SoFi Stadium, an NFL venue named in the story, with signage visible.",
+   "file": "Aerial view of SoFi Stadium (July 2022).jpg",
+   "at": "2026-12-29T08:55:42+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 46,
+   "calls": 50,
    "refused": 34,
    "error": 1
   }

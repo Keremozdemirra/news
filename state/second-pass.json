@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T12:29:37+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T13:06:57+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T13:07:11+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T08:53:15+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T08:54:39+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "headline": "Oil ends the week flat",
-   "claim": "C",
-   "text": "Oil ends week flat despite Iran's ship attacks",
-   "why": "Adds 'despite Iran's ship attacks', not in headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T09:19:02+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "headline": "Oil ends the week flat",
-   "claim": "H",
-   "text": "Oil ends the week flat",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T09:19:02+00:00"
-  },
   {
    "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
    "headline": "Oil ends the week flat",
@@ -3759,6 +3742,24 @@
    "text": "Sony Pictures has a fan's 103-minute AI Demon Slayer movie taken down",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T07:45:29+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
+   "headline": "Sony Pictures has AI-made 103-minute Demon Slayer fan movie removed",
+   "claim": "W",
+   "text": "Fan creators who use AI to extend Sony properties see a full-length video removed.",
+   "why": "generalizes one takedown to all fan creators; sources cite one case",
+   "verdict": "line dropped",
+   "at": "2026-12-29T08:53:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
+   "headline": "Sony Pictures has AI-made 103-minute Demon Slayer fan movie removed",
+   "claim": "H",
+   "text": "Sony got the AI-made Demon Slayer film pulled; its creator built a sequel to the 2025 anime hit from the manga's finished arc.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T08:53:15+00:00"
   }
  ]
 }
