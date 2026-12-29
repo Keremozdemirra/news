@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-29-1251-1",
+ "batch": "2026-12-29-1251",
+ "n": 1,
+ "created": "2026-12-29T12:51:58+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK Parliament will not invite Li Qiang to address MPs and peers\n\nLi Qiang · Politics\n\nParliament made the decision in response to Beijing's sanctions against several British legislators. Li Qiang, China's premier, will receive no invitation to speak to MPs and peers during the trip to Britain next month.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-29-1251-1\n\n#liqiang #ukparliament #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "UK Parliament will not invite Li Qiang to address MPs and peers"
+ ],
+ "cover": "UK Parliament will not invite Chinese premier to speak",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Houses of Parliament in 2022 (cropped).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Houses of Parliament in 2022 (cropped).jpg",
+ "score": 8.395,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Li Qiang",
+ "person_role": "Chinese premier, State Council head",
+ "image_query": "Palace of Westminster",
+ "orgs": [
+  "UK Parliament"
+ ],
+ "venue": "Palace of Westminster",
+ "logo_names": [],
+ "dek": "Parliament made the decision in response to Beijing's sanctions against several British legislators.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Li Qiang, China's premier, will receive no invitation to speak to MPs and peers during the trip to Britain next month.",
+ "supported": "96f0a179dd3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-29T12:07:47+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Terry Ott from Washington, DC Metro Area, United States of America, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Houses of Parliament in 2022 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Terry Ott from Washington, DC Metro Area, United States of America",
+  "licence": "CC BY 2.0",
+  "file": "Houses of Parliament in 2022 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_%28cropped%29.jpg",
+  "title": "Houses of Parliament in 2022 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T12:51:58+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "2026 Li Qiang (cropped).jpg",
+  "now": "Houses of Parliament in 2022 (cropped).jpg",
+  "at": "2026-12-29T12:52:18+00:00"
+ }
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T15:20:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T15:53:19+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T15:54:31+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,51 +1187,21 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T12:50:05+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T12:52:57+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "headline": "Dutch court orders Meta to stop selling AI smart glasses",
-   "claim": "C",
-   "text": "Dutch court orders Meta to stop selling smart glasses",
-   "why": "Cover drops 'AI', widening the order to all smart glasses.",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T15:53:13+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-   "headline": "Clarence Munyai, South Africa's 200m record holder, dies aged 28",
-   "claim": "H",
-   "text": "Clarence Munyai, South Africa's 200m record holder, dies aged 28",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T15:54:57+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
-   "claim": "H",
-   "text": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T16:22:50+00:00"
-  },
-  {
-   "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
-   "headline": "Cédric Doumbé knocks out Jake Paul in round 6",
-   "claim": "H",
-   "text": "Doumbé landed a left hook that ended the fight on Thursday, and Paul says the loss will not define him and he will return.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T16:23:26+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Von der Leyen says missile, very likely Russian, flew over Finland",
-   "claim": "H",
-   "text": "Von der Leyen says missile, very likely Russian, flew over Finland",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T17:27:34+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
    "headline": "Von der Leyen says missile, very likely Russian, flew over Finland",
@@ -3762,6 +3720,47 @@
    "why": "source says 'massive adjustment'; copy drops 'massive' and says 'will'",
    "verdict": "line dropped",
    "at": "2026-12-29T12:08:20+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+   "headline": "Haote Energy Saving aims to raise up to HK$400 million in Hong Kong IPO",
+   "claim": "S1",
+   "text": "The Chinese energy management company could be Hong Kong's first stock debut of 2027.",
+   "why": "Source attributes 'could' to people familiar; copy drops attribution",
+   "verdict": "line dropped",
+   "at": "2026-12-29T12:50:05+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "headline": "Anthropic removes Claude Desktop module that scanned users' devices",
+   "claim": "H",
+   "text": "Anthropic removes Claude Desktop module that scanned users' devices",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T12:50:05+00:00"
+  },
+  {
+   "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+   "headline": "Sony updates PlayStation privacy policy to allow AI training on user data",
+   "claim": "H",
+   "text": "Sony updates PlayStation privacy policy to allow AI training on user data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T12:50:05+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/vitafoam-raises-dividend-by-77-as-profit-surges-50-to-n21-8bn/",
+   "headline": "Vitafoam Nigeria proposes 77% higher dividend after profit rises 50%",
+   "claim": "H",
+   "text": "Vitafoam Nigeria proposes 77% higher dividend after profit rises 50%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T12:50:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-senate-passes-meloni-s-final-budget-ahead-of-elections",
+   "headline": "Italy's Senate approves Meloni's 2027 budget ahead of next year's election",
+   "claim": "H",
+   "text": "Italy's Senate approves Meloni's 2027 budget ahead of next year's election",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T12:50:05+00:00"
   }
  ]
 }

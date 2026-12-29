@@ -1,35 +1,5 @@
 {
  "cache": {
-  "13b3a454c6bce0a93896": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-14T21:05:03+00:00"
-  },
-  "af83d1a666903baf0698": {
-   "ok": true,
-   "why": "U.S. Capitol east front, the institution's own building; Congress is named in the story.",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-14T21:05:14+00:00"
-  },
-  "ae2583a02e626bb57bdd": {
-   "ok": true,
-   "why": "Formal official portrait of a man before a US flag, file titled as James Comey's portrait",
-   "file": "James Comey official portrait.jpg",
-   "at": "2026-12-14T21:05:43+00:00"
-  },
-  "df8062c6b40b6755df48": {
-   "ok": true,
-   "why": "Oracle's own campus building with lit ORACLE sign at night, clearly visible",
-   "file": "Oracle Campus in Austin 2018.jpg",
-   "at": "2026-12-14T21:42:21+00:00"
-  },
-  "4ea023c6fe5aa9e70909": {
-   "ok": false,
-   "why": "Silhouetted cargo ship at sunset off Saint Lucia; generic, dark, unrelated to Vietnam or Trump.",
-   "file": "Cargo ship at dusk (15953825200).jpg",
-   "at": "2026-12-14T21:43:13+00:00"
-  },
   "ea7a75454d6b3667a55a": {
    "ok": true,
    "why": "Portrait of Jensen Huang, per file title, the Nvidia CEO named in the story.",
@@ -8999,6 +8969,36 @@
    "why": "Close-up of gloved hands troweling mortar on marble; no recognizable Supreme Court subject at phone size.",
    "file": "Repairing Mortar Joints of Supreme Court Building (8591735325).jpg",
    "at": "2026-12-29T12:16:14+00:00"
+  },
+  "22fc7798da83f929870e": {
+   "ok": false,
+   "why": "Generic Hong Kong harbourfront skyline with towers; not the company or the exchange building.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-29T12:50:15+00:00"
+  },
+  "bfbadd639ac1ec343f9b": {
+   "ok": true,
+   "why": "Close portrait of Li Qiang, the story's named subject, per file title; clear at phone size.",
+   "file": "2026 Li Qiang (cropped).jpg",
+   "at": "2026-12-29T12:50:45+00:00"
+  },
+  "fe76863db3bdc692d051": {
+   "ok": false,
+   "why": "Commemorative CIA 65th anniversary medallion in NYSE Euronext box; not about earnings, a niche souvenir object.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-29T12:50:58+00:00"
+  },
+  "9c12beeaafc7e39fa6dd": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns and flags, the story's named institution, recognisable.",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-29T12:51:20+00:00"
+  },
+  "3d22599ae87422a9610a": {
+   "ok": true,
+   "why": "Palace of Westminster and Big Ben by the Thames, the UK Parliament building itself",
+   "file": "Houses of Parliament in 2022 (cropped).jpg",
+   "at": "2026-12-29T12:52:13+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 75,
-   "refused": 53,
+   "calls": 80,
+   "refused": 55,
    "error": 1
   }
  }

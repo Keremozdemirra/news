@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-29-1251-3",
+ "batch": "2026-12-29-1251",
+ "n": 3,
+ "created": "2026-12-29T12:52:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "text within 72 px of the edge: 'HK$400M' (x 72 to 1030, bottom 323 of 1350)",
+  "ink within 72 px of the right edge: 2124 px at x 1010 to 1024, y 172 to 313",
+  "empty band 24% of the canvas deep",
+  "ink in the margin: 176 of 19620 margin pixels are not the ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Haote Energy Saving aims to raise up to HK$400 million in Hong Kong IPO\n\nGuangzhou Haote Energy Saving Technology · Markets\n\nOrders open Wednesday and trading starts January 12, according to people familiar with the matter. The Guangzhou-based company is seeking roughly HK$300 million (US$38.3 million) up to HK$400 million.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-29-1251-3\n\n#ipo #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+ ],
+ "links": [
+  "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+ ],
+ "headlines": [
+  "Haote Energy Saving aims to raise up to HK$400 million in Hong Kong IPO"
+ ],
+ "cover": "Haote Energy aims to raise up to HK$400 million",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.243,
+ "figure": "",
+ "company": "Guangzhou Haote Energy Saving Technology",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Exchange Square Hong Kong",
+ "orgs": [
+  "Guangzhou Haote Energy Saving Technology",
+  "GF Securities",
+  "Shenwan Hongyuan Capital (Hong Kong)"
+ ],
+ "venue": "Stock Exchange of Hong Kong",
+ "logo_names": [],
+ "dek": "Orders open Wednesday and trading starts January 12, according to people familiar with the matter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Guangzhou-based company is seeking roughly HK$300 million (US$38.3 million) up to HK$400 million.",
+ "supported": "0e2487d1b8d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-29T12:25:28+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "400 million",
+    "quote": "… to HK$400 million and start trading on January 12 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 50,
+    "s": "300 million",
+    "quote": "The Guangzhou-based company aims to raise about HK$300 million …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 66,
+    "s": "38.3 million",
+    "quote": "… US$38.3 million …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 89,
+    "s": "400 million",
+    "quote": "… to HK$400 million and start trading on January 12 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T12:52:45+00:00",
+ "story": ""
+}

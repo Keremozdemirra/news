@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-29-1251-2",
+ "batch": "2026-12-29-1251",
+ "n": 2,
+ "created": "2026-12-29T12:52:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "credit": "Photo: Andrew Napier, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Andrew Napier",
+    "licence": "CC BY 2.0",
+    "file": "New York Stock Exchange (10197531115).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_%2810197531115%29.jpg",
+    "title": "New York Stock Exchange (10197531115)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US and European earnings growth looks to shift from tech and energy\n\nDiversification looks set to be the earnings theme of 2027. Technology and energy giants are stepping back from the highs they hit in 2026.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1251-2\n\n#earnings #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies"
+ ],
+ "headlines": [
+  "US and European earnings growth looks to shift from tech and energy"
+ ],
+ "cover": "Earnings growth looks to shift from tech and energy",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "New York Stock Exchange (10197531115).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "New York Stock Exchange (10197531115).jpg",
+ "score": 8.174,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wall Street sign",
+ "orgs": [],
+ "venue": "New York Stock Exchange",
+ "logo_names": [],
+ "dek": "Diversification looks set to be the earnings theme of 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Technology and energy giants are stepping back from the highs they hit in 2026.",
+ "supported": "d7d8100dc0db",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T12:00:01+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies"
+ ],
+ "credit": "Photo: Andrew Napier, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "New York Stock Exchange (10197531115).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andrew Napier",
+  "licence": "CC BY 2.0",
+  "file": "New York Stock Exchange (10197531115).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_%2810197531115%29.jpg",
+  "title": "New York Stock Exchange (10197531115)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T12:52:35+00:00",
+ "story": ""
+}
