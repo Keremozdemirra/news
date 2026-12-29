@@ -51,6 +51,27 @@ SOFT = re.compile(r"(^opinion\b|^analysis\b|^explainer\b|^photos?:|^watch:|^live
                   r"\bhere'?s what\b|\bthings to know\b|\bproves why\b|\b(a|one) (good|bad) thing\b|\|\s*[A-Z][a-z]+ [A-Z][a-z]+$|"
                   r"\bwhat it means\b|\brecap\w*|\bexplained\b|\bhere'?s why\b|\?\s*$)", re.I)
 
+# Routine output: a statistics table, a trade body's wish, the day's index points. True and useful on its own page, never the news
+# at the top of a page (29 Dec 2026: a Bank of Japan table of loan rates was the second story of the front page, above a
+# four-newsroom report of Putin's admission about a missile over Finland).
+ROUTINE = re.compile(
+    r"\b(lists|publishes|posts)\b.{0,60}\b(average|rates on|statistics|figures|table|data|schedule|accounts|amounts)\b|"
+    r"\b(association|federation|chamber of commerce|trade body|industry group|campaigners)\b.{0,60}"
+    r"\b(proposes?|mulls?|urges?|calls? for|seeks?|asks|wants)\b|"
+    r"\b(names?|confirms?) (xi|starting (xi|line-?up))\b|"
+    r"^(dow|s&p|nasdaq|wall street|u\.?s\.? markets|asian (shares|stocks|markets)|european (shares|stocks|markets)|asx|nikkei|ftse)\b"
+    r"(?!.*(\b([3-9]|\d\d)(\.\d+)?%|plung|crash|surg)).*\b(set to open|closes?|opens?|rises?|falls?|dips?|gains?|slips?|edges?|ends)\b",
+    re.I)
+# the titles of an institution's own "what is new" feed that announce a table, a schedule or a paper, not a decision
+RELEASE = re.compile(
+    r"\((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?( \d{1,2})?(,? \d{4})?\)\s*$|^\s*\((research paper|reference)\)|"
+    r"\b(schedule of|statistics on|amounts outstanding|basic figures|principal figures|minutes of the|bank of japan accounts)\b", re.I)
+
+
+def routine(title, primary=False):
+    return bool(ROUTINE.search(title) or (primary and RELEASE.search(title)))
+
+
 WEIGHT = {"lab": 2.0, "news": 2.0, "newsletter": 1.5, "funding": 2.0, "community": 1.0,
           "research": 1.0, "business": 2.0, "world": 2.0, "politics": 2.0, "culture": 1.2, "sport": 2.0}
 
@@ -244,6 +265,10 @@ def score_story(story, sources, now=None):
     hard = 1.0 if any(HARD.search(i["title"]) for i in items) else 0.0
     # a cluster whose every title is a column, an explainer or a list is commentary on the news
     soft = 2.5 if all(SOFT.search(i["title"]) for i in items) else 0.0
+    # nothing but routine output: it gets no credit for hard words or for being the institution's own page
+    dull = all(routine(i["title"], is_primary(i, sources)) for i in items)
+    if dull:
+        hard, soft = 0.0, 2.5
     sport = all(sources.get(i["source_id"], {}).get("category") == "sport" for i in items)
     big = ((1.5 if SPORT_BIG.search(lead["title"]) else 0.0) + (0.5 if SPORT_MOVE.search(lead["title"]) else 0.0)) if sport else 0.0
     if all(sources.get(i["source_id"], {}).get("category") == "research" for i in items):
@@ -253,7 +278,7 @@ def score_story(story, sources, now=None):
         return round(base + breadth + recency + engage + big, 3), "sport", newest
     cat = classify(lead["title"], lead.get("summary", ""))
     bonus = {"launch": 0.3, "funding": 0.5, "policy": 0.5, "markets": 0.3}.get(cat, 0.0)
-    if any(is_primary(i, sources) and not SOFT.search(i["title"]) for i in items):
+    if not dull and any(is_primary(i, sources) and not SOFT.search(i["title"]) for i in items):
         bonus += PRIMARY_BONUS
     if any(sources.get(i["source_id"], {}).get("own_voice") for i in items):
         bonus += OWN_VOICE_BONUS

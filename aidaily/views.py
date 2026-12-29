@@ -15,7 +15,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import desk, markets, outlets
+from . import desk, markets, outlets, rank
 from . import site as S
 
 E = S.E
@@ -76,17 +76,40 @@ def front_score(p):
             + (2 if HARD.search(p["headlines"][0]) else 0) - (8 if SOFT.search(text) else 0))
 
 
+# The three places at the top ask for more than points: two newsrooms, or one that breaks news on its own, or an act that
+# changes something (a ban, a ruling, a rate). A routine release never takes one. A story that fails this stays on the page,
+# lower down; where nothing passes, the order is the one above.
+SCOOPS = {"Reuters", "AP", "Associated Press", "FT", "Financial Times", "The New York Times", "Bloomberg", "The Wall Street Journal"}
+ACT = re.compile(r"\b(bans|approves|passes|signs|enacts|adopts|raises|cuts|holds|lowers|hikes|imposes|sanctions|declares|orders|"
+                 r"suspends|blocks|rules|convicts|sentences|resigns|seizes|shuts|recalls|strikes)\b", re.I)
+WISH = re.compile(r"\b(urges?|calls? (for|on)|proposes?|mulls?|weighs?|seeks?|could|may|might|expected to|set to)\b", re.I)
+
+
+def top_ok(p):
+    title = p["headlines"][0]
+    if rank.routine(title):
+        return False
+    return S.coverage(p) >= 2 or bool(SCOOPS & set(p.get("sources") or [])) or bool(ACT.search(title) and not WISH.search(title))
+
+
+def prefer(rows, n):
+    """rows with the first n that may stand at the top moved to the front; the others keep their order."""
+    picks = [p for p in rows if top_ok(p)][:n]
+    return picks + [p for p in rows if all(p is not x for x in picks)]
+
+
 def front_rank(rows, newest=None):
     """News value, then freshness: the page led a morning with an 18-hour-old tariff item while the day's news waited
     below it (2026-11-27); at three points it still led, on four newsrooms against three. Freshness is worth five
     points at most, half gone after about eight hours. newest: the time freshness counts back from (the newest article
     of the page, when rows is only one section of it)."""
-    newest = newest or max((S.dt(p["published"]) for p in rows), default=None)
+    # the clock is the newest story that could stand at the top: a routine release at night must not age the day's big story
+    newest = newest or max((S.dt(p["published"]) for p in [p for p in rows if top_ok(p)] or rows), default=None)
     ranked = sorted(rows, key=lambda p: front_score(p) + freshness(p, newest), reverse=True)
     if not ranked:
         return ranked
     lead = event_lead(ranked, newest)
-    return [lead] + [p for p in ranked if p is not lead]
+    return [lead] + prefer([p for p in ranked if p is not lead], 2)
 
 
 def freshness(p, newest):
@@ -140,7 +163,9 @@ def event_lead(ranked, newest):
     best, weight = ranked[0], None
     for p in ranked:
         members = [p] + event_stories(p, ranked)
-        head = max(members, key=lambda o: (front_score(o), o["published"]))
+        head = max(members, key=lambda o: (top_ok(o), front_score(o), o["published"]))
+        if not top_ok(head):
+            continue
         fresh = (freshness(head, newest) + max(freshness(o, newest) for o in members)) / 2
         w = front_score(head) + fresh + 2 * min(len(members) - 1, 3)
         if weight is None or w > weight:
@@ -199,22 +224,28 @@ WITH_LEAD = 3  # the further stories of the lead's event listed under it
 RAIL_N = 8  # the newest stories in "Latest"
 
 
+def top_stories(ranked):
+    """(lead, the other stories of its event, the two under it, the rest) from the ranked stories."""
+    lead = ranked[0]
+    linked = event_stories(lead, ranked)[:WITH_LEAD]
+    rest = [p for p in ranked[1:] if p not in linked]
+    rest = prefer(rest, 2)
+    tier, others = rest[:2], rest[2:]
+    # no picture on the first screen: the best story further down that has one takes the second place of the middle tier
+    if not any(p.get("_thumb") for p in [lead, *tier]):
+        pictured = next((p for p in others[:TOP_N] if p.get("_thumb") and top_ok(p)), None)
+        if pictured:
+            others = [tier[1]] + [p for p in others if p is not pictured]
+            tier = [tier[0], pictured]
+    return lead, linked, tier, others
+
+
 def front(shown, cos, m, sport=()):
     """The front page: one panel that scrolls inside the page and holds only the top stories, in news-value order: the lead with a large
     photo and the other stories of its event under it, two more with their summaries, then an open list of rows (headline, age, a photo
     on the right where there is one), the same rows as a section page. The sections are one tap away in the masthead; the markets ticker
     stays above."""
-    ranked = front_rank(S.window(shown))
-    lead = ranked[0]
-    linked = event_stories(lead, ranked)[:WITH_LEAD]
-    rest = [p for p in ranked[1:] if p not in linked]
-    tier, others = rest[:2], rest[2:]
-    # no picture on the first screen: the best story further down that has one takes the second place of the middle tier
-    if not any(p.get("_thumb") for p in [lead, *tier]):
-        pictured = next((p for p in others[:TOP_N] if p.get("_thumb")), None)
-        if pictured:
-            others = [tier[1]] + [p for p in others if p is not pictured]
-            tier = [tier[0], pictured]
+    lead, linked, tier, others = top_stories(front_rank(S.window(shown)))
     first = [lead, *linked, *tier]
     # "Latest" is the newest of what the top of the page does not show already; the rows then leave out what "Latest" lists,
     # so no story is on the page twice. A site that fits in the panel has no rail.

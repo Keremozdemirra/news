@@ -67,10 +67,10 @@ class Latest(unittest.TestCase):
         h = views.front(day(), {}, None)
         cut = h.index('<aside class="frail latest"')
         panel, rail = ids(h[:cut]), ids(h[cut:h.index("</aside>", cut)])
-        self.assertEqual(rail[:2], ["hamilton", "f1"])  # the strike, its two stories, the senators and f0 are on the first screen
+        self.assertEqual(rail[:2], ["f0", "f1"])  # the second place under the lead takes two newsrooms, so Hamilton has it, not f0
         self.assertEqual(set(panel) & set(rail), set())
         self.assertEqual(len(panel), len(set(panel)))
-        self.assertLessEqual({"oil", "ties", "strike", "senators"}, set(panel))
+        self.assertLessEqual({"oil", "ties", "strike", "senators", "hamilton"}, set(panel))
 
 
 class Pictures(unittest.TestCase):
