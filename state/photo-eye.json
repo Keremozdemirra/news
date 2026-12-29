@@ -1,29 +1,5 @@
 {
  "cache": {
-  "aa73f1e3b5834a278074": {
-   "ok": true,
-   "why": "Oracle's own headquarters towers with visible ORACLE sign, matching the company in the story.",
-   "file": "Oracle Headquarters (6532521).jpg",
-   "at": "2026-12-15T09:11:21+00:00"
-  },
-  "9477acfa8451eb3d65d1": {
-   "ok": true,
-   "why": "Oracle's own headquarters towers (Redwood Shores) beside the lagoon, matching the file title",
-   "file": "Oracle HQ2.jpg",
-   "at": "2026-12-15T09:11:26+00:00"
-  },
-  "5aa92aaac965e162db05": {
-   "ok": true,
-   "why": "Oracle's own headquarters towers, with Oracle sign visible, beside a lake in Redwood City.",
-   "file": "Oracle Headquarters in Redwood City.jpg",
-   "at": "2026-12-15T09:11:31+00:00"
-  },
-  "4cfb1d09457941265372": {
-   "ok": false,
-   "why": "Crowded concourse inside Tottenham stadium; story concerns Hull's MKM Stadium match, so wrong place and generic.",
-   "file": "Concourse inside the Tottenham Hotspur Stadium.jpg",
-   "at": "2026-12-15T09:24:42+00:00"
-  },
   "060ba1ad45e64bc165ee": {
    "ok": false,
    "why": "Man at a 2014 London Afghanistan conference; not Senegal's president and not named in the story.",
@@ -8999,6 +8975,30 @@
    "why": "Great Hall of the People facade with national emblem, seat of China's National People's Congress",
    "file": "Great Hall of the People (9862827444).jpg",
    "at": "2026-12-29T20:26:38+00:00"
+  },
+  "867143c8abc57012dc93": {
+   "ok": true,
+   "why": "The UN Security Council chamber, empty, matching the story's institution and clearly recognisable.",
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "at": "2026-12-29T21:04:47+00:00"
+  },
+  "2e61e9a1e8ac105b62a0": {
+   "ok": true,
+   "why": "Close-up of an Nvidia GeForce2 MX chip with clear Nvidia logo; the company's own product.",
+   "file": "Nvidia GeForce2 MX GPU.jpg",
+   "at": "2026-12-29T21:05:09+00:00"
+  },
+  "d1a0d55c59419e243d4c": {
+   "ok": false,
+   "why": "Indian Oil petrol station in India; story concerns Nigeria's PETROAN, so wrong country and company.",
+   "file": "Petrol Pump in Uphara.jpg",
+   "at": "2026-12-29T21:05:29+00:00"
+  },
+  "7ac3530716011bbfaaf8": {
+   "ok": false,
+   "why": "Old red petrol pump outside a Welsh school in Presteigne, UK; story is about Nigeria.",
+   "file": "Old petrol pump and old school, Presteigne or Llanandras, Powys.jpg",
+   "at": "2026-12-29T21:05:34+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 133,
-   "refused": 82,
+   "calls": 137,
+   "refused": 84,
    "error": 1
   }
  }

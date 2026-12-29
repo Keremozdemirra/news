@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T01:52:43+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T02:27:47+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T03:03:08+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T21:04:34+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T21:06:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "Rogue Republicans and Democrats force House votes a record number of times",
-   "claim": "H",
-   "text": "Rogue Republicans and Democrats force House votes a record number of times",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T10:07:14+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
    "headline": "House lawmakers force record number of floor votes Republicans tried to avoid",
@@ -3758,6 +3750,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T20:24:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+   "headline": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
+   "claim": "H",
+   "text": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T21:04:34+00:00"
   }
  ]
 }

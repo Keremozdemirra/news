@@ -14,11 +14,6 @@
   "n": 5,
   "why": "repeats recent headline R35"
  },
- "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player": {
-  "at": "2026-12-28T20:27:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
   "at": "2026-12-29T09:29:36+00:00",
   "n": 3,
@@ -39,25 +34,10 @@
   "n": 2,
   "why": "repeats recent headline R26"
  },
- "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference": {
-  "at": "2026-12-28T20:27:26+00:00",
-  "n": 3,
-  "why": "repeats recent headline R35"
- },
- "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/": {
-  "at": "2026-12-28T20:27:26+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
   "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.lemonde.fr/en/international/article/2026/12/28/trump-struggles-to-clarify-his-cuba-strategy-doesn-t-rule-out-additional-strikes_6814975_4.html": {
-  "at": "2026-12-28T21:04:12+00:00",
-  "n": 1,
-  "why": "repeats recent headline R18"
  },
  "https://www.bloomberg.com/news/articles/2026-12-28/how-us-strike-shifts-balance-for-cuba-congress-and-china": {
   "at": "2026-12-28T21:36:51+00:00",
@@ -250,9 +230,9 @@
   "why": "repeats recent headline R77"
  },
  "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing": {
-  "at": "2026-12-29T14:49:48+00:00",
+  "at": "2026-12-29T21:07:14+00:00",
   "n": 1,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
   "at": "2026-12-29T15:32:44+00:00",
@@ -353,5 +333,25 @@
   "at": "2026-12-29T20:25:47+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/": {
+  "at": "2026-12-29T21:05:50+00:00",
+  "n": 2,
+  "why": "same event as story 1"
+ },
+ "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-29T21:05:50+00:00",
+  "n": 2,
+  "why": "same event as story 1"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-29/balance-of-power-12-29-2026-video": {
+  "at": "2026-12-29T21:05:50+00:00",
+  "n": 1,
+  "why": "repeats recent headline R74"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike": {
+  "at": "2026-12-29T21:05:50+00:00",
+  "n": 2,
+  "why": "repeats recent headline R74"
  }
 }

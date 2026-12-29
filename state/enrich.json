@@ -50,8 +50,7 @@
     "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
     "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-29T00:56:19+00:00",
@@ -234,6 +233,16 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-29T21:02:17+00:00",
+   "url": "https://www.techmeme.com/261229/p17#a261229p17",
+   "urls": [
+    "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "https://www.techmeme.com/261229/p17#a261229p17"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

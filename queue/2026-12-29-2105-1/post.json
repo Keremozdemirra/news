@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-29-2105-1",
+ "batch": "2026-12-29-2105",
+ "n": 1,
+ "created": "2026-12-29T21:06:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UN Security Council Nov 16 2023.jpg",
+   "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Wikiweeki",
+    "licence": "CC BY 4.0",
+    "file": "UN Security Council Nov 16 2023.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+    "title": "UN Security Council Nov 16 2023",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UN Security Council members condemn US attack on Cuba\n\nUN Security Council · World\n\nAt an emergency meeting Tuesday, allies and other powers called the Havana strikes a breach of international law and demanded evidence. The United States was diplomatically isolated at the session, with allies joining other world powers in criticism.\n\nReported by The Guardian; Al Jazeera; Axios; Africanews and 2 more.\nFull article and sources: boardread.news/s/2026-12-29-2105-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+  "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+  "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+  "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "UN Security Council members condemn US attack on Cuba"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "UN Security Council Nov 16 2023.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "UN Security Council Nov 16 2023.jpg",
+ "score": 9.145,
+ "figure": "",
+ "company": "UN Security Council",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Havana harbor",
+ "orgs": [
+  "UN Security Council"
+ ],
+ "venue": "United Nations Security Council",
+ "logo_names": [],
+ "dek": "At an emergency meeting Tuesday, allies and other powers called the Havana strikes a breach of international law and demanded evidence.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The United States was diplomatically isolated at the session, with allies joining other world powers in criticism. China and Russia were among the members warning that the US was destabilizing the international order. Speakers voiced concern about the Trump administration's military strike on Havana. Protesters around the world condemned Washington.",
+ "supported": "4169e32666a0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Al Jazeera",
+  "Axios",
+  "Africanews",
+  "Financial Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-29T19:15:05+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-29T20:44:33+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+  "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+  "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+  "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
+ ],
+ "credit": "Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "UN Security Council Nov 16 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Wikiweeki",
+  "licence": "CC BY 4.0",
+  "file": "UN Security Council Nov 16 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+  "title": "UN Security Council Nov 16 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T21:06:05+00:00",
+ "story": "",
+ "qa": {
+  "key": "5eca5f92c0942f219b4343d4",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-29T21:07:25+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0213,
+  "attempts": 1,
+  "dry": false
+ }
+}
