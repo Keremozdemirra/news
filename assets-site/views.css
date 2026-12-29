@@ -523,6 +523,10 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
    keyboard by a view timeline), and the rows that fit share the rest of the height, so the rail ends level with the panel. */
 @media(min-width:1001px){
 .tier .tcell{grid-template-rows:auto 1fr}
+/* set by site.js where no story would end inside the panel's first view */
+.newspanel[data-dek] .tier .dek{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:3}
+.newspanel[data-dek="2"] .tier .dek{-webkit-line-clamp:2}.newspanel[data-dek="1"] .tier .dek{-webkit-line-clamp:1}
+.newspanel[data-dek="0"] .tier .dek{display:none}
 .frail ul{display:flex;flex-direction:column;flex-wrap:wrap;flex:1 1 0;overflow:hidden}
 .frail li{flex:1 0 auto;max-height:132px;width:calc(100% - 1px)}
 @supports (animation-timeline:view()){.frail li{visibility:hidden;animation:whole linear;animation-timeline:view(inline -4px);animation-range:contain}}

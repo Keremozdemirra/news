@@ -67,7 +67,7 @@ class Faults(unittest.TestCase):
         css = (ROOT / "assets-site" / "views.css").read_text()
         self.assertIn("owner's decision of 27 Nov 2026, do not remove", css.split(".newspanel{height:var(--ph)}")[0][-260:])
         js = (ROOT / "assets-site" / "site.js").read_text()
-        self.assertIn('".leadrow, .withlead li, .tier, ol > li"', js)
+        self.assertIn('".leadrow .story-link, .withlead li, .tier, ol > li"', js)
         self.assertIn("0.64 * h), hi = Math.max(360, 0.8 * h)", js)
         self.assertIn(".frail ul{display:flex;flex-direction:column;flex-wrap:wrap;", css)  # the rail shows whole rows
 

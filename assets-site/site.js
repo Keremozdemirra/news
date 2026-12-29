@@ -237,29 +237,46 @@
 
 /* The front page's news panel scrolls inside the page (owner, 27 Nov 2026). Its lower edge fell through a line of text, so on a
    desktop the height is chosen from the stories themselves: after a whole story or row, 64 to 80% of the window, nearest to the
-   stylesheet's 72%. Where no story ends in that span, between two lines. The reader's scrolling is left alone. */
+   stylesheet's 72%. Where no story ends in that span, the two summaries under the lead are shortened (data-dek) until one does;
+   failing that, the edge goes between two lines. The reader's scrolling is left alone. */
 (function () {
   "use strict";
   var panel = document.getElementById("news");
   if (!panel || !window.matchMedia) return;
   function fit() {
     panel.style.height = "";
+    panel.removeAttribute("data-dek");
     if (!matchMedia("(min-width:1001px)").matches) return;
-    var top = panel.getBoundingClientRect().top - panel.scrollTop, h = window.innerHeight;
+    var h = window.innerHeight, scrolled = panel.scrollTop;
     var lo = Math.max(360, 0.64 * h), hi = Math.max(360, 0.8 * h), want = Math.max(360, 0.72 * h);
-    function end(box) { return box.bottom - top - 1; }  // without the row's own hairline: the panel's rule follows
-    function nearest(list) {
-      return list.filter(function (y) { return y >= lo && y <= hi; }).sort(function (a, b) { return Math.abs(a - want) - Math.abs(b - want); })[0];
+    function top() { return panel.getBoundingClientRect().top - panel.scrollTop; }
+    function nearest(list, min) {
+      return list.filter(function (y) { return y >= min && y <= hi; }).sort(function (a, b) { return Math.abs(a - want) - Math.abs(b - want); })[0];
     }
-    var y = nearest([].map.call(panel.querySelectorAll(".leadrow, .withlead li, .tier, ol > li"), function (e) { return end(e.getBoundingClientRect()); }));
-    if (y === undefined) {
-      var lines = [], range = document.createRange(), walk = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT), n;
-      while ((n = walk.nextNode())) { if (n.textContent.trim()) { range.selectNodeContents(n); lines.push.apply(lines, range.getClientRects()); } }
-      lines.push.apply(lines, [].map.call(panel.querySelectorAll(".pic"), function (e) { return e.getBoundingClientRect(); }));
-      lines = lines.filter(function (r) { return r.height; }).map(function (r) { return [r.top - top, r.bottom - top]; });
-      y = nearest(lines.map(function (r) { return r[0] - 2; }).filter(function (c) { return !lines.some(function (r) { return r[0] < c && c < r[1]; }); }));
+    function storyEnd() {  // without the row's own hairline: the panel's rule follows
+      var t = top();
+      return nearest([].map.call(panel.querySelectorAll(".leadrow .story-link, .withlead li, .tier, ol > li"),
+        function (e) { return e.getBoundingClientRect().bottom - t - 1; }), lo);
     }
+    function lineGap() {
+      var t = top(), boxes = [], range = document.createRange(), walk = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT), n;
+      while ((n = walk.nextNode())) { if (n.textContent.trim()) { range.selectNodeContents(n); boxes.push.apply(boxes, range.getClientRects()); } }
+      boxes.push.apply(boxes, [].map.call(panel.querySelectorAll(".pic"), function (e) { return e.getBoundingClientRect(); }));
+      boxes = boxes.filter(function (r) { return r.height; }).map(function (r) { return [r.top - t, r.bottom - t]; });
+      var free = boxes.map(function (r) { return r[0] - 2; }).filter(function (c) { return !boxes.some(function (r) { return r[0] < c && c < r[1]; }); });
+      var y = nearest(free, lo);
+      return y === undefined ? nearest(free, 200) : y;
+    }
+    var y = storyEnd();
+    ["3", "2", "1", "0"].some(function (lines) {
+      if (y !== undefined) return true;
+      panel.setAttribute("data-dek", lines);
+      y = storyEnd();
+      return false;
+    });
+    if (y === undefined) { panel.removeAttribute("data-dek"); y = lineGap(); }
     if (y !== undefined) panel.style.height = Math.floor(y) + "px";
+    panel.scrollTop = scrolled;
   }
   var due = 0;
   fit();
