@@ -1,29 +1,5 @@
 {
  "cache": {
-  "17e0b04d0fe04d7308a5": {
-   "ok": false,
-   "why": "Generic German MediaMarkt electronics store interior with shoppers; unrelated to SK Telecom or Korea.",
-   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
-   "at": "2026-12-15T08:05:08+00:00"
-  },
-  "5875ba020ed38e507209": {
-   "ok": true,
-   "why": "Suvarnabhumi Airport concourse in Bangkok, Thailand's main air entry point, relevant to a fee on air arrivals.",
-   "file": "Suvarnabhumi Airport, Sunset, Bangkok, Thailand.jpg",
-   "at": "2026-12-15T08:05:27+00:00"
-  },
-  "aa7b14be90fe59f780b4": {
-   "ok": true,
-   "why": "Wall plaque listing 'European Parliament' in many EU languages, the institution's own signage.",
-   "file": "European Parliament languages.jpg",
-   "at": "2026-12-15T08:50:27+00:00"
-  },
-  "94ef51a8e45343cfb6fc": {
-   "ok": false,
-   "why": "Metro station entrance with Kotak-branded ad; a bank's station signage, not Virtusa or Kotak's own premises.",
-   "file": "One entrance of Kotak Bandra Kurla metro station.jpg",
-   "at": "2026-12-15T08:50:39+00:00"
-  },
   "aa73f1e3b5834a278074": {
    "ok": true,
    "why": "Oracle's own headquarters towers with visible ORACLE sign, matching the company in the story.",
@@ -8999,6 +8975,30 @@
    "why": "Close-up portrait of Trump per file title, head of the administration named in the headline.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-29T19:50:16+00:00"
+  },
+  "cefae2895ee1870e5b2b": {
+   "ok": true,
+   "why": "Official portrait of Mike Waltz, the named U.S. ambassador, smiling in a suit, clear at phone size.",
+   "file": "Official portrait of Mike Waltz as the U.S. ambassador to the United Nations (cropped).jpg",
+   "at": "2026-12-29T20:23:48+00:00"
+  },
+  "a214147adae75dd5af6f": {
+   "ok": false,
+   "why": "Tilted view of a brick tower dated 1883; not clearly the stadium or the story's subject.",
+   "file": "Building outside Hill Dickinson Stadium.jpg",
+   "at": "2026-12-29T20:25:02+00:00"
+  },
+  "1a1f7136879b69b73454": {
+   "ok": true,
+   "why": "Hill Dickinson Stadium exterior with name visible, Everton's ground, named in the story",
+   "file": "Hill Dickinson Stadium (south face).jpg",
+   "at": "2026-12-29T20:25:41+00:00"
+  },
+  "cdeda121627bc181cff2": {
+   "ok": true,
+   "why": "Great Hall of the People facade with national emblem, seat of China's National People's Congress",
+   "file": "Great Hall of the People (9862827444).jpg",
+   "at": "2026-12-29T20:26:38+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 129,
-   "refused": 81,
+   "calls": 133,
+   "refused": 82,
    "error": 1
   }
  }

@@ -39,11 +39,6 @@
   "n": 2,
   "why": "repeats recent headline R26"
  },
- "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis": {
-  "at": "2026-12-28T19:52:06+00:00",
-  "n": 4,
-  "why": "repeats recent headline R34"
- },
  "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference": {
   "at": "2026-12-28T20:27:26+00:00",
   "n": 3,
@@ -348,5 +343,15 @@
   "at": "2026-12-29T19:17:10+00:00",
   "n": 1,
   "why": "headline: numbers not in source ['15', '8'], x_post: numbers not in source ['15', '8'], headline: title case headline, d"
+ },
+ "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194": {
+  "at": "2026-12-29T20:23:54+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
+  "at": "2026-12-29T20:25:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

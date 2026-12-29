@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-29-2023-1",
+ "batch": "2026-12-29-2023",
+ "n": 1,
+ "created": "2026-12-29T20:24:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Argentina raises golden passport price to $500,000 from $350,000\n\nArgentina · Politics\n\nMilei's government raised the citizenship-by-investment price and added residency rules, which Bloomberg reads as a step toward launching the program.\n\nReported by Al Jazeera; Bloomberg; Buenos Aires Times.\nFull article and sources: boardread.news/s/2026-12-29-2023-1\n\nSend this on if you invest abroad or seek a second passport.\n\n#argentina #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+  "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-29/argentina-hikes-price-tag-for-golden-passports-to-500-000"
+ ],
+ "headlines": [
+  "Argentina raises golden passport price to $500,000 from $350,000"
+ ],
+ "cover": "Argentina raises golden passport price to $500,000",
+ "share_for": "if you invest abroad or seek a second passport",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.47,
+ "figure": "$500,000",
+ "company": "Argentina",
+ "ticker": null,
+ "person": "",
+ "person_role": "Argentine president, leader of La Libertad Avanza",
+ "image_query": "Argentine passport",
+ "orgs": [
+  "Argentina"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Milei's government raised the citizenship-by-investment price and added residency rules, which Bloomberg reads as a step toward launching the program.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7e99afe95698",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bloomberg",
+  "Buenos Aires Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T15:23:10+00:00"
+  ],
+  [
+   "Buenos Aires Times",
+   "2026-12-29T17:54:08+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-29T20:10:37+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "$500,000",
+    "quote": "Argentina Hikes Price Tag for Golden Passports to $500,000.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/argentina-hikes-price-tag-for-golden-passports-to-500-000",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Argentina raises golden passport price to $500,000 from $350,000",
+  "figure": "$500,000",
+  "rows": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+    "span": "Programme increases price from $350,000 to $500,000 and adds new requirements around",
+    "figure": "$500,000",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/argentina-hikes-price-tag-for-golden-passports-to-500-000",
+    "span": "Argentina raised the price of its citizenship by investment to $500,000",
+    "figure": "$500,000",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+  "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-29/argentina-hikes-price-tag-for-golden-passports-to-500-000"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T20:24:03+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

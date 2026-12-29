@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T00:42:40+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T01:17:01+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T01:52:43+00:00",
    "checked": 3,
    "held": 3,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T20:23:28+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T20:24:49+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-   "headline": "Seven Premier League matches are on Boxing Day, starting with Villa v Leeds",
-   "claim": "H",
-   "text": "Seven Premier League matches are on Boxing Day, starting with Villa v Leeds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T08:17:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alisha Palmowski prepares for the Race of Champions after F1 Academy title",
-   "claim": "H",
-   "text": "Palmowski, who watched the event as a young fan, goes to Las Vegas after a route to the title that began in caravans.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T08:17:52+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
    "headline": "Rogue Republicans and Democrats force House votes a record number of times",
@@ -3757,6 +3740,24 @@
    "text": "Juventus defender is on Manchester United's January transfer shortlist",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T19:51:49+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "headline": "Argentina raises golden passport price to $500,000 from $350,000",
+   "claim": "H",
+   "text": "Milei's government raised the citizenship-by-investment price and added residency rules, which Bloomberg reads as a step toward launching the program.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T20:23:28+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+   "headline": "Pochettino says Balogun ban row had major impact on USA's exit",
+   "claim": "H",
+   "text": "Former USA coach Pochettino says the fight over Balogun's overturned World Cup ban weighed heavily on the team's elimination.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T20:24:49+00:00"
   }
  ]
 }
