@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T08:17:52+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T08:51:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T03:22:45+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
-   "claim": "S1",
-   "text": "Hong Kong's strong 2026 IPO market has brought bigger bonuses for bankers.",
-   "why": "about bankers' bonuses, not foundation donations",
-   "verdict": "line dropped",
-   "at": "2026-12-25T05:12:56+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
-   "claim": "H",
-   "text": "HKEX charity foundation raises 64% more in first nine months of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T05:12:56+00:00"
-  },
   {
    "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
    "headline": "Thousands of Nepal flood families still lack proper housing",
@@ -3756,6 +3739,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T01:37:47+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
+   "headline": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
+   "claim": "S2",
+   "text": "The post offered to Zahid is a lesser role and that the balance of power in the ruling coalition has shifted as Sarawak gains clout.",
+   "why": "source says 'signaling' a shift; copy states it as settled",
+   "verdict": "line dropped",
+   "at": "2026-12-29T03:22:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
+   "headline": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
+   "claim": "H",
+   "text": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T03:22:45+00:00"
   }
  ]
 }

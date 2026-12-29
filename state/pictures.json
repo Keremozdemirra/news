@@ -1617,6 +1617,61 @@
 "50 intitle:\"rasean dinkins\" filetype:bitmap": [
 "2026-12-29",
 []
+],
+"50 semiconductor wafer filetype:bitmap": [
+"2026-12-29",
+[
+"File:A semiconductor wafer being removed from processing equipment.jpg",
+"File:Etchedwafer.jpg",
+"File:Wafer 20110212.jpg",
+"File:A semiconductor wafer on a dicing (blue) tape. Few chips (dies) from the wafer have already been picked up (removed) for further manufacturing.png",
+"File:V11-wafer-dc328.jpg",
+"File:Semiconductor Wafer of Microelectronics.jpg",
+"File:Wafer prober service configuration.jpg",
+"File:Installed fab capacity by region.webp",
+"File:FOUP Load Port Wafer Transfer Process in Semiconductor Fabrication.png",
+"File:Mounted wafer.jpg",
+"File:Siliziumwafer-Stapel, der mithilfe einer Diamantdrahtsäge hergestellt wurde.jpg",
+"File:Wafer - 5.jpg",
+"File:Wafer - 1.jpg",
+"File:Wafer - 3.jpg",
+"File:Silicon Wafer Semiconductor Infographic.png",
+"File:Wafer - 4.jpg",
+"File:Wafer - 2.jpg",
+"File:Wafer 2 20140922.jpg",
+"File:Wafer 1 20140922.jpg",
+"File:Dallas-semiconductor-chip-art, LSU Tigers Football.jpg",
+"File:US Semiconductor Economy.webp",
+"File:Plessey Semiconductors Ltd GaN-on-Silicon microLED arrays on wafer.png",
+"File:Silicon Wafer Fabrication Process.jpg",
+"File:Wafer prober.jpg",
+"File:B-e-ultrasonicimage.png",
+"File:P300J Wafer Probe Station.tif",
+"File:Precision Wafer Processing in a Cleanroom.png",
+"File:200mm Wafer Fertigungslinie.JPG",
+"File:Micro-chips wafer (83846).jpg",
+"File:Cleaning wafers in a smart way.jpg",
+"File:Difference between Anisotropic Etching and Isotropic Etching.png",
+"File:IPtronics - Parallel Optical Interconnects - STMicroelectronics wafers.jpg",
+"File:Micro-chips wafer (25079).jpg",
+"File:Micro-chips wafer (69536).jpg",
+"File:Micro-chips wafer (59614).jpg",
+"File:Comparison of Immersion, Spray, and Puddle Development Methods.png",
+"File:Micro-chips wafer.jpg",
+"File:Shanghai Copper (54220105).jpg",
+"File:Dan Hutcheson, semiconductor industry analyst and CEO of VLSI Research holds up a 450mm silicon wafer.jpg",
+"File:Figure 9. The tribovoltaic effect at the liquid-semiconductor interface(136).jpg",
+"File:Kapil Sibal interacting with the journalists on the Union Cabinet’s in-principle approval for setting up of semiconductor wafer fabrication manufacturing facilities, in New Delhi on September 13, 2013.jpg",
+"File:Mit2x - TI 16800-1-wafer - John McMaster.jpg",
+"File:Top - TI 16800-1-wafer - John McMaster.jpg",
+"File:Semiconductor Factory, Newport - geograph.org.uk - 503977.jpg",
+"File:Sam Pitroda briefing the media on the outcome of first meeting of the empowered committee on setting up of two Semiconductor Wafer Fabrication Manufacturing Facilities, in New Delhi on May 30, 2011.jpg",
+"File:Bottom - TI 16800-1-wafer - John McMaster.jpg",
+"File:Zond A5.jpg",
+"File:Trilogy WSI Wafer.png",
+"File:Gallium Arsenide (GaAs) 2\" wafer.jpg",
+"File:Notch and Flat 01.jpg"
+]
 ]
 },
 "found": {
@@ -1679,14 +1734,6 @@
 "thing los angeles memorial coliseum venue": [
 "Los Angeles Memorial Coliseum (2010).jpg"
 ],
-"thing tokyo stock exchange venue": [
-"Artefacts at Tokyo Stock Exchange (16591).jpg",
-"Artefacts at Tokyo Stock Exchange (18617).jpg",
-"Artefacts at Tokyo Stock Exchange (21300).jpg",
-"Artefacts at Tokyo Stock Exchange (13374).jpg",
-"Artefacts at Tokyo Stock Exchange (13864).jpg",
-"Tokyo Stock Exchange.JPG"
-],
 "thing sanford stadium venue": [
 "Sanford Stadium south view.jpg"
 ],
@@ -1696,6 +1743,14 @@
 "thing old trafford venue": [
 "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
 "2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
+],
+"thing tokyo stock exchange venue": [
+"Artefacts at Tokyo Stock Exchange (16591).jpg",
+"Artefacts at Tokyo Stock Exchange (18617).jpg",
+"Artefacts at Tokyo Stock Exchange (21300).jpg",
+"Artefacts at Tokyo Stock Exchange (13374).jpg",
+"Artefacts at Tokyo Stock Exchange (13864).jpg",
+"Tokyo Stock Exchange.JPG"
 ]
 },
 "tries": {
@@ -1808,28 +1863,28 @@
 "2026-12-29T02:47:38+00:00"
 ],
 "2026-12-28-0023-2": [
-1,
-"2026-12-29T02:07:53+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-27-1542-1": [
-1,
-"2026-12-29T02:07:53+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-28-1728-1": [
-1,
-"2026-12-29T02:17:05+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-28-0743-2": [
-1,
-"2026-12-29T02:17:05+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-27-1508-1": [
-1,
-"2026-12-29T02:17:05+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-27-1431-1": [
-1,
-"2026-12-29T02:17:05+00:00"
+2,
+"2026-12-29T03:23:00+00:00"
 ],
 "2026-12-28-0448-1": [
 1,
