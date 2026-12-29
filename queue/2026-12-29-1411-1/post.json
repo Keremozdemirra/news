@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-29-1411-1",
+ "batch": "2026-12-29-1411",
+ "n": 1,
+ "created": "2026-12-29T14:11:16+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "BTIG cuts Coinbase share price target 29%\n\nCoinbase (NASDAQ: COIN) · Markets\n\nBTIG says weaker cryptocurrency prices drove the lower forecast. A recent security incident involving company money weighed on the forecast, according to BTIG.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-29-1411-1\n\nSend this on if you hold Coinbase shares or trade crypto.\n\n#coinbase #btig #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
+ ],
+ "headlines": [
+  "BTIG cuts Coinbase share price target 29%"
+ ],
+ "share_for": "if you hold Coinbase shares or trade crypto",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "29%",
+ "company": "Coinbase",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "COIN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Bitcoin coin",
+ "orgs": [
+  "BTIG",
+  "Coinbase"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Coinbase"
+ ],
+ "dek": "BTIG says weaker cryptocurrency prices drove the lower forecast.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A recent security incident involving company money weighed on the forecast, according to BTIG.",
+ "supported": "770efbe4d051",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-29T13:40:11+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-29T13:40:11+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "29%",
+    "quote": "BTIG slashes Coinbase share price target 29% …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Coinbase",
+   "file": "Coinbase.svg",
+   "licence": "Public domain",
+   "creator": "Coinbase",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coinbase.svg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-29T14:11:16+00:00",
+ "story": ""
+}

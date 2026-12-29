@@ -1,11 +1,5 @@
 {
  "cache": {
-  "890db5ecac5685db3c24": {
-   "ok": true,
-   "why": "Michigan Stadium entry sculpture with block M logo, the named place in the story",
-   "file": "Michigan Stadium Entry (8295130075).jpg",
-   "at": "2026-12-14T21:47:48+00:00"
-  },
   "eff19fe5683537f5b507": {
    "ok": true,
    "why": "Close-up portrait of an older man in a trench coat and tie, file titled as Paul Martin.",
@@ -8999,6 +8993,12 @@
    "why": "Large PlayStation-branded sign over crowded trade show booth, the company's own signage.",
    "file": "2013 E3 - Sony Playstation Booth Exterior (9096902861).jpg",
    "at": "2026-12-29T13:34:11+00:00"
+  },
+  "4155b8871837280a37d6": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of Havana harbor sailing ships, on current news about US strikes.",
+   "file": "Havana -- Harbor LOC 15370528247.jpg",
+   "at": "2026-12-29T14:10:17+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 85,
-   "refused": 58,
+   "calls": 86,
+   "refused": 59,
    "error": 1
   }
  }

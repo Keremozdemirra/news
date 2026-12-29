@@ -29,25 +29,10 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-28/us-military-strikes-on-cuba-condemned-from-china-to-brazil": {
-  "at": "2026-12-28T13:53:18+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban": {
-  "at": "2026-12-28T13:53:18+00:00",
-  "n": 1,
-  "why": "repeats recent headline R26"
- },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html": {
   "at": "2026-12-28T19:20:40+00:00",
   "n": 2,
   "why": "repeats recent headline R17"
- },
- "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-celtics-nuggets-hornets-bucks-trail-blazers-heat-dec-28/": {
-  "at": "2026-12-28T13:53:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player": {
   "at": "2026-12-28T20:27:44+00:00",
@@ -403,5 +388,15 @@
   "at": "2026-12-29T13:26:43+00:00",
   "n": 3,
   "why": "repeats recent headline R55"
+ },
+ "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/": {
+  "at": "2026-12-29T14:10:49+00:00",
+  "n": 4,
+  "why": "repeats recent headline R58"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026/": {
+  "at": "2026-12-29T14:12:53+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

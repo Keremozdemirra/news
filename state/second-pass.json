@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T16:29:03+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T17:02:09+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T17:03:01+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,62 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T14:10:09+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T14:12:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Von der Leyen says missile, very likely Russian, flew over Finland",
-   "claim": "H",
-   "text": "Von der Leyen says missile, very likely Russian, flew over Finland",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T18:37:01+00:00"
-  },
-  {
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-   "headline": "Charbonnet is out for NFL Friday game",
-   "claim": "H",
-   "text": "Charbonnet will sit out the Friday game, while Loveland and Jacobs are active and expected to play, per the latest inactives reports.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T19:12:46+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-   "headline": "Wembanyama scores 41 as Spurs beat Knicks 93-91 on Christmas Day",
-   "claim": "H",
-   "text": "The Spurs star hit a late four-point play at the Garden, and the Knicks, who beat San Antonio in the June finals, fell to 15-16.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T20:23:30+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-   "headline": "Bears start rookie Logan Jones at center",
-   "claim": "C",
-   "text": "Bears start rookie Logan Jones at center over Bradbury",
-   "why": "adds 'over Bradbury', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T21:29:49+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
-   "headline": "Titans rule out Carnell Tate for Sunday's game against Raiders",
-   "claim": "C",
-   "text": "Titans rule out Carnell Tate against Raiders",
-   "why": "drops 'Sunday' timing qualifier present in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T21:29:49+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
-   "headline": "Bucks release Gary Trent Jr. after NBA cap circumvention penalties",
-   "claim": "C",
-   "text": "Bucks release Gary Trent Jr. after NBA penalties",
-   "why": "drops 'cap circumvention' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T22:38:10+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
    "headline": "NFL Week 16 injury report: Jeremiyah Love set to return",
@@ -3761,6 +3708,58 @@
    "text": "Italy's Senate approves Meloni's 2027 budget ahead of next year's election",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T12:50:05+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "headline": "Anthropic apologizes for Claude Desktop data collection and deletes it",
+   "claim": "S1",
+   "text": "Anthropic removed the component, which goes by the name Umber Finch, after a backlash.",
+   "why": "source says 'reportedly referred to as'; copy drops hedge",
+   "verdict": "line dropped",
+   "at": "2026-12-29T14:10:09+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261229/p5#a261229p5",
+   "headline": "Liberty Global sells 56.8% of Belgian broadband venture Wyre to Ardian",
+   "claim": "H",
+   "text": "Liberty Global sells 56.8% of Belgian broadband venture Wyre to Ardian",
+   "why": "sources say agrees to sell; copy says completed sale",
+   "at": "2026-12-29T14:10:09+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "headline": "UK and China criticize US strikes on Cuba",
+   "claim": "H",
+   "text": "Britain and China condemned Monday's US attack on a Havana naval shipyard, and Trump has threatened more strikes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T14:10:09+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "headline": "Anthropic apologizes for Claude Desktop data collection and deletes it",
+   "claim": "H",
+   "text": "Anthropic apologized, promising stricter internal reviews, after a hidden test module reached under 10 percent of personal accounts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T14:10:09+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "headline": "Treasury yields rise Tuesday, with the 10-year above 5%",
+   "claim": "H",
+   "text": "Treasury yields rise Tuesday, with the 10-year above 5%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T14:10:09+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+   "headline": "Pochettino says Balogun row had big impact on USA exit",
+   "claim": "H",
+   "text": "The former USA coach ties the team's World Cup elimination to the dispute that ended with Folarin Balogun's ban being overturned.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T14:12:47+00:00"
   }
  ]
 }
