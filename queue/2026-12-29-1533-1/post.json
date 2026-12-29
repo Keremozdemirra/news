@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "US stocks open lower as Cuba strikes and chip law weigh\n\nCryptocurrencies and high-growth sectors slumped. The opening drop on Tuesday was slight.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-1533-1\n\nSend this on if you hold crypto or high-growth stocks.\n\n#semiconductors #markets #investing\n\nWritten by AI from named newsrooms.",
+ "caption": "US stocks open lower as Cuba strikes and chip law weigh\n\nCryptocurrencies and high-growth sectors slumped. The opening drop on Tuesday was slight.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-1533-1\nPhoto: Kidfly182, CC BY 4.0, via Wikimedia Commons, edited. Archive photo from before this event.\n\nSend this on if you hold crypto or high-growth stocks.\n\n#semiconductors #markets #investing\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
@@ -101,7 +101,7 @@
   "title": "New York Stock Exchange June 2024",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-29T15:41:03+00:00",
  "story": "",
  "qa": {
@@ -117,5 +117,25 @@
   "redrawn": "drawn again in the current look"
  },
  "restyled": "2026-12-29T15:35:38+00:00",
- "issue": 201
+ "issue": 201,
+ "photo_truth": {
+  "at": "2026-12-29T15:49:21+00:00",
+  "files": {
+   "New York Stock Exchange June 2024.jpg": {
+    "file": "New York Stock Exchange June 2024.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Kidfly182",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "ad4182879307b8ee83a2f624d683f0d99f0a3f94",
+    "checked_at": "2026-12-29T15:49:21+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-29T15:49:22+00:00",
+ "published": "2026-12-29T15:49:41+00:00",
+ "media_id": "18465743284127951",
+ "permalink": "https://www.instagram.com/p/DhicANZHkpM/"
 }
