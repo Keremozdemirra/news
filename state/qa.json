@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 1,
+   "calls": 2,
    "pass": 0,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0267,
-   "seconds": 6.1,
+   "cost_usd": 0.0538,
+   "seconds": 12.5,
    "dry": 0
   }
  },
@@ -4201,6 +4201,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0267,
    "seconds": 6.1
+  },
+  "ceda77e67ac3dad5357502d5": {
+   "key": "ceda77e67ac3dad5357502d5",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "short frame2",
+     "detail": "Two caption lines overlap: 'It fears India' sits on top of 'India may have played', which makes the text garbled and broken."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame5",
+     "detail": "The headline sits in a solid white rectangle with the photo showing on both sides, a boxed plate rather than white type on a fade; frame 2 also puts a light map card on the photo."
+    }
+   ],
+   "at": "2026-12-29T13:56:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0271,
+   "seconds": 6.4
   }
  }
 }
