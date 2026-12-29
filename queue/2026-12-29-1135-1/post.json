@@ -104,6 +104,15 @@
    "url": "https://www.facebook.com/1508957942295455_122117718249564316",
    "at": "2026-12-29T12:14:25+00:00",
    "format": "link"
+  },
+  "threads": {
+   "id": "17933554230444992",
+   "url": "https://www.threads.com/@boardread/post/DhiXtfZm_OU",
+   "at": "2026-12-29T15:13:18+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18118928468196899"
+   }
   }
  }
 }
