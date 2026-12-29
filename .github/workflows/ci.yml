@@ -45,6 +45,20 @@ jobs:
           scripts/ensure-tools.sh ffmpeg-lean
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           google-chrome --version && node --version && ffmpeg -version | head -1
+      # aidaily/faces.py: the face model's libraries. A failed install leaves the old face check, which says so.
+      - name: Face model cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/pip
+          key: faces-${{ runner.os }}-${{ hashFiles('requirements-faces.txt') }}
+      - name: Face model
+        id: faces
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-faces.txt
+      - name: Face model missing
+        if: steps.faces.outcome == 'failure'
+        run: echo "::warning::face model did not install, so pictures of people are checked by the old skin finder"
       - name: Tests
         run: python3 scripts/coverage.py run ${{ matrix.shard }} 4 coverage-${{ matrix.shard }}.json
       - name: Keep this shard's coverage
