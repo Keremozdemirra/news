@@ -31,10 +31,10 @@
   "policy"
  ],
  "topic": "World",
- "photo_file": "Michel Aoun 56.jpg",
+ "photo_file": "Michel Aoun with Putin 5 (cropped) 2.jpg",
  "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "Michel Aoun 56.jpg",
+ "photo_alt_file": "Michel Aoun with Putin 5 (cropped) 2.jpg",
  "score": 8.095,
  "figure": "",
  "company": "",
@@ -72,18 +72,43 @@
   "https://www.lemonde.fr/en/international/article/2026/12/21/lebanon-begins-legal-action-against-ex-president-aoun-over-2020-port-blast_6809959_4.html",
   "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast"
  ],
- "credit": "Photo: Palácio do Planalto, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Michel Aoun 56.jpg",
+ "credit": "Photo: Russian Government, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Michel Aoun with Putin 5 (cropped) 2.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Palácio do Planalto",
-  "licence": "CC BY 2.0",
-  "file": "Michel Aoun 56.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Michel_Aoun_56.jpg",
-  "title": "Michel Aoun 56",
-  "source": "wikimedia-commons"
+  "creator": "Russian Government",
+  "licence": "CC BY 4.0",
+  "file": "Michel Aoun with Putin 5 (cropped) 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Michel_Aoun_with_Putin_5_%28cropped%29_2.jpg",
+  "title": "Michel Aoun with Putin 5 (cropped) 2",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:37+00:00",
+  "commons_sha1": "0935790c4da1467ea34b87703907226b7bfc6677",
+  "source_sha256": "452e931948ca3b5f432fb24a0af0700d70e45d9138c2c60f5ecf2554d6ad0958",
+  "drawn_sha256": "de507260385deab51a70e03f993bf9c59166ad7c3eddb8f50bb890adfc9f62e2"
  },
  "status": "web",
  "published": "2026-12-21T21:44:42+00:00",
- "story": ""
+ "story": "",
+ "photo_truth": {
+  "at": "2026-12-29T04:21:37+00:00",
+  "files": {
+   "Michel Aoun with Putin 5 (cropped) 2.jpg": {
+    "file": "Michel Aoun with Putin 5 (cropped) 2.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Russian Government",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Russian Government, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "0935790c4da1467ea34b87703907226b7bfc6677",
+    "checked_at": "2026-12-29T04:21:37+00:00"
+   }
+  },
+  "drawn_sha256": "de507260385deab51a70e03f993bf9c59166ad7c3eddb8f50bb890adfc9f62e2"
+ },
+ "photo_swapped": {
+  "was": "Michel Aoun 56.jpg",
+  "now": "Michel Aoun with Putin 5 (cropped) 2.jpg",
+  "at": "2026-12-29T04:21:37+00:00"
+ }
 }

@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "photo",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -33,10 +33,10 @@
   "business"
  ],
  "topic": "Business",
- "photo_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
- "photo_kind": "company",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+ "photo_alt_file": "",
  "score": 9.083,
  "figure": "",
  "company": "Imperial Brands",
@@ -79,17 +79,9 @@
   "https://www.channelnewsasia.com/business/imperial-brands-rejects-takeover-bid-altria-and-japan-tobacco-ft-reports-6718421",
   "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft"
  ],
- "credit": "Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Guilhem Vellut from Annecy, France",
-  "licence": "CC BY 2.0",
-  "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Japan_Tobacco_International_%40_Passerelle_de_la_Paix_%40_Gen%C3%A8ve_%2850620433382%29.jpg",
-  "title": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382)",
-  "source": "wikimedia-commons"
- },
  "status": "web",
  "published": "2026-12-15T18:10:51+00:00",
  "story": "",
@@ -97,5 +89,13 @@
   "was": "JT Hiroshima 140803.JPG",
   "now": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
   "at": "2026-12-15T18:11:01+00:00"
+ },
+ "photo_dropped": {
+  "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
+  "kind": "company",
+  "why": [
+   "taken away: wrong picture"
+  ],
+  "at": "2026-12-29T04:21:30+00:00"
  }
 }

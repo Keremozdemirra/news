@@ -32,10 +32,10 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "photo_file": "Bank of Japan building (20568).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "photo_alt_file": "Bank of Japan building (20568).jpg",
  "score": 9.616,
  "figure": "2%",
  "company": "",
@@ -103,24 +103,44 @@
   "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
   "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211"
  ],
- "credit": "Photo: CT-May, CC0, via Wikimedia Commons",
- "credit_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan building (20568).jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "CT-May",
+  "creator": "Syced",
   "licence": "CC0",
-  "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Matsuyama_Branch_20260517.jpg",
-  "title": "Bank of Japan Matsuyama Branch 20260517",
-  "source": "wikimedia-commons"
+  "file": "Bank of Japan building (20568).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_%2820568%29.jpg",
+  "title": "Bank of Japan building (20568)",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:29+00:00",
+  "commons_sha1": "7de0e6a04466ef4bfbe74818cb677b679ecfd497",
+  "source_sha256": "febcfa9afd92a26b186c28706f4baf7c04b7a0e3bfdfad01bc69be6383fc2ab4",
+  "drawn_sha256": "2f65ad889444e06405da973d5df01727256eb683d68811baebdbc83b95dd80c7"
  },
  "status": "web",
  "published": "2026-12-21T08:56:43+00:00",
  "story": "",
  "photo_swapped": {
-  "was": "Bank of Japan(Matsumoto branch).jpg",
-  "now": "Bank of Japan Matsuyama Branch 20260517.jpg",
-  "at": "2026-12-21T08:57:03+00:00"
+  "was": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "now": "Bank of Japan building (20568).jpg",
+  "at": "2026-12-29T04:21:29+00:00"
  },
- "web_reason": "copy check: no report under the dek"
+ "web_reason": "copy check: no report under the dek",
+ "photo_truth": {
+  "at": "2026-12-29T04:21:29+00:00",
+  "files": {
+   "Bank of Japan building (20568).jpg": {
+    "file": "Bank of Japan building (20568).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Syced",
+    "licence": "CC0",
+    "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+    "sha1": "7de0e6a04466ef4bfbe74818cb677b679ecfd497",
+    "checked_at": "2026-12-29T04:21:29+00:00"
+   }
+  },
+  "drawn_sha256": "2f65ad889444e06405da973d5df01727256eb683d68811baebdbc83b95dd80c7"
+ }
 }

@@ -15,7 +15,9 @@
     "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
     "file_page": "https://commons.wikimedia.org/wiki/File:HK_SKD_%E8%A5%BF%E8%B2%A2%E5%8C%97_Sai_Kung_North_%E6%B5%B7%E6%98%A0%E8%B7%AF_Hoi_Ying_Road_%E8%A5%BF%E6%B2%99_Go_Park_Sai_Sha_shop_TESLA_Showroom_June_2025_R12S_01.jpg",
     "title": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01",
-    "source": "wikimedia-commons"
+    "source": "wikimedia-commons",
+    "verified_at": "2026-12-29T04:21:31+00:00",
+    "commons_sha1": "825c85d75ffd9d32293f38a793eb3bd9e58ef95f"
    }
   }
  ],
@@ -46,10 +48,10 @@
   "news"
  ],
  "topic": "Business",
- "photo_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
- "photo_kind": "company",
+ "photo_file": "Tesla Cybercab font right 20261126.jpg",
+ "photo_kind": "object",
  "photo_alt": "",
- "photo_alt_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+ "photo_alt_file": "Tesla Cybercab font right 20261126.jpg",
  "score": 8.146,
  "figure": "",
  "company": "Tesla",
@@ -110,8 +112,8 @@
   "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
   "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
  ],
- "credit": "Photo: Littootze 622 Miammoel, CC0, via Wikimedia Commons",
- "credit_file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+ "credit": "Photo: 매일 누군가가 도둑맞을 때마다, CC0, via Wikimedia Commons",
+ "credit_file": "Tesla Cybercab font right 20261126.jpg",
  "logo_meta": [
   {
    "name": "Tesla",
@@ -124,12 +126,16 @@
   }
  ],
  "photo_meta": {
-  "creator": "Littootze 622 Miammoel",
+  "creator": "매일 누군가가 도둑맞을 때마다",
   "licence": "CC0",
-  "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:HK_SKD_%E8%A5%BF%E8%B2%A2%E5%8C%97_Sai_Kung_North_%E6%B5%B7%E6%98%A0%E8%B7%AF_Hoi_Ying_Road_%E8%A5%BF%E6%B2%99_Go_Park_Sai_Sha_shop_TESLA_Showroom_June_2025_R12S_01.jpg",
-  "title": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01",
-  "source": "wikimedia-commons"
+  "file": "Tesla Cybercab font right 20261126.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_font_right_20261126.jpg",
+  "title": "Tesla Cybercab font right 20261126",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:31+00:00",
+  "commons_sha1": "a008bd318a70411474b75ed594eaaa41f519aa63",
+  "source_sha256": "e54973e0563338bbb0b7218f3709b5eb1953ea83629bce035782a3821e465fca",
+  "drawn_sha256": "9258b2e9208b419dd3dcc35cba1bcd8f081cd841ce7c4411bbf5fa639e1ec501"
  },
  "status": "web",
  "published": "2026-12-23T18:22:20+00:00",
@@ -180,5 +186,36 @@
    "views": 1,
    "at": "2026-12-28T06:00:55+00:00"
   }
+ },
+ "photo_truth": {
+  "at": "2026-12-29T04:21:31+00:00",
+  "files": {
+   "Tesla Cybercab font right 20261126.jpg": {
+    "file": "Tesla Cybercab font right 20261126.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "매일 누군가가 도둑맞을 때마다",
+    "licence": "CC0",
+    "credit": "Photo: 매일 누군가가 도둑맞을 때마다, CC0, via Wikimedia Commons",
+    "sha1": "a008bd318a70411474b75ed594eaaa41f519aa63",
+    "checked_at": "2026-12-29T04:21:31+00:00"
+   },
+   "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg": {
+    "file": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Littootze 622 Miammoel",
+    "licence": "CC0",
+    "credit": "Photo: Littootze 622 Miammoel, CC0, via Wikimedia Commons",
+    "sha1": "825c85d75ffd9d32293f38a793eb3bd9e58ef95f",
+    "checked_at": "2026-12-29T04:21:31+00:00"
+   }
+  },
+  "drawn_sha256": "9258b2e9208b419dd3dcc35cba1bcd8f081cd841ce7c4411bbf5fa639e1ec501"
+ },
+ "photo_swapped": {
+  "was": "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 01.jpg",
+  "now": "Tesla Cybercab font right 20261126.jpg",
+  "at": "2026-12-29T04:21:31+00:00"
  }
 }

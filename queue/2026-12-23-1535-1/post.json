@@ -15,7 +15,9 @@
     "file": "Kodak castle - sign by Rock of Cashel.jpg",
     "file_page": "https://commons.wikimedia.org/wiki/File:Kodak_castle_-_sign_by_Rock_of_Cashel.jpg",
     "title": "Kodak castle - sign by Rock of Cashel",
-    "source": "wikimedia-commons"
+    "source": "wikimedia-commons",
+    "verified_at": "2026-12-29T04:21:32+00:00",
+    "commons_sha1": "c56d79e25b77defe69017b0cb5c58dc1ef891b25"
    }
   }
  ],
@@ -24,7 +26,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "photo+",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -45,10 +47,10 @@
   "business"
  ],
  "topic": "Markets",
- "photo_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "photo_file": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
  "photo_kind": "company",
  "photo_alt": "",
- "photo_alt_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "photo_alt_file": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
  "score": 8.146,
  "figure": "",
  "company": "Xerox",
@@ -100,16 +102,20 @@
  "source_urls": [
   "https://www.theglobeandmail.com/investing/article-retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog/"
  ],
- "credit": "Photo: lesanimaux_, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Kodak castle - sign by Rock of Cashel.jpg",
+ "credit": "Photo: Parzeus, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "lesanimaux_",
-  "licence": "CC BY 2.0",
-  "file": "Kodak castle - sign by Rock of Cashel.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Kodak_castle_-_sign_by_Rock_of_Cashel.jpg",
-  "title": "Kodak castle - sign by Rock of Cashel",
-  "source": "wikimedia-commons"
+  "creator": "Parzeus",
+  "licence": "CC BY 4.0",
+  "file": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Rochester_July_7-8%2C_2025_by_Pedro_Terres_02_-_Kodak_Tower.jpg",
+  "title": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:31+00:00",
+  "commons_sha1": "5549a49409983f0c096a1bfeb7ee6a535567b169",
+  "source_sha256": "f81d49f7c72a0910763fcb16baecb9456a3696fa089801b5bed3e51f6b05330b",
+  "drawn_sha256": "c908445b97e6be36d7a48735bc936a372fe568c8ef9f367d3fd777996809d72a"
  },
  "status": "web",
  "published": "2026-12-23T15:35:48+00:00",
@@ -160,5 +166,36 @@
    "views": 1,
    "at": "2026-12-28T06:00:55+00:00"
   }
+ },
+ "photo_truth": {
+  "at": "2026-12-29T04:21:32+00:00",
+  "files": {
+   "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg": {
+    "file": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Parzeus",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Parzeus, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "5549a49409983f0c096a1bfeb7ee6a535567b169",
+    "checked_at": "2026-12-29T04:21:31+00:00"
+   },
+   "Kodak castle - sign by Rock of Cashel.jpg": {
+    "file": "Kodak castle - sign by Rock of Cashel.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "lesanimaux_",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: lesanimaux_, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "c56d79e25b77defe69017b0cb5c58dc1ef891b25",
+    "checked_at": "2026-12-29T04:21:32+00:00"
+   }
+  },
+  "drawn_sha256": "c908445b97e6be36d7a48735bc936a372fe568c8ef9f367d3fd777996809d72a"
+ },
+ "photo_swapped": {
+  "was": "Kodak castle - sign by Rock of Cashel.jpg",
+  "now": "Rochester July 7-8, 2025 by Pedro Terres 02 - Kodak Tower.jpg",
+  "at": "2026-12-29T04:21:32+00:00"
  }
 }

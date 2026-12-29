@@ -3,28 +3,14 @@
  "batch": "2026-12-08-1806",
  "n": 4,
  "created": "2026-12-08T18:06:27+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
-   "credit": "Photo: CT-May, CC0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "CT-May",
-    "licence": "CC0",
-    "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Matsuyama_Branch_20260517.jpg",
-    "title": "Bank of Japan Matsuyama Branch 20260517",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 5,
  "tier": "web",
- "visual": "photo",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -46,10 +32,10 @@
   "markets"
  ],
  "topic": "Economy",
- "photo_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
- "photo_kind": "place",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "photo_alt_file": "",
  "score": 8.15,
  "figure": "",
  "company": "",
@@ -90,17 +76,9 @@
   "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter",
   "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-economic-contraction/"
  ],
- "credit": "Photo: CT-May, CC0, via Wikimedia Commons",
- "credit_file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "CT-May",
-  "licence": "CC0",
-  "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Matsuyama_Branch_20260517.jpg",
-  "title": "Bank of Japan Matsuyama Branch 20260517",
-  "source": "wikimedia-commons"
- },
  "status": "web",
  "published": "2026-12-08T18:06:27+00:00",
  "story": "",
@@ -131,5 +109,13 @@
    "views": 1,
    "at": "2026-12-14T06:02:23+00:00"
   }
+ },
+ "photo_dropped": {
+  "file": "Bank of Japan Matsuyama Branch 20260517.jpg",
+  "kind": "place",
+  "why": [
+   "taken away: wrong picture"
+  ],
+  "at": "2026-12-29T04:21:30+00:00"
  }
 }

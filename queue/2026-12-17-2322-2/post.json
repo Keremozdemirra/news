@@ -15,7 +15,9 @@
     "file": "Bank of Japan Shimonoseki branch 230730.jpg",
     "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Shimonoseki_branch_230730.jpg",
     "title": "Bank of Japan Shimonoseki branch 230730",
-    "source": "wikimedia-commons"
+    "source": "wikimedia-commons",
+    "verified_at": "2026-12-29T04:21:30+00:00",
+    "commons_sha1": "4719306cef5ec454b400579b795041d477e6777c"
    }
   }
  ],
@@ -44,10 +46,10 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "photo_file": "Bank of Japan building (62865).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "photo_alt_file": "Bank of Japan building (62865).jpg",
  "score": 8.258,
  "figure": "",
  "company": "",
@@ -153,8 +155,8 @@
  "source_urls": [
   "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111"
  ],
- "credit": "Photo: Umako, CC0, via Wikimedia Commons",
- "credit_file": "Bank of Japan Shimonoseki branch 230730.jpg",
+ "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan building (62865).jpg",
  "logo_meta": [
   {
    "name": "Bank of Japan",
@@ -167,12 +169,16 @@
   }
  ],
  "photo_meta": {
-  "creator": "Umako",
+  "creator": "Syced",
   "licence": "CC0",
-  "file": "Bank of Japan Shimonoseki branch 230730.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Shimonoseki_branch_230730.jpg",
-  "title": "Bank of Japan Shimonoseki branch 230730",
-  "source": "wikimedia-commons"
+  "file": "Bank of Japan building (62865).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_%2862865%29.jpg",
+  "title": "Bank of Japan building (62865)",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:28+00:00",
+  "commons_sha1": "a01ab680c355a041fd29e0759ac7fb156fd6cf97",
+  "source_sha256": "4e60723ef7fa693002c16652ae592a8e60237179c3cff2f4a024368bfec7d0c4",
+  "drawn_sha256": "89686cc4a3c28f8b6660a3a13a62ff8b356db982924c9af991c25e1652bf0602"
  },
  "status": "web",
  "published": "2026-12-17T23:22:28+00:00",
@@ -204,5 +210,36 @@
    "views": 1,
    "at": "2026-12-21T06:21:04+00:00"
   }
+ },
+ "photo_truth": {
+  "at": "2026-12-29T04:21:30+00:00",
+  "files": {
+   "Bank of Japan building (62865).jpg": {
+    "file": "Bank of Japan building (62865).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Syced",
+    "licence": "CC0",
+    "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+    "sha1": "a01ab680c355a041fd29e0759ac7fb156fd6cf97",
+    "checked_at": "2026-12-29T04:21:28+00:00"
+   },
+   "Bank of Japan Shimonoseki branch 230730.jpg": {
+    "file": "Bank of Japan Shimonoseki branch 230730.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Umako",
+    "licence": "CC0",
+    "credit": "Photo: Umako, CC0, via Wikimedia Commons",
+    "sha1": "4719306cef5ec454b400579b795041d477e6777c",
+    "checked_at": "2026-12-29T04:21:30+00:00"
+   }
+  },
+  "drawn_sha256": "89686cc4a3c28f8b6660a3a13a62ff8b356db982924c9af991c25e1652bf0602"
+ },
+ "photo_swapped": {
+  "was": "Bank of Japan Shimonoseki branch 230730.jpg",
+  "now": "Bank of Japan building (62865).jpg",
+  "at": "2026-12-29T04:21:30+00:00"
  }
 }

@@ -15,7 +15,9 @@
     "file": "Bank of Japan Oita Branch.jpg",
     "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Oita_Branch.jpg",
     "title": "Bank of Japan Oita Branch",
-    "source": "wikimedia-commons"
+    "source": "wikimedia-commons",
+    "verified_at": "2026-12-29T04:21:30+00:00",
+    "commons_sha1": "d9a21587bd852857ad04186780f83f347cfd910b"
    }
   }
  ],
@@ -44,10 +46,10 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Bank of Japan Oita Branch.jpg",
+ "photo_file": "Bank of Japan building (16972).jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Bank of Japan Oita Branch.jpg",
+ "photo_alt_file": "Bank of Japan building (16972).jpg",
  "score": 8.102,
  "figure": "",
  "company": "",
@@ -84,8 +86,8 @@
  "source_urls": [
   "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
  ],
- "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Bank of Japan Oita Branch.jpg",
+ "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan building (16972).jpg",
  "logo_meta": [
   {
    "name": "Bank of Japan",
@@ -98,12 +100,16 @@
   }
  ],
  "photo_meta": {
-  "creator": "Suikotei",
-  "licence": "CC BY 4.0",
-  "file": "Bank of Japan Oita Branch.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Oita_Branch.jpg",
-  "title": "Bank of Japan Oita Branch",
-  "source": "wikimedia-commons"
+  "creator": "Syced",
+  "licence": "CC0",
+  "file": "Bank of Japan building (16972).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_%2816972%29.jpg",
+  "title": "Bank of Japan building (16972)",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:19+00:00",
+  "commons_sha1": "da8b8301e2b50d6a7cfc55220b807ea9df21fa4c",
+  "source_sha256": "3b10b3687ed457e5dc10ce7f25a654daa1b836a00866da02607adb73a9867335",
+  "drawn_sha256": "248cb52a80ecb1efa0eb13e99c942764487f2946e4241f92417404bc45fbd872"
  },
  "status": "web",
  "published": "2026-12-11T04:55:20+00:00",
@@ -128,5 +134,36 @@
    "views": 1,
    "at": "2026-12-14T06:02:23+00:00"
   }
+ },
+ "photo_truth": {
+  "at": "2026-12-29T04:21:30+00:00",
+  "files": {
+   "Bank of Japan building (16972).jpg": {
+    "file": "Bank of Japan building (16972).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Syced",
+    "licence": "CC0",
+    "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+    "sha1": "da8b8301e2b50d6a7cfc55220b807ea9df21fa4c",
+    "checked_at": "2026-12-29T04:21:19+00:00"
+   },
+   "Bank of Japan Oita Branch.jpg": {
+    "file": "Bank of Japan Oita Branch.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Suikotei",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "d9a21587bd852857ad04186780f83f347cfd910b",
+    "checked_at": "2026-12-29T04:21:30+00:00"
+   }
+  },
+  "drawn_sha256": "248cb52a80ecb1efa0eb13e99c942764487f2946e4241f92417404bc45fbd872"
+ },
+ "photo_swapped": {
+  "was": "Bank of Japan Oita Branch.jpg",
+  "now": "Bank of Japan building (16972).jpg",
+  "at": "2026-12-29T04:21:30+00:00"
  }
 }

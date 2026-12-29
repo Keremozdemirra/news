@@ -33,10 +33,10 @@
   "news"
  ],
  "topic": "Economy",
- "photo_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_file": "Bank of Japan headquarters in Tokyo, Japan.jpg",
  "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_alt_file": "Bank of Japan headquarters in Tokyo, Japan.jpg",
  "score": 9.92,
  "figure": "",
  "company": "",
@@ -99,24 +99,44 @@
   "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
  ],
- "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Bank of Japan Kobe Branch.jpg",
+ "credit": "Photo: Wikimedia Commons, Public domain, via Wikimedia Commons",
+ "credit_file": "Bank of Japan headquarters in Tokyo, Japan.jpg",
  "logo_meta": [],
  "photo_meta": {
-  "creator": "Suikotei",
-  "licence": "CC BY 4.0",
-  "file": "Bank of Japan Kobe Branch.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
-  "title": "Bank of Japan Kobe Branch",
-  "source": "wikimedia-commons"
+  "creator": "Wikimedia Commons",
+  "licence": "Public domain",
+  "file": "Bank of Japan headquarters in Tokyo, Japan.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
+  "title": "Bank of Japan headquarters in Tokyo, Japan",
+  "source": "wikimedia-commons",
+  "verified_at": "2026-12-29T04:21:28+00:00",
+  "commons_sha1": "b06d2fed3454b2faf9c7bddc24ee4030066102b8",
+  "source_sha256": "83e827f97bd30caa35da395b23d108b39b61314a2159ac057c67596d1b6fd00a",
+  "drawn_sha256": "f310f2b41758f10495310fadfd8b51c63ec5f2c39a84dcea77ee105088fdafd9"
  },
  "status": "web",
  "published": "2026-12-18T01:08:46+00:00",
  "story": "",
  "photo_swapped": {
-  "was": "Bank of Japan(Matsumoto branch).jpg",
-  "now": "Bank of Japan Kobe Branch.jpg",
-  "at": "2026-12-18T01:08:57+00:00"
+  "was": "Bank of Japan Kobe Branch.jpg",
+  "now": "Bank of Japan headquarters in Tokyo, Japan.jpg",
+  "at": "2026-12-29T04:21:30+00:00"
  },
- "web_reason": "copy check: no report under the dek"
+ "web_reason": "copy check: no report under the dek",
+ "photo_truth": {
+  "at": "2026-12-29T04:21:30+00:00",
+  "files": {
+   "Bank of Japan headquarters in Tokyo, Japan.jpg": {
+    "file": "Bank of Japan headquarters in Tokyo, Japan.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Wikimedia Commons",
+    "licence": "Public domain",
+    "credit": "Photo: Wikimedia Commons, Public domain, via Wikimedia Commons",
+    "sha1": "b06d2fed3454b2faf9c7bddc24ee4030066102b8",
+    "checked_at": "2026-12-29T04:21:28+00:00"
+   }
+  },
+  "drawn_sha256": "f310f2b41758f10495310fadfd8b51c63ec5f2c39a84dcea77ee105088fdafd9"
+ }
 }

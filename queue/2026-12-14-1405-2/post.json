@@ -3,28 +3,14 @@
  "batch": "2026-12-14-1405",
  "n": 2,
  "created": "2026-12-14T14:05:50+00:00",
- "layout": "photo",
- "photos": [
-  {
-   "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
-   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
-   "name": "",
-   "meta": {
-    "creator": "Tony Webster",
-    "licence": "CC BY 2.0",
-    "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Gas_Pump_-_Gas_Station_-_Iowa_Road_Trip.jpg",
-    "title": "Gas Pump - Gas Station - Iowa Road Trip",
-    "source": "wikimedia-commons"
-   }
-  }
- ],
+ "layout": "type",
+ "photos": [],
  "gate": [],
  "gate_version": 4,
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "photo",
+ "visual": "none",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -45,10 +31,10 @@
   "business"
  ],
  "topic": "Economy",
- "photo_file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
- "photo_kind": "object",
+ "photo_file": "",
+ "photo_kind": "",
  "photo_alt": "",
- "photo_alt_file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
+ "photo_alt_file": "",
  "score": 9.082,
  "figure": "2.4%",
  "company": "",
@@ -157,19 +143,19 @@
   "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
   "https://www.theglobeandmail.com/business/economy/article-statistics-canada-inflation-report-november/"
  ],
- "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
- "credit_file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
+ "credit": "",
+ "credit_file": "",
  "logo_meta": [],
- "photo_meta": {
-  "creator": "Tony Webster",
-  "licence": "CC BY 2.0",
-  "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Gas_Pump_-_Gas_Station_-_Iowa_Road_Trip.jpg",
-  "title": "Gas Pump - Gas Station - Iowa Road Trip",
-  "source": "wikimedia-commons"
- },
  "status": "web",
  "published": "2026-12-14T14:05:50+00:00",
  "story": "",
- "web_reason": "copy check: dek says the headline again"
+ "web_reason": "copy check: dek says the headline again",
+ "photo_dropped": {
+  "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
+  "kind": "object",
+  "why": [
+   "taken away: wrong picture"
+  ],
+  "at": "2026-12-29T04:21:30+00:00"
+ }
 }
