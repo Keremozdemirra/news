@@ -90,6 +90,12 @@
    "release": "long-upload-cuba-travel-level-3",
    "notify": false,
    "video_id": "T73uWYtVNQc"
+  },
+  "a55b5e29db7c14e4340400db667e24d5b6646cd3cf32cb97d7d5bcec76bb1443": {
+   "at": "2026-12-29T09:55:03+00:00",
+   "title": "NASA's Artemis III Rocket Is on the Pad. It Won't Go to the Moon",
+   "release": "long-upload-artemis-3-pad",
+   "notify": false
   }
  }
 }
