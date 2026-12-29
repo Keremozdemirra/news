@@ -355,12 +355,12 @@
   "why": "repeats recent headline R23"
  },
  "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12": {
-  "at": "2026-12-29T00:58:28+00:00",
+  "at": "2026-12-29T07:03:27+00:00",
   "n": 2,
-  "why": "repeats recent headline R23"
+  "why": "repeats recent headline R35"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/": {
-  "at": "2026-12-29T00:58:55+00:00",
+  "at": "2026-12-29T07:04:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -423,5 +423,10 @@
   "at": "2026-12-29T06:30:51+00:00",
   "n": 1,
   "why": "repeats recent headline R12"
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-29T07:04:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

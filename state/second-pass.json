@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T11:18:11+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T11:52:12+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T11:53:23+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T07:03:03+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T07:04:23+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-   "headline": "Korea Customs Service says suspected AI hack exposed 860,000 travelers' data",
-   "claim": "H",
-   "text": "Korea Customs Service says suspected AI hack exposed 860,000 travelers' data",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T08:47:34+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
-   "headline": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
-   "claim": "H",
-   "text": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T08:47:34+00:00"
-  },
-  {
-   "url": "https://businessday.ng/sports/article/nigerian-football-set-for-n34bn-windfall-as-fifa-approves-2-7bn-funding/",
-   "headline": "Nigerian football set for potential $25 million from FIFA funding",
-   "claim": "H",
-   "text": "Nigerian football set for potential $25 million from FIFA funding",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T08:47:34+00:00"
-  },
   {
    "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
    "headline": "Oil settles flat for the week",
@@ -3757,6 +3733,32 @@
    "text": "Bears, Broncos and Lions clinch NFL playoff berths",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T06:31:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
+   "headline": "Bangladesh voices concern over India's alleged role in Hasina's return bid",
+   "claim": "H",
+   "text": "Bangladesh warned India over a possible role in Hasina's return bid, and her stay in India is a major strain on ties.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T07:03:03+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
+   "headline": "Hong Kong main board IPOs raise $51.8 billion in 2026",
+   "claim": "H",
+   "text": "Hong Kong main board IPOs raise $51.8 billion in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T07:03:03+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+   "headline": "Bears, Broncos, Lions clinch NFL playoff spots",
+   "claim": "H",
+   "text": "The Bears, Broncos and Lions have clinched postseason berths, and the updated standings show all seven seeds in each conference.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T07:04:23+00:00"
   }
  ]
 }

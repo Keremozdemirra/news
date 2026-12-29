@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-0703-1",
+ "batch": "2026-12-29-0703",
+ "n": 1,
+ "created": "2026-12-29T07:03:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bangladesh voices concern over India's alleged role in Hasina's return bid\n\nSheikh Hasina · Politics\n\nBangladesh told India that the incident had added strain to ties that were already tense. The two neighbors are trying to repair their relationship.\n\nEarlier on BoardRead: BoardRead's 3rd report on Sheikh Hasina in seven days. On 23 Dec: Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday.\n\nReported by The Straits Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-29-0703-1\n\n#hasina #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/bangladesh-tarique-rahman-india-sheikh-hasina-return-bid-a-concern",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-concern-india-assistance-6740881",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid"
+ ],
+ "headlines": [
+  "Bangladesh voices concern over India's alleged role in Hasina's return bid"
+ ],
+ "cover": "Bangladesh voices concern over India's alleged role",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.46,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sheikh Hasina",
+ "person_role": "Bangladeshi former prime minister, Awami League leader",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bangladesh warned India over a possible role in Hasina's return bid, and her stay in India is a major strain on ties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bangladesh told India that the incident had added strain to ties that were already tense. The two neighbors are trying to repair their relationship.",
+ "supported": "d5f85b6a7095",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T05:46:34+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-29T06:24:55+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-29T06:47:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-2111-3/",
+  "ref": "2026-12-23-2111-3",
+  "text": "BoardRead's 3rd report on Sheikh Hasina in seven days. On 23 Dec: Aide says ex-PM Sheikh Hasina will return to Bangladesh by land Saturday."
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
+  "https://www.bloomberg.com/news/articles/2026-12-29/bangladesh-tarique-rahman-india-sheikh-hasina-return-bid-a-concern",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-concern-india-assistance-6740881"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:03:43+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Sheikh Hasina, whom the cover headline does not name"
+  ],
+  "at": "2026-12-29T07:03:49+00:00"
+ }
+}
