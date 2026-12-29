@@ -859,27 +859,35 @@ class Threads(Client):
         self.wait(container)
         return {**self._published(post, self.publish(container)), "format": "text" if text_only else "photo"}
 
-    def post_video(self, post, v):
+    def post_video(self, post, v, text=None, made_with_ai=False):
         """A VIDEO container with video_url (docs read 2026-11-27: developers.facebook.com/docs/threads/posts; video
         spec: MP4, no edit lists, moov first, H.264 closed GOP 4:2:0, AAC 48 kHz, 23-60 fps, up to 1920 columns,
-        5 minutes, 1 GB; ours is the Instagram-spec file). A refused or failed container publishes nothing."""
+        5 minutes, 1 GB; ours is the Instagram-spec file). A refused or failed container publishes nothing.
+        text: a caption written elsewhere (scripts/short_crosspost.py), which gets no story tag and no Sources reply.
+        made_with_ai: is_made_with_ai, Threads' "AI info" label, set on the container (developers.facebook.com/docs/threads/posts,
+        "Label AI-generated content", read 2026-12-29)."""
         uid = self.env["THREADS_USER_ID"]
-        params = {"media_type": "VIDEO", "video_url": v["url"], "text": threads_text(post)}
-        if threads_tag(post):
+        params = {"media_type": "VIDEO", "video_url": v["url"], "text": text or threads_text(post)}
+        if not text and threads_tag(post):
             params["topic_tag"] = threads_tag(post)
+        if made_with_ai:
+            params["is_made_with_ai"] = "true"
         try:
             container = self.call("POST", f"{uid}/threads", params)["id"]
             self.wait(container, tries=10)  # video processing takes longer than an image
         except PlatformError as e:
             raise VideoFailed(f"threads video: {e}") from None
-        return self._published(post, self.publish(container))
+        media = self.publish(container)
+        return {"id": media, "url": self._permalink(media)} if text else self._published(post, media)
+
+    def _permalink(self, media):
+        try:
+            return self.call("GET", media, {"fields": "permalink"}).get("permalink", "")
+        except PlatformError:
+            return ""  # the post is live; losing its id here would make the desk post it again
 
     def _published(self, post, media):
-        try:
-            link = self.call("GET", media, {"fields": "permalink"}).get("permalink", "")
-        except PlatformError:
-            link = ""  # the post is live; losing its id here would make the desk post it again
-        got = {"id": media, "url": link}
+        got = {"id": media, "url": self._permalink(media)}
         # the reply never undoes the post: its outcome is stored beside it. A refused reply (4xx: nothing went out)
         # is tried once more as plain text with no address (E056, 2026-11-30); any other failure may have posted, so
         # it is not retried
@@ -1176,7 +1184,7 @@ class Bluesky(Client):
                 return {"id": p.get("uri", ""), "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}"}
         return None
 
-    def post_video(self, post, v):
+    def post_video(self, post, v, text=None, facets=()):
         """app.bsky.embed.video through the video service, the method the docs recommend so the post never shows
         before its video is ready (docs read 2026-11-27: docs.bsky.app/docs/tutorials/video: a service token from
         com.atproto.server.getServiceAuth, audience the PDS's did:web, lxm com.atproto.repo.uploadBlob, 30 minutes;
@@ -1216,7 +1224,7 @@ class Bluesky(Client):
                 raise PlatformError("bluesky video not processed after 3 minutes")
         except (PlatformError, KeyError, StopIteration, TypeError) as e:
             raise VideoFailed(f"bluesky video: {e}") from None
-        text, facets = bluesky_video_text(post)
+        text, facets = (text, list(facets)) if text else bluesky_video_text(post)
         record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
                   "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
                   "embed": {"$type": "app.bsky.embed.video", "video": blob, "alt": _head(post),
@@ -1398,14 +1406,14 @@ class Telegram(Client):
             raise PlatformError(f"telegram: @{bot.get('username')} is not allowed to post in {chat.get('title')}")
         return f"bot @{bot.get('username')} can post in {chat.get('title')} (@{chat.get('username') or 'private'})"
 
-    def post_video(self, post, v):
+    def post_video(self, post, v, caption=None):
         """sendVideo by HTTP URL (docs read 2026-11-27: core.telegram.org/bots/api#sendvideo, MPEG4, caption 0-1024
         after entities, cover by URL, supports_streaming; "Sending files": by URL up to 20 MB for non-photo files and
         the file must carry the right MIME type, which jsDelivr serves as video/mp4). A refusal sends nothing."""
         chat = self.env["TG_CHANNEL"]
         try:
             first = self.call("sendVideo", {"chat_id": chat, "video": v["url"], "cover": v["cover"],
-                                            "caption": telegram_caption(post), "parse_mode": "HTML",
+                                            "caption": caption or telegram_caption(post), "parse_mode": "HTML",
                                             "supports_streaming": True, "width": 1080, "height": v["height"],
                                             "disable_notification": not is_breaking(post)})
         except PlatformError as e:
