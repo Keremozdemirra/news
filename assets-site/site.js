@@ -237,8 +237,8 @@
 
 /* The front page's news panel scrolls inside the page (owner, 27 Nov 2026). Its lower edge fell through a line of text, so on a
    desktop the height is chosen from the stories themselves: after a whole story or row, 64 to 80% of the window, nearest to the
-   stylesheet's 72%. Where no story ends in that span, the two summaries under the lead are shortened (data-dek) until one does;
-   failing that, the edge goes between two lines. The reader's scrolling is left alone. */
+   stylesheet's 72%. Where no story ends in that span, the two summaries under the lead are shortened (data-dek) to three or two
+   lines, never fewer; failing that, the edge goes between two lines. The reader's scrolling is left alone. */
 (function () {
   "use strict";
   var panel = document.getElementById("news");
@@ -261,21 +261,22 @@
     function lineGap() {
       var t = top(), boxes = [], range = document.createRange(), walk = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT), n;
       while ((n = walk.nextNode())) { if (n.textContent.trim()) { range.selectNodeContents(n); boxes.push.apply(boxes, range.getClientRects()); } }
-      boxes.push.apply(boxes, [].map.call(panel.querySelectorAll(".pic"), function (e) { return e.getBoundingClientRect(); }));
+      // a picture's whole box: the stylesheet draws it only while all of it, caption and margin included, is inside the panel
+      boxes.push.apply(boxes, [].map.call(panel.querySelectorAll(".pic, .tier .tcell>div+div, .rimg"), function (e) { return e.getBoundingClientRect(); }));
       boxes = boxes.filter(function (r) { return r.height; }).map(function (r) { return [r.top - t, r.bottom - t]; });
-      var free = boxes.map(function (r) { return r[0] - 2; }).filter(function (c) { return !boxes.some(function (r) { return r[0] < c && c < r[1]; }); });
+      var free = boxes.map(function (r) { return r[0] - 2; }).concat(boxes.map(function (r) { return Math.ceil(r[1]) + 1; })).filter(function (c) { return !boxes.some(function (r) { return r[0] < c && c < r[1]; }); });
       var y = nearest(free, lo);
       return y === undefined ? nearest(free, 200) : y;
     }
     var y = storyEnd();
-    ["3", "2", "1", "0"].some(function (lines) {
+    ["3", "2"].some(function (lines) {
       if (y !== undefined) return true;
       panel.setAttribute("data-dek", lines);
       y = storyEnd();
       return false;
     });
     if (y === undefined) { panel.removeAttribute("data-dek"); y = lineGap(); }
-    if (y !== undefined) panel.style.height = Math.floor(y) + "px";
+    if (y !== undefined) panel.style.height = Math.ceil(y) + "px";  // up: a picture box that ends on a fraction stays whole
     panel.scrollTop = scrolled;
   }
   var due = 0;
