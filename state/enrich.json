@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T15:07:06+00:00",
-   "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
-   "urls": [
-    "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-27T17:01:18+00:00",
    "url": "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/",
    "urls": [
@@ -57,29 +49,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "General Motors reported revenue of $50.02 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 20, 2026, against $48.59 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/0001467858-26-000059-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001467858 10-Q filed 2026-10-20: 2026-07-01 to 2026-09-30 val 50015000000; year earlier 2025-07-01 to 2025-09-30 val 48591000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467858/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "General Motors reported net income of $3.33 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 20, 2026, against $1.33 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/0001467858-26-000059-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001467858 10-Q filed 2026-10-20: 2026-07-01 to 2026-09-30 val 3335000000; year earlier 2025-07-01 to 2025-09-30 val 1327000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467858/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-28T21:01:18+00:00",

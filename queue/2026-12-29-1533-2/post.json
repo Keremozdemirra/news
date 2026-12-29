@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-29-1533-2",
+ "batch": "2026-12-29-1533",
+ "n": 2,
+ "created": "2026-12-29T15:33:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Five tech executives agree to testify on AI safety before House panel\n\nThe House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk agreed to testify on Feb. 9. The hearing is the first major one for the new Democratic-led House.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-29-1533-2\n\nSend this on if you work in AI or follow tech regulation.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261229/p8#a261229p8"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+  "https://www.techmeme.com/261229/p8#a261229p8"
+ ],
+ "headlines": [
+  "Five tech executives agree to testify on AI safety before House panel"
+ ],
+ "cover": "Five tech executives agree to testify on AI safety",
+ "share_for": "if you work in AI or follow tech regulation",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.139,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House Energy and Commerce Committee"
+ ],
+ "venue": "United States House Committee on Energy and Commerce",
+ "logo_names": [],
+ "dek": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk agreed to testify on Feb. 9.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The hearing is the first major one for the new Democratic-led House.",
+ "supported": "2081e9df933b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-29T15:03:19+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-29T15:15:01+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T15:33:11+00:00",
+ "story": ""
+}

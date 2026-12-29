@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T17:37:50+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T18:11:54+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T18:12:20+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T15:30:05+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T15:34:13+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
-   "headline": "UK bans unlicensed gambling firms from sports sponsorship",
-   "claim": "C",
-   "text": "UK bans unlicensed gambling firms from sports deals",
-   "why": "'sports deals' broader than H's 'sports sponsorship'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T00:17:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
-   "headline": "UK bans unlicensed gambling firms from sports sponsorship",
-   "claim": "H",
-   "text": "The ban takes effect in August and covers firms without a British license, part of ministers' push to shield customers from unregulated operators.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T00:17:42+00:00"
-  },
   {
    "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
    "headline": "Pochettino wants only warriors in Manchester United's January signings",
@@ -3759,6 +3741,22 @@
    "text": "Treasury yields rise with 10-year above 5% ahead of Fed minutes",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T14:48:29+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
+   "headline": "South Korea approves one overseas adoption this year",
+   "claim": "H",
+   "text": "South Korea approves one overseas adoption this year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T15:30:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+   "headline": "Italy drops bid for EU funds for major AI data center, sources say",
+   "claim": "H",
+   "text": "Italy drops bid for EU funds for major AI data center, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T15:30:05+00:00"
   }
  ]
 }

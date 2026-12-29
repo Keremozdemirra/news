@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": {
-  "at": "2026-12-28T15:05:30+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
   "at": "2026-12-29T08:17:36+00:00",
   "n": 5,
@@ -38,26 +33,6 @@
   "at": "2026-12-28T20:27:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike": {
-  "at": "2026-12-28T15:04:46+00:00",
-  "n": 3,
-  "why": "repeats recent headline R47"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss": {
-  "at": "2026-12-28T15:04:46+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/": {
-  "at": "2026-12-28T15:04:46+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live": {
-  "at": "2026-12-28T15:05:30+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
  },
  "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction": {
   "at": "2026-12-28T19:20:40+00:00",
@@ -408,5 +383,15 @@
   "at": "2026-12-29T14:49:48+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
+  "at": "2026-12-29T15:32:44+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/politics/article/tinubu-proposes-n69-38tn-spending-n41-03tn-revenue-for-2027/": {
+  "at": "2026-12-29T15:32:44+00:00",
+  "n": 1,
+  "why": "same event as story 8"
  }
 }

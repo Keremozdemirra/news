@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-29-1534-1",
+ "batch": "2026-12-29-1534",
+ "n": 1,
+ "created": "2026-12-29T15:35:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mikaela Shiffrin wins Austrian slalom for record 111th World Cup victory\n\nMikaela Shiffrin · Sport\n\nAmerican Mikaela Shiffrin beat compatriot Paula Moltzan by 0.66 seconds on Tuesday for her 74th World Cup slalom win. The result was Shiffrin's 101st podium in slalom, her best discipline.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-29-1534-1\n\nSend this on if you follow World Cup ski racing.\n\n#shiffrin #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+ ],
+ "headlines": [
+  "Mikaela Shiffrin wins Austrian slalom for record 111th World Cup victory"
+ ],
+ "cover": "Mikaela Shiffrin wins record 111th World Cup race",
+ "share_for": "if you follow World Cup ski racing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.266,
+ "figure": "111th",
+ "company": "",
+ "ticker": null,
+ "person": "Mikaela Shiffrin",
+ "person_role": "American alpine skier, World Cup record holder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "American Mikaela Shiffrin beat compatriot Paula Moltzan by 0.66 seconds on Tuesday for her 74th World Cup slalom win.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The result was Shiffrin's 101st podium in slalom, her best discipline. Austria's Raphael Haaser won the men's super-G in Bormio.",
+ "supported": "61275108e5ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-29T13:59:07+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 59,
+    "s": "0.66",
+    "quote": "… 74th slalom victory Paula Moltzan finishes 0.66sec behind compatriot Austria’s Raphael Haaser …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T15:35:06+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

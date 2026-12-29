@@ -1,77 +1,5 @@
 {
  "cache": {
-  "fccaa366b08ca439e86c": {
-   "ok": false,
-   "why": "Laurier Monument statue and Parliament Hill building, not Martin; plants dominate foreground, statue small",
-   "file": "Laurier Monument -- Parliament Hill.jpg",
-   "at": "2026-12-14T22:03:51+00:00"
-  },
-  "11a7a9cc68af641b748b": {
-   "ok": false,
-   "why": "Night aerial of a Minneapolis US rail container yard; story is about Vietnam tariffs, generic and dark.",
-   "file": "Container terminal in Minneapolis.jpg",
-   "at": "2026-12-14T22:24:59+00:00"
-  },
-  "579b383a7bbcc714ebc4": {
-   "ok": false,
-   "why": "Container ship at Gdynia, Poland port; generic trade stand-in, not Vietnam, the US or Trump.",
-   "file": "Baltic Container Terminal in Gdynia.jpg",
-   "at": "2026-12-14T22:25:03+00:00"
-  },
-  "c12c18064e91c077b52e": {
-   "ok": true,
-   "why": "Official portrait of Donald Trump, the person the story is about, per file title.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-14T22:26:18+00:00"
-  },
-  "15555ac3a30edac6ca9b": {
-   "ok": true,
-   "why": "Office building with Cloudflare sign on its roof, the company's own premises in Lisbon.",
-   "file": "Cloudflare and EY Office Complex – Modern Architecture in Alcântara, Lisbon (54708346011).jpg",
-   "at": "2026-12-14T23:01:59+00:00"
-  },
-  "1fdedd5e655c0194301b": {
-   "ok": true,
-   "why": "Close portrait of an elder in green feather headdress; file title names Raoni Metuktire's 2023 event.",
-   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
-   "at": "2026-12-14T23:02:15+00:00"
-  },
-  "b5cb6c1084558686aa02": {
-   "ok": false,
-   "why": "A carved wooden tree-trunk sculpture on grass; no tennis, player or tournament content visible.",
-   "file": "AUS Melbourne, Central Business District, Melbourne Park 016.jpg",
-   "at": "2026-12-14T23:03:46+00:00"
-  },
-  "089f05566d07fd91705d": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-14T23:49:55+00:00"
-  },
-  "8e2d8a126d4d3264ae56": {
-   "ok": true,
-   "why": "East front of the U.S. Capitol, the institution that passed the bill.",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-14T23:50:04+00:00"
-  },
-  "c85ecec27949b3bb94e9": {
-   "ok": true,
-   "why": "Aerial view of Lincoln Financial Field, the Eagles' home stadium named in the story.",
-   "file": "Lincoln Financial Field (Aerial view).jpg",
-   "at": "2026-12-14T23:50:55+00:00"
-  },
-  "424d81578773a8dfb13d": {
-   "ok": false,
-   "why": "DraftKings Sportsbook at Wrigley Field behind a construction fence; a different company than Kalshi, Polymarket or the CFTC.",
-   "file": "Draftkings Sportsbook Wrigley Field IMG 4929.jpg",
-   "at": "2026-12-15T00:23:27+00:00"
-  },
-  "f8b6811526f70907975f": {
-   "ok": false,
-   "why": "Dark, cluttered Palazzo casino sportsbook in Las Vegas; unrelated to CFTC, Kalshi or Polymarket, so only a generic stand-in.",
-   "file": "The Palazzo Sportsbook.jpg",
-   "at": "2026-12-15T00:23:32+00:00"
-  },
   "84a858b54d7e699581a9": {
    "ok": false,
    "why": "Generic Tokyo high-rise office buildings and sky; no SK Hynix or Nikkei signage visible.",
@@ -8999,6 +8927,78 @@
    "why": "Close portrait of a smiling man in a black hoodie, filed as Jahmyr Gibbs, the story's named player.",
    "file": "JahmyrGibbs (cropped).jpg",
    "at": "2026-12-29T14:49:45+00:00"
+  },
+  "08113421ba409ce667cb": {
+   "ok": false,
+   "why": "Medallion in a box commemorating the CIA's 65th birthday; a niche souvenir, not the market story's subject.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-29T15:30:16+00:00"
+  },
+  "e68d213d4c55800ea000": {
+   "ok": false,
+   "why": "Street scene where a pedestrian in red shoes dominates; the NYSE facade is a small side backdrop.",
+   "file": "New York Stock Exchange building, 20231002 171816.jpg",
+   "at": "2026-12-29T15:30:49+00:00"
+  },
+  "abaa3274241150946cfc": {
+   "ok": true,
+   "why": "New York Stock Exchange building exterior with NYSE flag and name inscription, matching the story's subject.",
+   "file": "New York Stock Exchange June 2024.jpg",
+   "at": "2026-12-29T15:30:55+00:00"
+  },
+  "0c2823de77f4b2812fa9": {
+   "ok": false,
+   "why": "Vintage Fiat 500 front end; a different carmaker, not Marelli or its parts.",
+   "file": "Vintage car headlight (Unsplash).jpg",
+   "at": "2026-12-29T15:31:36+00:00"
+  },
+  "a79d918f2b65b1c6c2a6": {
+   "ok": false,
+   "why": "Close-up of a vintage Fiat 500 front end; generic stand-in, not Marelli or its products.",
+   "file": "Vintage car headlight. (Unsplash).jpg",
+   "at": "2026-12-29T15:31:40+00:00"
+  },
+  "ce283f0d681f4e601767": {
+   "ok": false,
+   "why": "Crowd with flags at the Capitol during the 2021 riot; not the tech executives or committee.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2026-12-29T15:31:57+00:00"
+  },
+  "cae8a5b062163dd8e5e6": {
+   "ok": false,
+   "why": "US Capitol dome behind fences and an empty road; story is about a committee, small distant subject.",
+   "file": "United States Capitol 11.jpg",
+   "at": "2026-12-29T15:32:05+00:00"
+  },
+  "c1efa353ebdb4c2a2dd1": {
+   "ok": false,
+   "why": "Distant Capitol dome across a park, car park and lawn; small, and not the committee's own building.",
+   "file": "United States Capitol 9.jpg",
+   "at": "2026-12-29T15:32:14+00:00"
+  },
+  "d176925f738b6381576a": {
+   "ok": false,
+   "why": "Tilted upward view of Lower Manhattan office towers; generic skyline-style stand-in, not a specific bank or exchange.",
+   "file": "40 Wall Street (141913593).jpeg",
+   "at": "2026-12-29T15:32:24+00:00"
+  },
+  "03c4ff7440a418036eca": {
+   "ok": false,
+   "why": "Dark night snowy street with a generic office tower; no clear banks or listing link.",
+   "file": "23 Wall Street panoramic.jpg",
+   "at": "2026-12-29T15:32:29+00:00"
+  },
+  "47e7a77edd66b63ce950": {
+   "ok": false,
+   "why": "Old subway station ticket booth, generic and unclear link to Wall Street banks' listing revenue.",
+   "file": "Wall Street IRT Lex-Ave Old Ticket Booth.jpg",
+   "at": "2026-12-29T15:32:34+00:00"
+  },
+  "739ea4055899496d54f0": {
+   "ok": true,
+   "why": "Wall Street and Broadway street signs in Manhattan, clearly the Wall Street financial district named in the story.",
+   "file": "Wall Street w- Broadway (4854838565).jpg",
+   "at": "2026-12-29T15:32:42+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 87,
-   "refused": 59,
+   "calls": 99,
+   "refused": 69,
    "error": 1
   }
  }

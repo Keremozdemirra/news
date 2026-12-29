@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-1534-2",
+ "batch": "2026-12-29-1534",
+ "n": 2,
+ "created": "2026-12-29T15:35:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Joe Burrow spends more than 90 seconds under a flag before Colts game\n\nJoe Burrow · Sport\n\nBengals quarterback Joe Burrow was trapped beneath a American flag before he faced the Colts. He then threw four touchdowns.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-29-1534-2\n\nSend this on if you follow the Bengals.\n\n#joeburrow #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/"
+ ],
+ "headlines": [
+  "Joe Burrow spends more than 90 seconds under a flag before Colts game"
+ ],
+ "cover": "Burrow spends more than 90 seconds under a flag",
+ "share_for": "if you follow the Bengals",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.13,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Joe Burrow",
+ "person_role": "American football quarterback, Cincinnati Bengals",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bengals quarterback Joe Burrow was trapped beneath a American flag before he faced the Colts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Video shows Burrow stuck beneath the flag for more than 90 seconds before he escaped. He then threw four touchdowns.",
+ "supported": "65edb549535d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-29T13:04:25+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "90",
+    "quote": "The Bengals quarterback spent more than 90 seconds trapped beneath a massive …",
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 56,
+    "s": "90",
+    "quote": "The Bengals quarterback spent more than 90 seconds trapped beneath a massive …",
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T15:35:14+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

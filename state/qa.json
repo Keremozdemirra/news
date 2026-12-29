@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 2,
-   "pass": 0,
-   "fail": 2,
+   "calls": 4,
+   "pass": 1,
+   "fail": 3,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.0538,
-   "seconds": 12.5,
+   "cost_usd": 0.1007,
+   "seconds": 26.1,
    "dry": 0
   }
  },
@@ -4223,6 +4223,39 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0271,
    "seconds": 6.4
+  },
+  "1802b11f479d4fa0ecaa8d2d": {
+   "key": "1802b11f479d4fa0ecaa8d2d",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover has no \"boardread.\" at top left and no \"boardread.news\" at bottom right; the wordmark sits mid-right above the headline, which departs from the approved feed cover layout."
+    },
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The caption has no photo credit line (\"Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons\"), and the cover carries no credit either, so the CC BY 4.0 attribution is missing."
+    }
+   ],
+   "at": "2026-12-29T15:35:26+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0243,
+   "seconds": 7.0
+  },
+  "afb83c3c950b97244e3f49a5": {
+   "key": "afb83c3c950b97244e3f49a5",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-29T15:35:38+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0226,
+   "seconds": 6.6
   }
  }
 }

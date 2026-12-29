@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-29-1533-1",
+ "batch": "2026-12-29-1533",
+ "n": 1,
+ "created": "2026-12-29T15:33:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New York Stock Exchange June 2024.jpg",
+   "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kidfly182",
+    "licence": "CC BY 4.0",
+    "file": "New York Stock Exchange June 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_June_2024.jpg",
+    "title": "New York Stock Exchange June 2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US stocks open lower as Cuba strikes and chip law weigh\n\nCryptocurrencies and high-growth sectors slumped. The opening drop on Tuesday was slight.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-1533-1\n\nSend this on if you hold crypto or high-growth stocks.\n\n#semiconductors #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+  "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens"
+ ],
+ "headlines": [
+  "US stocks open lower as Cuba strikes and chip law weigh"
+ ],
+ "cover": "US stocks open lower on Cuba strikes, chip law",
+ "share_for": "if you hold crypto or high-growth stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "New York Stock Exchange June 2024.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "New York Stock Exchange June 2024.jpg",
+ "score": 9.192,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [],
+ "venue": "New York Stock Exchange",
+ "logo_names": [],
+ "dek": "Investors moved money to safer assets following the US military strikes on Cuba.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cryptocurrencies and high-growth sectors slumped. The opening drop on Tuesday was slight.",
+ "supported": "0a7a4b8aef42",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-28T15:05:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-29T13:41:04+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+  "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens"
+ ],
+ "credit": "Photo: Kidfly182, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "New York Stock Exchange June 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kidfly182",
+  "licence": "CC BY 4.0",
+  "file": "New York Stock Exchange June 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_June_2024.jpg",
+  "title": "New York Stock Exchange June 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-29T15:41:03+00:00",
+ "story": "",
+ "qa": {
+  "key": "afb83c3c950b97244e3f49a5",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-29T15:35:38+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0226,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look"
+ },
+ "restyled": "2026-12-29T15:35:38+00:00"
+}
