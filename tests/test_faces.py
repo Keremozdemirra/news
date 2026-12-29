@@ -1,6 +1,8 @@
 """The face model decides which pictures of people a reader can recognise (29 December)."""
 import contextlib
+import importlib.util
 import io
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -36,14 +38,14 @@ class Model(unittest.TestCase):
         self.assertEqual(out.getvalue().count("::warning::face model not loaded"), 1)
 
     def test_the_pinned_model_loads_and_sees_no_face_in_a_blank_picture(self):
-        try:
-            import cv2  # noqa: F401  requirements-faces.txt; CI installs it
-        except ImportError:
+        if not importlib.util.find_spec("cv2"):   # requirements-faces.txt; CI installs it
             self.skipTest("opencv is not installed here")
         with tempfile.TemporaryDirectory() as tmp:
             blank = Path(tmp) / "blank.ppm"
             blank.write_bytes(b"P6 320 240 255\n" + bytes(320 * 240 * 3))
+            before = dict(os.environ)
             self.assertEqual(faces.find(blank), [])
+        self.assertEqual(dict(os.environ), before)   # importing cv2 changes the environment on Linux
 
 
 if __name__ == "__main__":

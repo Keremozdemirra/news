@@ -2,6 +2,7 @@
 most upright portraits, so it cannot say who can be recognised. Without the model (no library, a damaged file) find() is None,
 the picker behaves as before and the log says so once."""
 import hashlib
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -15,8 +16,13 @@ _LONG_SIDE = 640
 
 @lru_cache(maxsize=1)
 def _detector():
+    env = dict(os.environ)
     try:
         import cv2
+        # importing cv2 rewrites LD_LIBRARY_PATH on Linux, and Chrome and ffmpeg run from this process (CI's guard caught it)
+        for added in set(os.environ) - set(env):
+            del os.environ[added]
+        os.environ.update(env)
         if hashlib.sha256(MODEL.read_bytes()).hexdigest() != SHA256:
             raise ValueError("the model file is not the pinned one")
         return cv2, cv2.FaceDetectorYN.create(str(MODEL), "", (_LONG_SIDE, _LONG_SIDE), 0.7)

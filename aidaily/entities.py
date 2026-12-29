@@ -2571,7 +2571,7 @@ def not_the_subject(file_, about, text, person):
     if person:
         return bool(SECOND_PERSON.search(re.sub(r"\.\w+$", "", file_)))
     told = (text or "").lower()
-    return any(m.group(0).lower().split()[0] not in told for m in NOT_THE_SUBJECT.finditer(f"{file_} {about}"))
+    return any(not all(w in told for w in re.findall(r"\w+", m.group(0).lower())) for m in NOT_THE_SUBJECT.finditer(f"{file_} {about}"))
 
 
 def poor(path, file_, person):
