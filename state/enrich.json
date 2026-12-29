@@ -166,6 +166,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-29T00:56:19+00:00",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "American Airlines Group reported revenue of $16.34 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $13.69 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/0000006201-26-000065-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000006201 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 16335000000; year earlier 2025-07-01 to 2025-09-30 val 13691000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000006201/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "American Airlines Group reported net loss of $269.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against a net loss of $114.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/0000006201-26-000065-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000006201 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val -269000000; year earlier 2025-07-01 to 2025-09-30 val -114000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000006201/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

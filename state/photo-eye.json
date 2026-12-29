@@ -1,11 +1,5 @@
 {
  "cache": {
-  "ba7deefe608cf56bfe82": {
-   "ok": false,
-   "why": "Generic hand holding a Samsung phone showing an app grid; no Telegram or TikTok visible.",
-   "file": "Smartphone Use.jpg",
-   "at": "2026-12-14T13:35:31+00:00"
-  },
   "7e3df43028e3f497a66a": {
    "ok": false,
    "why": "Three unnamed people using smartphones at a railway station; generic stand-in, not Telegram, TikTok or Myanmar.",
@@ -8999,6 +8993,12 @@
    "why": "Interior of the Australian Securities Exchange, with ASX board and signage visible.",
    "file": "Australian Securities Exchange entrance (cropped).jpg",
    "at": "2026-12-28T23:42:39+00:00"
+  },
+  "cd21bdb2995c6e391115": {
+   "ok": false,
+   "why": "Friendly Express Supermarket in Trinidad, a different company and country than More Retail in India.",
+   "file": "Friendly Express Supermarket El Socorro Main Road San Juan, Trinidad.jpg",
+   "at": "2026-12-29T00:58:19+00:00"
   }
  },
  "days": {
@@ -9095,6 +9095,11 @@
   "2026-12-28": {
    "calls": 72,
    "refused": 26,
+   "error": 0
+  },
+  "2026-12-29": {
+   "calls": 1,
+   "refused": 1,
    "error": 0
   }
  }
