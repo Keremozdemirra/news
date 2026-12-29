@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T14:47:04+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T14:48:10+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T10:28:41+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.businessinsider.com/jensen-huang",
-   "headline": "Reports of more Jensen Huang affairs revive key-man risk at Nvidia",
-   "claim": "H",
-   "text": "Huang built Nvidia into the chip supplier behind AI training, and his net worth soared before the affairs scandal put his hold on the company in question.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T11:38:29+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
-   "headline": "Japan says data of 300,000 My Number accounts may have leaked",
-   "claim": "H",
-   "text": "Most of the exposed data is names and addresses, and the government has suspended Mynaportal services, aiming to restore them in the new year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T11:38:29+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-   "headline": "Amazon partners with AI agent Instinct to recommend its products",
-   "claim": "H",
-   "text": "Amazon is discussing tie-ins with Meta and OpenAI, even though AI shopping agents threaten its advertising revenue.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T11:38:29+00:00"
-  },
   {
    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
    "headline": "Amazon partners with AI agent Instinct to recommend its products",
@@ -3761,6 +3734,30 @@
    "why": "drops 'New' qualifier from the accounts",
    "verdict": "cover dropped",
    "at": "2026-12-29T10:00:20+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-korea-chief-justice-seeks-dismissal-of-historic-impeachment-case",
+   "headline": "South Korean chief justice Jo Hee-de asks court to dismiss impeachment",
+   "claim": "H",
+   "text": "South Korean chief justice Jo Hee-de asks court to dismiss impeachment",
+   "why": "Sources report the hearing only; no request to dismiss.",
+   "at": "2026-12-29T10:28:41+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-climate-lawsuit-cppib-ecojustice-oil-gas-sector/",
+   "headline": "Court ruling sets back climate groups targeting pension fund investments",
+   "claim": "H",
+   "text": "Court ruling sets back climate groups targeting pension fund investments",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T10:28:41+00:00"
+  },
+  {
+   "url": "https://businessday.ng/aviation/article/nsib-launches-investigation-into-xejet-owerri-crash/",
+   "headline": "Nigerian Safety Investigation Bureau opens inquiry into XEJet Owerri crash",
+   "claim": "H",
+   "text": "Nigerian Safety Investigation Bureau opens inquiry into XEJet Owerri crash",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T10:28:41+00:00"
   }
  ]
 }
