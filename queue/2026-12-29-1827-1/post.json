@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-29-1827-1",
+ "batch": "2026-12-29-1827",
+ "n": 1,
+ "created": "2026-12-29T18:27:18+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 13 px at x 68 to 69, y 1098 to 1104"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge pauses single-stock perpetual futures at Kalshi, Coinbase\n\nKalshi · Markets\n\nBitnomial, owned by Kraken, is covered by the order. The block is temporary and came from a federal judge in New York.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1827-1\n\nSend this on if you trade perpetual futures on Kalshi or Coinbase.\n\n#kalshi #coinbase #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+ ],
+ "headlines": [
+  "Judge pauses single-stock perpetual futures at Kalshi, Coinbase"
+ ],
+ "cover": "Judge pauses single-stock perps at Kalshi, Coinbase",
+ "share_for": "if you trade perpetual futures on Kalshi or Coinbase",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.435,
+ "figure": "",
+ "company": "Kalshi",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "courthouse",
+ "orgs": [
+  "Kalshi Inc.",
+  "Coinbase Global Inc.",
+  "Bitnomial"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Kalshi"
+ ],
+ "dek": "Bitnomial, owned by Kraken, is covered by the order.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The block is temporary and came from a federal judge in New York.",
+ "supported": "ce4e2e6b7176",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T17:58:09+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Kalshi",
+   "file": "Kalshi logo.jpg",
+   "licence": "Public domain",
+   "creator": "Kalshi",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kalshi_logo.jpg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-29T18:27:18+00:00",
+ "story": ""
+}

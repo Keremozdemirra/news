@@ -240,9 +240,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
-  "at": "2026-12-29T10:01:51+00:00",
-  "n": 4,
-  "why": "repeats recent headline R45"
+  "at": "2026-12-29T18:26:57+00:00",
+  "n": 3,
+  "why": "repeats recent headline R68"
  },
  "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change": {
   "at": "2026-12-29T10:01:51+00:00",
@@ -378,5 +378,20 @@
   "at": "2026-12-29T18:02:16+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
+  "at": "2026-12-29T18:26:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R12"
+ },
+ "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure": {
+  "at": "2026-12-29T18:26:57+00:00",
+  "n": 2,
+  "why": "repeats recent headline R47"
+ },
+ "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
+  "at": "2026-12-29T18:26:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R7"
  }
 }

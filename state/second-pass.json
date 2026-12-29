@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T22:17:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T22:17:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T22:52:13+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T18:25:01+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T18:27:32+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "headline": "Thunder beat Timberwolves on NBA's five-game Christmas slate",
-   "claim": "C",
-   "text": "Thunder beat Timberwolves on NBA Christmas slate",
-   "why": "drops 'five-game' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T05:08:55+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-   "headline": "Bronny James defends LeBron James in NBA's first father-son duel",
-   "claim": "C",
-   "text": "Bronny James defends LeBron James in father-son duel",
-   "why": "drops 'NBA's first' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T05:08:55+00:00"
-  },
   {
    "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
    "headline": "Labour MPs fear government will miss its pledge to ban trail hunting",
@@ -3759,6 +3741,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T18:00:08+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+   "headline": "Argentina raises price of citizenship by investment to $500,000",
+   "claim": "H",
+   "text": "Argentina raises price of citizenship by investment to $500,000",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T18:25:01+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/revenue-shortfalls-heavy-debt-service-constrained-2026-budget-implementation-tinubu/",
+   "headline": "Tinubu says revenue shortfalls and debt service limited 2026 budget",
+   "claim": "H",
+   "text": "Tinubu says revenue shortfalls and debt service limited 2026 budget",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T18:25:01+00:00"
   }
  ]
 }

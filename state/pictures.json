@@ -5533,6 +5533,32 @@
 "File:NVIDIA H100 (极客湾Geekerwan) 021.png",
 "File:NVIDIA H100 (极客湾Geekerwan) 024.png"
 ]
+],
+"50 intitle:\"Kalshi\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Sheikh Hasina at Kalshi Flyover and Mirpur Road Inauguration 2023-02-19 (PID-0017897).jpg",
+"File:Kalshi Flyover and 6-Lane Road Inauguration, Mirpur, Dhaka, 2023-02-19 (PID-0017904).jpg",
+"File:Kalshi graveyard.jpg",
+"File:Sheikh Hasina waving at Kalshi Flyover and 6 lane road inauguration, Mirpur, Dhaka, 2023-02-19 (PID-0017895).jpg",
+"File:Kalshi \"World Gone Mad\" ad screenshot.png",
+"File:Kalshi-purabi road at Mirpur,Dhaka,2014.jpg",
+"File:Sheikh Hasina speech Kalshi Flyover inauguration, Mirpur, Dhaka, 2023-02-19 (PID-0017901).jpg",
+"File:Sheikh Hasina at Kalshi Flyover and 6-lane road inauguration Mirpur 2023-02-19 (PID-0017903).jpg",
+"File:Kalshi Flyover Inauguration Dhaka, Sheikh Hasina Prayer, 2023-02-19 (PID-0017898).jpg",
+"File:Kalshi Flyover and 6-lane road inauguration ceremony Mirpur 2023-02-19 (PID-0017900).jpg",
+"File:Prime Minister Sheikh Hasina speech at Kalshi Flyover inauguration Mirpur Dhaka 2023-02-19 (PID-0017899).jpg",
+"File:Prime Minister Sheikh Hasina speaking at inauguration of Kalshi Flyover and 6-lane road Mirpur Dhaka 2023-02-19 (PID-0017902).jpg",
+"File:2023-02-19 Inauguration ceremony Kalshi Flyover Mirpur Dhaka Prime Minister Sheikh Hasina waves to crowd (PID-0017893).jpg",
+"File:2023-02-19 Prime Minister Sheikh Hasina inaugurates Kalshi Flyover and 6-lane road in Mirpur Dhaka (PID-0017905).jpg",
+"File:Dhaka Kalshi Flyover and 6-lane road inauguration ceremony Prime Minister Sheikh Hasina waves to crowd 2023-02-19 (PID-0017896).jpg",
+"File:Kalshi Flyover and Six-Lane Road Inauguration Ceremony Mirpur Dhaka 2023-02-19 (PID-0017894).jpg",
+"File:Kalshi logo.jpg"
+]
+],
+"50 intitle:\"Bitnomial\" filetype:bitmap": [
+"2026-12-29",
+[]
 ]
 },
 "found": {
@@ -5676,11 +5702,6 @@
 "Books about ChatGPT in Osaka bookstore.jpg",
 "An online service store that provides ChatGPT services.jpg"
 ],
-"thing courthouse object": [
-"Former courthouse in Abbeyleix.jpg",
-"Pownalborough Courthouse in 2023.jpg",
-"Lenawee County Courthouse Adrian Michigan.JPG"
-],
 "thing havana skyline object": [
 "Skyline of Havana DSC01713 (26560938869).jpg",
 "Skyline of Havana DSC01711 (37621328844).jpg",
@@ -5730,11 +5751,6 @@
 "Vintage car headlight (Unsplash).jpg",
 "Vintage car headlight. (Unsplash).jpg",
 "Macro of the vintage car headlight in Cancale (Unsplash).jpg"
-],
-"thing united states capitol object": [
-"2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
-"United States Capitol 11.jpg",
-"United States Capitol 9.jpg"
 ],
 "thing wall street query": [
 "40 Wall Street (141913593).jpeg",
@@ -5805,6 +5821,22 @@
 ],
 "thing nvidia gpu object": [
 "Nvidia GeForce2 MX GPU.jpg"
+],
+"thing united states congress venue": [
+"Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+"Flickr - USCapitol - Capitol Dome (1).jpg",
+"The dome of the United States Capitol building.jpg",
+"Capitol Dome on Blue Sky day in April (8614606690).jpg"
+],
+"thing united states capitol object": [
+"United States Capitol 9.jpg",
+"2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+"United States Capitol 11.jpg"
+],
+"thing courthouse object": [
+"Former courthouse in Abbeyleix.jpg",
+"Pownalborough Courthouse in 2023.jpg",
+"Lenawee County Courthouse Adrian Michigan.JPG"
 ]
 },
 "tries": {
@@ -5945,24 +5977,24 @@
 "2026-12-29T14:50:05+00:00"
 ],
 "2026-12-28-1133-1": [
-1,
-"2026-12-29T04:46:27+00:00"
+2,
+"2026-12-29T18:27:33+00:00"
 ],
 "2026-12-29-0519-1": [
 3,
 "2026-12-29T10:28:43+00:00"
 ],
 "2026-12-27-1102-1": [
-1,
-"2026-12-29T05:20:14+00:00"
+2,
+"2026-12-29T18:27:33+00:00"
 ],
 "2026-12-27-0303-2": [
-1,
-"2026-12-29T05:20:14+00:00"
+2,
+"2026-12-29T18:27:33+00:00"
 ],
 "2026-12-26-1849-1": [
-1,
-"2026-12-29T05:20:14+00:00"
+2,
+"2026-12-29T18:27:33+00:00"
 ],
 "2026-12-29-0631-2": [
 3,
@@ -6063,6 +6095,14 @@
 "2026-12-29-1801-1": [
 1,
 "2026-12-29T18:02:18+00:00"
+],
+"2026-12-29-1827-1": [
+1,
+"2026-12-29T18:27:33+00:00"
+],
+"2026-12-28-0633-1": [
+1,
+"2026-12-29T18:27:33+00:00"
 ]
 }
 }

@@ -1,29 +1,5 @@
 {
  "cache": {
-  "fd814f71522326ff603d": {
-   "ok": true,
-   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, a company named in the story.",
-   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
-   "at": "2026-12-15T06:20:01+00:00"
-  },
-  "9891afacd3c26b1c6400": {
-   "ok": true,
-   "why": "Amazon's own Spheres at its Seattle headquarters, shown under construction; clear and relevant to Amazon.",
-   "file": "Amazon Spheres under construction, August 2016 (30676330475).jpg",
-   "at": "2026-12-15T06:20:37+00:00"
-  },
-  "fefc5d46f2244983c765": {
-   "ok": false,
-   "why": "Bus stop at Sejong Government Complex; not the National Tax Service, so no clear link.",
-   "file": "대한민국 정부세종청사 고속시외버스정류장 (Intercity Bus Stop in front of Sejong Government Complex, in Korea).jpg",
-   "at": "2026-12-15T06:55:59+00:00"
-  },
-  "b2052c7fa98135494499": {
-   "ok": true,
-   "why": "Bank of Korea's own building, with its name signed on the facade.",
-   "file": "Bank of Korea Gwangju Jeonnam Headquarter.jpg",
-   "at": "2026-12-15T07:29:48+00:00"
-  },
   "3c76d4952c1cbbf74ec1": {
    "ok": true,
    "why": "Portrait of a bald man in a blue suit; file title names Stéphane Boujnah, the story's subject.",
@@ -8999,6 +8975,30 @@
    "why": "Close-up of an Nvidia GeForce2 MX GPU chip, clearly branded; Nvidia's own product.",
    "file": "Nvidia GeForce2 MX GPU.jpg",
    "at": "2026-12-29T18:01:42+00:00"
+  },
+  "34013b5f12fc5b137bc2": {
+   "ok": false,
+   "why": "Crowd of Trump supporters at the Capitol in 2021 riot; archive event, not about current Cuba strikes.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2026-12-29T18:25:53+00:00"
+  },
+  "f650b60b92be62072376": {
+   "ok": true,
+   "why": "US Capitol dome seen across a street behind fencing; the institution's own building, recognisable.",
+   "file": "United States Capitol 11.jpg",
+   "at": "2026-12-29T18:26:02+00:00"
+  },
+  "979ef5d296da702be8bb": {
+   "ok": false,
+   "why": "Colonial white wooden courthouse in Maine; unrelated to Kalshi, Coinbase or Bitnomial, a generic stand-in.",
+   "file": "Pownalborough Courthouse in 2023.jpg",
+   "at": "2026-12-29T18:26:44+00:00"
+  },
+  "bffd3a1d852ffe60aa77": {
+   "ok": false,
+   "why": "A county courthouse in Michigan, unrelated to Kalshi, Coinbase, Bitnomial or the federal judge's order.",
+   "file": "Lenawee County Courthouse Adrian Michigan.JPG",
+   "at": "2026-12-29T18:26:55+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 121,
-   "refused": 78,
+   "calls": 125,
+   "refused": 81,
    "error": 1
   }
  }
