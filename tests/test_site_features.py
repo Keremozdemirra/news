@@ -509,17 +509,17 @@ class FrontBuilt(Features):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(ids), views.TOP_N)
 
-    def test_the_front_news_is_one_scrolling_panel_the_keyboard_can_reach(self):
+    def test_the_front_news_is_one_panel_as_tall_as_its_stories(self):
         rows = [fake(f"Economy story number {i} today", ("Economy", "Tech", "Business")[i % 3], 3, 9, id=f"e{i}", published=f"2026-11-26T{22 - i // 3:02d}:{(i % 3) * 20:02d}:00+00:00") for i in range(40)]
         h = views.front(rows, {}, None)
-        self.assertTrue(h.startswith('<div class="frontgrid"><div class="panelbox"><div class="newspanel" id="news" tabindex="0" role="region" aria-label="Top stories">'))
+        self.assertTrue(h.startswith('<div class="frontgrid"><div class="panelbox"><div class="newspanel" id="news" role="region" aria-label="Top stories">'))
         self.assertEqual(h.count('class="newspanel"'), 1)
         for part in ('class="topstories"', 'class="leadrow"', 'class="upd"'):
             self.assertIn(part, h)
         css = (site.ASSETS / "views.css").read_text()
-        self.assertIn("--ph:max(360px,72vh)", css)  # a fallback, then the dynamic viewport unit
-        self.assertIn("--ph:max(360px,72dvh)", css)
-        self.assertIn("overscroll-behavior:auto", css.split(".newspanel{")[1].split("}")[0])  # at its end the page goes on to the footer
+        box = css.split("\n.newspanel{")[1].split("}")[0]
+        self.assertNotIn("height", box)
+        self.assertNotIn("overflow", box)
         page = site.page("t", h, "d", "/", front=True)
         self.assertLess(page.index('class="newspanel"'), page.index('<footer class="foot">'))
         self.assertNotIn("gradient", css)

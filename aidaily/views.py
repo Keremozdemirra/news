@@ -176,9 +176,10 @@ def rel_time(p):
     return f'<time class="rel" datetime="{S.iso(p["published"])}" data-age>{S.stamp(p["published"], utc=False)}</time>'
 
 
-def latest_list(rows):
+def latest_list(rows, fill=()):
     """The Latest row markup: time and headline, no image. Used on the front, the 404 page and the end of an article."""
-    return "<ul>" + "".join(f'<li><a href="{S.href(p)}">{rel_time(p)}<span>{E(p["headlines"][0])}</span></a></li>' for p in rows) + "</ul>"
+    return "<ul>" + "".join(f'<li{cls}><a href="{S.href(p)}">{rel_time(p)}<span>{E(p["headlines"][0])}</span></a></li>'
+                            for group, cls in ((rows, ""), (fill, ' class="fill"')) for p in group) + "</ul>"
 
 
 def puzzles_block(cls=""):
@@ -197,10 +198,11 @@ def puzzles_block(cls=""):
 TOP_N = 14  # the stories in the front page's panel: the lead and the headlines after it, most important first
 WITH_LEAD = 3  # the further stories of the lead's event listed under it
 RAIL_N = 8  # the newest stories in "Latest"
+RAIL_FILL = 16  # further rows a desktop rail may need to stand as tall as the panel
 
 
 def front(shown, cos, m, sport=()):
-    """The front page: one panel that scrolls inside the page and holds only the top stories, in news-value order: the lead with a large
+    """The front page: one panel that holds only the top stories, in news-value order: the lead with a large
     photo and the other stories of its event under it, two more with their summaries, then an open list of rows (headline, age, a photo
     on the right where there is one), the same rows as a section page. The sections are one tap away in the masthead; the markets ticker
     stays above."""
@@ -222,6 +224,8 @@ def front(shown, cos, m, sport=()):
     latest = [] if len(shown) <= TOP_N else sorted((p for p in shown if p["id"] not in seen), key=lambda p: p["published"], reverse=True)[:RAIL_N]
     listed_latest = {p["id"] for p in latest}
     rows = [p for p in others if p["id"] not in listed_latest][:TOP_N - len(first)]
+    listed = seen | listed_latest | {p["id"] for p in rows}
+    fill = sorted((p for p in shown if p["id"] not in listed), key=lambda p: p["published"], reverse=True)[:RAIL_FILL] if latest else []
     # every photo is an archive photo; a portrait one beside the headline reads as a face pulled from stock, so a lead with a
     # face runs text first with the picture at the side, and a scene keeps the full column (design audit 2026-11-30)
     side = bool(S.PHOTOS.get(lead["id"], {}).get("face"))
@@ -239,27 +243,26 @@ def front(shown, cos, m, sport=()):
                     f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</div>'
                     f'<div>{S.pic(p, thumb=True)}{photo_cap(p) if p.get("_thumb") else ""}</div></a>' for p in tier)
     cells = f'<div class="tier">{cells}</div>' if cells else ""
-    listed = f'<ol>{"".join(S.listing_row(p) for p in rows)}</ol>' if rows else ""
-    inner = (f'<div class="topstories">{lead_html}{cells}{listed}'
+    ordered = f'<ol>{"".join(S.listing_row(p) for p in rows)}</ol>' if rows else ""
+    inner = (f'<div class="topstories">{lead_html}{cells}{ordered}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
     # the email signup follows the panel at once, not the puzzles: it was the last thing on the page (audit 2026-12-02)
-    return (f'<div class="frontgrid">{panel(inner)}{rail(latest)}</div>' + S.join_prompt("site-front")
+    return (f'<div class="frontgrid">{panel(inner)}{rail(latest, fill)}</div>' + S.join_prompt("site-front")
             + S.ad_slot("front") + puzzles_block("inrow"))
 
 
-def rail(latest):
+def rail(latest, fill=()):
     """Beside the panel on a desktop, under it on a phone: the newest stories with their age (front() chooses them), ending with
-    "All latest". The panel is in importance order, so the rail is only the clock. Where the window is too low for all of them,
-    the list scrolls."""
-    return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
+    "All latest". The panel is in importance order, so the rail is only the clock. The fill rows are shown on a desktop as far
+    as they fit whole beside the panel."""
+    return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest, fill)}'
             f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if latest else "")
 
 
 def panel(inner):
-    """The news of the front page is one scrolling panel inside the page: the page stays a few screens long, the footer is one short scroll away.
-    The panel is a region the keyboard can reach and scroll; without the script it is only CSS."""
-    # the rules sit on a box around the panel, with air inside it, so a story scrolled to the edge never touches the line
-    return f'<div class="panelbox"><div class="newspanel" id="news" tabindex="0" role="region" aria-label="Top stories">{inner}</div></div>'
+    """The news of the front page, as tall as its stories."""
+    # the rules sit on a box around the panel, with air inside it
+    return f'<div class="panelbox"><div class="newspanel" id="news" role="region" aria-label="Top stories">{inner}</div></div>'
 
 
 # ---------------------------------------------------------------- names

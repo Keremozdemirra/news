@@ -53,7 +53,9 @@ class Ranking(unittest.TestCase):
         # out of it, and "Latest" started four hours back
         top = {p["id"] for p in views.front_rank(site.window(rows))[:3]}
         self.assertEqual(re.findall(r'<li><a href="[^"]*/s/([^/"]+)/"', rail), [f"r{i}" for i in range(20) if f"r{i}" not in top][:8])
-        self.assertEqual(rail.count("data-age"), 8)
+        ids = re.findall(r'/s/([^/"]+)/', rail)
+        self.assertEqual(rail.count("data-age"), len(ids))  # the eight a phone shows, then the rows that only fill the desktop rail
+        self.assertEqual(len(ids), len(set(ids)))
         panel = html[:html.index('<aside class="frail latest"')]
         self.assertEqual(set(re.findall(r"/s/([^/\"]+)/", panel)) & set(re.findall(r"/s/([^/\"]+)/", rail)), set())
         self.assertNotIn("Most important", rail)  # the panel is already in importance order
@@ -61,9 +63,10 @@ class Ranking(unittest.TestCase):
         self.assertTrue(rail.endswith('All latest news</a></p></aside>'))
         css = (site.ASSETS / "views.css").read_text()
         self.assertIn(".frail{height:0;min-height:100%;overflow:hidden;", css)  # its box is the panel's row and no more
-        self.assertIn(".newspanel{height:var(--ph)}", css)
+        self.assertNotIn("--ph", css)  # as tall as its stories: no lower edge that cuts a line or a picture (29 Dec 2026)
         self.assertIn("@media(max-width:1000px){.frontgrid{display:block}.frail{height:auto;", css)  # a phone reads it under the panel
-        self.assertIn("@media(max-width:1000px){.newspanel{height:auto;overflow:visible}}", css)  # and reads it as the page, no box
+        self.assertIn("@media(max-width:1000px){.frail li.fill{display:none}}", css)
+        self.assertIn(".frail ul{display:flex;flex-direction:column;flex-wrap:wrap;", css)  # a row that does not fit leaves whole
         self.assertIn(".leadrow .story-link:hover,", css)  # hovering a lead underlines its headline, not the dek and the age
 
     def test_a_row_carries_its_photo_on_the_right_with_the_caption_and_a_row_without_one_is_text(self):
