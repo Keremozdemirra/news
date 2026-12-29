@@ -2176,10 +2176,57 @@ def swap_photo(post, path, chosen=None, more=None, refused=None):
     return True
 
 
+def take_picture_away(post):
+    """A stored story loses a wrong picture and gets none: the page and the front page show it as any story without one.
+    What was sent to a channel stays as sent and keeps its record; an unsent post becomes the site's (no visual, no send).
+    Nothing is drawn or audited, so no gate keeps a wrong picture up."""
+    was = {"file": post.get("photo_file", ""), "kind": post.get("photo_kind", ""), "why": ["taken away: wrong picture"],
+           "at": now().isoformat(timespec="seconds")}
+    for k in PHOTO_FIELDS:
+        post[k] = ""
+    post.update(photos=[], layout="type", visual="none", photo_dropped=was)
+    for k in ("leader", "photo_meta", "photo_truth"):
+        post.pop(k, None)
+    if not any(post.get(k) for k in ("platforms", "media_id", "permalink", "attempted")):
+        post["tier"] = "web"
+        if post.get("status") == "queued":
+            post.update(status="web", published=now().isoformat(timespec="seconds"), story="")
+            post.pop("publish_after", None)
+    (MEDIA / post["id"] / "photo.jpg").unlink(missing_ok=True)
+    print(f"{post['id']}: picture taken away: {was['file']!r}")
+
+
+def swap_on_the_page(post, chosen):
+    """The page's picture alone, for a stored story whose card images have left the media branch (they are pruned after a
+    few days): photo.jpg, the file, its credit and licence change together. False, with all as it was, when Commons does not
+    answer or the page would not show the new file."""
+    from . import photometa, site
+    ph, credit, file_, kind = chosen
+    meta = photometa.build(file_, credit)
+    if not meta or not credit:
+        return False
+    trial = json.loads(json.dumps(post))
+    trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_,
+                 photo_meta=meta, visual="photo")
+    for k in ("leader", "photo_truth"):
+        trial.pop(k, None)
+    photometa.seal(trial)
+    if photometa.live() and file_ not in (trial.get("photo_truth") or {}).get("files", {}) or not site.shows_photo(trial):
+        print(f"{post['id']}: page photo not swapped: Commons did not answer, or the page would not show {file_!r}")
+        return False
+    R.thumb(Path(ph), MEDIA / post["id"] / "photo.jpg", PHOTO_MAX, quality=92)
+    photometa.seal(trial, MEDIA / post["id"])
+    trial["photo_swapped"] = {"was": post.get("photo_file", ""), "now": file_, "at": now().isoformat(timespec="seconds")}
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: page photo swapped: {post['photo_swapped']['was']!r} -> {file_!r}")
+    return True
+
+
 def redo_pictures():
     """Stored posts whose picture was found wrong after they were built: the pickers' rules only act on new picks.
     state/redo-pictures.json names each post and the Commons file that replaces its picture; the licence is read again, and the
-    card is drawn and audited as for any swap. What was sent to a channel stays as sent. "again" draws the same file anew, for a file that is cut differently now. A row goes when done, or after three
+    card is drawn and audited as for any swap. {"away": true} takes the picture off and puts none. What was sent to a channel stays as sent. "again" draws the same file anew, for a file that is cut differently now. A row goes when done, or after three
     failures. Returns the posts redrawn."""
     from . import entities as E
     todo = STATE / "redo-pictures.json"
@@ -2187,10 +2234,18 @@ def redo_pictures():
     for pid, row in list(rows.items()):
         path = QUEUE / pid / "post.json"
         post = _load(path, {})
+        if post and row.get("away"):
+            if post.get("photo_file"):
+                take_picture_away(post)
+                _save(path, post)
+                done.append(pid)
+            rows.pop(pid)
+            continue
         if not post or (post.get("photo_file") == row["file"] and not row.get("again")):
             rows.pop(pid)
             continue
-        if not (MEDIA / pid / "card.jpg").exists():
+        card = (MEDIA / pid / "card.jpg").exists()
+        if not card and not (MEDIA / pid / "photo.jpg").exists():
             continue   # a job without the media checkout: the row waits
         try:
             info = E._commons_info(row["file"], width=E.PHOTO_WIDTH)
@@ -2201,7 +2256,9 @@ def redo_pictures():
             E.CACHE.mkdir(parents=True, exist_ok=True)
             E.download_photo(photo, info, row["file"])
             refused = []
-            swapped = swap_photo(post, path, chosen=(photo, credit, row["file"], row["kind"]), more=row.get("set"), refused=refused)
+            chosen = (photo, credit, row["file"], row["kind"])
+            swapped = (swap_photo(post, path, chosen=chosen, more=row.get("set"), refused=refused) if card
+                       else swap_on_the_page(post, chosen))
             passing = any(p for _, p in refused)
         except ValueError as e:  # the licence check
             print(f"{pid}: picture not redone: {str(e)[:120]}")

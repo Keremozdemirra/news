@@ -56,6 +56,39 @@ class Redo(unittest.TestCase):
         self.assertIn("Commons did not answer", said)
         self.assertNotIn("tries", rows["a"])
 
+    def test_a_story_whose_cards_were_pruned_gets_the_page_photo_alone(self):
+        from aidaily import site
+        (self.tmp / "media/a/card.jpg").unlink()
+        (self.tmp / "media/a/photo.jpg").write_bytes(b"x")
+        with mock.patch.object(site, "shows_photo", return_value=True):
+            done, rows, _ = self.redo(self.read, lambda p: self.fail("no card to audit"))
+        post = desk._load(self.tmp / "queue/a/post.json", {})
+        self.assertEqual((done, rows, post["photo_file"], post["credit"], post["photo_swapped"]["was"]),
+                         (["a"], {}, "New.jpg", "Photo: A, CC BY 2.0, via Wikimedia Commons", "Old.jpg"))
+
+    def away(self, record):
+        (self.tmp / "queue/a/post.json").write_text(json.dumps(dict({"id": "a", "photo_file": "Old.jpg", "credit": "Photo: B", "headlines": ["x"],
+                                                                      "layout": "photo", "photos": [{"file": "Old.jpg"}], "cards": ["card.jpg"]}, **record)))
+        (self.tmp / "media/a/photo.jpg").write_bytes(b"x")
+        (self.tmp / "state/redo-pictures.json").write_text(json.dumps({"a": {"away": True}}))
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(desk.redo_pictures(), ["a"])
+        self.assertEqual(desk._load(self.tmp / "state/redo-pictures.json", {}), {})
+        self.assertFalse((self.tmp / "media/a/photo.jpg").exists())
+        post = desk._load(self.tmp / "queue/a/post.json", {})
+        self.assertEqual((post["photo_file"], post["credit"], post["photos"], post["photo_dropped"]["file"]), ("", "", [], "Old.jpg"))
+        self.assertFalse(desk.social_allowed(post))   # a card without a picture goes to no platform
+        return post
+
+    def test_a_picture_is_taken_away_and_what_was_sent_stays(self):
+        sent = {"status": "published", "tier": "instagram", "media_id": "1", "platforms": {"threads": {"id": "2"}}}
+        post = self.away(sent)
+        self.assertEqual({k: post[k] for k in sent}, sent)
+
+    def test_an_unsent_post_without_its_picture_is_the_sites(self):
+        post = self.away({"status": "queued", "tier": "instagram", "publish_after": "2027-01-01T00:00:00+00:00"})
+        self.assertEqual((post["status"], post["tier"], post.get("publish_after")), ("web", "web", None))
+
 
 if __name__ == "__main__":
     unittest.main()
