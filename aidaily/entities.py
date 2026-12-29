@@ -2601,7 +2601,8 @@ def poor(path, file_, person):
 # Tencent, Istanbul towers for a central bank, the old Senate chamber for a Supreme Court ruling)
 BUILDING = re.compile(r"\b(buildings?|headquarters|head office|hq|offices?|towers?|skyscraper|campus|capitol|courthouse|court|"
                       r"parliament|ministry|embassy|chamber|cent(?:re|er)|factory|plant)\b", re.I)
-PORT = re.compile(r"\b(airport|harbou?r|port)\b", re.I)
+# "park" is no ground: it let Apple Park and Menlo Park through
+OPEN_SITE = re.compile(r"\b(stadium|arena|airport|harbou?r|port)\b", re.I)
 SIGNED = re.compile(r"\b(signs?|signage|logos?|lettering)\b", re.I)
 
 
@@ -2618,11 +2619,11 @@ def recognisable(file_, about, name, mode="", told="", sport=False):
     """False for a company's or institution's building that carries no sign or logo, is not the item's own main picture,
     and is not a landmark the headline names. A sports ground, an airport or a port is no such building."""
     shown = f"{file_} {about}"
-    if SIGNED.search(shown) or (sport and mode == "venue") or GROUND.search(f"{name} {file_}") or PORT.search(f"{name} {file_}"):
+    if SIGNED.search(shown) or (sport and (mode == "venue" or GROUND.search(f"{name} {file_}"))) or OPEN_SITE.search(f"{name} {file_}"):
         return True
     if mode != "hq" and not BUILDING.search(shown):
         return True
-    if mode and mode != "hq":
+    if mode and mode != "hq" and "branch" not in file_.lower():   # a branch office is not the institution a headline names
         words = [w for w in re.findall(r"\w{3,}", name.lower()) if w not in ("the", "and", "building", "headquarters")]
         if words and all(re.search(rf"\b{re.escape(w)}\b", told.lower()) for w in words):
             return True

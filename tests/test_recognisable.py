@@ -2,7 +2,7 @@
 import unittest
 from unittest import mock
 
-from aidaily import entities as E
+from aidaily import entities as E, templates as T
 
 
 class Buildings(unittest.TestCase):
@@ -27,6 +27,17 @@ class Buildings(unittest.TestCase):
         self.assertTrue(self.ask("Ryanair Boeing 737.jpg", "an aircraft at Dublin", name="Ryanair"))
         self.assertTrue(self.ask("Anfield main stand.jpg", "building", name="Anfield", mode="venue", sport=True))
         self.assertTrue(self.ask("Heathrow Terminal 5 building.jpg", name="Heathrow Airport", mode="venue"))
+
+    def test_a_menlo_park_campus_and_a_branch_office_are_judged_like_any_building(self):
+        self.assertFalse(self.ask("Facebook Campus, Menlo Park, CA.jpg", name="Meta", mode="hq"))
+        self.assertFalse(self.ask("Bank of Japan Kobe Branch.jpg", "building", name="Bank of Japan", mode="venue",
+                                  told="Bank of Japan chief sees a rate rise"))
+
+    def test_one_word_and_no_role_is_no_person(self):
+        story = {"headlines": ["Royal commission: how Bondi gunmen got firearms"]}
+        self.assertFalse(T.about(("Bondi", True, None), story))
+        self.assertTrue(T.about(("Neymar", True, "footballer"), story))
+        self.assertTrue(T.about(("Pam Bondi", True, None), story))
 
 
 if __name__ == "__main__":
