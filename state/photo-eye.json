@@ -1,35 +1,5 @@
 {
  "cache": {
-  "29dc283d5e559e9ec1a4": {
-   "ok": false,
-   "why": "Wooden covered walkway and garden; no Apple sign, product or recognisable building, so readers see no link.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-14T14:05:14+00:00"
-  },
-  "076bc73fbb5b5927d409": {
-   "ok": true,
-   "why": "Three Apple iPhone models (original, 3G, 4), the company's own product, clearly visible.",
-   "file": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano.jpg",
-   "at": "2026-12-14T14:05:21+00:00"
-  },
-  "436c5fb25be2507dd69b": {
-   "ok": true,
-   "why": "Highway overhead sign reading 'Sand Hill Rd 1 Mile' on I-280, the named place",
-   "file": "Sand Hill Road - 1 Mile.jpg",
-   "at": "2026-12-14T14:05:57+00:00"
-  },
-  "65cae3e8bff2de4518d0": {
-   "ok": true,
-   "why": "The European Central Bank's own tower in Frankfurt, seen from below through a fence.",
-   "file": "European Central Bank building, Frankfurt.jpg",
-   "at": "2026-12-14T15:25:33+00:00"
-  },
-  "162e1d37fc0282ae7b68": {
-   "ok": true,
-   "why": "The Jeju hotel building the story is about, shown under its former Ramada Plaza name.",
-   "file": "Ramada Plaza Jeju Hotel.JPG",
-   "at": "2026-12-14T15:26:00+00:00"
-  },
   "50956a56bea46792d75c": {
    "ok": true,
    "why": "Nvidia's own sign with logo on a brick wall at its office",
@@ -8999,6 +8969,36 @@
    "why": "Old Trafford stand and pitch during a match, the Manchester United ground named in the story",
    "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
    "at": "2026-12-29T01:38:10+00:00"
+  },
+  "594c2391009254574f69": {
+   "ok": false,
+   "why": "Old museum artefact: vintage trading-floor direct line telephone in a display case, unrelated to current AI stock story.",
+   "file": "Artefacts at Tokyo Stock Exchange (18617).jpg",
+   "at": "2026-12-29T02:07:04+00:00"
+  },
+  "16bb67afbe0cbe947482": {
+   "ok": false,
+   "why": "A bronze statue labeled 'Commerce' in a hall; an artefact, not the exchange, a generic stand-in.",
+   "file": "Artefacts at Tokyo Stock Exchange (21300).jpg",
+   "at": "2026-12-29T02:07:09+00:00"
+  },
+  "709d0149ccfe5cd36b78": {
+   "ok": false,
+   "why": "Vintage 1961 museum telephone artefact behind glass; old exhibit, not relevant to small-cap AI investing story.",
+   "file": "Artefacts at Tokyo Stock Exchange (13374).jpg",
+   "at": "2026-12-29T02:07:13+00:00"
+  },
+  "53852188228406bf61b9": {
+   "ok": false,
+   "why": "Old bound reports of Tokyo Stock Exchange in a display case; archival artefacts, not relevant to current AI small-cap story.",
+   "file": "Artefacts at Tokyo Stock Exchange (16591).jpg",
+   "at": "2026-12-29T02:07:17+00:00"
+  },
+  "b99bdfcb74911f6be366": {
+   "ok": false,
+   "why": "Museum display of old seals and historical documents at the exchange; archival artefacts, not relevant to current AI stock story.",
+   "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+   "at": "2026-12-29T02:07:22+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 9,
-   "refused": 4,
+   "calls": 14,
+   "refused": 9,
    "error": 0
   }
  }
