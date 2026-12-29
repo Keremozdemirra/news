@@ -75,25 +75,25 @@ class FacebookCorrections(unittest.TestCase):
         spain = dict(SPAIN, status="published", platforms={"facebook": {"id": "123_456"}, "telegram": {"id": "58"}})
         self.assertIn("facebook", cp.drafts_text(spain, {}))
         sent = []
-        fb = mock.Mock(comment=lambda pid, text: sent.append((pid, text)) or {"id": "c"})
-        self.assertEqual(cp._facebook(fb, spain, "T"), {"id": "c"})
-        self.assertEqual(sent, [("123_456", "T")])
+        fb = mock.Mock(message=lambda pid: "Words.", edit=lambda pid, text: sent.append((pid, text)))
+        self.assertEqual(cp._facebook(fb, spain, cp.reply_text(spain)), {"id": "123_456", "mode": "edit"})
+        self.assertEqual(sent, [("123_456", "Words.\n" + cp.reply_text(spain))])
 
     def test_removed_or_absent_facebook_copy_is_skipped(self):
         fb = mock.Mock()
         self.assertIsNone(cp._facebook(fb, post(platforms={"facebook": {"id": "1", "removed": "x"}}), "T"))
         self.assertIsNone(cp._facebook(fb, post(platforms={}), "T"))
-        fb.comment.assert_not_called()
+        fb.edit.assert_not_called()
 
-    def test_comment_posts_to_the_post_with_the_page_token_and_checks_the_answer(self):
+    def test_edit_writes_to_the_post_itself_and_checks_the_answer(self):
         c = P.Facebook.__new__(P.Facebook)
         calls = []
-        c.call = lambda path, params: calls.append((path, params)) or {"id": "9_9"}
-        self.assertEqual(c.comment("1_2", "hello"), {"id": "9_9"})
-        self.assertEqual(calls, [("1_2/comments", {"message": "hello"})])
+        c.call = lambda path, params: calls.append((path, params)) or {"success": True}
+        c.edit("1_2", "hello")
+        self.assertEqual(calls, [("1_2", {"message": "hello"})])
         c.call = lambda path, params: {}
         with self.assertRaises(P.PlatformError):
-            c.comment("1_2", "hello")
+            c.edit("1_2", "hello")
 
 
 def threads_post(pid="2026-11-30-0843-2", **slot):

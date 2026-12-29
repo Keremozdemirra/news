@@ -973,14 +973,20 @@ class Facebook(Client):
         return self.form("POST", f"{self.host}/{self.version}/{path}", {**params, "access_token": self.page_token()},
                          f"facebook POST {path.split('/')[-1]}")
 
-    def comment(self, post_id, text):
-        """A comment from the Page under one of its own posts: POST /{post-id}/comments with message and the Page token
-        (developers.facebook.com/docs/graph-api/reference/object/comments/; the Page token needs pages_manage_engagement).
-        Used for the correction line (corrections_push). Returns {"id": comment id}."""
-        got = self.call(f"{post_id}/comments", {"message": text})
-        if not got.get("id"):
-            raise PlatformError(f"facebook: the comment was not confirmed: {str(got)[:200]}")
-        return {"id": str(got["id"])}
+    def message(self, post_id):
+        """The text of one of the Page's own posts as it stands (pages_read_engagement, which find() already uses)."""
+        got = self.form("GET", f"{self.host}/{self.version}/{post_id}", {"fields": "message", "access_token": self.page_token()},
+                        "facebook GET message")
+        return got.get("message") or ""
+
+    def edit(self, post_id, message):
+        """New text for a post this app made: POST /{page-post-id} with message, under pages_manage_posts, the right that
+        publishes (developers.facebook.com/docs/pages-api/posts, "An app can only update a Page post if the post was made
+        using that app"; /docs/permissions, pages_manage_posts: "Update a post, photo, or video on your Page"; read
+        29 Dec 2026). A comment needs pages_manage_engagement, which the token does not hold."""
+        got = self.call(post_id, {"message": message})
+        if not got.get("success"):
+            raise PlatformError(f"facebook: the edit was not confirmed: {str(got)[:200]}")
 
     def check(self):
         """Reads the Page and posts nothing."""
