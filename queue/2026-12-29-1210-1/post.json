@@ -149,5 +149,22 @@
  "story": "",
  "held": [
   "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-29T12:13:03+00:00",
+  "files": {
+   "James Reed Cotswolds 2025.jpg": {
+    "file": "James Reed Cotswolds 2025.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "BenPryerPhotography",
+    "licence": "CC0",
+    "credit": "Photo: BenPryerPhotography, CC0, via Wikimedia Commons",
+    "sha1": "275c1a679880bbae0f7715bfa0a95035f3e489bb",
+    "checked_at": "2026-12-29T12:13:03+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
