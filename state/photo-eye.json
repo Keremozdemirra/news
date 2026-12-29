@@ -1,29 +1,5 @@
 {
  "cache": {
-  "7e22913bef7d415b846f": {
-   "ok": false,
-   "why": "G20 leaders' group photo banner reads South Africa 2025, not Miami; Kallas and Zelenskyy not identifiable.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-14T17:37:31+00:00"
-  },
-  "0cbbb7ad133ac1242801": {
-   "ok": true,
-   "why": "Berlaymont building, European Commission headquarters, the EU institution Kallas serves as vice-president.",
-   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
-   "at": "2026-12-14T17:37:42+00:00"
-  },
-  "00a06789958d9707f2e4": {
-   "ok": true,
-   "why": "Head-and-shoulders portrait of a woman, file title names Kaja Kallas, the story's subject.",
-   "file": "RE Kaja Kallas (cropped).jpg",
-   "at": "2026-12-14T17:37:48+00:00"
-  },
-  "88170b641fe71341834f": {
-   "ok": false,
-   "why": "Berlaymont building (European Commission HQ) with EU flags; story is about Kallas and G20 Miami, generic stand-in.",
-   "file": "Berlaymont building 2022.jpg",
-   "at": "2026-12-14T17:37:57+00:00"
-  },
   "a41477d66df1a3941a8e": {
    "ok": true,
    "why": "The Berlaymont building in Brussels, the European Commission's seat, where Kallas serves as Vice-President, with EU flags.",
@@ -8999,6 +8975,30 @@
    "why": "Portrait of an older woman in grey sari and glasses, identified by file title as Sheikh Hasina.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-29T07:03:11+00:00"
+  },
+  "55873a6f29f3260773dc": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of Havana harbor with sailing ships, on current news about satellite imagery.",
+   "file": "Havana -- Harbor LOC 15370528247.jpg",
+   "at": "2026-12-29T07:45:53+00:00"
+  },
+  "9d830292ad52c2c5897e": {
+   "ok": false,
+   "why": "Tanker small in frame among North Sea wind turbines; not Hormuz or Gulf, and tanker is tiny.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2026-12-29T07:46:05+00:00"
+  },
+  "60a708881ba0658fa3b2": {
+   "ok": false,
+   "why": "Berlin US embassy building exterior, but story covers Rome and Berlin protests; no protesters shown, and Rome is missing.",
+   "file": "Berlin-Mitte, Embassy of the Umited States of America.JPG",
+   "at": "2026-12-29T07:46:38+00:00"
+  },
+  "72bc51bc989325cd5f6a": {
+   "ok": false,
+   "why": "Distant rooftop of Berlin embassy building with cranes and a small flag; no protest, hard to recognise at phone size.",
+   "file": "Penthouse of the US Embassy Berlin (north).jpg",
+   "at": "2026-12-29T07:46:53+00:00"
   }
  },
  "days": {
@@ -9098,9 +9098,9 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 38,
-   "refused": 27,
-   "error": 0
+   "calls": 43,
+   "refused": 31,
+   "error": 1
   }
  }
 }

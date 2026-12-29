@@ -3869,17 +3869,17 @@
    "alarms": []
   },
   "2026-12-29": {
-   "attempted": 67,
-   "rejected": 39,
-   "voice_rejected": 9,
-   "copied_cut": 25,
+   "attempted": 75,
+   "rejected": 41,
+   "voice_rejected": 10,
+   "copied_cut": 30,
    "rejected_by": {
-    "other": 27,
-    "voice_tells": 9,
+    "other": 28,
+    "voice_tells": 10,
     "fact_mismatch": 3
    },
    "models": {
-    "claude-sonnet-5-5": 67
+    "claude-sonnet-5-5": 75
    }
   }
  },

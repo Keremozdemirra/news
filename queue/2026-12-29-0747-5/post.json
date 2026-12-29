@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-29-0747-5",
+ "batch": "2026-12-29-0747",
+ "n": 5,
+ "created": "2026-12-29T07:48:31+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Protesters gather outside US embassies in Rome and Berlin over Cuba strikes\n\nDemonstrators gathered on Monday, December 28, 2026, to protest the American airstrikes on Cuba.\n\nReported by Africanews; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-29-0747-5\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+  "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+ ],
+ "headlines": [
+  "Protesters gather outside US embassies in Rome and Berlin over Cuba strikes"
+ ],
+ "cover": "Rome and Berlin protesters oppose US strikes on Cuba",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.07,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "US embassy Berlin",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Demonstrators gathered on Monday, December 28, 2026, to protest the American airstrikes on Cuba.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3de9a359ce77",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-28T19:10:41+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-29T07:05:12+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+  "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:31+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

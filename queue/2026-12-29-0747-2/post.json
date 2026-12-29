@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-29-0747-2",
+ "batch": "2026-12-29-0747",
+ "n": 2,
+ "created": "2026-12-29T07:48:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korean prosecutors indict seven MBK and Homeplus officials\n\nHomeplus · Business\n\nThe Seoul prosecutors' office did not charge MBK founder and Chairman Michael Byung-ju Kim, it said Tuesday. Those indicted are MBK Vice Chairman Kim Kwang-il, four more MBK officials and two officials of Homeplus.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-29-0747-2\n\nSend this on if you follow MBK Partners or Homeplus.\n\n#homeplus #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10983178"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10983178"
+ ],
+ "headlines": [
+  "South Korean prosecutors indict seven MBK and Homeplus officials"
+ ],
+ "share_for": "if you follow MBK Partners or Homeplus",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "Homeplus",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean businessman, MBK Partners founder and chairman",
+ "image_query": "Homeplus store",
+ "orgs": [
+  "MBK Partners",
+  "Homeplus",
+  "Seoul Central District Public Prosecution Office"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Seoul prosecutors' office did not charge MBK founder and Chairman Michael Byung-ju Kim, it said Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The case concerns the retailer's short-term debt sales. The charges against the individuals and the retailer include fraud and capital markets law. Those indicted are MBK Vice Chairman Kim Kwang-il, four more MBK officials and two officials of Homeplus.",
+ "supported": "a8547693761b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-29T15:23:57+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10983178"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:08+00:00",
+ "story": ""
+}

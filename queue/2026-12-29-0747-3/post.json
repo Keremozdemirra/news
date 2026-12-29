@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-29-0747-3",
+ "batch": "2026-12-29-0747",
+ "n": 3,
+ "created": "2026-12-29T07:48:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's National Assembly votes 215-14 to widen naval mission near Hormuz\n\nLawmakers voted 215 to 14, with five abstentions, among 234 present, to extend the Cheonghae naval unit's deployment. Parliament passed the extension on Tuesday and enlarged the unit's operating area to waters south of Oman, nearer the Strait of Hormuz.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-0747-3\n\nSend this on if you follow South Korea's role in the Iran war.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+  "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz"
+ ],
+ "headlines": [
+  "South Korea's National Assembly votes 215-14 to widen naval mission near Hormuz"
+ ],
+ "cover": "South Korea votes 215-14 to widen Hormuz naval mission",
+ "share_for": "if you follow South Korea's role in the Iran war",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.156,
+ "figure": "215",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "South Korean destroyer",
+ "orgs": [
+  "South Korea's parliament"
+ ],
+ "venue": "National Assembly (South Korea)",
+ "logo_names": [],
+ "dek": "Lawmakers voted 215 to 14, with five abstentions, among 234 present, to extend the Cheonghae naval unit's deployment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "South Korea says the deployment is not a back-door way to send troops. Parliament passed the extension on Tuesday and enlarged the unit's operating area to waters south of Oman, nearer the Strait of Hormuz.",
+ "supported": "b82db63491f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-29T07:03:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-29T07:36:48+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "215",
+    "quote": "Passed with 215 votes in favour …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 16,
+    "s": "215",
+    "quote": "Passed with 215 votes in favour …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 23,
+    "s": "14",
+    "quote": "… 14 against and five abstentions among 234 lawmakers present …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "234",
+    "quote": "… 14 against and five abstentions among 234 lawmakers present …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+  "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:15+00:00",
+ "story": ""
+}

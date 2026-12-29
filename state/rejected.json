@@ -14,11 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/": {
-  "at": "2026-12-28T07:44:07+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-28T13:17:54+00:00",
   "n": 1,
@@ -75,9 +70,9 @@
   "why": "repeats recent headline R8"
  },
  "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/": {
-  "at": "2026-12-28T18:54:06+00:00",
-  "n": 6,
-  "why": "repeats recent headline R16"
+  "at": "2026-12-29T07:47:16+00:00",
+  "n": 5,
+  "why": "repeats recent headline R35"
  },
  "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html": {
   "at": "2026-12-28T12:44:16+00:00",
@@ -428,5 +423,10 @@
   "at": "2026-12-29T07:04:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": {
+  "at": "2026-12-29T07:47:16+00:00",
+  "n": 3,
+  "why": "repeats recent headline R36"
  }
 }

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-29-0747-4",
+ "batch": "2026-12-29-0747",
+ "n": 4,
+ "created": "2026-12-29T07:48:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Satellite images show damage at Havana shipyard hit by US strikes\n\nPlanet Labs · World\n\nPlanet Labs imagery of the Monday strikes shows damage to buildings that look like warehouses, offices or maintenance sites. Planet Labs, a California company, captured the images.\n\nReported by The New York Times; Business Insider.\nFull article and sources: boardread.news/s/2026-12-29-0747-4\n\n#planetlabs #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+ ],
+ "links": [
+  "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+ ],
+ "headlines": [
+  "Satellite images show damage at Havana shipyard hit by US strikes"
+ ],
+ "cover": "Satellite images show damage at Havana shipyard",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.14,
+ "figure": "",
+ "company": "Planet Labs",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Havana harbor",
+ "orgs": [
+  "Planet Labs",
+  "White House"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Planet Labs imagery of the Monday strikes shows damage to buildings that look like warehouses, offices or maintenance sites.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Planet Labs, a California company, captured the images.",
+ "supported": "21262f83e169",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-29T02:40:23+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-29T07:31:09+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+  "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:22+00:00",
+ "story": ""
+}

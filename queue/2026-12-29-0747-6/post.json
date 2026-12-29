@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-29-0747-6",
+ "batch": "2026-12-29-0747",
+ "n": 6,
+ "created": "2026-12-29T07:48:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Burundi objects to Russia over citizens recruited and sent to Ukraine war\n\nRussia has intensified forced enlistment of migrants, students, prisoners and other vulnerable people. On the front lines, officers complain they are sent men unfit for combat.\n\nReported by Bloomberg; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-29-0747-6\n\nSend this on if you track Russia's war effort.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war",
+  "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html"
+ ],
+ "headlines": [
+  "Burundi objects to Russia over citizens recruited and sent to Ukraine war"
+ ],
+ "share_for": "if you track Russia's war effort",
+ "categories": [
+  "funding"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.59,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "military truck",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Burundi says citizens hired for jobs including as drivers and mechanics found themselves on the battlefield.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Russia has intensified forced enlistment of migrants, students, prisoners and other vulnerable people. On the front lines, officers complain they are sent men unfit for combat. Russia's army is struggling to find recruits almost five years after the offensive began.",
+ "supported": "70662b4c4c79",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-29T04:23:39+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-29T07:12:43+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war",
+  "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:33+00:00",
+ "story": ""
+}

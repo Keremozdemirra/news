@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-29-0747-1",
+ "batch": "2026-12-29-0747",
+ "n": 1,
+ "created": "2026-12-29T07:48:01+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oil prices rise Tuesday\n\nOil climbed as attacks on ships in the Strait of Hormuz and Gulf tensions kept traders worried about supply.\n\nBoardRead check: Brent crude was $93.05 a barrel on 22 Dec 2026, against $91.80 a month earlier. Source: EIA.\n\nReported by Bangkok Post; CNA.\nFull article and sources: boardread.news/s/2026-12-29-0747-1\n\nSend this on if you trade oil or ship through the Gulf.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+  "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511"
+ ],
+ "headlines": [
+  "Oil prices rise Tuesday"
+ ],
+ "share_for": "if you trade oil or ship through the Gulf",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.121,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Oil climbed as attacks on ships in the Strait of Hormuz and Gulf tensions kept traders worried about supply.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "23b97bca392b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-29T01:44:44+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-29T07:24:00+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Brent crude was $93.05 a barrel on 22 Dec 2026, against $91.80 a month earlier.",
+  "source": "EIA",
+  "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+  "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T07:48:01+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
