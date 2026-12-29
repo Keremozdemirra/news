@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T03:38:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T04:12:12+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T04:47:08+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T22:26:42+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T22:28:39+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "House members force record number of floor votes this Congress",
-   "claim": "C",
-   "text": "House members force record number of floor votes",
-   "why": "drops 'this Congress' qualifier, broadening the record claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T11:52:12+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "House members force record number of floor votes this Congress",
-   "claim": "H",
-   "text": "House members force record number of floor votes this Congress",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T11:52:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
-   "headline": "Nexi says cyber incident hit about 42,000 transactions",
-   "claim": "W",
-   "text": "Nexi's clients receive a figure for how many transactions the breach touched.",
-   "why": "Sources do not say clients received the transaction count.",
-   "verdict": "line dropped",
-   "at": "2026-12-26T12:27:33+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "Rogue Republicans and Democrats force record number of House votes",
-   "claim": "H",
-   "text": "Rogue Republicans and Democrats force record number of House votes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T12:27:33+00:00"
-  },
   {
    "url": "https://www.skysports.com/nba/news/12040/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104",
    "headline": "LeBron James plays against his son Bronny in NBA game on Christmas Day",
@@ -3758,6 +3724,41 @@
    "text": "Seattle Reign sign Michelle Cooper in record NWSL intra-league transfer",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T21:40:07+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
+   "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
+   "claim": "S2",
+   "text": "That decision referred to the evils of letting government control how public information is released.",
+   "why": "source says monopoly over dissemination; copy says control over release",
+   "verdict": "line dropped",
+   "at": "2026-12-29T22:26:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
+   "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
+   "claim": "H",
+   "text": "Citing a 40-year-old appeals ruling, Judge J. Paul Oetken said Trump likely breaks the Constitution by selling firms early access.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T22:26:42+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
+   "headline": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
+   "claim": "C",
+   "text": "Cooper signs with Seattle Reign in NWSL record transfer",
+   "why": "Drops 'intra-league' qualifier from the record claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T22:28:39+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
+   "headline": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
+   "claim": "H",
+   "text": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
+   "why": "Source says intra-league record; headline drops that qualifier",
+   "at": "2026-12-29T22:28:39+00:00"
   }
  ]
 }

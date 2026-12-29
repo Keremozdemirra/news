@@ -1,23 +1,5 @@
 {
  "cache": {
-  "d98430b2fa98a9dd4713": {
-   "ok": false,
-   "why": "Dim photo of a 1946 IMF agreement document in a museum case; archive scene, unclear relevance.",
-   "file": "Articles of Agreement of the International Monetary Fund.jpg",
-   "at": "2026-12-15T09:59:29+00:00"
-  },
-  "63dce76c6b604d3bb902": {
-   "ok": true,
-   "why": "IMF headquarters building in Washington, the institution named in the story",
-   "file": "International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
-   "at": "2026-12-15T09:59:35+00:00"
-  },
-  "0aec7a78eb715ed0f1ce": {
-   "ok": true,
-   "why": "Official European Commission portrait of Wopke Hoekstra, the named commissioner, in suit before EU flag",
-   "file": "Hoekstra EC Portrait 2024.jpg",
-   "at": "2026-12-15T09:59:43+00:00"
-  },
   "193804cddff8eed5ade8": {
    "ok": true,
    "why": "Official portrait of Prime Minister Sanae Takaichi, the named subject, smiling in blue jacket before Japanese flag.",
@@ -8999,6 +8981,24 @@
    "why": "Portrait of a woman at TechCrunch Disrupt 2014; file title names Elizabeth Holmes, the story's subject.",
    "file": "Elizabeth Holmes 2014 (cropped).jpg",
    "at": "2026-12-29T21:39:19+00:00"
+  },
+  "16f8f9a19fbbbf14d9b9": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, captioned as Donald Trump, the story's named subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-29T22:26:52+00:00"
+  },
+  "2ba6cc057f9c9a0dce1a": {
+   "ok": false,
+   "why": "Generic S3 Graphics Chrome graphics card, not an Nvidia product or Megaspeed; a different company's hardware.",
+   "file": "S3 Graphics chrome 530 GT card (3044640155).jpg",
+   "at": "2026-12-29T22:27:17+00:00"
+  },
+  "3fcfd4dc65f36a37b879": {
+   "ok": false,
+   "why": "Vintage Datacolor rackmount graphics unit by Håkan Lans; not Megaspeed, Nvidia, or their products.",
+   "file": "Håkan Lans computer color graphics card Datacolor.jpg",
+   "at": "2026-12-29T22:27:21+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 138,
-   "refused": 84,
+   "calls": 141,
+   "refused": 86,
    "error": 1
   }
  }

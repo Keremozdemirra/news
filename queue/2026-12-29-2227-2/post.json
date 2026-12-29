@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-29-2227-2",
+ "batch": "2026-12-29-2227",
+ "n": 2,
+ "created": "2026-12-29T22:27:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge says Trump's paid Truth Social feed likely violates Constitution\n\nTruth Social, Donald Trump · Politics\n\nCiting a 40-year-old appeals ruling, Judge J. Paul Oetken said Trump likely breaks the Constitution by selling firms early access. Oetken issued the written ruling on Tuesday.\n\nReported by CNA; South China Morning Post; The Guardian.\nFull article and sources: boardread.news/s/2026-12-29-2227-2\n\n#truthsocial #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+ ],
+ "headlines": [
+  "Judge says Trump's paid Truth Social feed likely violates Constitution"
+ ],
+ "cover": "Judge says Trump's paid feed likely breaks Constitution",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "score": 9.967,
+ "figure": "",
+ "company": "Truth Social",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, 47th US president",
+ "image_query": "federal courthouse",
+ "orgs": [
+  "Truth Social"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Citing a 40-year-old appeals ruling, Judge J. Paul Oetken said Trump likely breaks the Constitution by selling firms early access.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Oetken issued the written ruling on Tuesday.",
+ "supported": "7d51b4534c0a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-29T21:50:12+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-29T21:59:52+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-29T22:11:31+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 9,
+    "s": "40",
+    "quote": "… a federal appeals court decision from 40 years ago that referenced the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T22:27:58+00:00",
+ "story": "",
+ "qa": {
+  "key": "2b0af9982282210402ce75fc",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "slop",
+    "frame": "caption",
+    "detail": "stacked hedges \"Judge says Trump's paid Truth Social feed likely violates Co\""
+   }
+  ],
+  "at": "2026-12-29T22:29:33+00:00",
+  "source": "deterministic",
+  "attempts": 1,
+  "dry": false,
+  "final": true
+ }
+}

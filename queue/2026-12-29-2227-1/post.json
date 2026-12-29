@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-29-2227-1",
+ "batch": "2026-12-29-2227",
+ "n": 1,
+ "created": "2026-12-29T22:27:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Megaspeed passed US AI chips to China, New York Times says\n\nMegaspeed · Business\n\nMegaspeed executive Alice Huang built the Singapore company into Nvidia's biggest customer in Southeast Asia, with help from Jensen Huang. The account describes a scene from the 2023 holiday season, when Jensen Huang stirred risotto in a giant cheese wheel.\n\nEarlier on BoardRead: BoardRead's 3rd report on Megaspeed in seven days. On 21 Dec: Singapore appoints inspector to probe Nvidia customer Megaspeed.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-29-2227-1\n\nSend this on if you hold Nvidia or sell AI chips.\n\n#megaspeed #semiconductors #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+  "https://www.techmeme.com/261229/p17#a261229p17"
+ ],
+ "headlines": [
+  "Megaspeed passed US AI chips to China, New York Times says"
+ ],
+ "share_for": "if you hold Nvidia or sell AI chips",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.027,
+ "figure": "",
+ "company": "Megaspeed",
+ "ticker": null,
+ "person": "",
+ "person_role": "Singaporean executive at Megaspeed",
+ "image_query": "graphics card",
+ "orgs": [
+  "Megaspeed",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Megaspeed executive Alice Huang built the Singapore company into Nvidia's biggest customer in Southeast Asia, with help from Jensen Huang.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Internal documents and sources, according to the New York Times, show the executive took an obscure company and made it a conduit for American chips. The account describes a scene from the 2023 holiday season, when Jensen Huang stirred risotto in a giant cheese wheel.",
+ "supported": "84bcc247a892",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "New York Times",
+   "2026-12-29T20:50:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-29T21:30:47+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-21-1005-1/",
+  "ref": "2026-12-21-1005-1",
+  "text": "BoardRead's 3rd report on Megaspeed in seven days. On 21 Dec: Singapore appoints inspector to probe Nvidia customer Megaspeed."
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T22:27:43+00:00",
+ "story": ""
+}

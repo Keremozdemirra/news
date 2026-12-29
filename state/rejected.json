@@ -230,9 +230,9 @@
   "why": "same event as story 8"
  },
  "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html": {
-  "at": "2026-12-29T16:19:05+00:00",
+  "at": "2026-12-29T22:27:24+00:00",
   "n": 3,
-  "why": "repeats recent headline R64"
+  "why": "repeats recent headline R75"
  },
  "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html": {
   "at": "2026-12-29T16:19:05+00:00",
@@ -358,5 +358,20 @@
   "at": "2026-12-29T21:40:07+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/commentary/bangladesh-sheikh-hasina-return-india-gamble-6741091": {
+  "at": "2026-12-29T22:27:24+00:00",
+  "n": 2,
+  "why": "repeats recent headline R40"
+ },
+ "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution": {
+  "at": "2026-12-29T22:27:24+00:00",
+  "n": 1,
+  "why": "repeats recent headline R60"
+ },
+ "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live": {
+  "at": "2026-12-29T22:28:47+00:00",
+  "n": 2,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }
