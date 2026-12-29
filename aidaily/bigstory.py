@@ -1,7 +1,8 @@
 """A story of the day's size reaches every channel. 28 Dec 2026: the US strike on Cuba (10.9, four newsrooms in eight minutes) went to the
 website only: no Instagram slot had begun at 07:43, the picture search found nothing, and a card without a photo is sent nowhere.
 
-"Big" is read from what a post already carries: its score and how many newsrooms had it within a short time (desk.json big_story).
+"Big" is read from what a post already carries: its score and how many newsrooms had it within a short time, or the checker's
+weight and how many newsrooms have it at all (desk.json big_story).
 A big story has a place kept for it (at most per_day of them in 24 hours) past the desk's own slots and daily counts. Meta's limit,
 the spacing between sends, blocks, fact checks, the QA gate and the licence rules hold as for any story."""
 import re
@@ -32,13 +33,33 @@ def newsrooms_within(coverage, minutes):
 
 
 def is_big(post):
+    """Two ways in, each only for stories written since its own start, so neither rule reaches back. By score: "score" and
+    "sources" newsrooms within "minutes" of one another. By weight: the checker's "weight" (copy.CHECK_PROMPT) and
+    "newsrooms" newsrooms on record, however far apart, for a story the score undercounts (Finland, 28 Dec 2026: 8.0,
+    a Russian missile over a NATO country, its second newsroom two hours after the first)."""
     c = _cfg()
-    if not c or post.get("kind") or (post.get("score") or 0) < c["score"]:
+    if not c or post.get("kind"):
         return False
-    # "from": the rule never reaches back to stories written before it was in force
-    if (post.get("created") or "9") < c.get("from", ""):
+    born = post.get("created") or "9"
+    if ((post.get("score") or 0) >= c["score"] and born >= c.get("from", "")
+            and newsrooms_within(post.get("coverage"), c["minutes"]) >= c["sources"]):
+        return True
+    return _big_by_weight(post, born, c)
+
+
+def _big_by_weight(post, born, c):
+    weight = post.get("weight")
+    if not c.get("weight") or type(weight) is not int or weight < c["weight"] or born < c.get("weight_from", ""):
         return False
-    return newsrooms_within(post.get("coverage"), c["minutes"]) >= c["sources"]
+    if post.get("topic") in _desk().NO_SOCIAL_TOPICS:   # it could not go out, so it takes no place from one that can
+        return False
+    from . import outlets
+    return len(outlets.newsrooms(post)) >= c["newsrooms"]
+
+
+def meets(post, floor):
+    """A platform's score floor, which a big story inside the reserve passes whatever its score."""
+    return (post.get("score") or 0) >= floor or has_place(post)
 
 
 def has_place(post):
