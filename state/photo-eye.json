@@ -1,41 +1,5 @@
 {
  "cache": {
-  "6356354456d094de0b4d": {
-   "ok": true,
-   "why": "Smiling man in suit and blue tie, titled as Trump, who is named in the story.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
-   "at": "2026-12-14T16:17:43+00:00"
-  },
-  "91f05148a8b608bd632c": {
-   "ok": true,
-   "why": "Per the file title, Donald Trump in the Oval Office; the story names him as lobbying target.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
-   "at": "2026-12-14T16:17:55+00:00"
-  },
-  "dc225e7459e31062400d": {
-   "ok": true,
-   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and name on the facade.",
-   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
-   "at": "2026-12-14T17:21:12+00:00"
-  },
-  "2434fe91bfdc8a714980": {
-   "ok": false,
-   "why": "Star trails with Starlink satellite streaks, a different company from Rassvet or the EU sanctions.",
-   "file": "Starlink Satellites Overhead.jpg",
-   "at": "2026-12-14T17:21:23+00:00"
-  },
-  "7ea339f29ed2537cb3cf": {
-   "ok": false,
-   "why": "Astronomical image of Starlink satellite trails, a different company from Rassvet; hard to read.",
-   "file": "Starlink Satellites Imaged from CTIO.jpg",
-   "at": "2026-12-14T17:21:27+00:00"
-  },
-  "fba6388f04c1cdcb1f7a": {
-   "ok": false,
-   "why": "Dark night sky with star and satellite trails and a tree; Starlink, not Rassvet or the EU.",
-   "file": "Tiangong space station and Starlink satellites over M.B Gonnet - BugWarp.jpg",
-   "at": "2026-12-14T17:21:30+00:00"
-  },
   "6967eb1d748574f53f13": {
    "ok": true,
    "why": "The European Central Bank's own skyscraper in Frankfurt, seen from below, clearly framed.",
@@ -8999,6 +8963,42 @@
    "why": "Generic Singapore skyline with towers and construction cranes; not Endowus's own building or identifiable to the story.",
    "file": "Skyline of the Central Business District, Singapore, featuring Asia Square - 20131121.jpg",
    "at": "2026-12-29T04:15:40+00:00"
+  },
+  "552e969b93ed642d41c3": {
+   "ok": false,
+   "why": "Close-up of a sandwich with lettuce; unrelated to franchisee associations or regulation policy.",
+   "file": "Korean convenience store sandwiches (3).jpg",
+   "at": "2026-12-29T04:45:09+00:00"
+  },
+  "fb3023a27a78f9807dcc": {
+   "ok": false,
+   "why": "A sandwich on a plate; unrelated to franchisee associations or the policy story.",
+   "file": "Korean convenience store sandwiches.jpg",
+   "at": "2026-12-29T04:45:12+00:00"
+  },
+  "4180bc5f6dd4404c6d01": {
+   "ok": false,
+   "why": "Close-up of a sandwich with lettuce; unrelated to franchisee associations or regulation policy.",
+   "file": "Korean convenience store sandwiches (4).jpg",
+   "at": "2026-12-29T04:45:16+00:00"
+  },
+  "b00d776c2192491ae421": {
+   "ok": false,
+   "why": "Generic Hong Kong harbourfront skyline with IFC tower; not Alkaidsemi, the exchange, or Kunlun.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-29T04:45:36+00:00"
+  },
+  "de264de60db06c14380c": {
+   "ok": true,
+   "why": "Sanford Stadium, Georgia's home football ground, wide view of field and stands, with signage visible",
+   "file": "Sanford Stadium south view.jpg",
+   "at": "2026-12-29T04:47:26+00:00"
+  },
+  "bde4ed7a710dc99525f3": {
+   "ok": true,
+   "why": "Smiling gray-haired man in suit and red tie, a close portrait of Díaz-Canel per file title",
+   "file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+   "at": "2026-12-29T04:47:31+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 24,
-   "refused": 18,
+   "calls": 30,
+   "refused": 22,
    "error": 0
   }
  }

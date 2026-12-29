@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T08:52:13+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T09:31:29+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,54 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T04:44:45+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
-   "claim": "W",
-   "text": "Charities backed by the HKEX foundation receive more money while Hong Kong's listing market stays busy.",
-   "why": "'stays busy' projects continuation; sources only describe 2026",
-   "verdict": "line dropped",
-   "at": "2026-12-25T05:52:42+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
-   "claim": "C",
-   "text": "HKEX charity foundation raises 64% more on IPO boom",
-   "why": "drops nine-month period the 64% figure covers",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T05:52:42+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in nine months on IPO boom",
-   "claim": "H",
-   "text": "The exchange operator's foundation took in HK$188.5 million from January to September, as a surge in new listings fed its fundraising.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T05:52:42+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
-   "headline": "EQT-backed Straive files for an IPO in India",
-   "claim": "H",
-   "text": "The AI services firm, which is backed by EQT, has filed for a stock market listing in India.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T05:52:42+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612240409.html",
-   "headline": "Uganda's Christmas shopping costs rise on food, fuel and transport prices",
-   "claim": "W",
-   "text": "Ugandan households have less room in their budgets for holiday spending.",
-   "why": "Sources say budgets are pressured, not that holiday spending room shrinks",
-   "verdict": "line dropped",
-   "at": "2026-12-25T06:27:21+00:00"
-  },
   {
    "url": "https://allafrica.com/stories/202612240409.html",
    "headline": "Uganda's Christmas shopping costs rise on food, fuel and transport prices",
@@ -3755,6 +3710,51 @@
    "text": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T04:14:11+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+   "headline": "Alkaidsemi opens at HK$52.80 in Hong Kong, double its offer price",
+   "claim": "S1",
+   "text": "Kunlun New Energy, a supplier of electrolyte for lithium-ion batteries, rose as high as HK$9.50 early on and then gave up its gains.",
+   "why": "source says 'briefly' climbed; 'early on' is added timing",
+   "verdict": "line dropped",
+   "at": "2026-12-29T04:44:45+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10982978",
+   "headline": "South Korea sets registration criteria for franchisee associations",
+   "claim": "H",
+   "text": "The Cabinet approved the criteria Tuesday because old rules left unclear which groups could represent franchisees in talks with brands.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T04:44:45+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+   "headline": "Alkaidsemi opens at HK$52.80 in Hong Kong, double its offer price",
+   "claim": "H",
+   "text": "Alkaidsemi doubled its offer price on debut, while battery electrolyte supplier Kunlun New Energy hit HK$9.50 before giving back gains.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T04:44:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+   "headline": "FCA warns UK consumers off giving AI agents bank logins",
+   "claim": "H",
+   "text": "The FCA urged consumers to keep bank logins from AI agents and warned tech firms of action if the agents offer financial services.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T04:44:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended",
+   "headline": "Iran ties any talks with the US to lifting sanctions and the blockade",
+   "claim": "H",
+   "text": "Spokesperson Esmaeil Baghaei said Monday Tehran won't negotiate until both end, after Washington offered direct talks covering neither.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T04:44:45+00:00"
   }
  ]
 }

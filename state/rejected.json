@@ -393,5 +393,20 @@
   "at": "2026-12-29T04:15:45+00:00",
   "n": 3,
   "why": "repeats recent headline R22"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video": {
+  "at": "2026-12-29T04:46:21+00:00",
+  "n": 2,
+  "why": "repeats recent headline R28"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/": {
+  "at": "2026-12-29T04:46:21+00:00",
+  "n": 2,
+  "why": "repeats recent headline R28"
+ },
+ "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences": {
+  "at": "2026-12-29T04:46:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
