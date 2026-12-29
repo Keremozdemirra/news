@@ -4553,6 +4553,7 @@ def queue(day_dir, batch=None, render=True):
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "second_pass": s.get("second_pass", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
                 **({"consequence": s["so_what"]} if s.get("so_what") else {}),
                 **({"so_what_pass": s["so_what_pass"]} if s.get("so_what_pass") else {}),
+                **({"weight": s["weight"]} if "weight" in s else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 "contribution": s.get("contribution"),
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),

@@ -70,10 +70,18 @@ SOFT = re.compile(r"\b(reshares?|celebrat\w+|viral|origin story|anniversar\w+|pa
 HARD = re.compile(r"\b(tariffs?|rates?|inflation|GDP|bans?|halts?|strikes?|sanctions?|breach|hack\w*|job cuts|layoffs?|capsiz\w+|crash\w*|probe|investigat\w+|court|ruling|bankrupt\w*|collapse|default|acquir\w+|acquisition|merger|shortage|recession|deficit|ceasefire|war|suspends?)\b", re.I)
 
 
+def weight_points(p):
+    """How much the story matters beyond its counts: the checker's 0 to 10 (copy.CHECK_PROMPT), 3 being neutral, never more
+    than three points either way, so it cannot lift one newsroom over four that the checker did not also mark down. A post
+    without it, or with anything else there, neither gains nor loses."""
+    w = p.get("weight")
+    return max(-3.0, min(3.0, 1.5 * (w - 3))) if type(w) is int and 0 <= w <= 10 else 0.0
+
+
 def front_score(p):
     text = f'{p["headlines"][0]} {p.get("dek", "")}'
     return (TOPIC_WEIGHT.get(S.topic(p), 1.5) * 2 + min(S.coverage(p), 5) * 1.2 + 0.15 * p.get("score", 0)
-            + (2 if HARD.search(p["headlines"][0]) else 0) - (8 if SOFT.search(text) else 0))
+            + (2 if HARD.search(p["headlines"][0]) else 0) - (8 if SOFT.search(text) else 0) + weight_points(p))
 
 
 # The three places at the top ask for more than points: two newsrooms, or one that breaks news on its own, or an act that
