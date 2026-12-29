@@ -75,14 +75,14 @@ class FacebookCorrections(unittest.TestCase):
         spain = dict(SPAIN, status="published", platforms={"facebook": {"id": "123_456"}, "telegram": {"id": "58"}})
         self.assertIn("facebook", cp.drafts_text(spain, {}))
         sent = []
-        fb = mock.Mock(message=lambda pid: "", edit=lambda pid, text: sent.append((pid, text)))
-        self.assertEqual(cp._facebook(fb, spain, ["Corrected on 30 November 2026: x"]), {"id": "123_456", "mode": "edit"})
-        self.assertEqual(sent[0][0], "123_456")
+        fb = mock.Mock(message=lambda pid: "Words.", edit=lambda pid, text: sent.append((pid, text)))
+        self.assertEqual(cp._facebook(fb, spain, cp.reply_text(spain)), {"id": "123_456", "mode": "edit"})
+        self.assertEqual(sent, [("123_456", "Words.\n" + cp.reply_text(spain))])
 
     def test_removed_or_absent_facebook_copy_is_skipped(self):
         fb = mock.Mock()
-        self.assertIsNone(cp._facebook(fb, post(platforms={"facebook": {"id": "1", "removed": "x"}}), []))
-        self.assertIsNone(cp._facebook(fb, post(platforms={}), []))
+        self.assertIsNone(cp._facebook(fb, post(platforms={"facebook": {"id": "1", "removed": "x"}}), "T"))
+        self.assertIsNone(cp._facebook(fb, post(platforms={}), "T"))
         fb.edit.assert_not_called()
 
     def test_edit_writes_to_the_post_itself_and_checks_the_answer(self):

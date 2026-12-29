@@ -128,10 +128,7 @@ class Push(unittest.TestCase):
         self.assertEqual(self.fakes["instagram"].calls[0], ("POST", "179/comments", {"message": want}))
         pid, edited = self.fakes["facebook"].sent[0]
         self.assertEqual(pid, "page_77")
-        self.assertTrue(edited.startswith(POST["headlines"][0]))
-        self.assertIn("Sources: https://old.example/\nPhoto: someone, CC BY 4.0.\n", edited)  # the credit of the picture stays
-        self.assertTrue(edited.split("\n")[-1].startswith("Corrected on "))
-        self.assertIn(" ".join(FIX["wrong"].split()), edited.split("\n")[-1])
+        self.assertEqual(edited, "Old words.\n\nSources: https://old.example/\nPhoto: someone, CC BY 4.0.\n" + want)
         # the correction's own wording (free text) reaches no channel
         sent = json.dumps([rec, self.fakes["threads"].sent, self.fakes["facebook"].sent, self.fakes["telegram"].calls, self.fakes["instagram"].calls])
         self.assertNotIn("4.4 percent", sent)
@@ -300,11 +297,37 @@ class FacebookEdit(unittest.TestCase):
         out, slot = self.facebook(Facebook(), error="facebook POST comments: HTTP 403: x", tries=cp.MAX_TRIES)
         self.assertEqual((out, slot["mode"]), (["sent"], "edit"))
 
-    def test_an_edit_already_there_is_not_made_twice(self):
-        line = cp.notes(POST, [FIX])[0]
-        fake = Facebook(message=f"Words.\n\nSources: x\n{line}")
+    def test_a_line_already_there_is_not_added_twice(self):
+        fake = Facebook(message="Words.\n" + cp.reply_text(POST))
         out, slot = self.facebook(fake)
         self.assertEqual((out, fake.sent, slot["found"]), (["sent"], [], True))
+
+    def test_nothing_but_the_template_is_ever_written_into_a_post(self):
+        fake = Facebook()
+        with self.assertRaisesRegex(ValueError, "not the fixed correction template"):
+            cp._facebook(fake, POST, "Corrected: the number was wrong")
+        # a draft in the state file with other words for Facebook is never released
+        state = json.loads(self.state.read_text())
+        state["drafts"] = {cp.key(FIX): {"channels": {"facebook": "Other words"}, "text": cp._fingerprint(FIX), "post": POST["id"]}}
+        self.state.write_text(json.dumps(state))
+        with mock.patch.object(cp, "drafts_text", return_value={"facebook": "Other words"}), mock.patch("builtins.print"):
+            self.go(dict(self.fakes, facebook=fake))
+        self.assertEqual(fake.sent, [])
+        # one that reached another channel before skips the gate: the sender itself still refuses other words
+        post = json.loads(self.post_path.read_text())
+        post["corrections"] = {cp.key(FIX): {"bluesky": {"id": "x", "at": "2026-12-01T00:00:00+00:00"}}}
+        self.post_path.write_text(json.dumps(post))
+        with mock.patch("builtins.print"):
+            out = self.go(dict(self.fakes, facebook=fake))
+        self.assertIn("refused", [o for _, c, o in out if c == "facebook"][0])
+        self.assertEqual(fake.sent, [])
+
+    def test_an_unreadable_or_empty_text_is_not_edited(self):
+        for fake in (Facebook(message=""), Facebook(message="  \n")):
+            self.setUp()
+            out, slot = self.facebook(fake)
+            self.assertEqual(fake.sent, [])
+            self.assertTrue(out[0].startswith("failed"), out)
 
 
 if __name__ == "__main__":
