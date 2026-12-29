@@ -2,5 +2,9 @@
  "2026-12-28-0743-1": {
   "at": "2026-12-28T19:17:46+00:00",
   "why": "text_on_face: The headline 'Trump says US launched precision strike...' starts just below the eyes and runs over the nose, mouth and chin area of the close-up face."
+ },
+ "2026-12-29-1327-1": {
+  "at": "2026-12-29T13:37:06+00:00",
+  "why": "old_design: The headline sits in a solid white rectangle with the photo visible at its left and right edges, which is the rejected boxed-plate look, and there is no 'boardread.' mark at the top left.;"
  }
 }

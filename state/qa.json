@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 0,
+   "calls": 1,
    "pass": 0,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0,
-   "seconds": 0.0,
+   "cost_usd": 0.0267,
+   "seconds": 6.1,
    "dry": 0
   }
  },
@@ -4179,6 +4179,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0297,
    "seconds": 8.2
+  },
+  "8e6332b36803aaf2f1cc7f20": {
+   "key": "8e6332b36803aaf2f1cc7f20",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "short frame2",
+     "detail": "The headline sits in a solid white rectangle with the photo visible at its left and right edges, which is the rejected boxed-plate look, and there is no 'boardread.' mark at the top left."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame5",
+     "detail": "The same solid white boxed plate holds the text with the photo visible at its sides, and there is no 'boardread.' mark at the top left."
+    }
+   ],
+   "at": "2026-12-29T13:36:59+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0267,
+   "seconds": 6.1
   }
  }
 }

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d75a441c9d0381a63d3c": {
-   "ok": false,
-   "why": "A semi-truck and trailer in a snowy lot dominate; Crisler Arena is only background, not the stadium.",
-   "file": "Michigan Stadium and Chrysler Arena, Ann Arbor, MI, January 6, 2014.JPG",
-   "at": "2026-12-14T21:47:43+00:00"
-  },
   "890db5ecac5685db3c24": {
    "ok": true,
    "why": "Michigan Stadium entry sculpture with block M logo, the named place in the story",
@@ -8999,6 +8993,12 @@
    "why": "Portrait of a blonde woman in white blazer at a podium, filed as Giorgia Meloni, the story's subject.",
    "file": "Giorgia Meloni 2022 (cropped).jpg",
    "at": "2026-12-29T13:26:39+00:00"
+  },
+  "60635800be0d5c217fc0": {
+   "ok": true,
+   "why": "Large PlayStation-branded sign over crowded trade show booth, the company's own signage.",
+   "file": "2013 E3 - Sony Playstation Booth Exterior (9096902861).jpg",
+   "at": "2026-12-29T13:34:11+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 84,
+   "calls": 85,
    "refused": 58,
    "error": 1
   }
