@@ -49,7 +49,10 @@
      "at": "2026-12-29T23:41:22+00:00"
     },
     "bluesky": {
-     "attempted": "2026-12-29T23:41:24+00:00"
+     "attempted": "2026-12-29T23:41:24+00:00",
+     "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5tteh6bfl23",
+     "url": "https://bsky.app/profile/boardread.news/post/3n5tteh6bfl23",
+     "at": "2026-12-29T23:41:38+00:00"
     }
    }
   }
