@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T04:47:08+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T05:22:06+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T05:22:27+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,50 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T22:58:53+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T23:01:19+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/nba/news/12040/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104",
-   "headline": "LeBron James plays against his son Bronny in NBA game on Christmas Day",
-   "claim": "H",
-   "text": "LeBron James plays against his son Bronny in NBA game on Christmas Day",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T12:29:37+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "Lawmakers force a record number of House floor votes",
-   "claim": "H",
-   "text": "Lawmakers force a record number of House floor votes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T13:06:57+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "headline": "Warren Buffett's estate now owns Berkshire shares with nearly 30% of votes",
-   "claim": "H",
-   "text": "Warren Buffett's estate now owns Berkshire shares with nearly 30% of votes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T14:17:57+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives says tourists can celebrate Christmas and New Year as usual",
-   "claim": "H",
-   "text": "Maldives says tourists can celebrate Christmas and New Year as usual",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T14:17:57+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
-   "headline": "Jafer Chohan goes to hospital",
-   "claim": "C",
-   "text": "Jafer Chohan goes to hospital after Sixers collision",
-   "why": "Adds 'after Sixers collision', which the headline does not say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T14:19:10+00:00"
-  },
   {
    "url": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
    "headline": "Jafer Chohan goes to hospital",
@@ -3759,6 +3718,50 @@
    "text": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
    "why": "Source says intra-league record; headline drops that qualifier",
    "at": "2026-12-29T22:28:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "headline": "Democrats plan a vote next week to halt US military action in Cuba",
+   "claim": "S1",
+   "text": "The Iran measure would end the war with that country, and the party had already planned to push it through.",
+   "why": "source gives measure's aim, copy says it would end the war",
+   "verdict": "line dropped",
+   "at": "2026-12-29T22:58:53+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "headline": "MSF suspends operations at two South Sudan clinics",
+   "claim": "H",
+   "text": "MSF staff faced armed threats and harassment, and fear of renewed fighting is pushing residents and medical workers to flee.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T22:58:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "headline": "Democrats plan a vote next week to halt US military action in Cuba",
+   "claim": "H",
+   "text": "The Cuba resolution joins a separate push to end the war with Iran that the party had already planned.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T22:58:53+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+   "headline": "Meta AI chief calls humans stupid in leaked comments",
+   "claim": "H",
+   "text": "Meta AI chief calls humans stupid in leaked comments",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T22:58:53+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+   "headline": "Marmoush scores as Tottenham draw 1-1 with Brighton",
+   "claim": "H",
+   "text": "Marmoush answered criticism from his manager Roberto De Zerbi with a goal, then missed a sitter later in the 1-1 draw with Brighton.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T23:01:19+00:00"
   }
  ]
 }

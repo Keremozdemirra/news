@@ -6210,6 +6210,83 @@
 "File:S3 Graphics chrome 530 GT card (3044640155).jpg",
 "File:Asus C501PS Nvidia Geforce 7600 graphics card 2.JPG"
 ]
+],
+"50 field hospital filetype:bitmap": [
+"2026-12-29",
+[
+"File:Slovenian field hospital Role-2.jpg",
+"File:Field hospital at Tbilisi 1878.jpg",
+"File:Canberra Coronavirus Field Hospital June 2020.jpg",
+"File:211th (Wessex) Field Hospital Banner.png",
+"File:Östra Sjukhuset COVID-19 Fältsjukhus.jpg",
+"File:2nd Field Ambulance at work inside a makeshift hospital in France (21301477462).jpg",
+"File:Loon 3 earthquake.JPG",
+"File:RoLE 2 Field hospital in Italian Army.jpg",
+"File:A-nurse-checking-on-the-patients-in-a-hospital-ward-during-WWI-142342046353.jpg",
+"File:RoLE 2 Field hospital in Italian Army (2).jpg",
+"File:A-Swedish-Red-Cross-facility-on-the-second-Italo-Ethiopian-War-391759100238.jpg",
+"File:King at the front- the King meets a hospital matron.jpg",
+"File:Slovenian field hospital Role-2 2009.jpg",
+"File:RoLE 2 Field hospital in Italian Army - Surgical module.png",
+"File:Swedish Red Cross Field Hospital Korea 1950 AMA.0010239.jpg",
+"File:Field hospital operating room.jpg",
+"File:Field hospital of Nanking.jpg",
+"File:202 Field Hospital, Cobridge.jpg",
+"File:Cmax Medical Unit Field Hospital.png",
+"File:3rd Field Hospital chapel.jpg",
+"File:Modern field mobile hospital of the Russian army.jpg",
+"File:Army's self-contained and transportable medical field hospital (MUST).png",
+"File:Field hospital at Græsted Veterantræf 2013.JPG",
+"File:United Nations field hospital in Mogadishu (1993).JPEG",
+"File:3rd Field Hospital aerial view.jpg",
+"File:3rd Field Hospital nurses examine blueprints of a new hospital building.jpg",
+"File:3rd Field Hospital, May 1970.jpg",
+"File:Wedding at 3rd Field Hospital chapel.jpg",
+"File:Yermakov. \"Field hospital at Tsikhisdziri\", 1877-1878.JPG",
+"File:Israeli military field hospital in Kurdistan. II.jpg",
+"File:Field hospital in Mosul, Northern Iraq, Western Asia. 06 November, 2016.jpg",
+"File:Israeli military field hospital in Kurdistan. I.jpg",
+"File:Infectious Diseases Hospital, Rajshahi 18.jpg",
+"File:3rd Field Hospital ambulance zone.jpg",
+"File:3rd Field Hospital main entrance.jpg",
+"File:Fence of the 3rd Field Hospital, Saigon.jpg",
+"File:3rd Field Hospital, Saigon aerial view.jpg",
+"File:2 officers at a field hospital site during the Boer War Wellcome L0035093.jpg",
+"File:Field hospital after the Great Kagi earthquake 1906.jpg",
+"File:Wedding in the 3rd Field Hospital chapel.jpg",
+"File:Field hospital at Greovatz (TILN 1876-10-07).jpg",
+"File:Saint Elizabeth's Hospital -- Houston.jpg",
+"File:American Army field hospital inside ruins of church. France. 1918 LCCN2006679083.jpg",
+"File:Field Hospital, Sarawak General Hospital.jpg",
+"File:Inside the field hospital.jpg",
+"File:Exercise Timberline (52907623527).jpg",
+"File:3rd Field Hospital and Tan Son Nhut intersection.jpg",
+"File:Nurses of the 3rd Field Hospital leave the hospital area to make an excursion to Saigon.jpg",
+"File:Newlyweds leave the 3rd Field Hospital chapel.jpg",
+"File:Attendees at wedding at the 3rd Field Hospital chapel.jpg"
+]
+],
+"50 intitle:\"omar marmoush\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Omar Marmoush Argentina v Egypt 7 July 2026-102.jpg",
+"File:Omar Marmoush in 2023.jpg",
+"File:Omar Marmoush Argentina v Egypt 7 July 2026-018.jpg",
+"File:Manchester City 2025 06 26 Juventus (Omar Marmoush).jpg"
+]
+],
+"50 intitle:\"geronimo rulli\" filetype:bitmap": [
+"2026-12-29",
+[
+"File:Gerónimo Rulli - Estudiantes de La Plata - Fecha 12 Torneo Final 2014.jpg",
+"File:Gerónimo Rulli - Rio 2016.jpg",
+"File:GAE - Ajax - 52787523707 (Gerónimo Rulli).jpg",
+"File:Geronimo Rulli Argentina v Egypt 7 July 2026-051.jpg",
+"File:Geronimo Rulli Argentina v Spain 19 July 2026-267 (cropped).jpg",
+"File:Geronimo Rulli Argentina v Spain 19 July 2026-267.jpg",
+"File:Geronimo Rulli Argentina v Spain 19 July 2026-055.jpg",
+"File:Gerónimo Rulli - Estudiantes de La Plata - Fecha 8 Torneo Final 2014.jpg"
+]
 ]
 },
 "found": {
@@ -6491,13 +6568,6 @@
 "person mike waltz american diplomat us ambassador to the united nations": [
 "Official portrait of Mike Waltz as the U.S. ambassador to the United Nations (cropped).jpg"
 ],
-"thing hill dickinson stadium venue": [
-"Building outside Hill Dickinson Stadium.jpg",
-"Hill Dickinson Stadium (south face).jpg"
-],
-"thing national people s congress venue": [
-"Great Hall of the People (9862827444).jpg"
-],
 "thing united nations security council venue": [
 "UN Security Council Nov 16 2023.jpg"
 ],
@@ -6516,6 +6586,29 @@
 "thing sofi stadium venue": [
 "SoFi Stadium (51133794105).jpg",
 "Aerial view of SoFi Stadium (July 2022).jpg"
+],
+"thing field hospital object": [
+"Slovenian field hospital Role-2 2009.jpg",
+"Field hospital of Nanking.jpg",
+"Field hospital operating room.jpg"
+],
+"thing united states capitol venue": [
+"Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+"Flickr - USCapitol - Capitol Dome (1).jpg",
+"The dome of the United States Capitol building.jpg"
+],
+"thing tottenham hotspur stadium venue": [
+"Home dressing room at Tottenham Hotspur Stadium.jpg",
+"Outside Tottenham Hotspur Stadium (49063367003).jpg",
+"Outside Tottenham Hotspur Stadium (49063367098).jpg",
+"Outside Tottenham Hotspur Stadium (49063880886).jpg"
+],
+"thing hill dickinson stadium venue": [
+"Building outside Hill Dickinson Stadium.jpg",
+"Hill Dickinson Stadium (south face).jpg"
+],
+"thing national people s congress venue": [
+"Great Hall of the People (9862827444).jpg"
 ]
 },
 "tries": {
@@ -6536,10 +6629,6 @@
 "2026-12-29T08:55:08+00:00"
 ],
 "2026-12-28-1058-1": [
-4,
-"2026-12-29T09:30:24+00:00"
-],
-"2026-12-26-2252-1": [
 4,
 "2026-12-29T09:30:24+00:00"
 ],
@@ -6660,8 +6749,8 @@
 "2026-12-29T22:28:49+00:00"
 ],
 "2026-12-29-0553-1": [
-3,
-"2026-12-29T12:52:58+00:00"
+4,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-29-0703-1": [
 4,
@@ -6744,20 +6833,20 @@
 "2026-12-29T21:07:16+00:00"
 ],
 "2026-12-29-1743-1": [
-2,
-"2026-12-29T19:17:51+00:00"
+3,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-29-1801-1": [
 3,
 "2026-12-29T22:28:49+00:00"
 ],
 "2026-12-29-1827-1": [
-2,
-"2026-12-29T19:51:59+00:00"
+3,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-28-0633-1": [
-2,
-"2026-12-29T19:51:59+00:00"
+3,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-29-1002-3": [
 2,
@@ -6776,12 +6865,12 @@
 "2026-12-29T21:40:10+00:00"
 ],
 "2026-12-28-1024-2": [
-1,
-"2026-12-29T20:25:49+00:00"
+2,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-29-1411-1": [
-1,
-"2026-12-29T20:25:49+00:00"
+2,
+"2026-12-29T23:03:09+00:00"
 ],
 "2026-12-28-1244-1": [
 1,

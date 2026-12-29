@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-29-2302-1",
+ "batch": "2026-12-29-2302",
+ "n": 1,
+ "created": "2026-12-29T23:02:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Outside_Tottenham_Hotspur_Stadium_%2849063880886%29.jpg",
+    "title": "Outside Tottenham Hotspur Stadium (49063880886)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marmoush scores as Tottenham draw 1-1 with Brighton\n\nTottenham, Omar Marmoush · Sport\n\nMarmoush answered criticism from his manager Roberto De Zerbi with a goal, then missed a sitter later in the 1-1 draw with Brighton. Marmoush returned to the Spurs side and scored in north London.\n\nReported by BBC Sport; Sky Sports; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-29-2302-1\n\nSend this on if you follow Tottenham or Brighton.\n\n#tottenham #marmoush #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+  "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/"
+ ],
+ "headlines": [
+  "Marmoush scores as Tottenham draw 1-1 with Brighton"
+ ],
+ "share_for": "if you follow Tottenham or Brighton",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+ "score": 8.093,
+ "figure": "1-1",
+ "company": "Tottenham",
+ "ticker": null,
+ "person": "Omar Marmoush",
+ "person_role": "Egyptian forward, Tottenham Hotspur",
+ "image_query": "Tottenham Hotspur Stadium",
+ "orgs": [],
+ "venue": "Tottenham Hotspur Stadium",
+ "logo_names": [],
+ "dek": "Marmoush answered criticism from his manager Roberto De Zerbi with a goal, then missed a sitter later in the 1-1 draw with Brighton.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Marmoush returned to the Spurs side and scored in north London.",
+ "supported": "2aada974a521",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-29T21:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-29T22:29:05+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+  "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Outside_Tottenham_Hotspur_Stadium_%2849063880886%29.jpg",
+  "title": "Outside Tottenham Hotspur Stadium (49063880886)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T23:02:52+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

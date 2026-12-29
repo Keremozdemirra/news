@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-29-2302-2",
+ "batch": "2026-12-29-2302",
+ "n": 2,
+ "created": "2026-12-29T23:03:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Hill Dickinson Stadium (south face).jpg",
+   "credit": "Photo: Dgp4004, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dgp4004",
+    "licence": "CC0",
+    "file": "Hill Dickinson Stadium (south face).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_%28south_face%29.jpg",
+    "title": "Hill Dickinson Stadium (south face)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester City draw 0-0 at Everton with Rulli in goal\n\nManchester City, Geronimo Rulli · Sport\n\nManchester City goalkeeper Geronimo Rulli earned a 0-0 draw at Everton after replacing fellow goalkeeper Gianluigi Donnarumma. Donnarumma was dropped for Tuesday's Premier League match following a string of mistakes.\n\nEarlier on BoardRead: BoardRead's 6th report on Manchester City in seven days. On 26 Dec: Doku's curling goal gives Man City a 2-1 win over Newcastle.\n\nReported by Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-29-2302-2\n\nSend this on if you follow Manchester City or Everton.\n\n#manchestercity #rulli #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+ ],
+ "headlines": [
+  "Manchester City draw 0-0 at Everton with Rulli in goal"
+ ],
+ "share_for": "if you follow Manchester City or Everton",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Hill Dickinson Stadium (south face).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Hill Dickinson Stadium (south face).jpg",
+ "score": 8.055,
+ "figure": "0-0",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Geronimo Rulli",
+ "person_role": "Argentine goalkeeper, Manchester City",
+ "image_query": "Hill Dickinson Stadium",
+ "orgs": [],
+ "venue": "Hill Dickinson Stadium",
+ "logo_names": [],
+ "dek": "Manchester City goalkeeper Geronimo Rulli earned a 0-0 draw at Everton after replacing fellow goalkeeper Gianluigi Donnarumma.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Donnarumma was dropped for Tuesday's Premier League match following a string of mistakes. Sky Sports said Everton were the better team against a lacklustre Manchester City side.",
+ "supported": "1a895fd31ff9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-29T20:00:14+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-29T22:15:00+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-26-2331-1/",
+  "ref": "2026-12-26-2331-1",
+  "text": "BoardRead's 6th report on Manchester City in seven days. On 26 Dec: Doku's curling goal gives Man City a 2-1 win over Newcastle."
+ },
+ "source_urls": [
+  "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Dgp4004, CC0, via Wikimedia Commons",
+ "credit_file": "Hill Dickinson Stadium (south face).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dgp4004",
+  "licence": "CC0",
+  "file": "Hill Dickinson Stadium (south face).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_%28south_face%29.jpg",
+  "title": "Hill Dickinson Stadium (south face)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T23:03:09+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

@@ -1,59 +1,5 @@
 {
  "cache": {
-  "193804cddff8eed5ade8": {
-   "ok": true,
-   "why": "Official portrait of Prime Minister Sanae Takaichi, the named subject, smiling in blue jacket before Japanese flag.",
-   "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
-   "at": "2026-12-15T10:00:11+00:00"
-  },
-  "6c23928a74e7482215a8": {
-   "ok": false,
-   "why": "Headphones on a 'Reserved Press' sheet: a detail with no visible link to Hoekstra or the story.",
-   "file": "Headphones used for simultaneous interpretation in the European Parliament.jpg",
-   "at": "2026-12-15T10:01:19+00:00"
-  },
-  "3ac468969f857c83987b": {
-   "ok": true,
-   "why": "Wall plaque reading 'European Parliament' in many languages, with EU emblem: the institution's own signage.",
-   "file": "European Parliament languages.jpg",
-   "at": "2026-12-15T10:01:32+00:00"
-  },
-  "d36ce984ff28daacc692": {
-   "ok": true,
-   "why": "Portrait of the story's named subject, per file title: Sanae Takaichi, smiling in a navy jacket.",
-   "file": "Sanae Takaichi October 2025 (3x4 cropped).jpg",
-   "at": "2026-12-15T10:02:01+00:00"
-  },
-  "77d49b7c46291dd73766": {
-   "ok": true,
-   "why": "Bank of Korea's own branch building, with its Korean-language bank sign visible above the entrance.",
-   "file": "The Bank of Korea Chungbuk Branch.jpg",
-   "at": "2026-12-15T10:09:34+00:00"
-  },
-  "029030b2a5bcb99bd018": {
-   "ok": true,
-   "why": "The Bank of Korea's own building, with Korean and English signage clearly visible.",
-   "file": "Bank of Korea Changwon.jpg",
-   "at": "2026-12-15T10:09:42+00:00"
-  },
-  "e8141b3d1cc8d76afd9a": {
-   "ok": false,
-   "why": "Group photo of G20 leaders in South Africa 2025, not the Florida summit; Trump not identifiable as main subject.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-15T10:14:53+00:00"
-  },
-  "0a3c41cb3ab272daff44": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers with a distant Capitol dome; blossoms dominate, not the Senate or Exxon.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-15T10:34:22+00:00"
-  },
-  "a49313526acf15479ade": {
-   "ok": true,
-   "why": "Exxon's own roadside sign with fuel prices at a Texas gas station",
-   "file": "Exxon Jourdanton Gas Sign.jpg",
-   "at": "2026-12-15T10:34:27+00:00"
-  },
   "117cdcfb759a478d6046": {
    "ok": true,
    "why": "Cricketer in England cap and shirt at a ground; file title names Jonathan Trott, the story's subject.",
@@ -8999,6 +8945,60 @@
    "why": "Vintage Datacolor rackmount graphics unit by Håkan Lans; not Megaspeed, Nvidia, or their products.",
    "file": "Håkan Lans computer color graphics card Datacolor.jpg",
    "at": "2026-12-29T22:27:21+00:00"
+  },
+  "068245aeffe49430e45f": {
+   "ok": false,
+   "why": "Slovenian military field hospital with Slovenian flag; wrong country and organisation, not MSF or South Sudan.",
+   "file": "Slovenian field hospital Role-2 2009.jpg",
+   "at": "2026-12-29T22:59:01+00:00"
+  },
+  "6e7efd63e975fa0e017f": {
+   "ok": false,
+   "why": "Black-and-white 1937 archive photo of Japanese military field hospital in Nanking; wrong place, era, subject.",
+   "file": "Field hospital of Nanking.jpg",
+   "at": "2026-12-29T22:59:05+00:00"
+  },
+  "c9566af61fef9abf3663": {
+   "ok": false,
+   "why": "Military field hospital tent interior, Russian Ministry of Defence media; not MSF or South Sudan.",
+   "file": "Field hospital operating room.jpg",
+   "at": "2026-12-29T22:59:07+00:00"
+  },
+  "d0cc5f349d6e04825e83": {
+   "ok": true,
+   "why": "US Capitol dome at dusk, lit, clearly recognisable; Congress is the story's institution.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-29T22:59:46+00:00"
+  },
+  "bc382b2f8cfa01b75be5": {
+   "ok": false,
+   "why": "Tottenham stadium dressing room with visitors photographing jerseys; unnamed people prominent, no Marmoush, and the story is about a match.",
+   "file": "Home dressing room at Tottenham Hotspur Stadium.jpg",
+   "at": "2026-12-29T23:01:42+00:00"
+  },
+  "4038aac9d936f87e70c3": {
+   "ok": false,
+   "why": "Dark, cluttered street scene with glass building reflections; stadium not recognisable at phone size, no players or match.",
+   "file": "Outside Tottenham Hotspur Stadium (49063367003).jpg",
+   "at": "2026-12-29T23:01:50+00:00"
+  },
+  "ce4427b398bdeecf9239": {
+   "ok": true,
+   "why": "Exterior of Tottenham Hotspur Stadium, the team's ground, with a London bus on the street",
+   "file": "Outside Tottenham Hotspur Stadium (49063880886).jpg",
+   "at": "2026-12-29T23:02:03+00:00"
+  },
+  "dc1ac356b665859a0d74": {
+   "ok": false,
+   "why": "Tilted view of a brick tower dated 1883; not recognisable as Hill Dickinson Stadium or the match.",
+   "file": "Building outside Hill Dickinson Stadium.jpg",
+   "at": "2026-12-29T23:02:27+00:00"
+  },
+  "3ff155ce3c557d3029c0": {
+   "ok": true,
+   "why": "Hill Dickinson Stadium, Everton's ground, with name sign visible; the match venue in the story.",
+   "file": "Hill Dickinson Stadium (south face).jpg",
+   "at": "2026-12-29T23:02:35+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 141,
-   "refused": 86,
+   "calls": 150,
+   "refused": 92,
    "error": 1
   }
  }
