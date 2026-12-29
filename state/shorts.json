@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-29-0519-1: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "2026-12-29-0446-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1418,7 +1418,8 @@
    "2026-12-29-0703-1": "qa gate: other: Two caption lines overlap: 'It fears India' sits on top of 'India may have played', which makes the text garbled and broken.; old_design: The headline sits in a solid white rectangle w",
    "2026-12-29-1327-2": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-29-0747-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0519-1": "no picture of the story's subject under CC0, CC BY or public domain"
+   "2026-12-29-0519-1": "no picture of the story's subject under CC0, CC BY or public domain",
+   "2026-12-29-0446-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
