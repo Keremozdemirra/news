@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-29-2320-1",
+ "batch": "2026-12-29-2320",
+ "n": 1,
+ "created": "2026-12-29T23:20:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta AI chief Alexandr Wang says humans are so stupid in leaked recording\n\nMeta, Alexandr Wang · AI\n\nWang, 29, told startup founders at a private event that AI will outrun humans, and he described a future society where people don't work. Engadget reports he called Meta's earlier AI work a \"s**t show.\"\n\nEarlier on BoardRead: BoardRead's 4th report on Meta in seven days. On 25 Dec: Dutch court orders Meta to stop selling AI smart glasses.\n\nReported by The Verge; Engadget; The National.\nFull article and sources: boardread.news/s/2026-12-29-2320-1\n\nSend this on if you follow Meta's AI strategy.\n\n#meta #wang #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+ ],
+ "links": [
+  "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+  "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/",
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+ ],
+ "headlines": [
+  "Meta AI chief Alexandr Wang says humans are so stupid in leaked recording"
+ ],
+ "share_for": "if you follow Meta's AI strategy",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.958,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "Alexandr Wang",
+ "person_role": "American entrepreneur, Meta chief AI officer",
+ "image_query": "Meta headquarters Menlo Park",
+ "orgs": [
+  "Meta",
+  "The New York Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Wang, 29, told startup founders at a private event that AI will outrun humans, and he described a future society where people don't work.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Engadget reports he called Meta's earlier AI work a \"s**t show.\"",
+ "supported": "66444c747e5b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Engadget",
+  "The National"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-29T22:49:58+00:00"
+  ],
+  [
+   "The National",
+   "2026-12-29T22:59:27+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-29T23:02:50+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-25-1554-1/",
+  "ref": "2026-12-25-1554-1",
+  "text": "BoardRead's 4th report on Meta in seven days. On 25 Dec: Dutch court orders Meta to stop selling AI smart glasses."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 6,
+    "s": "29",
+    "quote": "… Meta's 29-year-old AI chief …",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+  "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-29T23:20:31+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
+  "kind": "person",
+  "why": [
+   "photo 'Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-29T23:20:40+00:00"
+ }
+}

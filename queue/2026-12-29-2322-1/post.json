@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-29-2322-1",
+ "batch": "2026-12-29-2322",
+ "n": 1,
+ "created": "2026-12-29T23:22:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+   "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Benoît Prieur",
+    "licence": "CC0",
+    "file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Stadium-depuis_l%27autoroute_en_f%C3%A9vrier_2022_%282%29.jpg",
+    "title": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Darian Mensah says Miami or NFL choice adds stress\n\nDarian Mensah · Sport\n\nMiami quarterback Darian Mensah, a Heisman Trophy finalist, is choosing where to play in 2027 as the Hurricanes push for his return. He is struggling with the decision.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-29-2322-1\n\nSend this on if you follow Miami football or the NFL Draft.\n\n#mensah #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/"
+ ],
+ "headlines": [
+  "Darian Mensah says Miami or NFL choice adds stress"
+ ],
+ "share_for": "if you follow Miami football or the NFL Draft",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+ "score": 8.473,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Darian Mensah",
+ "person_role": "American college football quarterback, Miami Hurricanes",
+ "image_query": "Hard Rock Stadium",
+ "orgs": [],
+ "venue": "Hard Rock Stadium",
+ "logo_names": [],
+ "dek": "Miami quarterback Darian Mensah, a Heisman Trophy finalist, is choosing where to play in 2027 as the Hurricanes push for his return.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mensah says the choice between the NFL Draft and Miami brings extra stress. He is struggling with the decision.",
+ "supported": "58d40a406d83",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-29T23:08:33+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/"
+ ],
+ "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+ "credit_file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Benoît Prieur",
+  "licence": "CC0",
+  "file": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Stadium-depuis_l%27autoroute_en_f%C3%A9vrier_2022_%282%29.jpg",
+  "title": "Hard Rock Stadium-depuis l'autoroute en février 2022 (2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T23:22:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

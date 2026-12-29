@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-29-2320-2",
+ "batch": "2026-12-29-2320",
+ "n": 2,
+ "created": "2026-12-29T23:20:48+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpiceJet extends flight suspension a third time, sources say\n\nSpiceJet · Business\n\nThe Indian airline is short on cash, with staff owed wages and banks unwilling to lend, while lessors want their aircraft back. Employees of the Indian airline are demanding wages they have not been paid.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-29-2320-2\n\nSend this on if you fly SpiceJet or lease planes to it.\n\n#spicejet #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131",
+  "https://www.straitstimes.com/asia/south-asia/indias-spicejet-extends-flight-suspension-for-third-time-as-it-scrambles-for-cash-sources-say"
+ ],
+ "headlines": [
+  "SpiceJet extends flight suspension a third time, sources say"
+ ],
+ "cover": "SpiceJet extends suspension a third time, sources say",
+ "share_for": "if you fly SpiceJet or lease planes to it",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.134,
+ "figure": "",
+ "company": "SpiceJet",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SpiceJet Boeing 737",
+ "orgs": [
+  "SpiceJet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Indian airline is short on cash, with staff owed wages and banks unwilling to lend, while lessors want their aircraft back.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Employees of the Indian airline are demanding wages they have not been paid.",
+ "supported": "3a9083021ae9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-29T14:42:14+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-29T23:05:00+00:00"
+  ]
+ ],
+ "consequence": "Passengers booked on SpiceJet cannot fly the airline while the suspension lasts.",
+ "so_what_pass": "yes",
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131",
+  "https://www.straitstimes.com/asia/south-asia/indias-spicejet-extends-flight-suspension-for-third-time-as-it-scrambles-for-cash-sources-say"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T23:20:48+00:00",
+ "story": ""
+}

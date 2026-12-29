@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T05:22:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T06:01:50+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T06:02:42+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,26 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T23:19:20+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T23:21:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
-   "headline": "Jafer Chohan goes to hospital",
-   "claim": "H",
-   "text": "The England spinner was taken for treatment after running into Sydney Sixers team-mate Lachlan Shaw in a game against Brisbane Heat.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T14:19:10+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alisha Palmowski prepares for Race of Champions",
-   "claim": "H",
-   "text": "Alisha Palmowski prepares for Race of Champions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T14:19:10+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
    "headline": "Maldives reassures tourists on Christmas after US criticism of ban",
@@ -3762,6 +3745,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T23:01:19+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "headline": "Meta AI chief Alexandr Wang says humans are so stupid in leaked recording",
+   "claim": "H",
+   "text": "Wang, 29, told startup founders at a private event that AI will outrun humans, and he described a future society where people don't work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T23:19:20+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131",
+   "headline": "SpiceJet extends flight suspension a third time, sources say",
+   "claim": "H",
+   "text": "The Indian airline is short on cash, with staff owed wages and banks unwilling to lend, while lessors want their aircraft back.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T23:19:20+00:00"
   }
  ]
 }
