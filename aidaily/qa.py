@@ -30,7 +30,7 @@ import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import copy
+from . import bigstory, copy
 
 VERSION = "2"                      # part of every key: a new style guide or prompt judges again
 STATE_FILE = "qa.json"
@@ -165,7 +165,7 @@ def needs_review(post):
     if not (post.get("cards") or post.get("story")) or not (post.get("headlines") or post.get("headline")):
         return False
     d = _desk()
-    if post.get("status") == "web" and not post.get("kind") and (post.get("score") or 0) < d.CONFIG["social_min_score"]:
+    if post.get("status") == "web" and not post.get("kind") and not bigstory.meets(post, d.CONFIG["social_min_score"]):
         return False
     if _from() and (post.get("created") or "") < _from():
         return False
@@ -221,7 +221,7 @@ def block(post):
     # A web post under the crosspost bar never goes to a platform, so nothing waits for it (needs_review's own rule).
     if not fresh and _waited(post):
         return ""
-    if post.get("status") == "queued" or (post.get("status") == "web" and (post.get("kind") or (post.get("score") or 0) >= _desk().CONFIG["social_min_score"])):
+    if post.get("status") == "queued" or (post.get("status") == "web" and (post.get("kind") or bigstory.meets(post, _desk().CONFIG["social_min_score"]))):
         return "qa gate: not judged yet" if not fresh else "qa gate: waiting for the redraw"
     return ""
 

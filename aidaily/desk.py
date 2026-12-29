@@ -4327,7 +4327,9 @@ def ensure_visual(m, s, fetch=True):
     except Exception:  # noqa: BLE001
         pass
     # a big story (bigstory.py): the person it names, then a place it names, before it is left without a picture
-    if fetch and bigstory.is_big({"score": _row_score((m, s)), "coverage": s.get("timeline")}):
+    if fetch and bigstory.is_big({"score": _row_score((m, s)), "coverage": s.get("timeline"), "weight": s.get("weight"),
+                                  "sources": outlets({"source": "", **m}, s),
+                                  "topic": s.get("topic", "")}):
         found = bigstory.picture(s, look["headlines"][0], avoid=recent)
         if found:
             s.pop("_no_photo", None)
@@ -4462,7 +4464,7 @@ def queue(day_dir, batch=None, render=True):
         probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
                  "sources": outlets(m, s), "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
                  "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
-                 "created": now().isoformat(timespec="seconds"), "coverage": s.get("timeline") or []}
+                 "created": now().isoformat(timespec="seconds"), "coverage": s.get("timeline") or [], "weight": s.get("weight")}
         # a card figure the article does not state is left off before anything is drawn; it used to hold the whole story
         # (DAZN at 10.4, 2026-12-23-1931-1)
         if "figure" in copy.surface_gap(probe):
@@ -5052,7 +5054,7 @@ def platform_skip(post, name):
     if other:
         return f"{name} carried this story in the last {CONFIG.get('story_repeat_hours', 24)} hours ({other})"
     floor = (CONFIG.get("platform_min_score") or {}).get(name)
-    if floor is not None and (post.get("score") or 0) < floor:
+    if floor is not None and not big and (post.get("score") or 0) < floor:
         return f"below {name}'s score floor {floor}"
     other = "" if big else subject_sent_to(post, name)
     if other:
@@ -5648,7 +5650,7 @@ def _web_ready(name, web):
     from . import insights, platforms
     cut = now() - timedelta(hours=publish_age_hours())
     ready = [(p, path) for p, path in web
-             if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
+             if bigstory.meets(p, social_floor(name)) and (_stamp(p.get("published", "")) or cut) > cut
              and not _slot_done(p, name) and not platform_skip(p, name)
              and (name in WEB_SOCIAL or social_allowed(p))
              and not (name == "facebook" and (platforms.facebook_skip(p) or not (facebook_needs_web() or bigstory.has_place(p))))
@@ -5882,7 +5884,7 @@ def _lead_candidates():
     for post, path in posts():
         if (post.get("status") != "queued" or post.get("kind") in NO_CROSSPOST or not social_allowed(post)
                 or datetime.fromisoformat(post["publish_after"]) > now() or datetime.fromisoformat(post["created"]) <= cut
-                or (post.get("score") or 0) < CONFIG["social_min_score"] or audit(post)):
+                or not bigstory.meets(post, CONFIG["social_min_score"]) or audit(post)):
             continue
         try:
             if post.get("issue") and github.enabled() and github.vetoed(post["issue"], post.get("n", 1)):
@@ -5899,7 +5901,7 @@ def _lead_eligible(post, name):
         return False
     if platform_skip(post, name):
         return False
-    if name == "facebook" and (post.get("score") or 0) < facebook_min_score_now():
+    if name == "facebook" and not bigstory.meets(post, facebook_min_score_now()):
         return False
     # the learned quiet hours are about Threads and Bluesky; a breaking story is never held
     if (name in WEB_PLATFORMS and now().hour in set(insights.learned_value("quiet_hours", []))
@@ -6307,7 +6309,7 @@ def feed_fill_candidates(strict_subject=True, rows=None):
         big = bigstory.has_place(p)
         if not (p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
                 and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
-                and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
+                and social_allowed(p) and bigstory.meets(p, ig_floor()) and not repeated_on(p)
                 # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
                 # had the headline over the PM's mouth
                 and (p.get("gate_version", 0) >= gate_version() or _redrawable(p))
@@ -6556,7 +6558,7 @@ def reaudit_held(t=None, dry=False):
         tier = "web" if p.get("unrendered") or card_photo_less(p) and not p.get("video") else p.get("tier") or "instagram"   # no picture: the site alone
         late = born < fresh
         if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
-                                    or (p.get("score") or 0) < ig_floor()):
+                                    or not bigstory.meets(p, ig_floor())):
             tier = "web"
         p.update(tier=tier, gate_version=gate_version(), reaudited=t.isoformat(timespec="seconds"))
         if late:
@@ -6943,7 +6945,7 @@ def _publish(client, dry):
             # its photo was dropped just now: without a picture it is the site's, and nothing is sent to a feed
             print(f"{post['id']}: no picture left; it runs on the site")
             continue
-        if not post.get("kind") and post.get("tier", "instagram") == "instagram" and (post.get("score") or 0) < ig_floor():
+        if not post.get("kind") and post.get("tier", "instagram") == "instagram" and not bigstory.meets(post, ig_floor()):
             # the floor holds where the post would go out, whatever queued it (a post queued under the 7.0 bar, or before the floor moved)
             if not dry:
                 post.update(status="web", tier="web", published=post.get("published") or post["created"], slot_fill=False, story="",

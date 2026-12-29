@@ -1,5 +1,5 @@
 {
-  "big_story": {"score": 10.5, "sources": 4, "minutes": 30, "per_day": 2, "from": "2026-12-28T18:00:00+00:00"},
+  "big_story": {"score": 10.5, "sources": 4, "minutes": 30, "per_day": 2, "from": "2026-12-28T18:00:00+00:00", "weight": 6, "newsrooms": 4, "weight_from": "2026-12-30T00:00:00+00:00"},
   "adsense_pub": "pub-5377850198821989",
   "adsense_slots": {},
   "name": "boardread",
