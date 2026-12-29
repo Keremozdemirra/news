@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b9e94c836afc3cf02468": {
-   "ok": false,
-   "why": "Generic stand-in: three unnamed people using smartphones at a railway station, unrelated to SK Telecom or Chey.",
-   "file": "Smartphone use at railway station.jpg",
-   "at": "2026-12-15T08:05:02+00:00"
-  },
   "17e0b04d0fe04d7308a5": {
    "ok": false,
    "why": "Generic German MediaMarkt electronics store interior with shoppers; unrelated to SK Telecom or Korea.",
@@ -8999,6 +8993,12 @@
    "why": "Formal portrait of a man in glasses, suit and red tie; file title identifies Yoshihiro Seki, the story's subject.",
    "file": "Official portrait of Yoshihiro Seki 2026.jpg",
    "at": "2026-12-29T19:17:59+00:00"
+  },
+  "fd45ae713b9c7e3c4dc8": {
+   "ok": true,
+   "why": "Close-up portrait of Trump per file title, head of the administration named in the headline.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-29T19:50:16+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 128,
+   "calls": 129,
    "refused": 81,
    "error": 1
   }

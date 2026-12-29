@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-29-1950-1",
+ "batch": "2026-12-29-1950",
+ "n": 1,
+ "created": "2026-12-29T19:50:38+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anonymous GitHub user posts claimed AI-assisted Langlands proof\n\nGitHub · AI\n\nThe claimed proof of part of the Langlands program spans 18 million lines of code, and an ongoing audit has found no errors. Some suspect Anthropic mathematician Levent Alpöge wrote it, The Decoder reports.\n\nReported by Scientific American; The Decoder.\nFull article and sources: boardread.news/s/2026-12-29-1950-1\n\nSend this on if you follow AI research or mathematics.\n\n#github #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261229/p16#a261229p16"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZPZnRSdzdZWGNXVk9oMlJJLXpWeUlWVlFkQ2tGdlVuSldUajlEa3ZMeEVpdmhFV0V0bVhuLTAyNGEyV1pyUG93OXFLSWd1THdXQmxKV0RIN2NJYzRTd3l6OElxREpwcVJMTTFFSi1Lc0Fha0lkNENRVnlnMnpVQjc1T1FKbXRiMUYxdG5yNm5YNlNJako4?oc=5",
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+  "https://www.techmeme.com/261229/p16#a261229p16"
+ ],
+ "headlines": [
+  "Anonymous GitHub user posts claimed AI-assisted Langlands proof"
+ ],
+ "share_for": "if you follow AI research or mathematics",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.165,
+ "figure": "18 million",
+ "company": "GitHub",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Scientific American",
+  "GitHub",
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "GitHub"
+ ],
+ "dek": "The claimed proof of part of the Langlands program spans 18 million lines of code, and an ongoing audit has found no errors.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Langlands program is described as a grand unified theory of mathematics. The post holds nearly 100 gigabytes of data, and its author is anonymous. Some suspect Anthropic mathematician Levent Alpöge wrote it, The Decoder reports.",
+ "supported": "362690bc627f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Scientific American",
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "Scientific American",
+   "2026-12-29T15:15:00+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-29T19:06:07+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 57,
+    "s": "18 million",
+    "quote": "… 18 million lines of code purportedly making …",
+    "outlet": "Scientific American",
+    "url": "https://www.techmeme.com/261229/p16#a261229p16",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 99,
+    "s": "100",
+    "quote": "… spans 18 million lines of code and nearly 100 gigabytes of data.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "GitHub",
+   "file": "GitHub logo 2013.svg",
+   "licence": "Public domain",
+   "creator": "GitHub",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GitHub_logo_2013.svg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-29T19:50:38+00:00",
+ "story": ""
+}

@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-29-1950-2",
+ "batch": "2026-12-29-1950",
+ "n": 2,
+ "created": "2026-12-29T19:50:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump administration criticizes EU deforestation rules before rollout\n\nThe European Union rules aim to curb global deforestation. The administration calls the policy lopsided and says it puts billions of dollars in farm trade between the US and the European bloc at risk.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1950-2\n\nSend this on if you export farm goods to Europe.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-slams-eu-deforestation-rules-ahead-of-policy-s-rollout"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-slams-eu-deforestation-rules-ahead-of-policy-s-rollout"
+ ],
+ "headlines": [
+  "Trump administration criticizes EU deforestation rules before rollout"
+ ],
+ "share_for": "if you export farm goods to Europe",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "score": 8.12,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "European Union"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The European Union rules aim to curb global deforestation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rules debut this week. The administration calls the policy lopsided and says it puts billions of dollars in farm trade between the US and the European bloc at risk.",
+ "supported": "ac9f303112d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T18:40:12+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-slams-eu-deforestation-rules-ahead-of-policy-s-rollout"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T19:50:47+00:00",
+ "story": ""
+}

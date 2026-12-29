@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T23:31:45+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T00:07:30+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T00:42:40+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T19:49:17+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T19:51:49+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-   "headline": "Wembanyama scores 41 as Spurs beat Knicks 93-91 on Christmas Day",
-   "claim": "S1",
-   "text": "The Knicks beat the Spurs in five games in June, often by completing comebacks late in games.",
-   "why": "source says comebacks repeatedly; copy adds 'late in games'",
-   "verdict": "line dropped",
-   "at": "2026-12-26T07:32:10+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "headline": "Donte DiVincenzo set to return eight months after torn Achilles",
-   "claim": "H",
-   "text": "Donte DiVincenzo set to return eight months after torn Achilles",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T07:43:11+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
-   "headline": "Indonesia denies plan to buy Russian-made S-400 systems from Türkiye",
-   "claim": "H",
-   "text": "Indonesia denies plan to buy Russian-made S-400 systems from Türkiye",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T08:17:06+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
    "headline": "Seven Premier League matches are on Boxing Day, starting with Villa v Leeds",
@@ -3757,6 +3732,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T19:16:09+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261229/p16#a261229p16",
+   "headline": "Anonymous GitHub user posts claimed AI-assisted Langlands proof",
+   "claim": "C",
+   "text": "GitHub user posts claimed AI-assisted Langlands proof",
+   "why": "drops 'Anonymous' from the headline's description of the poster",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T19:49:17+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+   "headline": "Judge schedules next steps in Elizabeth Holmes bid to overturn sentence",
+   "claim": "H",
+   "text": "Judge schedules next steps in Elizabeth Holmes bid to overturn sentence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T19:49:17+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Juventus defender is on Manchester United's January transfer shortlist",
+   "claim": "H",
+   "text": "Juventus defender is on Manchester United's January transfer shortlist",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T19:51:49+00:00"
   }
  ]
 }
