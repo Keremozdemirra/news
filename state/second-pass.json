@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T15:19:29+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T15:20:13+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 8,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T12:08:20+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-   "headline": "Pope Leo laments wars in Christmas message to an estimated 25,000",
-   "claim": "H",
-   "text": "Speaking in St Peter's Square during a fragile two-day Ukraine truce, Leo repeated his warnings about the risks of artificial intelligence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T15:13:21+00:00"
-  },
   {
    "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
    "headline": "Dutch court orders Meta to stop selling AI smart glasses",
@@ -3762,6 +3753,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
+   "headline": "Reed's graduate job ads fall nearly 80% in four years",
+   "claim": "S2",
+   "text": "The chief executive says the UK will see a adjustment as AI upends the labor market.",
+   "why": "source says 'massive adjustment'; copy drops 'massive' and says 'will'",
+   "verdict": "line dropped",
+   "at": "2026-12-29T12:08:20+00:00"
   }
  ]
 }

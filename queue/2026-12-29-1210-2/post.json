@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-29-1210-2",
+ "batch": "2026-12-29-1210",
+ "n": 2,
+ "created": "2026-12-29T12:11:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Yen slides as much as 0.6% to ¥162.91 per dollar\n\nStrategists expect Japanese officials to wait for more yen weakness before stepping in to support the currency. Monday's slide put the currency near the levels that led Japan and the US to intervene over the summer.\n\nBoardRead check: One US dollar bought 162.57 yen on 28 Dec 2026, against 159.64 a month earlier. Source: ECB reference rates.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1210-2\n\nSend this on if you trade the yen against the dollar.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+  "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/"
+ ],
+ "headlines": [
+  "Yen slides as much as 0.6% to ¥162.91 per dollar"
+ ],
+ "share_for": "if you trade the yen against the dollar",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.012,
+ "figure": "¥162.91",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Japanese yen banknotes",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Strategists expect Japanese officials to wait for more yen weakness before stepping in to support the currency.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Monday's slide put the currency near the levels that led Japan and the US to intervene over the summer.",
+ "supported": "16f1c385b673",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-29T02:14:44+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-29T11:08:00+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "One US dollar bought 162.57 yen on 28 Dec 2026, against 159.64 a month earlier.",
+  "source": "ECB reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "0.6%",
+    "quote": "… Japanese currency fell as much as 0.6% to ¥162.91 per dollar on …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "¥162.91",
+    "quote": "… fell as much as 0.6% to ¥162.91 per dollar on Monday, its …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+  "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T12:11:03+00:00",
+ "story": ""
+}

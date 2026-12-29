@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-29-1210-1",
+ "batch": "2026-12-29-1210",
+ "n": 1,
+ "created": "2026-12-29T12:11:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "James Reed Cotswolds 2025.jpg",
+   "credit": "Photo: BenPryerPhotography, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "BenPryerPhotography",
+    "licence": "CC0",
+    "file": "James Reed Cotswolds 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:James_Reed_Cotswolds_2025.jpg",
+    "title": "James Reed Cotswolds 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reed's graduate job ads fall nearly 80% in four years\n\nReed, James Reed · AI\n\nJames Reed, chief executive and chair of Reed, says AI is devouring UK jobs; graduate listings fell from 180,000 to 40,000. Reed took the figures from graduate jobs advertised on its own website.\n\nReported by Bloomberg; The Guardian.\nFull article and sources: boardread.news/s/2026-12-29-1210-1\n\nSend this on if you hire graduates or work in recruitment.\n\n#reed #jamesreed #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWljTFRtZFhDdWFUaHp0VUNzUXN2UGh4WGZnTDBxY1p5V0h1Sm14Nm5iRHpFVWxSMEZrQUh1UzRLbFNPWEh5cWpuYlF4b3RYWFkyYlRWQ2JUbEpNXzlqTkhoVHNGcFg5SThRTF96T0FyamF1TndXdDh4MHJFS0g5Q0dRbWNBN25jckpaUHdrNENiUUYtUzF5MFM0NTJTOVVfRXhBMlh2OVJqdVZWSmc?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
+  "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+ ],
+ "headlines": [
+  "Reed's graduate job ads fall nearly 80% in four years"
+ ],
+ "share_for": "if you hire graduates or work in recruitment",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "James Reed Cotswolds 2025.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "James Reed Cotswolds 2025.jpg",
+ "score": 8.126,
+ "figure": "",
+ "company": "Reed",
+ "ticker": null,
+ "person": "James Reed",
+ "person_role": "British businessman, Reed chief executive and chair",
+ "image_query": "London skyline",
+ "orgs": [
+  "Reed"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "James Reed, chief executive and chair of Reed, says AI is devouring UK jobs; graduate listings fell from 180,000 to 40,000.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Reed took the figures from graduate jobs advertised on its own website.",
+ "supported": "de4d97102f1c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-29T10:09:46+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-29T11:50:22+00:00"
+  ]
+ ],
+ "consequence": "Graduates seeking UK jobs find far fewer openings advertised on Reed's website than four years ago.",
+ "so_what_pass": "yes",
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "80%",
+    "quote": "Company reports near 80% drop in number of graduate jobs advertised on …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 105,
+    "s": "180,000",
+    "quote": "… on its website over the past four years, from 180,000 to 40,000.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 116,
+    "s": "40,000",
+    "quote": "… on its website over the past four years, from 180,000 to 40,000.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
+  "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+ ],
+ "credit": "Photo: BenPryerPhotography, CC0, via Wikimedia Commons",
+ "credit_file": "James Reed Cotswolds 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "BenPryerPhotography",
+  "licence": "CC0",
+  "file": "James Reed Cotswolds 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:James_Reed_Cotswolds_2025.jpg",
+  "title": "James Reed Cotswolds 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
+ ]
+}
