@@ -1,29 +1,5 @@
 {
  "cache": {
-  "934300f37a89e3c006b8": {
-   "ok": true,
-   "why": "Nasdaq MarketSite tower in Times Square with the Nasdaq sign, the institution's own building.",
-   "file": "Nasdaq MarketSite (51494550508).jpg",
-   "at": "2026-12-14T20:31:37+00:00"
-  },
-  "e42b631431ab029af8c6": {
-   "ok": true,
-   "why": "Close portrait of an elder in a green feather headdress, identified by file title as Raoni Metuktire",
-   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
-   "at": "2026-12-14T20:31:42+00:00"
-  },
-  "65a160a169e8c9551712": {
-   "ok": true,
-   "why": "Apple's headquarters building with flags out front, per the file title; the company's own building.",
-   "file": "Apple Headquarters - panoramio.jpg",
-   "at": "2026-12-14T20:34:19+00:00"
-  },
-  "cbb8bca9311aa026473a": {
-   "ok": true,
-   "why": "Nvidia's own sign with logo at its Scott Blvd headquarters; Nvidia is named in the story.",
-   "file": "Nvidia sign.jpg",
-   "at": "2026-12-14T21:04:45+00:00"
-  },
   "13b3a454c6bce0a93896": {
    "ok": false,
    "why": "Cherry blossoms and strollers dominate; the Capitol dome is a tiny distant detail.",
@@ -8999,6 +8975,30 @@
    "why": "Smiling bald bearded man in navy suit, spotted tie; file title names James Reed, the story's subject.",
    "file": "James Reed Cotswolds 2025.jpg",
    "at": "2026-12-29T12:10:39+00:00"
+  },
+  "adefbb570f395d6aae1d": {
+   "ok": false,
+   "why": "Old Senate Chamber interior, not the Supreme Court; a different institution's historic room.",
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "at": "2026-12-29T12:15:29+00:00"
+  },
+  "2a179bda4d28ba22585a": {
+   "ok": false,
+   "why": "Old Senate Chamber interior, not the Supreme Court; a different institution and historic setting.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-29T12:15:32+00:00"
+  },
+  "cdbb94eac79f3037ffe2": {
+   "ok": true,
+   "why": "U.S. Supreme Court building exterior with plaza and columns, the institution's own building.",
+   "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+   "at": "2026-12-29T12:16:00+00:00"
+  },
+  "f5fc660fd4b725e9ca2a": {
+   "ok": false,
+   "why": "Close-up of gloved hands troweling mortar on marble; no recognizable Supreme Court subject at phone size.",
+   "file": "Repairing Mortar Joints of Supreme Court Building (8591735325).jpg",
+   "at": "2026-12-29T12:16:14+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 71,
-   "refused": 50,
+   "calls": 75,
+   "refused": 53,
    "error": 1
   }
  }
