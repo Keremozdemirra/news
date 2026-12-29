@@ -344,7 +344,7 @@
   "source_cta_min_score": 12,
   "source_cta_daily": 3,
   "token_expiry": {
-    "threads": "2027-02-20",
+    "threads": "2027-02-27",
     "facebook": "2027-03-14",
     "claude": "2027-11-26",
     "instagram": "never"
