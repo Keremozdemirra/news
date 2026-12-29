@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-29-0136-2",
+ "batch": "2026-12-29-0136",
+ "n": 2,
+ "created": "2026-12-29T01:36:53+00:00",
+ "layout": "photo",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan lists November average contract rates on loans and discounts\n\nThe November figures come from the Bank of Japan's own statistics on contract interest rates for loans and discounts.\n\nReported by Bank of Japan.\nFull article and sources: boardread.news/s/2026-12-29-0136-2\n\n#centralbanks #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
+ ],
+ "links": [
+  "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
+ ],
+ "headlines": [
+  "Bank of Japan lists November average contract rates on loans and discounts"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Japan Kobe Branch.jpg",
+ "score": 9.228,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Japan building",
+ "orgs": [],
+ "venue": "Bank of Japan",
+ "logo_names": [],
+ "dek": "The November figures come from the Bank of Japan's own statistics on contract interest rates for loans and discounts.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2214c64b8b93",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bank of Japan"
+ ],
+ "coverage": [
+  [
+   "Bank of Japan",
+   "2026-12-28T23:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Kobe Branch.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Kobe Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
+  "title": "Bank of Japan Kobe Branch",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T01:36:53+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Bank of Japan(Matsumoto branch).jpg",
+  "now": "Bank of Japan Kobe Branch.jpg",
+  "at": "2026-12-29T01:37:08+00:00"
+ },
+ "web_reason": "copy check: no report under the dek"
+}

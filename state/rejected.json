@@ -75,9 +75,9 @@
   "why": "repeats recent headline R3"
  },
  "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
-  "at": "2026-12-28T19:20:40+00:00",
+  "at": "2026-12-29T01:36:27+00:00",
   "n": 6,
-  "why": "repeats recent headline R16"
+  "why": "repeats recent headline R22"
  },
  "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group": {
   "at": "2026-12-28T10:57:54+00:00",
@@ -305,9 +305,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html": {
-  "at": "2026-12-28T19:20:40+00:00",
+  "at": "2026-12-29T01:36:27+00:00",
   "n": 2,
-  "why": "repeats recent headline R17"
+  "why": "repeats recent headline R23"
  },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
   "at": "2026-12-28T19:52:06+00:00",
@@ -388,5 +388,15 @@
   "at": "2026-12-29T00:58:55+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/29/world/politics/europe-rally-us-strikes-cuba/": {
+  "at": "2026-12-29T01:36:27+00:00",
+  "n": 2,
+  "why": "repeats recent headline R23"
+ },
+ "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss": {
+  "at": "2026-12-29T01:36:27+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

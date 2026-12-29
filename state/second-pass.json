@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T05:48:54+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T05:50:58+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T06:22:02+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T01:35:05+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T01:37:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
-   "headline": "SoftBank puts SB Energy IPO on hold",
-   "claim": "H",
-   "text": "SoftBank paused the listing of the unit that leads development of Masayoshi Son's $500 billion data center push, putting that effort to a test.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T04:37:15+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
-   "claim": "C",
-   "text": "HKEX foundation raises 64% more in first nine months",
-   "why": "drops the 2026 period qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T05:12:56+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
    "headline": "HKEX charity foundation raises 64% more in first nine months of 2026",
@@ -3756,6 +3738,24 @@
    "text": "USC freshman Luke Wafle plans to enter transfer portal",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T00:58:55+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3379577/association-mulls-insurance-debt-buyout",
+   "headline": "Thai General Insurance Association proposes 20-25 billion baht debt purchase",
+   "claim": "H",
+   "text": "Life and non-life insurers would fund the plan to repay General Insurance Fund creditors, some of whom have waited over two decades.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T01:35:05+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
+   "headline": "USC freshman Luke Wafle plans to enter the transfer portal",
+   "claim": "H",
+   "text": "Planning to enter the portal when it opens Jan. 4, edge rusher Wafle would rank among its most sought-after players.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T01:37:47+00:00"
   }
  ]
 }

@@ -1,53 +1,5 @@
 {
  "cache": {
-  "7e3df43028e3f497a66a": {
-   "ok": false,
-   "why": "Three unnamed people using smartphones at a railway station; generic stand-in, not Telegram, TikTok or Myanmar.",
-   "file": "Smartphone use at railway station.jpg",
-   "at": "2026-12-14T13:35:36+00:00"
-  },
-  "7de7a97144df4f6c1e0e": {
-   "ok": false,
-   "why": "Generic electronics store interior with shoppers; unrelated to Telegram, TikTok, or Myanmar hate speech.",
-   "file": "Smartphones - MediaMarkt - HUMA Einkaufspark 2025 - 07.jpg",
-   "at": "2026-12-14T13:35:43+00:00"
-  },
-  "b079182230491fffefbf": {
-   "ok": false,
-   "why": "Generic Shanghai Lujiazui skyline; story is about Beijing policy, not a specific place or institution.",
-   "file": "Lujiazui financial district from Oriental Pearl Tower (October 1st 2022).jpg",
-   "at": "2026-12-14T13:35:50+00:00"
-  },
-  "c33d351e9961b30d3391": {
-   "ok": false,
-   "why": "A Shanghai Pudong electric city bus on a road; unrelated to cross-border financing policy.",
-   "file": "(CHN-Shanghai) Pudong Yanggao S9G-023 沪A53028D Lujiazui Financial District Line 3 2024-11-23.jpg",
-   "at": "2026-12-14T13:35:53+00:00"
-  },
-  "cfa54725dcc4f3b5ca3c": {
-   "ok": false,
-   "why": "Electric city bus on a Shanghai street; generic stand-in, unrelated to foreign borrowing rules.",
-   "file": "(CHN-Shanghai) Pudong Yanggao S9G-025 沪A38895D Lujiazui Financial District Line 3 2024-11-23.jpg",
-   "at": "2026-12-14T13:35:57+00:00"
-  },
-  "10f01073520e93d582d0": {
-   "ok": true,
-   "why": "The Berlaymont building, European Commission headquarters in Brussels, the institution's own building.",
-   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
-   "at": "2026-12-14T13:36:49+00:00"
-  },
-  "b15ae0e90aa23389a0d2": {
-   "ok": true,
-   "why": "Interior of the Etihad Stadium, Manchester City's home ground, with blue seats and pitch.",
-   "file": "Etihad Stadium (16025238054).jpg",
-   "at": "2026-12-14T13:37:33+00:00"
-  },
-  "eac3f5be63c8ee9e18fc": {
-   "ok": true,
-   "why": "Close-up of a fuel nozzle in a car's tank, matching the gasoline-price story.",
-   "file": "Gas Pump - Gas Station - Iowa Road Trip.jpg",
-   "at": "2026-12-14T14:04:37+00:00"
-  },
   "29dc283d5e559e9ec1a4": {
    "ok": false,
    "why": "Wooden covered walkway and garden; no Apple sign, product or recognisable building, so readers see no link.",
@@ -8999,6 +8951,54 @@
    "why": "Friendly Express Supermarket in Trinidad, a different company and country than More Retail in India.",
    "file": "Friendly Express Supermarket El Socorro Main Road San Juan, Trinidad.jpg",
    "at": "2026-12-29T00:58:19+00:00"
+  },
+  "a4583b97dfb0e34bb2b3": {
+   "ok": true,
+   "why": "American Airlines Boeing 737 in company livery with AA tail logo, landing on runway",
+   "file": "American Airlines Boeing 737.jpg",
+   "at": "2026-12-29T01:35:40+00:00"
+  },
+  "0a4ff5627749d37770f3": {
+   "ok": true,
+   "why": "Concrete building identified by file title as a Bank of Japan branch, the institution's own premises.",
+   "file": "Bank of Japan(Matsumoto branch).jpg",
+   "at": "2026-12-29T01:35:57+00:00"
+  },
+  "0d8ef66e07606ebd405f": {
+   "ok": false,
+   "why": "Generic Bangkok skyline along the Chao Phraya River; no insurance association or fund shown.",
+   "file": "Chao Phraya River and Bangkok skyline (267).jpg",
+   "at": "2026-12-29T01:36:18+00:00"
+  },
+  "155892081303f87354be": {
+   "ok": false,
+   "why": "Generic Bangkok skyline at sunset with a floodlight tower; not related to insurance story.",
+   "file": "Bangkok skyline at sunset, Bangkok, Thailand.jpg",
+   "at": "2026-12-29T01:36:22+00:00"
+  },
+  "ce52daf724f97233bd63": {
+   "ok": false,
+   "why": "Generic Bangkok skyline along the Chao Phraya River; no insurance association or fund visible.",
+   "file": "Chao Phraya River and Bangkok skyline (252).jpg",
+   "at": "2026-12-29T01:36:26+00:00"
+  },
+  "87103e90ecc5107e2ed7": {
+   "ok": true,
+   "why": "Bank of Japan's own Kobe Branch building, an institution building matching the story.",
+   "file": "Bank of Japan Kobe Branch.jpg",
+   "at": "2026-12-29T01:36:59+00:00"
+  },
+  "a79da4a8e529c72b9daa": {
+   "ok": true,
+   "why": "Aerial view of the Los Angeles Memorial Coliseum, USC's home stadium, named in the story.",
+   "file": "Los Angeles Memorial Coliseum (2010).jpg",
+   "at": "2026-12-29T01:37:57+00:00"
+  },
+  "dfa8f3a6f6a89e479a3a": {
+   "ok": true,
+   "why": "Old Trafford stand and pitch during a match, the Manchester United ground named in the story",
+   "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+   "at": "2026-12-29T01:38:10+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 1,
-   "refused": 1,
+   "calls": 9,
+   "refused": 4,
    "error": 0
   }
  }
