@@ -52,9 +52,13 @@ jobs:
           path: ~/.cache/pip
           key: faces-${{ runner.os }}-${{ hashFiles('requirements-faces.txt') }}
       - name: Face model
+        id: faces
         continue-on-error: true
         timeout-minutes: 3
         run: python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-faces.txt
+      - name: Face model missing
+        if: steps.faces.outcome == 'failure'
+        run: echo "::warning::face model did not install, so pictures of people are checked by the old skin finder"
       - name: Media branch
         run: scripts/media.sh pull
       # aidaily/onrecord.py: what leaders said in official recordings, heard outside this group; a run without the file goes on without them

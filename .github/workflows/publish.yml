@@ -58,9 +58,13 @@ jobs:
           path: ~/.cache/pip
           key: faces-${{ runner.os }}-${{ hashFiles('requirements-faces.txt') }}
       - name: Face model
+        id: faces
         continue-on-error: true
         timeout-minutes: 3
         run: python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-faces.txt
+      - name: Face model missing
+        if: steps.faces.outcome == 'failure'
+        run: echo "::warning::face model did not install, so pictures of people are checked by the old skin finder"
       # The pre-publish QA gate (growth.qa_gate): a vision judge looks once at every queued post that would go to a platform and
       # stores its verdict on the record; the Publish step below sends only what has passed. It has the model's credential and no
       # platform token, the same split as the YouTube Short step. A failure here leaves the posts unsent, never the run red.

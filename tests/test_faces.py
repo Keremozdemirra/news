@@ -10,6 +10,8 @@ from unittest import mock
 
 from aidaily import entities as E, faces
 
+ROOT = Path(__file__).resolve().parent.parent
+
 
 class Rule(unittest.TestCase):
     def test_one_recognisable_face_turned_to_the_camera(self):
@@ -23,6 +25,17 @@ class Rule(unittest.TestCase):
             self.assertTrue(E.poor(Path("x"), "Official portrait of Kimi Antonelli.jpg", True))
             self.assertFalse(E.poor(Path("x"), "Imola.jpg", False))
         self.assertEqual(find.call_count, 1)
+
+
+class Install(unittest.TestCase):
+    def test_a_failed_install_warns_and_the_job_goes_on(self):
+        for name in ("ci", "daily", "publish"):
+            text = (ROOT / ".github" / "workflows" / f"{name}.yml").read_text()
+            step, after = text.split("- name: Face model\n", 1)[1].split("- name: Face model missing\n", 1)
+            self.assertIn("continue-on-error: true", step, name)
+            self.assertIn("id: faces", step, name)
+            self.assertIn("steps.faces.outcome == 'failure'", after, name)
+            self.assertIn("::warning::", after.split("- name:", 1)[0], name)
 
 
 class Model(unittest.TestCase):
