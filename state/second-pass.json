@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T10:42:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T11:17:34+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T11:18:11+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T06:29:40+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T06:31:44+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
-   "headline": "Malaysia to issue biometric digital IDs to foreign MyNIISe app users from Jan 1",
-   "claim": "C",
-   "text": "Malaysia to issue biometric digital IDs to foreigners",
-   "why": "drops MyNIISe app scope, implying all foreigners",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T08:47:34+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "headline": "Oil settles flat for the week",
-   "claim": "C",
-   "text": "Oil ends week flat as Iran escalates ship attacks",
-   "why": "adds Iran ship-attack clause the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T08:47:34+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
    "headline": "Korea Customs Service says suspected AI hack exposed 860,000 travelers' data",
@@ -3758,6 +3740,23 @@
    "text": "Bears, Broncos and Lions clinch NFL playoff berths",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T05:54:37+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/shanghais-weekend-getaway-appeal-drives-record-tourism-6740816",
+   "headline": "Shanghai records more than 10 million inbound visits in a year",
+   "claim": "C",
+   "text": "Shanghai logs more than 10 million inbound visits",
+   "why": "drops 'in a year' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T06:29:40+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+   "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
+   "claim": "H",
+   "text": "Bears, Broncos and Lions clinch NFL playoff berths",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T06:31:44+00:00"
   }
  ]
 }

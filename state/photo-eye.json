@@ -1,29 +1,5 @@
 {
  "cache": {
-  "d8eae40446c98799b278": {
-   "ok": false,
-   "why": "Generic downtown Omaha skyline street scene; no Buffett, no Berkshire sign or building identifiable.",
-   "file": "Downtown Omaha Skyline-02 .jpg",
-   "at": "2026-12-14T17:21:59+00:00"
-  },
-  "c0ac6f1e943bf175c1e2": {
-   "ok": true,
-   "why": "NASA Headquarters building with red NASA sign and Mary W. Jackson plaque; NASA is named in story.",
-   "file": "NASA Headquarters (53839146142).jpg",
-   "at": "2026-12-14T17:22:19+00:00"
-  },
-  "c1ea549fd17512b9ffce": {
-   "ok": true,
-   "why": "Portrait of an elderly man in glasses and pinstripe suit, file title names Warren Buffett.",
-   "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
-   "at": "2026-12-14T17:22:44+00:00"
-  },
-  "953ff1dfa5b84076298c": {
-   "ok": true,
-   "why": "The SEC's own headquarters building, with 'U.S. Securities and Exchange Commission' lettering and seal visible.",
-   "file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
-   "at": "2026-12-14T17:23:26+00:00"
-  },
   "3f011e813a198d949b6e": {
    "ok": true,
    "why": "ECB's euro sign sculpture with star, in front of Frankfurt towers near the ECB",
@@ -8999,6 +8975,30 @@
    "why": "Stadium stands and pitch at Old Trafford, Manchester United's ground, per file title; football setting fits",
    "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
    "at": "2026-12-29T05:54:56+00:00"
+  },
+  "b19851fef48420d91938": {
+   "ok": false,
+   "why": "New York Stock Exchange building on a street; story is about Seoul's Korea Exchange, wrong country.",
+   "file": "New York Stock Exchange building, 20231002 171816.jpg",
+   "at": "2026-12-29T06:30:14+00:00"
+  },
+  "25eec5138ab02e45adaf": {
+   "ok": false,
+   "why": "Generic night skyline of Shanghai's Pudong with Oriental Pearl Tower; a stand-in, not the story's subject.",
+   "file": "Pudong skyline at night from Huangpu River 20260417 (2).jpg",
+   "at": "2026-12-29T06:30:33+00:00"
+  },
+  "28e60c502aec295c2dd1": {
+   "ok": false,
+   "why": "Night skyline of Pudong with Oriental Pearl Tower; a generic skyline stand-in for a visitor-count story.",
+   "file": "Pudong skyline at night from Huangpu River 20260417 (4).jpg",
+   "at": "2026-12-29T06:30:42+00:00"
+  },
+  "5cb1ed1080bfcb78691a": {
+   "ok": false,
+   "why": "Generic night skyline of Pudong towers; a stand-in, not showing inbound visitors or tourism.",
+   "file": "Pudong Skyline (39771020425).jpg",
+   "at": "2026-12-29T06:30:50+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 33,
-   "refused": 23,
+   "calls": 37,
+   "refused": 27,
    "error": 0
   }
  }

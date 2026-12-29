@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-29-0631-2",
+ "batch": "2026-12-29-0631",
+ "n": 2,
+ "created": "2026-12-29T06:31:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wang Yi calls the year historic for China-US ties\n\nWang Yi · Politics\n\nChinese Foreign Minister Wang Yi spoke of a historic year as the two largest economies kept a shaky trade war truce for over a year. The trade war began after US President Donald Trump started his second term in January 2025.\n\nReported by The Straits Times; Le Monde in English; CNA.\nFull article and sources: boardread.news/s/2026-12-29-0631-2\n\n#wangyi #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846",
+  "https://www.lemonde.fr/en/international/article/2026/12/29/chinese-foreign-minister-hails-historic-year-in-us-ties_6815272_4.html",
+  "https://www.straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties"
+ ],
+ "headlines": [
+  "Wang Yi calls the year historic for China-US ties"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.96,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Wang Yi",
+ "person_role": "Chinese foreign minister, Communist Party diplomat",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Ministry of Foreign Affairs of the People's Republic of China",
+ "logo_names": [],
+ "dek": "Chinese Foreign Minister Wang Yi spoke of a historic year as the two largest economies kept a shaky trade war truce for over a year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The trade war began after US President Donald Trump started his second term in January 2025.",
+ "supported": "1a08e54c3908",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Le Monde in English",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-29T04:46:10+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-29T05:58:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-29T06:12:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinese-foreign-minister-wang-yi-hails-historic-year-in-us-ties",
+  "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846",
+  "https://www.lemonde.fr/en/international/article/2026/12/29/chinese-foreign-minister-hails-historic-year-in-us-ties_6815272_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T06:31:19+00:00",
+ "story": ""
+}
