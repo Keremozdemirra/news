@@ -69,6 +69,12 @@
    "release": "long-upload-russia-short",
    "notify": true,
    "video_id": "Br6pkDDBGLU"
+  },
+  "12f859a4926c21b0ea5f1612a2703d5e7eadc49d7fc1dcb16593a28606800ce7": {
+   "at": "2026-12-29T01:35:19+00:00",
+   "title": "How did Russia's missile get so far into a NATO country?",
+   "release": "long-upload-finland-long",
+   "notify": false
   }
  }
 }
