@@ -1,29 +1,5 @@
 {
  "cache": {
-  "ed66b8a48cdbf7bf820f": {
-   "ok": false,
-   "why": "Covered wooden walkway with glass wall and shrubs; no Apple Watch or product, reader sees no link.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-14T20:01:30+00:00"
-  },
-  "d29383c5cc2c168127c7": {
-   "ok": false,
-   "why": "Generic stacked shipping containers, SITC-branded, location unknown; no link to Nigeria or the Single Window",
-   "file": "SITC and other shipping-containers.jpg",
-   "at": "2026-12-14T20:01:44+00:00"
-  },
-  "81f325f70464198359e6": {
-   "ok": false,
-   "why": "Chinese storefront with a ChatGPT LED sign; a generic street scene, not OpenAI's.",
-   "file": "An online service store that provides ChatGPT services.jpg",
-   "at": "2026-12-14T20:02:20+00:00"
-  },
-  "fad4465c75e70bebad5c": {
-   "ok": false,
-   "why": "Aerial of Facebook's Menlo Park campus, a different company (Meta) than the Google-focused story.",
-   "file": "Facebook Campus, Menlo Park, CA.jpg",
-   "at": "2026-12-14T20:30:36+00:00"
-  },
   "43060a18308206f5ec5c": {
    "ok": false,
    "why": "Generic hand holding a Samsung phone showing an app grid; no Google, Gemini or Meta link.",
@@ -8999,6 +8975,30 @@
    "why": "Bookstore shelf of Japanese ChatGPT books; generic stand-in, not OpenAI's own product, office or leaders.",
    "file": "Books about ChatGPT in Osaka bookstore.jpg",
    "at": "2026-12-29T11:33:08+00:00"
+  },
+  "0ebc80b8af7d550c9809": {
+   "ok": false,
+   "why": "Crowd of unnamed people waiting by a station lift; generic scene, not Xu Hongxing or his institution.",
+   "file": "Entrance lift of Optics Valley Square Station 20250818.jpg",
+   "at": "2026-12-29T11:49:06+00:00"
+  },
+  "42a3997c6562317da422": {
+   "ok": false,
+   "why": "Subway station entrance with escalator and advert in a Chinese city; generic street scene, not the person or institution.",
+   "file": "Entrance U of Optics Valley Square Station,Picture2 20250818.jpg",
+   "at": "2026-12-29T11:49:14+00:00"
+  },
+  "1e56140b05f1c43a151c": {
+   "ok": false,
+   "why": "A subway station entrance at Optics Valley Square; generic transit scene, not the person or institution.",
+   "file": "Entrance N of Optics Valley Square Station 20250818.jpg",
+   "at": "2026-12-29T11:49:22+00:00"
+  },
+  "07c8c71a6650a5d8f9c6": {
+   "ok": false,
+   "why": "Closed Wuhan metro station entrance (Optics Valley Square); not the academy, person, or Henan; generic stand-in.",
+   "file": "Entrance F of Optics Valley Square Station 20250818.jpg",
+   "at": "2026-12-29T11:49:30+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 63,
-   "refused": 43,
+   "calls": 67,
+   "refused": 47,
    "error": 1
   }
  }
