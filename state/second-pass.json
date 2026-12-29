@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T14:48:10+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T15:19:29+00:00",
    "checked": 3,
    "held": 2,
@@ -1199,77 +1193,15 @@
    "checked": 3,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T11:31:02+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-   "headline": "Amazon partners with AI agent Instinct to recommend its products",
-   "claim": "H",
-   "text": "Amazon partners with AI agent Instinct to recommend its products",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T12:13:44+00:00"
-  },
-  {
-   "url": "https://businessday.ng/politics/article/atikus-2027-candidacy-not-decided-by-adc-leadership-ruling-appeal-court-clarifies/",
-   "headline": "Nigeria's Court of Appeal says ADC ruling did not decide Atiku's 2027 bid",
-   "claim": "H",
-   "text": "The Abuja court said its judgment nullifying the David Mark-led ADC leadership made no finding on Atiku's candidacy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T12:13:44+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
-   "claim": "C",
-   "text": "Von der Leyen says missile over Finland likely Russian",
-   "why": "drops 'with explosives' qualifier present in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-25T12:48:14+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
-   "claim": "H",
-   "text": "Von der Leyen says missile with explosives, likely Russian, flew over Finland",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T12:48:14+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html",
-   "headline": "Softa Technologies plans 70% creator revenue share on Zktor and Zhan",
-   "claim": "H",
-   "text": "The firm offers businesses hyperlocal advertising without user tracking, and plans a ₹150 crore data centre.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-25T12:48:14+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Commission says missile with explosives, likely Russian, flew over Finland",
-   "claim": "H",
-   "text": "Commission says missile with explosives, likely Russian, flew over Finland",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T13:22:27+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
-   "headline": "Straive files for ₹3,000 crore IPO with no new shares",
-   "claim": "W",
-   "text": "Existing Straive shareholders sell shares to public investors, and the company issues none.",
-   "why": "Sources don't say the buyers are public investors",
-   "verdict": "line dropped",
-   "at": "2026-12-25T14:03:18+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-   "headline": "Commission says missile very likely from Russia crossed Finnish airspace",
-   "claim": "H",
-   "text": "Commission says missile very likely from Russia crossed Finnish airspace",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-25T14:03:18+00:00"
-  },
   {
    "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
    "headline": "Pope Leo laments wars in Christmas message to an estimated 25,000",
@@ -3758,6 +3690,78 @@
    "text": "Nigerian Safety Investigation Bureau opens inquiry into XEJet Owerri crash",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T10:28:41+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+   "headline": "China investigates physicist Xu Hongxing of Henan Academy of Sciences",
+   "claim": "S3",
+   "text": "President Donald Trump has said he will allow it to become law.",
+   "why": "Trump chip-curb remark is from a different story",
+   "verdict": "line dropped",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+   "headline": "Incoming Democratic leaders plan new limits on Supreme Court",
+   "claim": "C",
+   "text": "Democratic leaders plan new Supreme Court limits",
+   "why": "Drops 'Incoming' qualifier; implies sitting leaders",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
+   "headline": "Hong Kong home prices fall 0.72% on the month, a second straight drop",
+   "claim": "C",
+   "text": "Hong Kong home prices fall 0.72% on the month",
+   "why": "Drops 'second straight' qualifier of the drop",
+   "verdict": "cover dropped",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "headline": "American Airlines pauses Cuba flights until at least Jan. 2",
+   "claim": "H",
+   "text": "American, which runs more U.S.-Cuba flights than any other U.S. airline, halted them after an FAA ban that followed the attack.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "headline": "OpenAI tells staff to put revenue ahead of user growth before IPO",
+   "claim": "H",
+   "text": "OpenAI wants staff to favor revenue over user growth, and Greg Brockman urges more efficient use of computing power.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
+   "headline": "Hong Kong home prices fall 0.72% on the month, a second straight drop",
+   "claim": "H",
+   "text": "The private home price index fell to 315.9 in November, still 5.76% above a year earlier, while rents hit a record high.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-korea-chief-justice-seeks-dismissal-of-historic-impeachment-case",
+   "headline": "Suspended South Korean chief justice seeks dismissal of impeachment case",
+   "claim": "H",
+   "text": "Jo Hee-de made the request as the Constitutional Court held the first preparatory hearing in the impeachment trial on Tuesday.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T11:31:02+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-climate-lawsuit-cppib-ecojustice-oil-gas-sector/",
+   "headline": "Court ruling sets back climate groups' challenge to pension fund investments",
+   "claim": "H",
+   "text": "The ruling hurts advocates who use the law to discourage institutions from investing in fossil fuels.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T11:31:02+00:00"
   }
  ]
 }

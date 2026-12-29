@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-29-1135-3",
+ "batch": "2026-12-29-1135",
+ "n": 3,
+ "created": "2026-12-29T11:35:43+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China investigates physicist Xu Hongxing of Henan Academy of Sciences\n\nHenan Academy of Sciences, Xu Hongxing · Politics\n\nXu Hongxing, president of the Henan Academy of Sciences, is suspected of \"serious violations of discipline and law\", authorities said Monday. Xu's work and influence helped turn Wuhan's Optics Valley into a pillar of Beijing's push for chip self-reliance.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-29-1135-3\n\nSend this on if you track China's chip industry.\n\n#xuhongxing #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+  "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite"
+ ],
+ "headlines": [
+  "China investigates physicist Xu Hongxing of Henan Academy of Sciences"
+ ],
+ "cover": "China investigates Henan Academy head Xu Hongxing",
+ "share_for": "if you track China's chip industry",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.098,
+ "figure": "",
+ "company": "Henan Academy of Sciences",
+ "ticker": null,
+ "person": "Xu Hongxing",
+ "person_role": "Chinese physicist, Henan Academy of Sciences president",
+ "image_query": "Wuhan Optics Valley",
+ "orgs": [
+  "Henan Academy of Sciences",
+  "Chinese Academy of Sciences",
+  "Optics Valley"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Xu Hongxing, president of the Henan Academy of Sciences, is suspected of \"serious violations of discipline and law\", authorities said Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Xu's work and influence helped turn Wuhan's Optics Valley into a pillar of Beijing's push for chip self-reliance. Earlier this month, the Chinese Academy of Sciences took his name off its list of academicians.",
+ "supported": "f932b2b53a88",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-28T18:44:05+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-29T11:00:12+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+  "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T11:35:43+00:00",
+ "story": ""
+}

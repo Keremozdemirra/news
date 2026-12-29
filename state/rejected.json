@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs": {
-  "at": "2026-12-28T10:25:05+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-28T13:17:54+00:00",
   "n": 1,
@@ -29,25 +24,10 @@
   "n": 5,
   "why": "repeats recent headline R41"
  },
- "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group": {
-  "at": "2026-12-28T10:57:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.koreaherald.com/article/10982145": {
   "at": "2026-12-28T19:20:40+00:00",
   "n": 1,
   "why": "repeats recent headline R17"
- },
- "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues": {
-  "at": "2026-12-28T10:58:52+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower": {
-  "at": "2026-12-28T11:33:16+00:00",
-  "n": 1,
-  "why": "repeats recent headline R8"
  },
  "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/": {
   "at": "2026-12-29T07:47:16+00:00",
@@ -370,9 +350,9 @@
   "why": "repeats recent headline R28"
  },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/": {
-  "at": "2026-12-29T04:46:21+00:00",
+  "at": "2026-12-29T11:34:51+00:00",
   "n": 2,
-  "why": "repeats recent headline R28"
+  "why": "repeats recent headline R48"
  },
  "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences": {
   "at": "2026-12-29T04:46:21+00:00",
@@ -423,5 +403,15 @@
   "at": "2026-12-29T10:01:51+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss": {
+  "at": "2026-12-29T11:34:51+00:00",
+  "n": 2,
+  "why": "repeats recent headline R48"
+ },
+ "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/": {
+  "at": "2026-12-29T11:34:51+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

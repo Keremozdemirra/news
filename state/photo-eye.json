@@ -1,29 +1,5 @@
 {
  "cache": {
-  "f4fddebe85c591df364c": {
-   "ok": false,
-   "why": "Generic Apple MacBook Pro keyboard, a stand-in that shows nothing from OpenAI or ChatGPT.",
-   "file": "MacBook Pro Keyboard.jpg",
-   "at": "2026-12-14T20:00:42+00:00"
-  },
-  "460c4bb5c2e5a40fdc23": {
-   "ok": false,
-   "why": "Generic MacBook Pro keyboard: an Apple product, with nothing showing OpenAI or ChatGPT.",
-   "file": "US keyboard on MacBook Pro 15-inch 2018.jpg",
-   "at": "2026-12-14T20:00:51+00:00"
-  },
-  "2bf97222d04f0ffa5565": {
-   "ok": false,
-   "why": "Closed, scratched MacBook Pro lid with Apple logo; Apple's product, not OpenAI's, and generic.",
-   "file": "Front of a MacBook Pro.jpg",
-   "at": "2026-12-14T20:00:58+00:00"
-  },
-  "3b54537aec51dcaeb971": {
-   "ok": true,
-   "why": "Close portrait of an elder in a green feather headdress, matching the file title for Raoni Metuktire.",
-   "file": "05.06.2023 - Cerimônia por ocasião do Dia Mundial do Meio Ambiente (52953972909).jpg",
-   "at": "2026-12-14T20:01:04+00:00"
-  },
   "ed66b8a48cdbf7bf820f": {
    "ok": false,
    "why": "Covered wooden walkway with glass wall and shrubs; no Apple Watch or product, reader sees no link.",
@@ -8999,6 +8975,30 @@
    "why": "Blurred edge-on view of three iPhone backs; generic, not showing Codex, OpenAI, or app previews.",
    "file": "IPhone 6s, iPhone 8 plus and iPhone X.jpg",
    "at": "2026-12-29T10:01:45+00:00"
+  },
+  "84dddbef759860e356e2": {
+   "ok": false,
+   "why": "A Wuhan Optics Valley tram on tracks; generic transit stand-in, not the person or academy.",
+   "file": "Wuhan Optics Valley Modern Tram on Line 2 (Jul 2025).jpg",
+   "at": "2026-12-29T11:31:36+00:00"
+  },
+  "e475daab0be105d5465e": {
+   "ok": true,
+   "why": "American Airlines Boeing 737 in AA livery on runway, clearly marked 'American', the company's own product.",
+   "file": "American Airlines Boeing 737.jpg",
+   "at": "2026-12-29T11:32:02+00:00"
+  },
+  "b43d0768bc6ca199ce61": {
+   "ok": true,
+   "why": "U.S. Supreme Court Building exterior, with scaffolding and a crowd in front; the institution's own building.",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-29T11:32:35+00:00"
+  },
+  "fbda6daf0025a75c530e": {
+   "ok": false,
+   "why": "Bookstore shelf of Japanese ChatGPT books; generic stand-in, not OpenAI's own product, office or leaders.",
+   "file": "Books about ChatGPT in Osaka bookstore.jpg",
+   "at": "2026-12-29T11:33:08+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 59,
-   "refused": 41,
+   "calls": 63,
+   "refused": 43,
    "error": 1
   }
  }
