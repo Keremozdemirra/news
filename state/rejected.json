@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-28T13:17:54+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": {
   "at": "2026-12-28T15:05:30+00:00",
   "n": 1,
@@ -33,11 +28,6 @@
   "at": "2026-12-28T19:21:41+00:00",
   "n": 1,
   "why": "not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/": {
-  "at": "2026-12-28T13:17:11+00:00",
-  "n": 2,
-  "why": "repeats recent headline R10"
  },
  "https://www.bloomberg.com/news/articles/2026-12-28/us-military-strikes-on-cuba-condemned-from-china-to-brazil": {
   "at": "2026-12-28T13:53:18+00:00",
@@ -408,5 +398,10 @@
   "at": "2026-12-29T12:52:57+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba": {
+  "at": "2026-12-29T13:26:43+00:00",
+  "n": 3,
+  "why": "repeats recent headline R55"
  }
 }

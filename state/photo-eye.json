@@ -1,29 +1,5 @@
 {
  "cache": {
-  "ea7a75454d6b3667a55a": {
-   "ok": true,
-   "why": "Portrait of Jensen Huang, per file title, the Nvidia CEO named in the story.",
-   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
-   "at": "2026-12-14T21:43:34+00:00"
-  },
-  "4e13dc1d0ba277fff888": {
-   "ok": true,
-   "why": "Aerial view of the European Commission's own representation building in Sofia, centred in frame.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-14T21:43:47+00:00"
-  },
-  "e19a48c0019db075e249": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters, which the story names as an institution.",
-   "file": "Berlaymont building.jpg",
-   "at": "2026-12-14T21:44:33+00:00"
-  },
-  "40e2d1167c04f50d9346": {
-   "ok": true,
-   "why": "The Berlaymont building in Brussels, the European Commission's own headquarters, in clear daylight.",
-   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
-   "at": "2026-12-14T21:46:31+00:00"
-  },
   "d75a441c9d0381a63d3c": {
    "ok": false,
    "why": "A semi-truck and trailer in a snowy lot dominate; Crisler Arena is only background, not the stadium.",
@@ -8999,6 +8975,30 @@
    "why": "Palace of Westminster and Big Ben by the Thames, the UK Parliament building itself",
    "file": "Houses of Parliament in 2022 (cropped).jpg",
    "at": "2026-12-29T12:52:13+00:00"
+  },
+  "75ff1034085923b22ae3": {
+   "ok": false,
+   "why": "Dark generic RGB gaming PC setup; no Anthropic or Claude branding visible, just a stand-in.",
+   "file": "RGB desktop computer setup with keyboard and monitor.jpg",
+   "at": "2026-12-29T13:24:05+00:00"
+  },
+  "6956d937476df1435e89": {
+   "ok": false,
+   "why": "Vintage Canon BX-1 desktop computer; unrelated to Anthropic or Claude Desktop, generic old stand-in.",
+   "file": "Canon BX-1 Desktop Computer.jpg",
+   "at": "2026-12-29T13:24:09+00:00"
+  },
+  "c8b8972cbef7377d60f8": {
+   "ok": false,
+   "why": "Generic PC motherboard interior (Foxconn board) with fan; not Anthropic or Claude Desktop; stand-in image.",
+   "file": "Desktop Computer Insides (16028564870).jpg",
+   "at": "2026-12-29T13:24:13+00:00"
+  },
+  "708003fa6f922202f16d": {
+   "ok": true,
+   "why": "Portrait of a blonde woman in white blazer at a podium, filed as Giorgia Meloni, the story's subject.",
+   "file": "Giorgia Meloni 2022 (cropped).jpg",
+   "at": "2026-12-29T13:26:39+00:00"
   }
  },
  "days": {
@@ -9098,8 +9098,8 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 80,
-   "refused": 55,
+   "calls": 84,
+   "refused": 58,
    "error": 1
   }
  }

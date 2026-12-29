@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-29-1327-2",
+ "batch": "2026-12-29-1327",
+ "n": 2,
+ "created": "2026-12-29T13:27:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic removes Umber Finch module from Claude Desktop app\n\nAnthropic · Tech\n\nThe undisclosed module ran 153 native system queries on a PC, according to Chinese developer WildVariable, who uncovered it. Backlash that described the feature as spyware came before Anthropic pulled it.\n\nEarlier on BoardRead: BoardRead's 5th report on Anthropic in seven days. On 17 Dec: Anthropic launches quick write in beta and adds live translation.\n\nReported by The Verge.\nFull article and sources: boardread.news/s/2026-12-29-1327-2\n\nSend this on if you use Claude Desktop.\n\n#anthropic #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+ ],
+ "links": [
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+ ],
+ "headlines": [
+  "Anthropic removes Umber Finch module from Claude Desktop app"
+ ],
+ "cover": "Anthropic removes Umber Finch from Claude Desktop",
+ "share_for": "if you use Claude Desktop",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.23,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "desktop computer",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The undisclosed module ran 153 native system queries on a PC, according to Chinese developer WildVariable, who uncovered it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Backlash that described the feature as spyware came before Anthropic pulled it. The module silently collected information about some users' devices.",
+ "supported": "429609bf8644",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-29T11:11:29+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-29T11:12:53+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1932-1/",
+  "ref": "2026-12-17-1932-1",
+  "text": "BoardRead's 5th report on Anthropic in seven days. On 17 Dec: Anthropic launches quick write in beta and adds live translation."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 27,
+    "s": "153",
+    "quote": "… WildVariable, who found that it performed 153 native system queries about his …",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-29T13:27:59+00:00",
+ "story": ""
+}

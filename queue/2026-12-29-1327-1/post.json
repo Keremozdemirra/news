@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-29-1327-1",
+ "batch": "2026-12-29-1327",
+ "n": 1,
+ "created": "2026-12-29T13:27:50+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sony updates PlayStation privacy policy to allow AI training on user data\n\nSony (NYSE: SONY) · Tech\n\nThe company just notified users of the policy change, which was put into effect months ago. The revised policy lets Sony use the personal information of PlayStation users for developing and training AI.\n\nReported by IGN.\nFull article and sources: boardread.news/s/2026-12-29-1327-1\n\nSend this on if you play on PlayStation.\n\n#sony #playstation #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information"
+ ],
+ "links": [
+  "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+  "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+ ],
+ "headlines": [
+  "Sony updates PlayStation privacy policy to allow AI training on user data"
+ ],
+ "cover": "Sony updates PlayStation policy to allow AI training",
+ "share_for": "if you play on PlayStation",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.717,
+ "figure": "",
+ "company": "Sony",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "SONY"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "PlayStation 5 console",
+ "orgs": [
+  "Sony",
+  "PlayStation"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Sony",
+  "PlayStation"
+ ],
+ "dek": "The company just notified users of the policy change, which was put into effect months ago.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The revised policy lets Sony use the personal information of PlayStation users for developing and training AI.",
+ "supported": "a8384343f969",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-28T18:28:19+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-29T11:37:46+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+  "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Sony",
+   "file": "Sony Group logo.svg",
+   "licence": "Public domain",
+   "creator": "Sony Group Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sony_Group_logo.svg",
+   "retrieved": "2026-12-29"
+  },
+  {
+   "name": "PlayStation",
+   "file": "PlayStation logo and wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Sony Interactive Entertainment",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PlayStation_logo_and_wordmark.svg",
+   "retrieved": "2026-12-29"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-29T13:27:50+00:00",
+ "story": ""
+}
