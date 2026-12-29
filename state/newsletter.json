@@ -1,33 +1,22 @@
 {
- "date": "2026-12-28",
- "attempted": "2026-12-28T17:30:24+00:00",
- "subject": "Mon 28 Dec: Oil futures settle after brief surge following US strike on Cuba",
+ "date": "2026-12-29",
+ "attempted": "2026-12-29T17:30:20+00:00",
+ "subject": "BoardRead, Tue 29 Dec: FAA extends ban on flights over Cuban airspace; US stocks open lower on Cuba strikes, chip law",
  "posts": [
-  "2026-12-28-1648-1",
-  "2026-12-28-0743-1",
-  "2026-12-28-1058-1",
-  "2026-12-28-1504-1",
-  "2026-12-28-1024-1",
-  "2026-12-28-1317-1",
-  "2026-12-28-0947-1"
+  "2026-12-29-1619-1",
+  "2026-12-29-1533-1",
+  "2026-12-29-0747-4",
+  "2026-12-29-1135-1",
+  "2026-12-29-1135-3",
+  "2026-12-29-1533-2",
+  "2026-12-29-0747-3",
+  "2026-12-29-1251-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
   "actor": "github-actions[bot]"
  },
  "history": [
-  {
-   "date": "2026-12-02",
-   "id": "em_14qvaw5r259eet4endcmeeyrn9",
-   "status": "sent",
-   "confirmed": "2026-12-02T17:30:42+00:00",
-   "at": "2026-12-02T17:30:22+00:00",
-   "attempted": "2026-12-02T17:30:22+00:00",
-   "trigger": {
-    "event": "workflow_dispatch",
-    "actor": "github-actions[bot]"
-   }
-  },
   {
    "date": "2026-12-03",
    "id": "em_1sxesr8bvt9pzv10x185xj1jak",
@@ -183,6 +172,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "id": "em_7651yzy0rn9a1ada17zt8tp3gj",
+   "status": "sent",
+   "confirmed": "2026-12-28T17:30:45+00:00",
+   "at": "2026-12-28T17:30:25+00:00",
+   "attempted": "2026-12-28T17:30:24+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -275,8 +276,8 @@
    "pending": 0
   }
  },
- "id": "em_7651yzy0rn9a1ada17zt8tp3gj",
+ "id": "em_6hge5gr9pn8xbb00a8h523cts0",
  "status": "sent",
- "at": "2026-12-28T17:30:25+00:00",
- "confirmed": "2026-12-28T17:30:45+00:00"
+ "at": "2026-12-29T17:30:21+00:00",
+ "confirmed": "2026-12-29T17:30:41+00:00"
 }
