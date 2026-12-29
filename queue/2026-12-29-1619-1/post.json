@@ -158,5 +158,21 @@
    "at": "2026-12-29T18:05:19+00:00",
    "format": "photo"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-29T23:05:16+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-29T23:05:19+00:00"
+  }
  }
 }
