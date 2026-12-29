@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 7,
+   "calls": 8,
    "pass": 3,
-   "fail": 4,
+   "fail": 5,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1646,
-   "seconds": 43.2,
+   "cost_usd": 0.1948,
+   "seconds": 51.1,
    "dry": 0
   }
  },
@@ -4295,6 +4295,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0141,
    "seconds": 2.7
+  },
+  "cf7ffa7daa404aaf2eb9cd2b": {
+   "key": "cf7ffa7daa404aaf2eb9cd2b",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "video frame2",
+     "detail": "The headline sits in a solid white rectangle over the photo, with photo visible on both sides. This is the rejected boxed plate look, and frames 4 and 6 repeat it."
+    },
+    {
+     "code": "wrong_subject",
+     "frame": "video frame1",
+     "detail": "The picture is a close portrait of a man. The Commons file is an FAA Beech 300 aircraft at Smyrna Airport, so the image does not match the credited photo or the story's subject."
+    },
+    {
+     "code": "other",
+     "frame": "video frame3",
+     "detail": "The frame is a different treatment: black and white, with a 'Donald Trump' label and a split headline that stops at 'says the attack'. It also lacks the approved 'boardread.' top-left and 'boardread.news' bottom-right placement."
+    }
+   ],
+   "at": "2026-12-29T17:06:17+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0302,
+   "seconds": 7.9
   }
  }
 }

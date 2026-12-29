@@ -24,7 +24,7 @@
   "videogate": "The video gate set aside 12 video(s) in 24 hours; latest trial 2026-12-29-1135-1: a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52426831626)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "strong-story-held": "2 strong stories are held and nothing on the story is out: 2026-12-28-0025-1 (8.9) 'Beau Greaves beats Jack Drayton 4-2, first woman in PDC World last 16': site page held back: empty body; 2026-12-28-0023-3 (8.8) 'Helicopter crash in eastern Nepal kills all four on board': site page held back: headline: headline claims a death the dek and report do not state.",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 17:06 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 17:11 UTC).",
   "live-verify-flaw": "The live check found 2 copyies on a platform that does not match what the desk rendered or shows the old design (enforcing): 2026-12-25-1554-1 on threads (old_design, breaker): threads image 1: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it t; 2026-12-25-1554-1 on telegram (old_design, breaker): telegram photo: the old design is live: a boxed plate holds the headline (6% of the height); the rendered file has it to. Trace: state/liveverify.json.",
   "live-verify-unreadable": "17 platform copies could not be read back in 4 tries (e.g. 2026-12-25-top5|og|2026-12-25-top5); nothing was verified or deleted for them."
  }
