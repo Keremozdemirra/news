@@ -198,8 +198,9 @@
     "at": "2026-12-08T14:42:21+00:00"
    },
    "facebook": {
-    "error": "facebook POST comments: HTTP 403: {\"error\":{\"message\":\"(#200) You do not have sufficient permissions to perform this action\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AKATJWIGOiHB-4Xx8by8zj-\"}}",
-    "tries": 1
+    "id": "1508957942295455_122103934971564316",
+    "mode": "edit",
+    "at": "2026-12-29T00:50:37+00:00"
    },
    "telegram": {
     "id": "147",
