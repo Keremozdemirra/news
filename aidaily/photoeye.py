@@ -113,10 +113,10 @@ def refuses(path, file_, story, cats="", runner=subprocess.run):
     from . import desk
     if desk.GRAVE.search(story.get("headline") or story.get("title") or "") and (m := VICTIMS.search(f"{file_} {cats}")):
         return f"the picture may show victims: {m.group(0)!r}"
-    if file_ and (why := facts(file_, story)):
-        return why
     if not enabled() or not path or not file_:
         return ""
+    if why := facts(file_, story):
+        return why
     from . import desk
     st = desk._load(desk.STATE / STATE_FILE, {})
     cache, days = st.setdefault("cache", {}), st.setdefault("days", {})
