@@ -414,7 +414,7 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     home = homeland.story_home(story)
     ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
-        if not subject[0] or not about(subject, story, sport):
+        if subject[0] and not about(subject, story, sport):
             continue
         fallback = len(subject) > 3 and subject[3] in entities.FALLBACK_MODES
         if fallback and time.monotonic() > _FB_UNTIL[0]:
