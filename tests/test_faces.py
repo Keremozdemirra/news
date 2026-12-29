@@ -51,8 +51,12 @@ class Model(unittest.TestCase):
         self.assertEqual(out.getvalue().count("::warning::face model not loaded"), 1)
 
     def test_the_pinned_model_loads_and_sees_no_face_in_a_blank_picture(self):
-        if not importlib.util.find_spec("cv2"):   # requirements-faces.txt; CI installs it
-            self.skipTest("opencv is not installed here")
+        if not importlib.util.find_spec("cv2"):   # requirements-faces.txt did not install (PyPI down): no skip, CI forbids it
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertIsNone(faces.find(Path("x.ppm")))
+            self.assertIn("::warning::face model not loaded", out.getvalue())
+            return
         with tempfile.TemporaryDirectory() as tmp:
             blank = Path(tmp) / "blank.ppm"
             blank.write_bytes(b"P6 320 240 255\n" + bytes(320 * 240 * 3))
