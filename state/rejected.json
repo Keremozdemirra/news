@@ -44,26 +44,6 @@
   "n": 3,
   "why": "repeats recent headline R43"
  },
- "https://www.bloomberg.com/news/articles/2026-12-28/us-attack-on-cuba-what-s-behind-trump-s-decision": {
-  "at": "2026-12-28T16:48:08+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
- "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities": {
-  "at": "2026-12-28T16:48:08+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html": {
-  "at": "2026-12-28T16:48:08+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/": {
-  "at": "2026-12-28T16:48:08+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national": {
   "at": "2026-12-29T02:16:48+00:00",
   "n": 3,
@@ -388,5 +368,20 @@
   "at": "2026-12-29T16:19:56+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance": {
+  "at": "2026-12-29T16:59:06+00:00",
+  "n": 3,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
+  "at": "2026-12-29T16:59:06+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/": {
+  "at": "2026-12-29T16:59:15+00:00",
+  "n": 1,
+  "why": "headline: 10 is provisional in the source and the copy does not say so, x_post: 10 is provisional in the source and the "
  }
 }
