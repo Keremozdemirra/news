@@ -39,45 +39,10 @@
   "n": 3,
   "why": "repeats recent headline R17"
  },
- "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/": {
-  "at": "2026-12-28T15:38:07+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
   "at": "2026-12-29T09:29:36+00:00",
   "n": 3,
   "why": "repeats recent headline R43"
- },
- "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action": {
-  "at": "2026-12-28T16:13:58+00:00",
-  "n": 2,
-  "why": "repeats recent headline R12"
- },
- "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html": {
-  "at": "2026-12-28T16:13:58+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1": {
-  "at": "2026-12-28T16:13:58+00:00",
-  "n": 3,
-  "why": "repeats recent headline R12"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928": {
-  "at": "2026-12-28T16:13:58+00:00",
-  "n": 1,
-  "why": "repeats recent headline R12"
- },
- "https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html": {
-  "at": "2026-12-28T16:13:58+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live": {
-  "at": "2026-12-28T16:16:04+00:00",
-  "n": 2,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.bloomberg.com/news/articles/2026-12-28/us-attack-on-cuba-what-s-behind-trump-s-decision": {
   "at": "2026-12-28T16:48:08+00:00",
@@ -393,5 +358,35 @@
   "at": "2026-12-29T15:32:44+00:00",
   "n": 1,
   "why": "same event as story 8"
+ },
+ "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html": {
+  "at": "2026-12-29T16:19:05+00:00",
+  "n": 3,
+  "why": "repeats recent headline R64"
+ },
+ "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html": {
+  "at": "2026-12-29T16:19:05+00:00",
+  "n": 3,
+  "why": "repeats recent headline R8"
+ },
+ "https://businessday.ng/africa/article/trumps-military-strikes-nine-countries-targeted-since-his-return-to-office/": {
+  "at": "2026-12-29T16:19:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race": {
+  "at": "2026-12-29T16:19:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/": {
+  "at": "2026-12-29T16:19:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-oregon-houston-spurs-grizzlies-college-football-nba/": {
+  "at": "2026-12-29T16:19:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-29-1619-1",
+ "batch": "2026-12-29-1619",
+ "n": 1,
+ "created": "2026-12-29T16:19:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+   "credit": "Photo: Josh Beasley from USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Josh Beasley from USA",
+    "licence": "CC BY 2.0",
+    "file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_-_Beech_300_-_N70_%283531444482%29.jpg",
+    "title": "Federal Aviation Administration - Beech 300 - N70 (3531444482)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FAA extends ban on flights over Cuban airspace after US strikes\n\nFAA · World\n\nTrump said the strikes went after military capabilities in Cuba that Washington calls offensive. The New York Times says the attack sharply raised the Trump administration's effort to overthrow Cuba's Communist government.\n\nWhy it matters: Airlines with routes crossing Cuba lose use of that airspace under the FAA ban.\n\nReported by The Globe and Mail; Buenos Aires Times; The New York Times; Africanews.\nFull article and sources: boardread.news/s/2026-12-29-1619-1\n\nSend this on if you run airline routes near Cuba.\n\n#faa #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/world/article-cuba-travel-faa-extends-airspace-ban-after-strikes/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+  "https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+  "https://www.theglobeandmail.com/world/article-cuba-travel-faa-extends-airspace-ban-after-strikes/"
+ ],
+ "headlines": [
+  "FAA extends ban on flights over Cuban airspace after US strikes"
+ ],
+ "cover": "FAA extends ban on flights over Cuban airspace",
+ "share_for": "if you run airline routes near Cuba",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+ "score": 11.037,
+ "figure": "",
+ "company": "FAA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Havana airport",
+ "orgs": [
+  "FAA",
+  "European Union Aviation Safety Agency",
+  "African Union"
+ ],
+ "venue": "Federal Aviation Administration",
+ "logo_names": [],
+ "dek": "The African Union condemns the strikes and calls for de-escalation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump said the strikes went after military capabilities in Cuba that Washington calls offensive. Trump warned of further action if Havana retaliates. The FAA gives safety risks from continuing military activity in Cuba as the reason for the extension. The New York Times says the attack sharply raised the Trump administration's effort to overthrow Cuba's Communist government.",
+ "supported": "aa4276bdc669",
+ "by_source": [],
+ "so_what": "Airlines with routes crossing Cuba lose use of that airspace under the FAA ban.",
+ "sources": [
+  "The Globe and Mail",
+  "Buenos Aires Times",
+  "The New York Times",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Buenos Aires Times",
+   "2026-12-28T18:20:17+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-28T23:45:02+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-29T11:52:48+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-29T15:37:05+00:00"
+  ]
+ ],
+ "consequence": "Airlines with routes crossing Cuba lose use of that airspace under the FAA ban.",
+ "so_what_pass": "yes",
+ "weight": 7,
+ "context": [],
+ "contribution": {
+  "type": "why",
+  "label": "Why it matters",
+  "text": "Airlines with routes crossing Cuba lose use of that airspace under the FAA ban.",
+  "source": "",
+  "url": ""
+ },
+ "source_urls": [
+  "https://www.theglobeandmail.com/world/article-cuba-travel-faa-extends-airspace-ban-after-strikes/",
+  "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+  "https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
+ ],
+ "credit": "Photo: Josh Beasley from USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Josh Beasley from USA",
+  "licence": "CC BY 2.0",
+  "file": "Federal Aviation Administration - Beech 300 - N70 (3531444482).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_-_Beech_300_-_N70_%283531444482%29.jpg",
+  "title": "Federal Aviation Administration - Beech 300 - N70 (3531444482)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-29T16:19:45+00:00",
+ "story": "",
+ "qa": {
+  "key": "23b0e1cc220e473312d06186",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-29T16:21:00+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0239,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look"
+ },
+ "restyled": "2026-12-29T16:21:00+00:00"
+}

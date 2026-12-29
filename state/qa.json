@@ -232,14 +232,14 @@
    "dry": 0
   },
   "2026-12-29": {
-   "calls": 4,
-   "pass": 1,
-   "fail": 3,
+   "calls": 7,
+   "pass": 3,
+   "fail": 4,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.1007,
-   "seconds": 26.1,
+   "cost_usd": 0.1646,
+   "seconds": 43.2,
    "dry": 0
   }
  },
@@ -4256,6 +4256,45 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0226,
    "seconds": 6.6
+  },
+  "f23bfe4f84b0b2df1f460cf4": {
+   "key": "f23bfe4f84b0b2df1f460cf4",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover carries no photo credit, and the caption to be sent has no 'Photo: Josh Beasley, CC BY 2.0, via Wikimedia Commons' line, so the CC BY 2.0 photo goes out with no attribution anywhere."
+    }
+   ],
+   "at": "2026-12-29T16:20:49+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0259,
+   "seconds": 7.6
+  },
+  "23b0e1cc220e473312d06186": {
+   "key": "23b0e1cc220e473312d06186",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-29T16:21:00+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0239,
+   "seconds": 6.8
+  },
+  "29499c4cb9a99397f6988ab5": {
+   "key": "29499c4cb9a99397f6988ab5",
+   "verdict": "pass",
+   "reasons": [],
+   "at": "2026-12-29T16:21:07+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0141,
+   "seconds": 2.7
   }
  }
 }

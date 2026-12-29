@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-26T18:12:20+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-26T18:48:15+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-26T18:50:36+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T16:18:39+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T16:19:56+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-   "headline": "Pochettino wants only warriors in Manchester United's January signings",
-   "claim": "C",
-   "text": "Pochettino wants only warriors at Manchester United",
-   "why": "Drops the January-signings scope the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T00:18:38+00:00"
-  },
   {
    "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
    "headline": "Pochettino wants only warriors in Manchester United's January signings",
@@ -3757,6 +3748,14 @@
    "text": "Italy drops bid for EU funds for major AI data center, sources say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T15:30:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+   "headline": "Italy drops EU AI data center bid, people familiar say",
+   "claim": "H",
+   "text": "Italy drops EU AI data center bid, people familiar say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T16:18:39+00:00"
   }
  ]
 }

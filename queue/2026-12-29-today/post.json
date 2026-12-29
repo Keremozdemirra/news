@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-29-today",
+ "kind": "story",
+ "created": "2026-12-29T16:16:46+00:00",
+ "publish_after": "2026-12-29T16:16:46+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 7,
+ "urls": [],
+ "headlines": [
+  "Today on BoardRead: US stocks open lower as Cuba strikes and chip law weigh; Incoming Democratic leaders plan new limits on Supreme Court; Italy's Senate approves Meloni's 2027 budget; South Sudan's Kiir launches campaign for another term"
+ ],
+ "refs": [
+  "2026-12-29-1533-1",
+  "2026-12-29-1135-1",
+  "2026-12-29-1327-4",
+  "2026-12-29-0929-2"
+ ],
+ "qa": {
+  "key": "29499c4cb9a99397f6988ab5",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-29T16:21:07+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0141,
+  "attempts": 1,
+  "dry": false
+ }
+}
