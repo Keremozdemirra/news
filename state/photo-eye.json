@@ -1,11 +1,5 @@
 {
  "cache": {
-  "060ba1ad45e64bc165ee": {
-   "ok": false,
-   "why": "Man at a 2014 London Afghanistan conference; not Senegal's president and not named in the story.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-15T09:59:25+00:00"
-  },
   "d98430b2fa98a9dd4713": {
    "ok": false,
    "why": "Dim photo of a 1946 IMF agreement document in a museum case; archive scene, unclear relevance.",
@@ -8999,6 +8993,12 @@
    "why": "Old red petrol pump outside a Welsh school in Presteigne, UK; story is about Nigeria.",
    "file": "Old petrol pump and old school, Presteigne or Llanandras, Powys.jpg",
    "at": "2026-12-29T21:05:34+00:00"
+  },
+  "fce1203200365d1a320e": {
+   "ok": true,
+   "why": "Portrait of a woman at TechCrunch Disrupt 2014; file title names Elizabeth Holmes, the story's subject.",
+   "file": "Elizabeth Holmes 2014 (cropped).jpg",
+   "at": "2026-12-29T21:39:19+00:00"
   }
  },
  "days": {
@@ -9098,7 +9098,7 @@
    "error": 0
   },
   "2026-12-29": {
-   "calls": 137,
+   "calls": 138,
    "refused": 84,
    "error": 1
   }

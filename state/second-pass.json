@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T03:03:08+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T03:37:49+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T03:38:57+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T21:39:02+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-29T21:40:07+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "House lawmakers force record number of floor votes Republicans tried to avoid",
-   "claim": "C",
-   "text": "House lawmakers force record number of floor votes",
-   "why": "Drops the headline's 'Republicans tried to avoid' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T10:42:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "House lawmakers force record number of floor votes Republicans tried to avoid",
-   "claim": "H",
-   "text": "House lawmakers force record number of floor votes Republicans tried to avoid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T10:42:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "headline": "House lawmakers force record number of votes the GOP tried to avoid",
-   "claim": "H",
-   "text": "House lawmakers force record number of votes the GOP tried to avoid",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T11:17:34+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "headline": "LeBron James wins in return to LA on NBA Christmas Day",
-   "claim": "H",
-   "text": "LeBron James came out a winner back in Los Angeles, and Nikola Jokić put up a triple-double on a five-game Christmas slate.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T11:18:11+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
    "headline": "House members force record number of floor votes this Congress",
@@ -3758,6 +3724,40 @@
    "text": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-29T21:04:34+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "headline": "MSF halts work at two South Sudan clinics after armed threats",
+   "claim": "W",
+   "text": "Patients served by the two clinics lose access to care while operations are suspended.",
+   "why": "Sources say services stopped, not that these clinics' patients lose care",
+   "verdict": "line dropped",
+   "at": "2026-12-29T21:39:02+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "headline": "MSF halts work at two South Sudan clinics after armed threats",
+   "claim": "H",
+   "text": "MSF halts work at two South Sudan clinics after armed threats",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T21:39:02+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+   "headline": "Holmes's lawyers argue prosecutors withheld key evidence in fraud trial",
+   "claim": "H",
+   "text": "A federal judge in San Jose laid out next steps at a brief hearing on the Theranos founder's bid to overturn her sentence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-29T21:39:02+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
+   "headline": "Seattle Reign sign Michelle Cooper in record NWSL intra-league transfer",
+   "claim": "H",
+   "text": "Seattle Reign sign Michelle Cooper in record NWSL intra-league transfer",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-29T21:40:07+00:00"
   }
  ]
 }

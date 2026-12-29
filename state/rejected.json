@@ -39,21 +39,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-28/how-us-strike-shifts-balance-for-cuba-congress-and-china": {
-  "at": "2026-12-28T21:36:51+00:00",
-  "n": 1,
-  "why": "repeats recent headline R19"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-nfl-week-16-monday-night-football/": {
-  "at": "2026-12-28T21:37:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/": {
-  "at": "2026-12-28T21:37:42+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-28/world-leaders-join-condemnation-of-us-strikes-on-cuba-video": {
   "at": "2026-12-28T23:06:59+00:00",
   "n": 4,
@@ -353,5 +338,25 @@
   "at": "2026-12-29T21:05:50+00:00",
   "n": 2,
   "why": "repeats recent headline R74"
+ },
+ "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
+  "at": "2026-12-29T21:39:22+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html": {
+  "at": "2026-12-29T21:39:22+00:00",
+  "n": 3,
+  "why": "same event as story 5"
+ },
+ "https://mexiconewsdaily.com/news/queretaro-lawmakers-fireworks-ban-concern-for-animals/": {
+  "at": "2026-12-29T21:39:22+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/": {
+  "at": "2026-12-29T21:40:07+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
