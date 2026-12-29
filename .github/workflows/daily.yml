@@ -45,6 +45,16 @@ jobs:
         run: |
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
           scripts/ensure-tools.sh
+      # aidaily/faces.py: the face model's libraries. A failed install leaves the old face check, which says so.
+      - name: Face model cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/pip
+          key: faces-${{ runner.os }}-${{ hashFiles('requirements-faces.txt') }}
+      - name: Face model
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-faces.txt
       - name: Media branch
         run: scripts/media.sh pull
       # aidaily/onrecord.py: what leaders said in official recordings, heard outside this group; a run without the file goes on without them

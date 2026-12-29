@@ -51,6 +51,16 @@ jobs:
           id=$(gh run list --workflow narrate.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           [ -z "$id" ] && exit 0
           gh run download "$id" -n narrations -D assets/cache/narration 2>/dev/null || echo "no narrations on run $id"
+      # aidaily/faces.py: the face model's libraries. A failed install leaves the old face check, which says so.
+      - name: Face model cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/pip
+          key: faces-${{ runner.os }}-${{ hashFiles('requirements-faces.txt') }}
+      - name: Face model
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-faces.txt
       # The pre-publish QA gate (growth.qa_gate): a vision judge looks once at every queued post that would go to a platform and
       # stores its verdict on the record; the Publish step below sends only what has passed. It has the model's credential and no
       # platform token, the same split as the YouTube Short step. A failure here leaves the posts unsent, never the run red.

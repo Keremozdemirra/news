@@ -2575,12 +2575,15 @@ def not_the_subject(file_, about, text, person):
 
 
 def poor(path, file_, person):
-    """True when the downloaded picture cannot stand: a mounted print, or a person whose face is too small to recognise. The
-    skin finder misses most studio and close portraits, so a miss refuses only a wide picture (a driver far off on the grass);
+    """True when the downloaded picture cannot stand: a mounted print, or a person's picture the face model (faces.py) finds
+    no single recognisable face in. Without the model: the skin finder, which misses most studio and close portraits, so a miss refuses only a wide picture (a driver far off on the grass);
     an upright one is cut around its person. A file that calls itself a portrait is one."""
-    from . import focus
+    from . import faces, focus
     if border.framed(path):
         return True
+    found = faces.find(path) if person else None
+    if found is not None:
+        return bool(faces.problem(found))
     size = focus.jpeg_size(path)
     if not person or not size or re.search(r"(?i)\bportrait\b|\bofficial\b", file_):
         return False
