@@ -4016,6 +4016,12 @@ def _row_score(row):
     return m.get("score", s.get("score", 0)) or 0
 
 
+def _row_priority(row):
+    """_row_score as Instagram's slots rank it: the story's size (story_size) and its topic."""
+    m, s = row
+    return rank.ig_priority(story_size({"score": _row_score(row), "weight": s.get("weight")}), s.get("topic") or m.get("topic"))
+
+
 # Three fixed topic lanes, kept for four weeks from 2026-11-30 so the platforms learn what the account is about
 # (algorithms-2026-11-30.md action 4). Every Short and Reel carries its lane; a story outside them has none.
 LANES = {"Tech & security": ("AI", "Tech"), "Markets": ("Markets", "Economy"), "Big companies": ("Business",)}
@@ -4380,9 +4386,9 @@ def slot_room_urls(ranked, ig_room):
     best story there is, not the best of this batch: a story the site already carries and the slot fill would queue
     (feed_fill_candidates) that outranks every one of them keeps the slot for the next publish run, whose fill takes it. Slots were
     handed out per batch, so an 8.2 in a fresh batch took a slot while a 10.9 on the site waited (audit 2026-12-02, G7)."""
-    waiting = max((rank.ig_priority(p.get("score"), p.get("topic")) for p, _ in feed_fill_candidates()), default=0)
+    waiting = max((rank.ig_priority(story_size(p), p.get("topic")) for p, _ in feed_fill_candidates()), default=0)
     return {m["url"] for m, s in [r for r in ranked if _row_score(r) >= ig_floor()
-                                  and rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")) >= waiting][:ig_room]}
+                                  and _row_priority(r) >= waiting][:ig_room]}
 
 
 def ig_has_api_room(pending=0):
@@ -4423,7 +4429,7 @@ def queue(day_dir, batch=None, render=True):
     for m, s in picked:  # an act between states has no death toll and seldom more than two newsrooms (incidents.py)
         if incidents.lift(m, len(_real_newsrooms(s)), CONFIG["social_min_score"]):
             print(f"act between states, scored to the social bar: {m['headline'][:80]}")
-    ranked = sorted(picked, key=lambda r: -rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")))
+    ranked = sorted(picked, key=lambda r: -_row_priority(r))
     # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
     # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
@@ -5621,6 +5627,75 @@ def facebook_needs_web():
     return facebook_owed()
 
 
+def story_size(post):
+    """The order in which stories take a scarce slot: the score plus the checker's weight, counted as on the front page
+    (views.weight_points). No weight: the score alone. Floors and bars are still read from the score."""
+    from .views import weight_points
+    return (post.get("score") or 0) + weight_points(post)
+
+
+def _slot_claim(post):
+    return bigstory.has_place(post), story_size(post)
+
+
+def _web_rows():
+    return [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST
+            and social_allowed(p)]
+
+
+def _web_ready(name, web):
+    """The web-tier rows of _web_rows() this platform may take in this run, spacing apart."""
+    from . import insights, platforms
+    cut = now() - timedelta(hours=publish_age_hours())
+    ready = [(p, path) for p, path in web
+             if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
+             and not _slot_done(p, name) and not platform_skip(p, name)
+             and (name in WEB_SOCIAL or social_allowed(p))
+             and not (name == "facebook" and (platforms.facebook_skip(p) or not (facebook_needs_web() or bigstory.has_place(p))))
+             # Telegram, Threads and Facebook carry the post's own card.jpg; a card drawn before the current cover system is the old look
+             # (2026-12-08-2000-2, render 5, went to Telegram at 21:00 in the serif plate). Bluesky's image is the site's share card,
+             # drawn by every site build in the current system.
+             and (name == "bluesky" or int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER)]
+    # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
+    # except a breaking story
+    if name in WEB_PLATFORMS and now().hour in set(insights.learned_value("quiet_hours", [])):
+        ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"] or bigstory.has_place(p)]
+    return ready
+
+
+def _web_next(ready):
+    """A photo card first, a typographic cover when no photo story is ready; story_size decides within each."""
+    return min(ready, key=lambda r: (not bigstory.has_place(r[0]), card_photo_less(r[0]), -story_size(r[0]), r[0].get("published", "")))
+
+
+def _web_spacing_from(name, web):
+    """When web_social may send to this platform again, or None when its spacing has passed."""
+    stamps = [_stamp(((p.get("platforms") or {}).get(name) or {}).get(k) or "") for p, _ in web for k in ("at", "attempted")]
+    last = max((x for x in stamps if x), default=None)
+    gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
+    return last + gap if last and now() - last < gap else None
+
+
+def _slot_rival(name, web):
+    """The web-tier post web_social would send to this slot platform later in this run, or None. A platform with fixed
+    hours takes one post per slot, and mirror_social runs first, so it must know what it would be taking the slot from.
+    When that post's send may not go through (its account check failed, the caption lint) there is no rival: the slot
+    would stay empty."""
+    from . import platforms
+    if name not in WEB_SOCIAL or not (CONFIG.get("platform_slots_utc") or {}).get(name) or _web_spacing_from(name, web):
+        return None
+    ready = _web_ready(name, web)
+    if not ready:
+        return None
+    best = _web_next(ready)[0]   # web_social's own pick: judging another post would yield the slot to one it never sends
+    if ((best.get("platforms") or {}).get(name) or {}).get("check_error"):
+        return None
+    try:
+        return None if platforms.payload_problems(best, name) else best
+    except Exception:  # noqa: BLE001  cross_post would not send it either
+        return None
+
+
 def web_social(factories=None):
     """Web-tier posts to Threads, Bluesky and Telegram (WEB_SOCIAL): each platform takes its own best eligible post,
     one per run, spaced social_spacing_minutes after its last web send, so a slot never goes empty while a story
@@ -5630,7 +5705,6 @@ def web_social(factories=None):
     A post qualifies at the platform's floor (social_floor), while still younger than max_publish_age_hours, when its
     card has a visual (social_allowed) and platform_skip has no objection. The per-platform markers in cross_post
     keep every post from going out twice. Returns how many sends were offered."""
-    from . import insights, platforms
     names = [n for n in WEB_SOCIAL if CONFIG.get("platforms", {}).get(n)]
     cut = now() - timedelta(hours=publish_age_hours())
     big = [p for p, _ in posts() if p.get("status") == "web" and (_stamp(p.get("published", "")) or cut) > cut and bigstory.has_place(p)]
@@ -5640,39 +5714,21 @@ def web_social(factories=None):
     names = [n for n in names if _lead_slot(n) <= now() and (platform_room(n) != 0 or big) and not platform_cooldown(n)]
     if not names:
         return 0
-    web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST
-           and social_allowed(p)]
+    web = _web_rows()
     # a fresh story kept off every platform says why in the log (its page held back, its words, its topic), not only that it is missing
     for p, _ in posts():
         if (p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and (_stamp(p.get("published", "")) or cut) > cut
                 and not p.get("platforms") and not social_allowed(p)):
             note_blocked(p, "web posts")
-    gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
-    quiet = now().hour in set(insights.learned_value("quiet_hours", []))
     sent = 0
     for name in names:
-        stamps = [_stamp(((p.get("platforms") or {}).get(name) or {}).get(k) or "") for p, _ in web for k in ("at", "attempted")]
-        last = max((x for x in stamps if x), default=None)
-        if last and now() - last < gap:
-            print(f"web posts: {name} spacing, next after {last + gap:%H:%M} UTC")
+        if after := _web_spacing_from(name, web):
+            print(f"web posts: {name} spacing, next after {after:%H:%M} UTC")
             continue
-        ready = [(p, path) for p, path in web
-                 if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
-                 and not _slot_done(p, name) and not platform_skip(p, name)
-                 and (name in WEB_SOCIAL or social_allowed(p))
-                 and not (name == "facebook" and (platforms.facebook_skip(p) or not (facebook_needs_web() or bigstory.has_place(p))))
-                 # Telegram, Threads and Facebook carry the post's own card.jpg; a card drawn before the current cover system is the old look
-                 # (2026-12-08-2000-2, render 5, went to Telegram at 21:00 in the serif plate). Bluesky's image is the site's share card,
-                 # drawn by every site build in the current system.
-                 and (name == "bluesky" or int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.SENDABLE_RENDER)]
-        # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
-        # except a breaking story
-        if quiet and name in WEB_PLATFORMS:
-            ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"] or bigstory.has_place(p)]
+        ready = _web_ready(name, web)
         if not ready:
             continue
-        # a photo card first, a typographic cover when no photo story is ready; the score decides within each
-        post, path = min(ready, key=lambda r: (not bigstory.has_place(r[0]), card_photo_less(r[0]), -(r[0].get("score") or 0), r[0].get("published", "")))
+        post, path = _web_next(ready)
         cross_post(post, path, factories, names=[name])
         sent += 1
     return sent
@@ -5781,7 +5837,8 @@ def mirror_delay(name, post):
 def mirror_social(factories=None):
     """Instagram posts reach the other platforms one at a time: each platform takes the oldest post Instagram has
     published and it has not, once mirror_delay has passed and its own spacing (_lead_slot) allows. At most one
-    send per platform per run. Returns how many sends were offered."""
+    send per platform per run. A platform with fixed hours takes the biggest instead, and leaves the slot to a bigger
+    web-tier story (_slot_rival). Returns how many sends were offered."""
     if not CONFIG.get("mirror_delay_minutes"):
         return 0
     from . import platforms
@@ -5790,13 +5847,15 @@ def mirror_social(factories=None):
                    and p.get("tier") != "web" and social_allowed(p) and (_stamp(p.get("published", "")) or cut) > cut),
                   key=lambda r: r[0]["published"])
     sent = 0
+    web = _web_rows()
     for name in platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name) or platform_cooldown(name) or _lead_slot(name) > now():
             continue
         if platform_room(name) == 0 and not any(bigstory.has_place(p) for p, _ in rows):
             continue
         # a capped platform takes the best story first, so its few slots carry the day's strongest posts
-        order = sorted(rows, key=lambda r: -(r[0].get("score") or 0)) if platform_room(name) is not None else rows
+        order = sorted(rows, key=lambda r: -story_size(r[0])) if platform_room(name) is not None else rows
+        rival = _slot_rival(name, web)
         for post, path in sorted(order, key=lambda r: not bigstory.has_place(r[0])):
             if platform_skip(post, name):
                 continue
@@ -5806,6 +5865,9 @@ def mirror_social(factories=None):
                 continue
             if name == "facebook" and platforms.facebook_skip(post):
                 continue  # held for now; a later post or a later run may clear the bar
+            if rival and _slot_claim(rival) > _slot_claim(post):
+                print(f"mirror posts: {name} keeps its slot for the bigger story {rival['id']}")
+                break
             cross_post(post, path, factories, names=[name])
             sent += 1
             break
@@ -5828,7 +5890,7 @@ def _lead_candidates():
         except RuntimeError:
             continue  # an unreadable issue is not a veto, but nothing is sent on a guess
         rows.append((post, path))
-    return sorted(rows, key=lambda r: (-(r[0].get("score") or 0), -datetime.fromisoformat(r[0]["created"]).timestamp()))
+    return sorted(rows, key=lambda r: (-story_size(r[0]), -datetime.fromisoformat(r[0]["created"]).timestamp()))
 
 
 def _lead_eligible(post, name):
@@ -6298,7 +6360,7 @@ def fill_feed_slot(dry=False, strict_subject=True):
     # on 2 Dec 2026 a 13-hour-old story with "1 Dec" on its card stood first in line for the 12:00 slot. The late one
     # still takes the slot when nothing fresh is there (a strong story wrongly held is not lost).
     fresh_from = now() - timedelta(hours=publish_age_hours())
-    post, path = max(rows, key=lambda r: (bigstory.has_place(r[0]), (_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
+    post, path = max(rows, key=lambda r: (bigstory.has_place(r[0]), (_stamp(r[0].get("created", "")) or now()) > fresh_from, story_size(r[0]),
                                            r[0].get("published", "")))
     if dry:
         return post["id"]
