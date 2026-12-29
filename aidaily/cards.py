@@ -1074,6 +1074,12 @@ def sharp_cover(story, a, title, dark, mode):
     return page(pics + washes + mark + block, H, GROUND, cls=" sol" if dark else "")
 
 
+def _may_break(text):
+    """A compound of 15 characters or more may break at its hyphen on the type card: "secretary-general" kept whole held the
+    headline small and left half the black card empty (2026-12-23-2257-1)."""
+    return re.sub(r"\S{15,}", lambda m: m.group().replace("\u2060", ""), text)
+
+
 def type_cover(story, layout, a, title, dark):
     """A story with no picture: the headline in white Franklin 800 on black as large as the card takes it, the figure of the
     story set large above it when it has one (or the logos it may show, in white), the wordmark and the domain as on every
@@ -1099,7 +1105,7 @@ def type_cover(story, layout, a, title, dark):
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
     block = (f'<div class="col fd" data-lockup data-col style="left:{MX}px;right:{MX}px;top:{top}px;bottom:{MB}px">'
              f'<div class="fdtop c-meta" data-text>{T.e(_label(story, "", dark))}</div>'
-             f'<h1 class="c-head fdh" data-text data-fill data-max="{biggest}" data-lines="8" style="font-size:{px}px">{T.t(glue(title))}</h1>'
+             f'<h1 class="c-head fdh" data-text data-fill data-max="{biggest}" data-lines="8" style="font-size:{px}px">{_may_break(T.t(glue(title)))}</h1>'
              f'<div style="flex:1;min-height:0"></div>'
              f'<div class="fdrow fdkeep"><span></span><span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     return page(crown + mark + block, H, GROUND, cls=" sol" if dark else "")
