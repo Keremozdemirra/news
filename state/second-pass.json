@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T08:21:46+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T08:22:11+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T02:43:13+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas",
-   "claim": "C",
-   "text": "Maldives reassures tourists after US criticizes ban",
-   "why": "adds US criticism not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
-  {
-   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
-   "headline": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
-   "claim": "H",
-   "text": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
    "headline": "KPMG approves funding package for its Australian business",
@@ -3765,6 +3748,23 @@
    "why": "drops the headline's 'top' qualifier, leaving just 'Buddhist leader'",
    "verdict": "cover dropped",
    "at": "2026-12-30T02:08:00+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "headline": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
+   "claim": "S1",
+   "text": "Wednesday's two chip debuts came after two other companies called off their listings at the last minute.",
+   "why": "source says companies postponed listings; copy says called off",
+   "verdict": "line dropped",
+   "at": "2026-12-30T02:43:13+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "headline": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
+   "claim": "H",
+   "text": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T02:43:13+00:00"
   }
  ]
 }

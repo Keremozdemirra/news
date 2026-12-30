@@ -1,9 +1,4 @@
 {
- "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement": {
-  "at": "2026-12-29T02:16:48+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
   "at": "2026-12-29T08:17:36+00:00",
   "n": 5,
@@ -18,11 +13,6 @@
   "at": "2026-12-29T09:29:36+00:00",
   "n": 3,
   "why": "repeats recent headline R43"
- },
- "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national": {
-  "at": "2026-12-29T02:16:48+00:00",
-  "n": 3,
-  "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
   "at": "2026-12-29T04:15:45+00:00",
@@ -53,11 +43,6 @@
   "at": "2026-12-29T08:54:24+00:00",
   "n": 2,
   "why": "repeats recent headline R42"
- },
- "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls": {
-  "at": "2026-12-29T02:16:48+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.straitstimes.com/asia/east-asia/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift": {
   "at": "2026-12-29T04:15:45+00:00",
@@ -393,5 +378,10 @@
   "at": "2026-12-30T02:09:41+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/": {
+  "at": "2026-12-30T02:43:13+00:00",
+  "n": 2,
+  "why": "repeats recent headline R65"
  }
 }
