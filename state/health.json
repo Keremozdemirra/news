@@ -5,7 +5,6 @@
   "wf-audit": "2026-12-22T09:14:47+00:00",
   "silent-bluesky": "2026-12-30T16:36:30+00:00",
   "silent-telegram": "2026-12-30T17:06:47+00:00",
-  "silent-ig-stories": "2026-12-30T17:06:47+00:00",
   "silent-shorts": "2026-12-30T14:06:14+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00",
   "qa-gate-kept": "2026-12-29T22:36:09+00:00"
@@ -15,7 +14,6 @@
   "live-verify-unreadable",
   "qa-gate-kept",
   "silent-bluesky",
-  "silent-ig-stories",
   "silent-shorts",
   "silent-telegram",
   "trial-unavailable",
@@ -29,8 +27,7 @@
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-bluesky": "Bluesky has sent nothing for 14 hours (last at 29 Dec 18:03 UTC).",
   "silent-telegram": "Telegram has sent nothing for 8 hours (last at 30 Dec 09:21 UTC).",
-  "silent-ig-stories": "No story went out on Instagram for 2 hours (last 30 Dec 15:15 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 17:36 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 17:41 UTC).",
   "live-verify-unreadable": "21 platform copies could not be read back in 4 tries (e.g. 2026-12-26-follow|og|2026-12-26-follow); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 2 posts off social in the last 24 hours (web only): 2026-12-29-2227-2 \"Judge says Trump's paid Truth Social feed likely v\": slop: stacked hedges \"Judge says Trump's paid Truth Social feed likely violates Co\"; 2026-12-30-0320-1 'Kim Jong Un calls US strike on Cuba barbaric, cite': other: The cover has no 'boardread.' at top left and no 'boardread.news' at bottom right; 'boardread.' sits at bottom right beside the kicke."
  }
