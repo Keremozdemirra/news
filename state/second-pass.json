@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T17:36:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T17:38:21+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T18:12:31+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T11:41:38+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T11:43:09+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-   "headline": "Electrolux says card details of 18,000 online shoppers may be exposed",
-   "claim": "C",
-   "text": "Electrolux says 18,000 customers' cards may be exposed",
-   "why": "drops 'online' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T03:37:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "C",
-   "text": "China industrial profits rise 14.8% in first 11 months",
-   "why": "drops '2026' period from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T03:37:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers exploited a bug to steal corporate funds",
-   "claim": "H",
-   "text": "Coinbase says hackers exploited a bug to steal corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T03:37:49+00:00"
-  },
   {
    "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
    "headline": "Bunnings warns all online customers their data may have been accessed",
@@ -3774,6 +3748,31 @@
    "text": "Hibs sack under-fire Mackay",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T11:25:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "headline": "Meta withdraws appeal of €25 million Italy fine",
+   "claim": "H",
+   "text": "Meta withdraws appeal of €25 million Italy fine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T11:41:38+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/30/nigerian-opposition-adc-party-takes-leadership-dispute-to-supreme-court/",
+   "headline": "ADC appeals leadership ruling to Nigeria's Supreme Court",
+   "claim": "H",
+   "text": "ADC appeals leadership ruling to Nigeria's Supreme Court",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T11:41:38+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
+   "headline": "Wembanyama, Antetokounmpo lead early NBA All-Star voting in their conferences",
+   "claim": "C",
+   "text": "Wembanyama, Antetokounmpo lead early NBA All-Star vote",
+   "why": "drops 'in their conferences' scope qualifier; implies overall lead",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T11:43:09+00:00"
   }
  ]
 }

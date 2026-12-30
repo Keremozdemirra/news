@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-30-1142-1",
+ "batch": "2026-12-30-1142",
+ "n": 1,
+ "created": "2026-12-30T11:42:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria's aviation minister says XEJet pilot told tower he could not see runway\n\nXEJet · World\n\nFestus Keyamo, Nigeria's Minister of Aviation and Aerospace Development, describes the pilot's last message before the aircraft went down. Keyamo said the XEJet pilot radioed Owerri Airport's control tower that the runway was not in sight.\n\nReported by BusinessDay Nigeria; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-30-1142-1\n\nSend this on if you fly in Nigeria or work in aviation.\n\n#xejet #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/aviation/article/owerri-crash-pilot-told-tower-he-could-not-see-runway-before-final-silence-keyamo/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612300197.html",
+  "https://businessday.ng/aviation/article/owerri-crash-pilot-told-tower-he-could-not-see-runway-before-final-silence-keyamo/"
+ ],
+ "headlines": [
+  "Nigeria's aviation minister says XEJet pilot told tower he could not see runway"
+ ],
+ "cover": "Nigeria minister says XEJet pilot could not see runway",
+ "share_for": "if you fly in Nigeria or work in aviation",
+ "categories": [
+  "business"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.123,
+ "figure": "",
+ "company": "XEJet",
+ "ticker": null,
+ "person": "",
+ "person_role": "Nigerian politician, Minister of Aviation and Aerospace Development",
+ "image_query": "Sam Mbakwe Airport",
+ "orgs": [
+  "XEJet",
+  "Owerri Airport"
+ ],
+ "venue": "Sam Mbakwe International Airport",
+ "logo_names": [],
+ "dek": "Festus Keyamo, Nigeria's Minister of Aviation and Aerospace Development, describes the pilot's last message before the aircraft went down.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Keyamo said the XEJet pilot radioed Owerri Airport's control tower that the runway was not in sight. The message came shortly before the aircraft crashed.",
+ "supported": "fbc597e86e30",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-30T11:04:28+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-30T11:22:28+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://businessday.ng/aviation/article/owerri-crash-pilot-told-tower-he-could-not-see-runway-before-final-silence-keyamo/",
+  "https://allafrica.com/stories/202612300197.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T11:42:43+00:00",
+ "story": ""
+}

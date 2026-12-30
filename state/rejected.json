@@ -4,11 +4,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/": {
-  "at": "2026-12-29T11:34:51+00:00",
-  "n": 2,
-  "why": "repeats recent headline R48"
- },
  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": {
   "at": "2026-12-29T14:48:29+00:00",
   "n": 3,
@@ -18,16 +13,6 @@
   "at": "2026-12-29T18:26:57+00:00",
   "n": 3,
   "why": "repeats recent headline R68"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss": {
-  "at": "2026-12-29T11:34:51+00:00",
-  "n": 2,
-  "why": "repeats recent headline R48"
- },
- "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/": {
-  "at": "2026-12-29T11:34:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband": {
   "at": "2026-12-29T12:51:23+00:00",
@@ -376,6 +361,11 @@
  },
  "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-30T11:26:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win": {
+  "at": "2026-12-30T11:43:20+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5c4aa46a8081d42dd72b": {
-   "ok": true,
-   "why": "The New York Times Building, the named newspaper's own headquarters, seen from below with signage.",
-   "file": "New-York-Times-Building.jpg",
-   "at": "2026-12-15T17:47:32+00:00"
-  },
   "1a60c4c33e66422bdeec": {
    "ok": true,
    "why": "The New York Times building with its name sign, the company at the story's center.",
@@ -8999,6 +8993,12 @@
    "why": "Cardiff City Stadium interior with pitch and CARDIFF CITY FC signage, the team's ground.",
    "file": "Canton Stand, Cardiff City Stadium - Cardiff City v West Brom, September 28, 2021.jpg",
    "at": "2026-12-30T11:26:15+00:00"
+  },
+  "d2a706acad1628cf3b41": {
+   "ok": true,
+   "why": "Portrait of an elderly woman in a grey sari with glasses, identified by file title as Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T11:41:44+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 43,
+   "calls": 44,
    "refused": 20,
    "error": 0
   }
