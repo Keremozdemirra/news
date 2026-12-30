@@ -19,11 +19,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.straitstimes.com/asia/australia-does-not-support-us-strikes-on-cuba-pm-albanese-says": {
-  "at": "2026-12-29T06:30:51+00:00",
-  "n": 3,
-  "why": "repeats recent headline R33"
- },
  "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12": {
   "at": "2026-12-29T07:03:27+00:00",
   "n": 2,
@@ -43,16 +38,6 @@
   "at": "2026-12-29T11:34:51+00:00",
   "n": 2,
   "why": "repeats recent headline R48"
- },
- "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": {
-  "at": "2026-12-29T06:30:51+00:00",
-  "n": 2,
-  "why": "repeats recent headline R48"
- },
- "http://www.africanews.com/2026/12/29/us-strike-on-cuba-raises-questions-over-military-justification-says-expert/": {
-  "at": "2026-12-29T06:30:51+00:00",
-  "n": 1,
-  "why": "repeats recent headline R12"
  },
  "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-29T07:04:26+00:00",
@@ -305,7 +290,7 @@
   "why": "repeats recent headline R8"
  },
  "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-29T23:48:42+00:00",
+  "at": "2026-12-30T06:38:39+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
  },
@@ -383,5 +368,10 @@
   "at": "2026-12-30T06:05:50+00:00",
   "n": 1,
   "why": "repeats recent headline R18"
+ },
+ "https://www.koreaherald.com/article/10984366": {
+  "at": "2026-12-30T06:38:23+00:00",
+  "n": 1,
+  "why": "repeats recent headline R4"
  }
 }

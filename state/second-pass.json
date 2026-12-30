@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T12:12:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T12:47:17+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T12:48:17+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T06:38:23+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T06:38:39+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/life/article/oil-licensing-eyesan-advances-reforms-to-attract-investment/",
-   "headline": "Nigeria's upstream oil regulator pushes licensing reforms to draw investment",
-   "claim": "H",
-   "text": "Oritsemeyiwa Eyesan took over the Nigerian Upstream Petroleum Regulatory Commission almost a year ago and has set out changes to licensing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T17:36:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG funds its Australian business as audit scandal drives clients away",
-   "claim": "H",
-   "text": "KPMG funds its Australian business as audit scandal drives clients away",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T17:36:49+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
-   "headline": "Centurion staff to remove boundary stakes after Root hurts shoulder",
-   "claim": "H",
-   "text": "Centurion staff to remove boundary stakes after Root hurts shoulder",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T17:37:50+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "headline": "UK Boxing Day footfall is 11% lower, MRI Software says",
-   "claim": "H",
-   "text": "UK Boxing Day footfall is 11% lower, MRI Software says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T18:11:54+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "headline": "Hezbollah supporters block roads to Beirut airport again",
@@ -3764,6 +3731,39 @@
    "text": "Samsung Biologics workers approve 6.2% raise",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T06:05:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+   "headline": "China says Taiwan betrays its own interests",
+   "claim": "C",
+   "text": "China says Taiwan betrays itself over US chip bill",
+   "why": "adds \"over US chip bill\", absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T06:38:23+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "headline": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says",
+   "claim": "H",
+   "text": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T06:38:23+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+   "headline": "China says Taiwan betrays its own interests",
+   "claim": "H",
+   "text": "China says Taiwan betrays its own interests",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T06:38:23+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612300089.html",
+   "headline": "Nigeria's Tinubu orders comprehensive probe of Owerri air crash",
+   "claim": "H",
+   "text": "Nigeria's Tinubu orders comprehensive probe of Owerri air crash",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T06:38:23+00:00"
   }
  ]
 }
