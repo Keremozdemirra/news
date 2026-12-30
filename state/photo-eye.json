@@ -1,17 +1,5 @@
 {
  "cache": {
-  "c3af050d7b87edbc6075": {
-   "ok": false,
-   "why": "Chrysler Building in Manhattan skyline; a landmark, not Stellantis's plants or product, so a generic stand-in.",
-   "file": "500px photo (203162611).jpeg",
-   "at": "2026-12-15T22:00:10+00:00"
-  },
-  "d73a5be82f97f59dbf4e": {
-   "ok": true,
-   "why": "Portrait of a man at microphones, identified by file title as Javier Milei, the story's subject.",
-   "file": "Javier Milei in 2026 (cropped 1).jpg",
-   "at": "2026-12-15T22:45:14+00:00"
-  },
   "fd737aeb84a6ab4feb45": {
    "ok": true,
    "why": "Close-up portrait of Kathy Hochul, named in the story, per the file title.",
@@ -8999,6 +8987,18 @@
    "why": "Gloved hands troweling mortar on marble; a masonry detail, not the justices or court",
    "file": "Repairing Mortar Joints of Supreme Court Building (8591735325).jpg",
    "at": "2026-12-30T15:13:04+00:00"
+  },
+  "bcf88fdb7cc082a0c5e2": {
+   "ok": true,
+   "why": "Supreme Court building facade with crowd in front, the institution's own building, recognisable.",
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "at": "2026-12-30T15:18:24+00:00"
+  },
+  "cf5ffc307f1d1aeb214f": {
+   "ok": true,
+   "why": "Exterior of the U.S. Supreme Court Building, the institution's own building, clearly recognisable.",
+   "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+   "at": "2026-12-30T15:22:01+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 64,
+   "calls": 66,
    "refused": 28,
    "error": 0
   }
