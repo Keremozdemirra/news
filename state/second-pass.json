@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T07:46:39+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T07:47:26+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T08:21:46+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T02:08:00+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T02:09:41+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
-   "headline": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
-   "claim": "C",
-   "text": "NDC accuses APC and Tinubu of weaponizing hunger",
-   "why": "drops 'for votes' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
    "headline": "Maldives reassures tourists on Christmas",
@@ -3765,6 +3756,15 @@
    "text": "Mongolia installs 11-year-old as highest Buddhist leader",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T01:35:55+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+   "headline": "Mongolia installs US-born boy, 11, as its top Buddhist leader",
+   "claim": "C",
+   "text": "Mongolia installs US-born boy, 11, as Buddhist leader",
+   "why": "drops the headline's 'top' qualifier, leaving just 'Buddhist leader'",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T02:08:00+00:00"
   }
  ]
 }
