@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-29-2320-1: old_design: The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look.; old_design: The headline is in a white rectangular plate over the photo rather than as white type on the fade.; old_design: The headline is in a white boxed plate ",
+ "build_error": "2026-12-30-0138-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1406,27 +1406,8 @@
   "2026-11-30-1830-1": "text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'"
  },
  "refused": {
-  "2026-12-29": {
-   "2026-12-28-1648-1": "already on the channel: Can Trump Strike Cuba Without Congress?",
-   "2026-12-29-0747-6": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-28-1614-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0747-4": "already on the channel: U.S. Strikes Havana. Congress Didn't Vote #Shorts",
-   "2026-12-29-0631-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-1002-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-1135-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-1327-1": "qa gate: old_design: The headline sits in a solid white rectangle with the photo visible at its left and right edges, which is the rejected boxed-plate look, and there is no 'boardread.' mark at the t",
-   "2026-12-29-0703-1": "qa gate: other: Two caption lines overlap: 'It fears India' sits on top of 'India may have played', which makes the text garbled and broken.; old_design: The headline sits in a solid white rectangle w",
-   "2026-12-29-1327-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0747-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0519-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0446-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-0136-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-1533-1": "already on the channel: Can Trump Strike Cuba Without Congress?",
-   "2026-12-29-1619-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-1743-2": "qa gate: old_design: A yellow highlight sits behind \"$1.3B\", and the text is in a solid white boxed plate with the photo visible on both sides, which is not the approved full-bleed fade look.; old_des",
-   "2026-12-29-1827-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-29-2105-1": "qa gate: old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread",
-   "2026-12-29-2320-1": "qa gate: old_design: The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look.; old_design: The headline is in a white rectangular pla"
+  "2026-12-30": {
+   "2026-12-30-0138-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
