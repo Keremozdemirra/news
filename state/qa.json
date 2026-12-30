@@ -243,14 +243,14 @@
    "dry": 0
   },
   "2026-12-30": {
-   "calls": 2,
+   "calls": 3,
    "pass": 0,
-   "fail": 2,
+   "fail": 3,
    "error": 0,
    "cached": 1,
    "deterministic": 0,
-   "cost_usd": 0.0489,
-   "seconds": 13.5,
+   "cost_usd": 0.0799,
+   "seconds": 22.6,
    "dry": 0
   }
  },
@@ -4515,6 +4515,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0245,
    "seconds": 6.6
+  },
+  "0504e6d0e70340f8a468f76e": {
+   "key": "0504e6d0e70340f8a468f76e",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "cut_text",
+     "frame": "video frame3",
+     "detail": "The black 'boardread.' wordmark at the top left is clipped to 'boardrea' and sits on the dark jacket and hair, so it is not fully readable."
+    },
+    {
+     "code": "text_on_face",
+     "frame": "video frame6",
+     "detail": "A white box holding the headline text covers the lower part of the face, including the mouth area, and is also not part of the approved fade-and-white-type look."
+    },
+    {
+     "code": "other",
+     "frame": "video frame1",
+     "detail": "The 'boardread.' wordmark sits under the headline instead of at the top left, and there is no 'boardread.news' at the bottom right; frame 2 also places the wordmark at the lower left."
+    }
+   ],
+   "at": "2026-12-30T11:07:54+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.031,
+   "seconds": 9.1
   }
  }
 }

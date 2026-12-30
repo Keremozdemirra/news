@@ -1,35 +1,5 @@
 {
  "cache": {
-  "6f457124120d02530bda": {
-   "ok": true,
-   "why": "The Berlaymont building in Brussels, the European Commission's headquarters, with EU flags.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-15T17:35:01+00:00"
-  },
-  "68691be523b31b7aa28e": {
-   "ok": false,
-   "why": "G20 South Africa 2025 leaders' group photo; many small figures, Trump and Xi not identifiable as the focus.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-15T17:35:05+00:00"
-  },
-  "c581a7c7089b4f40c5ad": {
-   "ok": true,
-   "why": "Amazon-branded office building (Hyderabad campus) with visible Amazon sign; Amazon is named in the story.",
-   "file": "Amazon Hyderabad Campus.jpg",
-   "at": "2026-12-15T17:46:56+00:00"
-  },
-  "b856b7f938f7746c2c45": {
-   "ok": true,
-   "why": "Google's own office building with visible Google sign, a company named in the story",
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "at": "2026-12-15T17:47:02+00:00"
-  },
-  "a738531a633f979897e4": {
-   "ok": true,
-   "why": "Google's own building entrance with its sign, matching the story's company Google",
-   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
-   "at": "2026-12-15T17:47:06+00:00"
-  },
   "e8365b29f417adf07f5a": {
    "ok": true,
    "why": "The New York Times headquarters building with its name sign visible, the story's company.",
@@ -8999,6 +8969,36 @@
    "why": "Official portrait of Volodymyr Zelenskyy, the story's subject, in suit with Ukrainian flag behind, per file title.",
    "file": "Volodymyr Zelensky Official portrait.jpg",
    "at": "2026-12-30T10:48:29+00:00"
+  },
+  "8935ce06aa35219c7385": {
+   "ok": true,
+   "why": "Official portrait of President Trump, head of the administration named in the headline; clear at phone size.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-30T11:04:27+00:00"
+  },
+  "80307dd0610be854a42e": {
+   "ok": true,
+   "why": "Portrait of President Trump (per file title), head of the administration named in the headline; current, clear at phone size.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+   "at": "2026-12-30T11:04:37+00:00"
+  },
+  "e14007440ceb7417a84c": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of President Trump, head of the administration the story names; clear at phone size.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-30T11:04:46+00:00"
+  },
+  "d9b06dbb9261177f562e": {
+   "ok": true,
+   "why": "Close portrait of a man in suit and blue tie; file title names Donald Trump, whose administration the headline names.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-30T11:04:54+00:00"
+  },
+  "f2a6cf94fe9b970a3748": {
+   "ok": true,
+   "why": "Close portrait of Donald Trump per file title, head of the administration the headline names.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-30T11:05:08+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 33,
+   "calls": 38,
    "refused": 17,
    "error": 0
   }
