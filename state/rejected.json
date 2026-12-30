@@ -44,11 +44,6 @@
   "n": 3,
   "why": "repeats recent headline R33"
  },
- "https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps": {
-  "at": "2026-12-29T00:23:24+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
  "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12": {
   "at": "2026-12-29T07:03:27+00:00",
   "n": 2,
@@ -373,5 +368,15 @@
   "at": "2026-12-29T23:48:42+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
+  "at": "2026-12-30T00:26:47+00:00",
+  "n": 5,
+  "why": "repeats recent headline R21"
+ },
+ "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html": {
+  "at": "2026-12-30T00:26:47+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

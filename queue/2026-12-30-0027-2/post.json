@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-30-0027-2",
+ "batch": "2026-12-30-0027",
+ "n": 2,
+ "created": "2026-12-30T00:27:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "STS-134 International Space Station after undocking.jpg",
+   "credit": "Photo: NASA, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "NASA",
+    "licence": "Public domain",
+    "file": "STS-134 International Space Station after undocking.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg",
+    "title": "STS-134 International Space Station after undocking",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Astronauts finish ISS cooling repair in third spacewalk\n\nNASA astronaut Anil Menon and CSA astronaut Joshua Kutryk spent six hours and 27 minutes outside the station on the final walk. Menon and Kutryk hooked up four fluid lines, which completed the installation of a spare pump module.\n\nReported by Al Jazeera; The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-0027-2\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+  "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+ ],
+ "headlines": [
+  "Astronauts finish ISS cooling repair in third spacewalk"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "STS-134 International Space Station after undocking.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "STS-134 International Space Station after undocking.jpg",
+ "score": 8.107,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "International Space Station",
+ "orgs": [
+  "NASA",
+  "Canadian Space Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk spent six hours and 27 minutes outside the station on the final walk.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "NASA says the work restores full functionality to one of the station's two external cooling loops. The repair targeted a faulty cooling pump. Menon and Kutryk hooked up four fluid lines, which completed the installation of a spare pump module.",
+ "supported": "98711dd1cce3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-29T21:03:34+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-29T23:58:34+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 78,
+    "s": "27",
+    "quote": "… CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+  "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+ ],
+ "credit": "Photo: NASA, Public domain, via Wikimedia Commons",
+ "credit_file": "STS-134 International Space Station after undocking.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "NASA",
+  "licence": "Public domain",
+  "file": "STS-134 International Space Station after undocking.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg",
+  "title": "STS-134 International Space Station after undocking",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T00:27:35+00:00",
+ "story": ""
+}

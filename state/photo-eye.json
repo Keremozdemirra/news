@@ -1,17 +1,5 @@
 {
  "cache": {
-  "706c625ba9d1312967d7": {
-   "ok": true,
-   "why": "Woolworths headquarters building with company 'more savings every day' logo, matching the story's company",
-   "file": "Woolworths HQ - panoramio.jpg",
-   "at": "2026-12-15T13:07:49+00:00"
-  },
-  "811a6773caaf5482c06e": {
-   "ok": false,
-   "why": "Man at a podium before a 'London Conference on Afghanistan' backdrop; not named in the story, not the IMF head.",
-   "file": "International Monetary Fund Deputy Director, Adnam Mazarei (15942569221).jpg",
-   "at": "2026-12-15T13:07:59+00:00"
-  },
   "503f4f864ba7c0d35ce7": {
    "ok": false,
    "why": "Dim photo of a 1946 typed IMF Articles of Agreement document in a museum display case.",
@@ -8999,6 +8987,18 @@
    "why": "Hill Dickinson Stadium exterior with readable sign, Everton's ground named in the story",
    "file": "Hill Dickinson Stadium (east face).jpg",
    "at": "2026-12-29T23:49:49+00:00"
+  },
+  "c634a063f3e7be5d13a9": {
+   "ok": false,
+   "why": "Havana's Capitolio with a vintage car; generic city scene, not Rubio, Castro's grandson, or State Department.",
+   "file": "Capitolio, Havana, Cuba (42236033882).jpg",
+   "at": "2026-12-30T00:26:22+00:00"
+  },
+  "6ca36f91b6bf2291b6d9": {
+   "ok": true,
+   "why": "The International Space Station in orbit above Earth, the subject of the ISS repair story.",
+   "file": "STS-134 International Space Station after undocking.jpg",
+   "at": "2026-12-30T00:26:44+00:00"
   }
  },
  "days": {
@@ -9101,6 +9101,11 @@
    "calls": 155,
    "refused": 92,
    "error": 1
+  },
+  "2026-12-30": {
+   "calls": 2,
+   "refused": 1,
+   "error": 0
   }
  }
 }

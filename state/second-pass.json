@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T06:38:40+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T07:12:14+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T00:24:48+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG signs off funding for Australian business hit by audit scandal",
-   "claim": "H",
-   "text": "KPMG signs off funding for Australian business hit by audit scandal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T15:19:29+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
    "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
@@ -3764,6 +3756,15 @@
    "why": "source says ambition, copy says plan",
    "verdict": "line dropped",
    "at": "2026-12-29T23:47:41+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+   "headline": "Rubio speaks with Raul Castro's grandson",
+   "claim": "C",
+   "text": "Rubio speaks with Raul Castro's grandson after strikes",
+   "why": "adds 'after strikes', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T00:24:48+00:00"
   }
  ]
 }
