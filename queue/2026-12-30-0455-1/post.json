@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-30-0455-1",
+ "batch": "2026-12-30-0455",
+ "n": 1,
+ "created": "2026-12-30T04:55:24+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China warns Mongolia after it enthrones 11-year-old Buddhist leader\n\nBeijing cautioned Mongolia over the American-born boy, whom the Dalai Lama recognized in 2023 as a 10th reincarnation. The Japan Times said the Dalai Lama named the boy Mongolia's top Buddhist spiritual leader while visiting the country in 2016. the enthronement puts Mongolia at the center of a religious dispute involving Beijing.\n\nReported by Financial Times; The Straits Times; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-30-0455-1\n\nSend this on if you do business in China or Mongolia.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
+  "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+  "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader"
+ ],
+ "headlines": [
+  "China warns Mongolia after it enthrones 11-year-old Buddhist leader"
+ ],
+ "cover": "China warns Mongolia over 11-year-old Buddhist leader",
+ "share_for": "if you do business in China or Mongolia",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.947,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Buddhist monastery",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing cautioned Mongolia over the American-born boy, whom the Dalai Lama recognized in 2023 as a 10th reincarnation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Japan Times said the Dalai Lama named the boy Mongolia's top Buddhist spiritual leader while visiting the country in 2016. the enthronement puts Mongolia at the center of a religious dispute involving Beijing.",
+ "supported": "caae6c4d39e0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Straits Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-29T09:25:37+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-30T01:20:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-30T04:32:01+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "11",
+    "quote": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
+  "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+  "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T04:55:24+00:00",
+ "story": ""
+}

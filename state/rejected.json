@@ -14,11 +14,6 @@
   "n": 3,
   "why": "repeats recent headline R43"
  },
- "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
-  "at": "2026-12-29T04:15:45+00:00",
-  "n": 2,
-  "why": "repeats recent headline R26"
- },
  "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
   "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
@@ -44,25 +39,10 @@
   "n": 2,
   "why": "repeats recent headline R42"
  },
- "https://www.straitstimes.com/asia/east-asia/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift": {
-  "at": "2026-12-29T04:15:45+00:00",
-  "n": 3,
-  "why": "repeats recent headline R22"
- },
- "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video": {
-  "at": "2026-12-29T04:46:21+00:00",
-  "n": 2,
-  "why": "repeats recent headline R28"
- },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/": {
   "at": "2026-12-29T11:34:51+00:00",
   "n": 2,
   "why": "repeats recent headline R48"
- },
- "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences": {
-  "at": "2026-12-29T04:46:21+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-voter-midterm/": {
   "at": "2026-12-29T05:18:55+00:00",
@@ -180,9 +160,9 @@
   "why": "same event as story 8"
  },
  "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html": {
-  "at": "2026-12-29T22:27:24+00:00",
+  "at": "2026-12-30T04:55:07+00:00",
   "n": 3,
-  "why": "repeats recent headline R75"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html": {
   "at": "2026-12-29T22:59:49+00:00",
@@ -388,5 +368,10 @@
   "at": "2026-12-30T03:43:59+00:00",
   "n": 4,
   "why": "repeats recent headline R32"
+ },
+ "https://www.koreaherald.com/article/10984177": {
+  "at": "2026-12-30T04:55:07+00:00",
+  "n": 1,
+  "why": "repeats recent headline R1"
  }
 }

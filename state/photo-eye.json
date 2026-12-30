@@ -1,23 +1,5 @@
 {
  "cache": {
-  "b42c95f8aed24f17a901": {
-   "ok": true,
-   "why": "Clock and statues atop Saint Peter's Basilica, the Vatican's own building",
-   "file": "Saint Peter's Basilica Vatican Vaticano Holy See Italy Italia Roma - Castielli - CC0 - panoramio.jpg",
-   "at": "2026-12-15T14:10:43+00:00"
-  },
-  "f5a55aff7b798421083d": {
-   "ok": false,
-   "why": "A man standing in the Scottish Parliament chamber, identified as Davy Russell, who is not named in the story.",
-   "file": "Davy Russell at the Scottish Parliament.jpg",
-   "at": "2026-12-15T14:11:24+00:00"
-  },
-  "8b9548721e956fa9c8fb": {
-   "ok": true,
-   "why": "Upward view of St. Peter's Basilica facade in Vatican City, the named place",
-   "file": "St. Peter's Basilica, Vatican City (48466571761).jpg",
-   "at": "2026-12-15T14:11:45+00:00"
-  },
   "c40ee1480088ab08a3db": {
    "ok": false,
    "why": "Virgin Atlantic wing from a window at JFK; story involves El Al and Endeavor Air.",
@@ -8999,6 +8981,24 @@
    "why": "Close-up portrait of the man the file title names as Donald Trump, the story's named subject.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2026-12-30T03:43:36+00:00"
+  },
+  "313df7b2ee34624b288e": {
+   "ok": true,
+   "why": "Close portrait of a young man in dark shirt; file title identifies him as Alexandr Wang, the named subject.",
+   "file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
+   "at": "2026-12-30T04:55:01+00:00"
+  },
+  "5ad151b011b1259a3f6b": {
+   "ok": false,
+   "why": "Low-angle view of a floodlight tower and stadium facade; no signage, hard to identify as the MCG.",
+   "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 010.jpg",
+   "at": "2026-12-30T04:56:54+00:00"
+  },
+  "ef6c2d82b66f526a8408": {
+   "ok": true,
+   "why": "Exterior of the Melbourne Cricket Ground stand with MCC logos, the Test's venue, clearly recognisable.",
+   "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 011.jpg",
+   "at": "2026-12-30T04:56:58+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 7,
-   "refused": 2,
+   "calls": 10,
+   "refused": 3,
    "error": 0
   }
  }

@@ -6885,6 +6885,10 @@
 "File:Rue de Paris, Semur-en-Auxois - Collégiale Notre-Dame de Semur-en-Auxois and La Tour de l'Orle d'Or (35684351102).jpg",
 "File:Alexius of Moscow (1904, priv.coll.).jpg"
 ]
+],
+"50 intitle:\"devon conway\" filetype:bitmap": [
+"2026-12-30",
+[]
 ]
 },
 "found": {
@@ -7152,11 +7156,6 @@
 "person yoshihiro seki japanese politician education minister": [
 "Official portrait of Yoshihiro Seki 2026.jpg"
 ],
-"thing new york stock exchange venue": [
-"5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
-"Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
-"New York Stock Exchange (10197531115).jpg"
-],
 "person mike waltz american diplomat us ambassador to the united nations": [
 "Official portrait of Mike Waltz as the U.S. ambassador to the United Nations (cropped).jpg"
 ],
@@ -7222,9 +7221,6 @@
 "thing national people s congress venue": [
 "Great Hall of the People (9862827444).jpg"
 ],
-"thing stock exchange of hong kong venue": [
-"HK International Finance Centre 200809.jpg"
-],
 "thing hard rock stadium venue": [
 "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg"
 ],
@@ -7232,6 +7228,18 @@
 "Building outside Hill Dickinson Stadium.jpg",
 "Hill Dickinson Stadium (south face).jpg",
 "Hill Dickinson Stadium (east face).jpg"
+],
+"thing stock exchange of hong kong venue": [
+"HK International Finance Centre 200809.jpg"
+],
+"thing new york stock exchange venue": [
+"5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
+"Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+"New York Stock Exchange (10197531115).jpg"
+],
+"thing melbourne cricket ground venue": [
+"AUS Melbourne, Melbourne, Melbourne Cricket Ground 010.jpg",
+"AUS Melbourne, Melbourne, Melbourne Cricket Ground 011.jpg"
 ]
 },
 "tries": {
@@ -7424,8 +7432,8 @@
 "2026-12-30T03:20:46+00:00"
 ],
 "2026-12-29-1251-2": [
-3,
-"2026-12-29T19:51:59+00:00"
+4,
+"2026-12-30T04:56:11+00:00"
 ],
 "2026-12-29-1619-1": [
 3,
@@ -7508,12 +7516,12 @@
 "2026-12-30T04:18:51+00:00"
 ],
 "2026-12-29-0416-2": [
-2,
-"2026-12-30T01:38:35+00:00"
+3,
+"2026-12-30T04:56:11+00:00"
 ],
 "2026-12-30-0027-1": [
-2,
-"2026-12-30T01:38:35+00:00"
+3,
+"2026-12-30T04:56:11+00:00"
 ],
 "2026-12-30-0138-1": [
 2,
@@ -7552,8 +7560,8 @@
 "2026-12-30T04:18:51+00:00"
 ],
 "2026-12-30-0320-2": [
-1,
-"2026-12-30T03:20:46+00:00"
+2,
+"2026-12-30T04:56:11+00:00"
 ],
 "2026-12-30-0418-1": [
 1,
@@ -7562,6 +7570,14 @@
 "2026-12-29-0216-1": [
 1,
 "2026-12-30T04:18:51+00:00"
+],
+"2026-12-30-0455-1": [
+1,
+"2026-12-30T04:56:11+00:00"
+],
+"2026-12-27-1137-1": [
+1,
+"2026-12-30T04:56:11+00:00"
 ]
 }
 }

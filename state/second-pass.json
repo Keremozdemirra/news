@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T10:27:12+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T11:02:13+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T11:02:41+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T04:54:29+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T04:56:04+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
-   "claim": "H",
-   "text": "The call concerns an alleged attempt to order an attack on Iran just before the government changed hands, per the Times of Israel.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG approves funding for its Australian business as clients leave",
-   "claim": "H",
-   "text": "KPMG approves funding for its Australian business as clients leave",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
-   "claim": "H",
-   "text": "Maldives reassures tourists on Christmas after US criticizes ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
    "headline": "South Africa are bowled out for 247 on day one against England",
@@ -3763,6 +3738,31 @@
    "text": "Arteta hints Arsenal will play teenager Dowman more",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T04:18:49+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
+   "headline": "China warns Mongolia after it enthrones 11-year-old Buddhist leader",
+   "claim": "H",
+   "text": "Beijing cautioned Mongolia over the American-born boy, whom the Dalai Lama recognized in 2023 as a 10th reincarnation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T04:54:29+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10984118",
+   "headline": "Samsung Biologics workers accept a 6.2% wage increase",
+   "claim": "H",
+   "text": "Samsung Biologics workers accept a 6.2% wage increase",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T04:54:29+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "headline": "Arsenal manager Arteta hints at more playing time for Dowman",
+   "claim": "H",
+   "text": "Arsenal manager Arteta hints at more playing time for Dowman",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T04:56:04+00:00"
   }
  ]
 }
