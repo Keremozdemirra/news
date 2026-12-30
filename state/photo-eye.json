@@ -1,35 +1,5 @@
 {
  "cache": {
-  "b4d9cd7874a58f0af6ab": {
-   "ok": false,
-   "why": "Generic oil tanker and offshore wind farm at sea; nothing links it to Mercuria or the court case.",
-   "file": "Oil Tanker in North Sea 3928.jpg",
-   "at": "2026-12-15T16:40:14+00:00"
-  },
-  "33408f8588b96c451cb6": {
-   "ok": false,
-   "why": "Generic Miami skyline across Biscayne Bay; no Trump, Xi, or G20 event shown.",
-   "file": "Miami skyline across Biscayne Bay 02.jpg",
-   "at": "2026-12-15T17:01:04+00:00"
-  },
-  "2add3e2fbbd36d6b273e": {
-   "ok": false,
-   "why": "Generic Miami skyline across the bay; no people, summit, or event visible.",
-   "file": "Miami skyline across Biscayne Bay 01.jpg",
-   "at": "2026-12-15T17:01:09+00:00"
-  },
-  "fe4f830ccfbcad7023ad": {
-   "ok": true,
-   "why": "U.S. Capitol east front in Washington, the place where the story is set",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-15T17:01:43+00:00"
-  },
-  "7dbfcaa15dc56b6c137e": {
-   "ok": true,
-   "why": "Parliament Hill's East Block in Ottawa with a Canadian flag, matching the story's government.",
-   "file": "Parliament Hill (Ottawa, ON, 12-17-24).jpg",
-   "at": "2026-12-15T17:02:10+00:00"
-  },
   "98b0cabba37c5be6ba8a": {
    "ok": false,
    "why": "Aerial view of Sofia streets; the EC office is not identifiable and Bulgaria isn't in the story.",
@@ -8999,6 +8969,36 @@
    "why": "Exterior of Lumen Field, Seattle Reign's home stadium, with signage visible; the named place.",
    "file": "Lumen Field @ Seattle (6258750489).jpg",
    "at": "2026-12-30T09:43:40+00:00"
+  },
+  "4fc4d7f371d351881639": {
+   "ok": false,
+   "why": "Electric substation in Memphis, Tennessee, USA, not Ukraine; subject small and distant behind grass.",
+   "file": "MLGW Electric Substation No 46 Memphis TN 2013-07-28 006.jpg",
+   "at": "2026-12-30T10:13:35+00:00"
+  },
+  "55ef110f255dd89b207c": {
+   "ok": false,
+   "why": "Memphis, Tennessee electric substation gate; story concerns Ukraine power cuts, so it's the wrong country.",
+   "file": "MLGW Electric Substation No 46 Memphis TN 2013-07-28 003.jpg",
+   "at": "2026-12-30T10:13:40+00:00"
+  },
+  "742072d94eee9e2db26a": {
+   "ok": false,
+   "why": "Electric substation in Memphis, Tennessee, USA, not Ukraine; story concerns Ukrainian power cuts.",
+   "file": "MLGW Electric Substation No 46 Memphis TN 2013-07-28 005.jpg",
+   "at": "2026-12-30T10:13:44+00:00"
+  },
+  "343affa56a325fcd503a": {
+   "ok": true,
+   "why": "Close-up of an Nvidia GeForce2 MX chip, clearly branded, Nvidia's own product.",
+   "file": "Nvidia GeForce2 MX GPU.jpg",
+   "at": "2026-12-30T10:14:31+00:00"
+  },
+  "8e75b84f6844f42ca669": {
+   "ok": true,
+   "why": "The US Capitol dome and wing lit at dusk, the story's named place, clearly recognisable.",
+   "file": "The dome of the United States Capitol building.jpg",
+   "at": "2026-12-30T10:15:32+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 27,
-   "refused": 14,
+   "calls": 32,
+   "refused": 17,
    "error": 0
   }
  }

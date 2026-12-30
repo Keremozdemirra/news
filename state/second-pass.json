@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T16:17:44+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T16:30:49+00:00",
    "checked": 2,
    "held": 2,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 1
+  },
+  {
+   "at": "2026-12-30T10:13:28+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
-   "headline": "Iranian budget official assumes zero oil revenue next year under US blockade",
-   "claim": "H",
-   "text": "Iranian budget official assumes zero oil revenue next year under US blockade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T01:52:43+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
    "headline": "Coinbase says hackers exploited a bug to take corporate cash",
@@ -3771,6 +3763,15 @@
    "why": "source says Neymar made a plea; copy says he posted it",
    "verdict": "line dropped",
    "at": "2026-12-30T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
+   "headline": "Indonesia's chief economic minister says it does not re-export Nvidia chips",
+   "claim": "H",
+   "text": "The minister denies any Nvidia chip re-exports and says rules for high-performance data centre computing hardware are being prepared.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T10:13:28+00:00"
   }
  ]
 }

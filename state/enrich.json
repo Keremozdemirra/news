@@ -325,6 +325,16 @@
      "data_url": "https://data.sec.gov/submissions/CIK0001041061.json"
     }
    ]
+  },
+  {
+   "at": "2026-12-30T10:11:44+00:00",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
+   "urls": [
+    "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
+    "https://www.straitstimes.com/asia/indonesia-says-it-does-not-re-export-nvidia-chips"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
