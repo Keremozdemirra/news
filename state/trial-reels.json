@@ -5959,7 +5959,7 @@
    "permalink": "https://www.instagram.com/reel/DhY1Pa2hp2e/",
    "published": "2026-12-25T22:17:34+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-26T06:09:20+00:00"
+   "metrics_at": "2026-12-30T20:41:46+00:00"
   },
   {
    "id": "2026-12-26-0604-trial-2026-12-26-0323-1",
@@ -6037,7 +6037,7 @@
    "permalink": "https://www.instagram.com/reel/DhZrPEAt761/",
    "published": "2026-12-26T06:09:20+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-26T20:23:11+00:00"
+   "metrics_at": "2026-12-30T20:41:46+00:00"
   },
   {
    "id": "2026-12-26-2022-trial-2026-12-24-1959-1",
@@ -6118,7 +6118,7 @@
    "permalink": "https://www.instagram.com/reel/DhbM8-uNf22/",
    "published": "2026-12-26T20:23:11+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-27T22:16:52+00:00"
+   "metrics_at": "2026-12-30T20:41:46+00:00"
   },
   {
    "id": "2026-12-27-2213-trial-2026-12-27-2202-1",
@@ -6581,7 +6581,92 @@
    "mode": "normal",
    "media_id": "17879203995639967",
    "permalink": "https://www.instagram.com/reel/DhgLmITPkJj/",
-   "published": "2026-12-28T18:47:33+00:00"
+   "published": "2026-12-28T18:47:33+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-30T20:41:46+00:00"
+  },
+  {
+   "id": "2026-12-30-2033-trial-2026-12-30-2023-1",
+   "post": "2026-12-30-2023-1",
+   "built": "2026-12-30T20:33:35+00:00",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.6,
+    "parts": {
+     "importance": 1.6,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 12,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "caption": "Mexico's Sheinbaum pushes to revive Cuba oil shipments despite US tariff risk\n\nClaudia Sheinbaum · Politics\n\nSheinbaum frames the oil aid to Havana as humanitarian policy, and she accepts that Washington could add sanctions as well as tariffs. Sheinbaum is prepared to stand by Havana, with additional US sanctions a risk.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-2023-1\nPhotos: Eneas De Troya, CC BY 4.0, via Wikimedia Commons, edited; Eneas, CC BY 4.0, via Wikimedia Commons, edited; Eneas De Troya from Mexico City, México, CC BY 2.0, via Wikimedia Commons, edited; EneasMx, CC BY 4.0, via Wikimedia Commons, edited. Archive photos from before this event. Voice: AI.\n\nSend this on if you trade with Mexico or Cuba.\n\n#sheinbaum #tariffs #politics\n\nWritten by AI from named newsrooms.",
+   "seconds": 19.4,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 19.4,
+    "narrated": true,
+    "beats": [
+     [
+      0.0,
+      2.84,
+      0
+     ],
+     [
+      2.84,
+      5.65,
+      1
+     ],
+     [
+      5.65,
+      8.2,
+      2
+     ],
+     [
+      8.2,
+      10.89,
+      3
+     ],
+     [
+      10.89,
+      13.74,
+      4
+     ],
+     [
+      13.74,
+      16.51,
+      5
+     ],
+     [
+      16.51,
+      19.4,
+      6
+     ]
+    ],
+    "beat_keys": [
+     "photo:clear0.png",
+     "photo:clear1.png",
+     "photo:clear2.png",
+     "photo:clear3.png",
+     "photo:clear4.png",
+     "photo:clear5.png",
+     "photo:clear6.png"
+    ],
+    "silent_build": false
+   },
+   "footage": "",
+   "footage_seconds": 0.0,
+   "attempted": "2026-12-30T20:41:46+00:00",
+   "trial_refused": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
+   "mode": "normal",
+   "media_id": "18120939428018923",
+   "permalink": "https://www.instagram.com/reel/DhliRBIg8nj/",
+   "published": "2026-12-30T20:41:46+00:00"
   }
  ],
  "set_aside": {
@@ -6637,7 +6722,7 @@
  "pending": null,
  "refused": {
   "at": "2026-12-08T20:14:02+00:00",
-  "last": "2026-12-23T10:30:33+00:00",
+  "last": "2026-12-30T20:41:46+00:00",
   "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
@@ -6660,7 +6745,7 @@
  },
  "mode": "normal",
  "trial_probe": {
-  "last": "2026-12-23T10:30:33+00:00",
-  "next_at": "2026-12-30T10:30:33+00:00"
+  "last": "2026-12-30T20:41:46+00:00",
+  "next_at": "2027-01-06T20:41:46+00:00"
  }
 }

@@ -1,232 +1,4 @@
 {
- "2026-12-25-2022-1": {
-  "file": "2026-12-25-2213-trial-2026-12-25-2022-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-25T22:17:23+00:00",
-  "design": "d-f2f49d9ebc",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 19.5,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 3.04,
-    "parts": {
-     "importance": 1.55,
-     "quotes": 1.0,
-     "complexity": 0.59,
-     "audience": 2.4,
-     "pictures": -2.5
-    },
-    "threshold": 3.5,
-    "left": 11,
-    "late": true,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: chesterbr, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Map: Natural Earth, public domain"
-   ],
-   "credit": "Photo: chesterbr, CC BY 2.0, via Wikimedia Commons. Edited | Map: Natural Earth, public domain",
-   "beats": [
-    [
-     0.0,
-     3.28,
-     0
-    ],
-    [
-     3.28,
-     6.91,
-     4
-    ],
-    [
-     6.91,
-     10.24,
-     0
-    ],
-    [
-     10.24,
-     13.86,
-     1
-    ],
-    [
-     13.86,
-     16.4,
-     0
-    ],
-    [
-     16.4,
-     19.5,
-     5
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "card:It also took issue with the word \"separatists\" in the channel's coverage of a militant attack",
-    "photo:pic0.jpg",
-    "card:(33.698888888889, 73.036944444444, 'Islamabad')",
-    "photo:pic0.jpg",
-    "card:Al Jazeera says CCTV footage shows security officials taking part in the closure"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
-     "kind": "company",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
-     "kind": "company",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "Al Jazeera Network building in Wadi Al Sail Doha.jpg",
-     "kind": "company",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    }
-   ]
-  }
- },
- "2026-12-26-0323-1": {
-  "file": "2026-12-26-0604-trial-2026-12-26-0323-1/reel.mp4",
-  "lane": "trial",
-  "at": "2026-12-26T06:09:08+00:00",
-  "design": "d-f2f49d9ebc",
-  "info": {
-   "structure": "story",
-   "layout": "newsshort",
-   "seconds": 17.2,
-   "narrated": true,
-   "voice": "CpGtoGY8SdJ5zkY4HAjX",
-   "voice_plan": {
-    "score": 4.95,
-    "parts": {
-     "importance": 1.55,
-     "quotes": 1.0,
-     "audience": 2.4
-    },
-    "threshold": 5.5,
-    "left": 12,
-    "late": false,
-    "voiced": true,
-    "rank": null,
-    "why": "every Short is voiced while the credits last"
-   },
-   "credits": [
-    "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited",
-    "Photo: Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons. Edited"
-   ],
-   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons. Edited | Photo: Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons. Edited",
-   "beats": [
-    [
-     0.0,
-     2.44,
-     0
-    ],
-    [
-     2.44,
-     4.77,
-     1
-    ],
-    [
-     4.77,
-     8.86,
-     5
-    ],
-    [
-     8.86,
-     12.16,
-     1
-    ],
-    [
-     12.16,
-     14.2,
-     6
-    ],
-    [
-     14.2,
-     17.2,
-     2
-    ]
-   ],
-   "beat_keys": [
-    "photo:pic0.jpg",
-    "photo:pic1.jpg",
-    "card:Member states would create one central financing system for the court",
-    "photo:pic1.jpg",
-    "card:The official says member states must act right now to protect the court",
-    "photo:pic2.jpg"
-   ],
-   "silent_build": false,
-   "footage_seconds": 0,
-   "footage": "",
-   "files": [
-    {
-     "file": "ICC - The International Criminal Court - The Hague.jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "International Criminal Court at The Hague (ICC) (54032051190).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    },
-    {
-     "file": "",
-     "kind": "card",
-     "solo": true,
-     "group": false
-    },
-    {
-     "file": "10th Anniversary of the International Criminal Court (7413310314).jpg",
-     "kind": "place",
-     "solo": false,
-     "group": false
-    }
-   ]
-  }
- },
  "2026-12-27-2202-1": {
   "file": "2026-12-28-0903-short-2026-12-27-2202-1/short.mp4",
   "lane": "short",
@@ -897,6 +669,133 @@
     },
     {
      "file": "Vladimir Putin - 2012.jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    }
+   ]
+  }
+ },
+ "2026-12-30-2023-1": {
+  "file": "2026-12-30-2033-trial-2026-12-30-2023-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-30T20:41:35+00:00",
+  "design": "d-73c4e27368",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 19.4,
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "voice_plan": {
+    "score": 4.6,
+    "parts": {
+     "importance": 1.6,
+     "people": 1.0,
+     "audience": 2.0
+    },
+    "threshold": 3.5,
+    "left": 12,
+    "late": true,
+    "voiced": true,
+    "rank": null,
+    "why": "every Short is voiced while the credits last"
+   },
+   "credits": [
+    "Photo: Eneas De Troya, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Eneas, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Eneas De Troya from Mexico City, México, CC BY 2.0, via Wikimedia Commons. Edited",
+    "Photo: EneasMx, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Eneas De Troya, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Eneas, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Eneas De Troya from Mexico City, México, CC BY 2.0, via Wikimedia Commons. Edited | Photo: EneasMx, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     2.84,
+     0
+    ],
+    [
+     2.84,
+     5.65,
+     1
+    ],
+    [
+     5.65,
+     8.2,
+     2
+    ],
+    [
+     8.2,
+     10.89,
+     3
+    ],
+    [
+     10.89,
+     13.74,
+     4
+    ],
+    [
+     13.74,
+     16.51,
+     5
+    ],
+    [
+     16.51,
+     19.4,
+     6
+    ]
+   ],
+   "beat_keys": [
+    "photo:clear0.png",
+    "photo:clear1.png",
+    "photo:clear2.png",
+    "photo:clear3.png",
+    "photo:clear4.png",
+    "photo:clear5.png",
+    "photo:clear6.png"
+   ],
+   "silent_build": false,
+   "footage_seconds": 0,
+   "footage": "",
+   "files": [
+    {
+     "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum (2025) (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum 2025 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum el 19 de junio 2025 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum in 2025 (3x4 cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum durante la ceremonia del Grito de Independencia 2026 (cropped).jpg",
+     "kind": "person",
+     "solo": true,
+     "group": false
+    },
+    {
+     "file": "Claudia Sheinbaum in 2025 - (cropped).jpg",
      "kind": "person",
      "solo": true,
      "group": false

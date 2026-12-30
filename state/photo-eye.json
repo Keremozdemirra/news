@@ -1,53 +1,5 @@
 {
  "cache": {
-  "907bce8de8fd010760b3": {
-   "ok": true,
-   "why": "Oracle's own building at night with the ORACLE sign visible, matching the story's company",
-   "file": "Oracle Campus in Austin 2018.jpg",
-   "at": "2026-12-16T02:52:35+00:00"
-  },
-  "9221a74e9dc58d8baef3": {
-   "ok": false,
-   "why": "Distant Google campus is only a thin strip between dry grass and sky; hard to read.",
-   "file": "Google-headquarters.jpg",
-   "at": "2026-12-16T04:39:23+00:00"
-  },
-  "8156db24da087aa52eab": {
-   "ok": true,
-   "why": "Google's own office building with its logo sign, matching the story's company.",
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "at": "2026-12-16T04:40:22+00:00"
-  },
-  "5dfc6ca1aac7d4bc0513": {
-   "ok": false,
-   "why": "Wall Street sign with American flags; story is about Korea's market, so wrong country.",
-   "file": "Wall Street Sign Close-up with American Flags (50849584006).jpg",
-   "at": "2026-12-16T05:14:39+00:00"
-  },
-  "3ce81e143324c74c0ba5": {
-   "ok": false,
-   "why": "Ma Ying-jeou, a politician the story doesn't name, walks with a group in front of a TSMC fab; the people dominate the frame.",
-   "file": "104年11月25日 「節能減碳之旅」－馬英九總統訪視「台積公司中科15廠」 (22685574194).jpg",
-   "at": "2026-12-16T05:14:52+00:00"
-  },
-  "534d75b2f64f82732e74": {
-   "ok": false,
-   "why": "Four men walking at a construction site in Arizona; none named in the story, and Texas is the story's location.",
-   "file": "P20221206AS-0874 (52651359370).jpg",
-   "at": "2026-12-16T05:14:59+00:00"
-  },
-  "bd197d890a15f1f5c86d": {
-   "ok": false,
-   "why": "Group of men at a green-walled building; plant and unnamed people dominate, subject unclear.",
-   "file": "104年11月25日 「節能減碳之旅」－馬英九總統訪視「台積公司中科15廠」 (22685575344).jpg",
-   "at": "2026-12-16T05:15:04+00:00"
-  },
-  "c96b9545a2df959774fb": {
-   "ok": true,
-   "why": "TSMC's own fab building with its logo, the company the story is about",
-   "file": "TSMC AP2 building May 2025.jpg",
-   "at": "2026-12-16T05:15:09+00:00"
-  },
   "4368e5de5a91daa949f9": {
    "ok": true,
    "why": "Interior lobby of the UN General Assembly Building, the institution's own building.",
@@ -8999,6 +8951,54 @@
    "why": "Close-up portrait of a smiling woman at microphones; file title names Claudia Sheinbaum, the story's subject.",
    "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
    "at": "2026-12-30T20:22:55+00:00"
+  },
+  "b6f30ae0ec8254c23588": {
+   "ok": true,
+   "why": "Close-up portrait of smiling woman in ponytail and white turtleneck; file title names Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum 2025 (cropped).jpg",
+   "at": "2026-12-30T20:37:49+00:00"
+  },
+  "47f3c403b18fa1bca864": {
+   "ok": true,
+   "why": "Close portrait of a woman, file title names Claudia Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum el 19 de junio 2025 (cropped).jpg",
+   "at": "2026-12-30T20:37:56+00:00"
+  },
+  "d0504004f6e262ba6158": {
+   "ok": true,
+   "why": "Portrait of a woman in purple blazer before Mexican flag; file title names Claudia Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum in 2025 (3x4 cropped).jpg",
+   "at": "2026-12-30T20:38:05+00:00"
+  },
+  "6423e38bb30005ca4ee9": {
+   "ok": true,
+   "why": "Close portrait of a woman in a Mexican presidential sash, identified by file title as Claudia Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum durante la ceremonia del Grito de Independencia 2026 (cropped).jpg",
+   "at": "2026-12-30T20:38:12+00:00"
+  },
+  "bafb39342b42ac6fc48d": {
+   "ok": true,
+   "why": "Portrait of the story's named subject per file title, in front of a Mexican flag; clear at phone size.",
+   "file": "Claudia Sheinbaum in 2025 - (cropped).jpg",
+   "at": "2026-12-30T20:38:19+00:00"
+  },
+  "0cf012c7b6f28eeb3687": {
+   "ok": true,
+   "why": "Portrait of a woman in purple blazer before Mexican flag; file title names Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum in 2025 (cropped).jpg",
+   "at": "2026-12-30T20:38:25+00:00"
+  },
+  "b5dadd3d69eca940947d": {
+   "ok": true,
+   "why": "Close-cropped portrait of a woman in purple jacket, file title identifies her as Claudia Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum in 2025 (3x4 close cropped).jpg",
+   "at": "2026-12-30T20:38:31+00:00"
+  },
+  "1820b5f04455577528d1": {
+   "ok": true,
+   "why": "Portrait of a woman in a presidential sash, matching the file title naming Claudia Sheinbaum, the story's subject.",
+   "file": "President Claudia Sheinbaum in 2025 (54398240352) (cropped).jpg",
+   "at": "2026-12-30T20:38:35+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 84,
+   "calls": 92,
    "refused": 34,
    "error": 0
   }
