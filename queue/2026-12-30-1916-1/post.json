@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-30-1916-1",
+ "batch": "2026-12-30-1916",
+ "n": 1,
+ "created": "2026-12-30T19:16:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anglo American creates $100 million fund after Chile mine spills\n\nAnglo American (LSE: AAL) · Business\n\nChilean authorities have found at least three major spills from the miner's Los Bronces operation. Anglo American set the money aside for people directly affected by the toxic spills.\n\nReported by The Globe and Mail; Mint.\nFull article and sources: boardread.news/s/2026-12-30-1916-1\n\n#angloamerican #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-anglo-american-sets-up-us100-million-fund-toxic-spills-los-bronces/"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html",
+  "https://www.theglobeandmail.com/business/article-anglo-american-sets-up-us100-million-fund-toxic-spills-los-bronces/"
+ ],
+ "headlines": [
+  "Anglo American creates $100 million fund after Chile mine spills"
+ ],
+ "cover": "Anglo American creates $100 million Chile spill fund",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.147,
+ "figure": "$100M",
+ "company": "Anglo American",
+ "ticker": {
+  "exchange": "LSE",
+  "symbol": "AAL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Los Bronces mine",
+ "orgs": [
+  "Anglo American",
+  "Los Bronces"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anglo American"
+ ],
+ "dek": "Chilean authorities have found at least three major spills from the miner's Los Bronces operation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anglo American set the money aside for people directly affected by the toxic spills.",
+ "supported": "51788a63cb0b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-30T18:38:43+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-30T19:06:50+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "$100 million",
+    "quote": "Anglo American establishes $100 million fund for those directly affected by toxic …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-anglo-american-sets-up-us100-million-fund-toxic-spills-los-bronces/",
+  "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anglo American",
+   "file": "Anglo American logo.JPG",
+   "licence": "Public domain",
+   "creator": "Anglo American plc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_logo.JPG",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T19:16:52+00:00",
+ "story": ""
+}

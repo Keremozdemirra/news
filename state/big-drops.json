@@ -1,88 +1,11 @@
 {
- "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": {
-  "at": "2026-12-27T06:36:20+00:00",
-  "first": "2026-12-27T06:01:27+00:00",
-  "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 10.49,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-27T07:46:14+00:00",
-  "first": "2026-12-27T07:11:30+00:00",
-  "headline": "Hezbollah's top military commander killed in Israeli air strike",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 10.49,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/": {
-  "at": "2026-12-27T09:17:21+00:00",
-  "first": "2026-12-27T08:21:08+00:00",
-  "headline": "At least 20 women killed in second Nigeria holiday stampede",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 9.46,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss": {
-  "at": "2026-12-27T12:46:15+00:00",
-  "first": "2026-12-27T11:01:38+00:00",
-  "headline": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-  "why": "select: skip topic 'killing more than a'",
-  "newsrooms": 4,
-  "score": 9.3,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon": {
-  "at": "2026-12-27T20:54:49+00:00",
-  "first": "2026-12-27T17:01:18+00:00",
-  "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-  "why": "select: skip topic '21 die'",
-  "newsrooms": 6,
-  "score": 10.0,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss": {
-  "at": "2026-12-27T23:11:52+00:00",
-  "first": "2026-12-27T18:13:39+00:00",
-  "headline": "Helicopter crash in eastern Nepal kills four, including the pilot",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 8.89,
-  "dek": "A Simrik Air helicopter flying from Kathmandu to a hydropower plant in Dolakha district crashed on Sunday, police said.",
-  "person": "",
-  "company": "Simrik Air"
- },
- "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html": {
-  "at": "2026-12-27T21:26:33+00:00",
-  "first": "2026-12-27T21:26:33+00:00",
-  "headline": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-  "why": "select: skip topic 'Killed'",
-  "newsrooms": 6,
-  "score": 10.56,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-28T01:51:12+00:00",
-  "first": "2026-12-27T22:01:26+00:00",
-  "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 5,
-  "score": 9.58,
+ "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12": {
+  "at": "2026-12-30T19:15:14+00:00",
+  "first": "2026-12-30T19:15:14+00:00",
+  "headline": "Trump signs ban on prediction market death bets",
+  "why": "select: skip topic 'death'",
+  "newsrooms": 2,
+  "score": 10.4,
   "dek": "",
   "person": "",
   "company": ""

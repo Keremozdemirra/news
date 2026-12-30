@@ -19,11 +19,6 @@
   "n": 2,
   "why": "repeats recent headline R21"
  },
- "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
-  "at": "2026-12-29T19:14:48+00:00",
-  "n": 2,
-  "why": "repeats recent headline R13"
- },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
   "at": "2026-12-30T01:37:39+00:00",
   "n": 3,
@@ -368,5 +363,10 @@
   "at": "2026-12-30T18:44:18+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
+  "at": "2026-12-30T19:16:30+00:00",
+  "n": 3,
+  "why": "repeats recent headline R9"
  }
 }
