@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T11:02:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T11:36:54+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T11:37:27+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T05:28:59+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T05:30:46+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
-   "headline": "South Africa are bowled out for 247 on day one against England",
-   "claim": "H",
-   "text": "Temba Bavuma held the innings together with a half-century at Centurion, and Joe Root briefly worried England with an injury scare before recovering.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T16:29:03+00:00"
-  },
-  {
-   "url": "https://businessday.ng/life/article/oil-licensing-eyesan-advances-reforms-to-attract-investment/",
-   "headline": "Nigeria's Eyesan advances oil licensing reforms to attract investment",
-   "claim": "H",
-   "text": "Nigeria's Eyesan advances oil licensing reforms to attract investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T17:02:09+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG approves funding package for its Australian business",
-   "claim": "H",
-   "text": "KPMG approves funding package for its Australian business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T17:02:09+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists about Christmas celebrations after US criticism",
-   "claim": "H",
-   "text": "Maldives reassures tourists about Christmas celebrations after US criticism",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T17:02:09+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
    "headline": "Pochettino tells Manchester United players to ignore transfer rumors",
@@ -3763,6 +3730,41 @@
    "text": "Arsenal manager Arteta hints at more playing time for Dowman",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T04:56:04+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612300024.html",
+   "headline": "Tinubu orders probe after XEJet crash near Owerri kills four crew",
+   "claim": "H",
+   "text": "The president directed medical care for a survivor of the Monday night accident involving the Embraer jet in Imo State.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T05:28:59+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10984118",
+   "headline": "Samsung Biologics workers approve 6.2% raise",
+   "claim": "H",
+   "text": "Samsung Biologics workers approve 6.2% raise",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T05:28:59+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "headline": "Arteta hints Dowman will play more for Arsenal",
+   "claim": "S1",
+   "text": "Pochettino avoids the table in his own comments.",
+   "why": "source has no 'in his own comments' qualifier",
+   "verdict": "line dropped",
+   "at": "2026-12-30T05:30:46+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "headline": "Arteta hints Dowman will play more for Arsenal",
+   "claim": "H",
+   "text": "The Arsenal manager says the teenager needs to feel important, a sign he may get more minutes in the side.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T05:30:46+00:00"
   }
  ]
 }

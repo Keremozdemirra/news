@@ -1,17 +1,5 @@
 {
  "cache": {
-  "c40ee1480088ab08a3db": {
-   "ok": false,
-   "why": "Virgin Atlantic wing from a window at JFK; story involves El Al and Endeavor Air.",
-   "file": "Arrival into John F. Kennedy International Airport (JFK), New York City, New York (U.S.A.) (53336658731).jpg",
-   "at": "2026-12-15T14:47:33+00:00"
-  },
-  "152daa42b496bdb76d21": {
-   "ok": true,
-   "why": "Aerial view of a JFK airport terminal with airliners parked at gates, matching the named airport.",
-   "file": "Former Terminal 2 at John F. Kennedy International Airport.jpg",
-   "at": "2026-12-15T14:47:36+00:00"
-  },
   "e619964ef088e3a90720": {
    "ok": true,
    "why": "Aerial view of Meta's Facebook campus in Menlo Park, the company's own headquarters.",
@@ -8999,6 +8987,18 @@
    "why": "Exterior of the Melbourne Cricket Ground stand with MCC logos, the Test's venue, clearly recognisable.",
    "file": "AUS Melbourne, Melbourne, Melbourne Cricket Ground 011.jpg",
    "at": "2026-12-30T04:56:58+00:00"
+  },
+  "0561e58f3382a2ccdfb4": {
+   "ok": true,
+   "why": "Close-up portrait of a man in a cap and embroidered black attire, titled as Bola Tinubu, the story's named subject.",
+   "file": "Asiwaju Bola Ahmed Tinubu (5980497975) (cropped).jpg",
+   "at": "2026-12-30T05:29:04+00:00"
+  },
+  "a3a25a1f663dab781767": {
+   "ok": true,
+   "why": "Close portrait of a young man in a dark jacket outdoors; the file title names him as Alexandr Wang, the story's subject.",
+   "file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
+   "at": "2026-12-30T05:29:22+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 10,
+   "calls": 12,
    "refused": 3,
    "error": 0
   }

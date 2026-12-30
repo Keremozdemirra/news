@@ -44,11 +44,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-voter-midterm/": {
-  "at": "2026-12-29T05:18:55+00:00",
-  "n": 1,
-  "why": "repeats recent headline R29"
- },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html": {
   "at": "2026-12-29T05:53:49+00:00",
   "n": 3,
@@ -320,9 +315,9 @@
   "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
-  "at": "2026-12-30T00:26:47+00:00",
-  "n": 5,
-  "why": "repeats recent headline R21"
+  "at": "2026-12-30T05:29:33+00:00",
+  "n": 6,
+  "why": "repeats recent headline R30"
  },
  "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html": {
   "at": "2026-12-30T00:26:47+00:00",
@@ -373,5 +368,15 @@
   "at": "2026-12-30T04:55:07+00:00",
   "n": 1,
   "why": "repeats recent headline R1"
+ },
+ "https://www.lemonde.fr/en/opinion/article/2026/12/30/guy-sorman-what-donald-trump-wants-in-cuba-is-a-splendid-little-war-to-make-everyone-forget-all-his-other-failures_6816101_23.html": {
+  "at": "2026-12-30T05:29:33+00:00",
+  "n": 2,
+  "why": "repeats recent headline R52"
+ },
+ "https://www.cbssports.com/college-football/news/luke-wafles-portal-decision-lincoln-riley/": {
+  "at": "2026-12-30T05:31:14+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

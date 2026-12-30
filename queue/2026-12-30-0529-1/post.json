@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-30-0529-1",
+ "batch": "2026-12-30-0529",
+ "n": 1,
+ "created": "2026-12-30T05:30:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta AI chief Wang apologizes for slur used at private founders event\n\nMeta, Alexandr Wang · Business\n\nMeta Chief AI Officer Alexandr Wang wrote on X that he regrets language he used at a private event last summer. The New York Times reported that Wang used a slur to describe humans while he addressed startup founders at a private retreat.\n\nEarlier on BoardRead: BoardRead's 3rd report on Alexandr Wang in seven days. On 29 Dec: Meta AI chief Alexandr Wang says humans are so stupid in leaked recording.\n\nReported by Bloomberg; Variety.\nFull article and sources: boardread.news/s/2026-12-30-0529-1\n\nSend this on if you work at Meta or in AI.\n\n#meta #wang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+ ],
+ "links": [
+  "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
+  "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+ ],
+ "headlines": [
+  "Meta AI chief Wang apologizes for slur used at private founders event"
+ ],
+ "cover": "Meta AI chief Wang apologizes for slur at private event",
+ "share_for": "if you work at Meta or in AI",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.017,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "Alexandr Wang",
+ "person_role": "American entrepreneur, Meta chief AI officer",
+ "image_query": "Meta Platforms headquarters",
+ "orgs": [
+  "Meta",
+  "Meta Platforms",
+  "The New York Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Meta Chief AI Officer Alexandr Wang wrote on X that he regrets language he used at a private event last summer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New York Times reported that Wang used a slur to describe humans while he addressed startup founders at a private retreat. Wang posted an apology on X and called the remarks dumb and wrong.",
+ "supported": "93b088362be6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-30T00:15:18+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-30T04:29:50+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-29-2320-1/",
+  "ref": "2026-12-29-2320-1",
+  "text": "BoardRead's 3rd report on Alexandr Wang in seven days. On 29 Dec: Meta AI chief Alexandr Wang says humans are so stupid in leaked recording."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+  "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T05:30:05+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
+  "kind": "person",
+  "why": [
+   "photo 'Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-30T05:30:15+00:00"
+ }
+}
