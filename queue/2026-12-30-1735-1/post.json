@@ -105,5 +105,6 @@
  "web_reason": "Sport is a website-only topic and may not enter a social queue",
  "held": [
   "voice: title case headline"
- ]
+ ],
+ "reaudits": 1
 }
