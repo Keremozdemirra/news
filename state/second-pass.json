@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T20:55:19+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T20:56:01+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T15:44:45+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
-   "headline": "Australia dismiss Conway late as New Zealand close day two on 109-3",
-   "claim": "C",
-   "text": "Australia dismiss Conway as New Zealand close on 109-3",
-   "why": "drops 'late' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T11:37:27+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
-   "headline": "Australia dismiss Conway late as New Zealand close day two on 109-3",
-   "claim": "H",
-   "text": "The tourists trail Australia by 119 runs after a day at the MCG that left the Boxing Day Test open, with Australia's bowlers fighting back.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T11:37:27+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/",
-   "headline": "Fossil museum director sues government over $4,266 tariff on robot dinosaurs",
-   "claim": "H",
-   "text": "Fossil museum director sues government over $4,266 tariff on robot dinosaurs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T12:12:13+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-return-prosecutor-6738281",
    "headline": "Bangladesh prosecutor says Hasina faces arrest if she returns",
@@ -3778,6 +3752,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T14:39:06+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Kering CEO Luca de Meo says top Gucci clients are milked like cows",
+   "claim": "H",
+   "text": "In a leaked staff video, De Meo called big spenders crazies, and Kering shares slid before he apologized.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T15:44:45+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+   "headline": "Two new UK protest groups use Palestine Action's tactics",
+   "claim": "H",
+   "text": "Silence Elbit Drones and People Against Genocide arose after the ban, while Elbit sold a drone engine plant Palestine Action had hit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T15:44:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japans-smbc-set-to-invest-up-to-7-4b-in-indias-yes-bank-in-record-cross-border-deal",
+   "headline": "SMBC is set to invest up to $7.4 billion in India's Yes Bank",
+   "claim": "H",
+   "text": "SMBC is set to invest up to $7.4 billion in India's Yes Bank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T15:44:45+00:00"
   }
  ]
 }

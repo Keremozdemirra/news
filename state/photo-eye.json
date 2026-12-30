@@ -1,17 +1,5 @@
 {
  "cache": {
-  "fd737aeb84a6ab4feb45": {
-   "ok": true,
-   "why": "Close-up portrait of Kathy Hochul, named in the story, per the file title.",
-   "file": "Governor Kathy Hochul Press Conference (cropped).jpg",
-   "at": "2026-12-15T22:45:39+00:00"
-  },
-  "290ae147b64d66fbce99": {
-   "ok": false,
-   "why": "Cherry blossom trees and pedestrians; the Capitol dome is a tiny distant detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-15T22:45:58+00:00"
-  },
   "6f33b1d503ecc1ce52f9": {
    "ok": true,
    "why": "US Capitol building, dome and east front, the institution's own building, clearly visible.",
@@ -8999,6 +8987,18 @@
    "why": "Exterior of the U.S. Supreme Court Building, the institution's own building, clearly recognisable.",
    "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
    "at": "2026-12-30T15:22:01+00:00"
+  },
+  "7fa561af0ef28dfcc9f3": {
+   "ok": true,
+   "why": "Gucci store frontage with visible Gucci signs and a queue outside, Gucci being the story's company.",
+   "file": "Gucci Store In Sydney (262187111).jpeg",
+   "at": "2026-12-30T15:45:18+00:00"
+  },
+  "e6d581af5d08101659ca": {
+   "ok": true,
+   "why": "Portrait of an elderly woman in a grey sari, identified by file title as Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T15:45:27+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 66,
+   "calls": 68,
    "refused": 28,
    "error": 0
   }

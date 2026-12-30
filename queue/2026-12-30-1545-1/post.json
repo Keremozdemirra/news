@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-30-1545-1",
+ "batch": "2026-12-30-1545",
+ "n": 1,
+ "created": "2026-12-30T15:46:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two new UK protest groups use Palestine Action's tactics\n\nPalestine Action · Politics\n\nSilence Elbit Drones and People Against Genocide arose after the ban, while Elbit sold a drone engine plant Palestine Action had hit. Elbit Systems UK announced the sale of UAV Engines, a UK drone engine factory, earlier this month.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-1545-1\n\nSend this on if you work in UK defense manufacturing.\n\n#palestineaction #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups"
+ ],
+ "links": [
+  "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups"
+ ],
+ "headlines": [
+  "Two new UK protest groups use Palestine Action's tactics"
+ ],
+ "cover": "Two new UK groups use Palestine Action's tactics",
+ "share_for": "if you work in UK defense manufacturing",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.387,
+ "figure": "",
+ "company": "Palestine Action",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "military drone",
+ "orgs": [
+  "Palestine Action",
+  "Elbit Systems UK",
+  "UAV Engines"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Silence Elbit Drones and People Against Genocide arose after the ban, while Elbit sold a drone engine plant Palestine Action had hit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Elbit Systems UK announced the sale of UAV Engines, a UK drone engine factory, earlier this month. Palestine Action had repeatedly targeted the factory. No direct action group had been proscribed under the Terrorism Act before Palestine Action.",
+ "supported": "55ef30e22a2e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T15:00:23+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T15:46:11+00:00",
+ "story": ""
+}
