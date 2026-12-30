@@ -1,11 +1,5 @@
 {
  "cache": {
-  "8836ab5c97d23a0c63bb": {
-   "ok": true,
-   "why": "Moda Center arena and its sign at dusk, with a MAX train in front.",
-   "file": "10-26-17 Moda Center (10 of 23).jpg",
-   "at": "2026-12-15T23:24:49+00:00"
-  },
   "661a231b03f83eee6ccb": {
    "ok": true,
    "why": "Close-up portrait of a gray-haired man in glasses; file title identifies Jensen Huang, the story's subject.",
@@ -8999,6 +8993,12 @@
    "why": "Older-style portrait of Ray Dalio speaking at Web Summit 2018, per file title; he is the story's named subject.",
    "file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
    "at": "2026-12-30T17:00:37+00:00"
+  },
+  "883cce72ceba62ed72ab": {
+   "ok": false,
+   "why": "Aerial view of Beirut airport and city; not protests, road blockades or Hezbollah, so a generic stand-in.",
+   "file": "ISS-65 Beirut Rafic Hariri International Airport, Lebanon.jpg",
+   "at": "2026-12-30T17:13:29+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 73,
-   "refused": 29,
+   "calls": 74,
+   "refused": 30,
    "error": 0
   }
  }
