@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T12:41:52+00:00",
-   "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-28T15:01:08+00:00",
    "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
    "urls": [
@@ -69,8 +61,7 @@
     "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
     "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-29T13:22:00+00:00",
@@ -334,6 +325,36 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-30T12:47:12+00:00",
+   "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-29 4.00; DFEDTARU 2026-12-29 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-29"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
   }
  ]
 }

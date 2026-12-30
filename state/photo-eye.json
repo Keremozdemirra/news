@@ -1,29 +1,5 @@
 {
  "cache": {
-  "8a02848143c115a3263a": {
-   "ok": true,
-   "why": "Japan Tobacco International's Geneva headquarters glass facade beside a footbridge, per file title; the company's own building.",
-   "file": "Headquarters of Japan Tobacco International @ Passerelle de la Paix @ Genève (50620433382).jpg",
-   "at": "2026-12-15T18:10:58+00:00"
-  },
-  "ef5b49b8bdb5f14c1eef": {
-   "ok": false,
-   "why": "Group of six formally dressed people in an ornate room; unnamed, no link to cyber outage.",
-   "file": "Ejecutivos de Principal Financial Group (16951465198).jpg",
-   "at": "2026-12-15T18:45:28+00:00"
-  },
-  "00a550c5663500a35d75": {
-   "ok": true,
-   "why": "Banco de la República's own building in Barranquilla, a large white modernist bank headquarters.",
-   "file": "Barranquilla Banco de la República.jpg",
-   "at": "2026-12-15T18:45:39+00:00"
-  },
-  "88d39695bd83cb13699e": {
-   "ok": false,
-   "why": "Old engraved portrait of John Williams, Bishop of Lincoln, a different person from the Fed's Williams.",
-   "file": "Portrait of John Williams, Bishop of Lincoln (4672185).jpg",
-   "at": "2026-12-15T19:21:29+00:00"
-  },
   "e84e2f866951cbdf2333": {
    "ok": false,
    "why": "Old engraved portrait of John Williams, Bishop of Lincoln, a different person than the Fed's Williams.",
@@ -8999,6 +8975,30 @@
    "why": "Easter Road stadium's East Stand, Hibs' home ground, empty green seats and pitch",
    "file": "Easter Road - East Stand.jpg",
    "at": "2026-12-30T12:16:42+00:00"
+  },
+  "c031f6a460a9caf526bf": {
+   "ok": true,
+   "why": "Portrait of an older woman in a grey saree and glasses; file title names Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T12:50:29+00:00"
+  },
+  "180bb76b8d23524b4eb8": {
+   "ok": false,
+   "why": "Pewter NYSE Euronext medallion for CIA 65th anniversary; a commemorative object, not the Fed or market news.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-30T12:50:41+00:00"
+  },
+  "9602316123fe0d333b87": {
+   "ok": false,
+   "why": "Street scene where a passerby dominates; the NYSE facade is only partly visible and hard to recognise at phone size.",
+   "file": "New York Stock Exchange building, 20231002 171816.jpg",
+   "at": "2026-12-30T12:51:11+00:00"
+  },
+  "c484caad01f94d90418a": {
+   "ok": true,
+   "why": "New York Stock Exchange entrance with its name carved in stone and US flag, the story's institution.",
+   "file": "New York Stock Exchange Entrance.jpg",
+   "at": "2026-12-30T12:51:22+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 47,
-   "refused": 20,
+   "calls": 51,
+   "refused": 22,
    "error": 0
   }
  }

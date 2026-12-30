@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T18:47:35+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T18:48:48+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T12:49:45+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers used a bug to withdraw corporate funds",
-   "claim": "C",
-   "text": "Coinbase says hackers used bug to withdraw funds",
-   "why": "drops 'corporate', broadening which funds were withdrawn",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T05:22:06+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers used a bug to withdraw corporate funds",
-   "claim": "H",
-   "text": "Coinbase says hackers used a bug to withdraw corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T05:22:06+00:00"
-  },
   {
    "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
    "headline": "Hormuz attacks cause oil spills described as catastrophic",
@@ -3774,6 +3757,23 @@
    "text": "Meta drops appeal of €25 million fine",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "headline": "Meta drops appeal against €25 million Italian fine, regulator says",
+   "claim": "H",
+   "text": "Meta drops appeal against €25 million Italian fine, regulator says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T12:49:45+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/30/nigerian-opposition-adc-party-takes-leadership-dispute-to-supreme-court/",
+   "headline": "Nigeria's ADC takes leadership dispute to Supreme Court",
+   "claim": "H",
+   "text": "The party is contesting a lower court ruling that could bar its presidential candidate, Atiku Abubakar, from the 16 January polls.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T12:49:45+00:00"
   }
  ]
 }

@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-30-1251-2",
+ "batch": "2026-12-30-1251",
+ "n": 2,
+ "created": "2026-12-30T12:51:50+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US stock futures hold near flat\n\nFutures sit just above flat as the Santa rally fades ahead of the Federal Reserve minutes.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026. Source: Federal Reserve Board via FRED.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-30-1251-2\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+ ],
+ "headlines": [
+  "US stock futures hold near flat"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "New York Stock Exchange Entrance.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "New York Stock Exchange Entrance.jpg",
+ "score": 8.128,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "New York Stock Exchange",
+ "logo_names": [],
+ "dek": "Futures sit just above flat as the Santa rally fades ahead of the Federal Reserve minutes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d7c46de5af0b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-30T11:43:20+00:00"
+  ]
+ ],
+ "weight": 1,
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-29 4.00; DFEDTARU 2026-12-29 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-29"
+  },
+  {
+   "text": "The previous target range was 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-29 4.00; DFEDTARU 2026-12-29 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-29"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026 and 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%. FRED DFEDTARL 2026-12-29 4.00; DFEDTARU 2026-12-29 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
+ ],
+ "credit": "Photo: Balon Greyjoy, CC0, via Wikimedia Commons",
+ "credit_file": "New York Stock Exchange Entrance.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Balon Greyjoy",
+  "licence": "CC0",
+  "file": "New York Stock Exchange Entrance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Entrance.jpg",
+  "title": "New York Stock Exchange Entrance",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
