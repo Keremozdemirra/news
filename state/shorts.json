@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-30-0320-2: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "2026-12-30-0027-1: already on the channel: Rubio Spoke With Raúl Castro’s Grandson. Will Cuba Make a Deal?",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1409,7 +1409,8 @@
   "2026-12-30": {
    "2026-12-30-0138-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-30-0455-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-0320-2": "no picture of the story's subject under CC0, CC BY or public domain"
+   "2026-12-30-0320-2": "no picture of the story's subject under CC0, CC BY or public domain",
+   "2026-12-30-0027-1": "already on the channel: Rubio Spoke With Raúl Castro’s Grandson. Will Cuba Make a Deal?"
   }
  }
 }
