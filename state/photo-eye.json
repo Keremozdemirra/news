@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5a0ae21c0fef3ff981cb": {
-   "ok": true,
-   "why": "Aerial view of NRG Stadium in Houston, the Texans' home ground named in the story.",
-   "file": "NRG Stadium, Houston, Texas, United States.jpg",
-   "at": "2026-12-16T05:18:05+00:00"
-  },
   "909ebab7b307c86e9fea": {
    "ok": true,
    "why": "Spurs player in San Antonio jersey dribbling a basketball; file title identifies Wembanyama.",
@@ -8999,6 +8993,12 @@
    "why": "Black-and-white 2026 portrait of President Trump leaning on a desk, the story's named subject.",
    "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
    "at": "2026-12-30T21:40:37+00:00"
+  },
+  "594b27ed16fa900b406f": {
+   "ok": true,
+   "why": "Selhurst Park stand at night under floodlights, the match venue named in the story",
+   "file": "Holmesdale Stand, Selhurst Park.jpg",
+   "at": "2026-12-30T22:48:44+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 97,
+   "calls": 98,
    "refused": 36,
    "error": 0
   }

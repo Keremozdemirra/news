@@ -9095,6 +9095,61 @@
 "File:Smartphone-with-a-scratched-protective-film.jpg",
 "File:Android Foldable Phones.jpg"
 ]
+],
+"50 intitle:\"Selhurst Park\" filetype:bitmap": [
+"2026-12-30",
+[
+"File:Selhurst Park - geograph.org.uk - 2106522.jpg",
+"File:Selhurst Park, from the supermarket car park - geograph.org.uk - 4405221.jpg",
+"File:Goodwood Selhurst Park Road - geograph.org.uk - 5888877.jpg",
+"File:Holmesdale Road and Selhurst Park - geograph.org.uk - 2183942.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - entrance to Arthur Wait Stand - panoramio.jpg",
+"File:Track to Selhurst Park Farm - geograph.org.uk - 5570244.jpg",
+"File:Distant views from Selhurst Park Road - geograph.org.uk - 35637.jpg",
+"File:Selhurst Park - geograph.org.uk - 5261253.jpg",
+"File:Selhurst Park.jpg",
+"File:The Monarch's Way passing through woodland at Selhurst Park - geograph.org.uk - 1958767.jpg",
+"File:Fanzone, Selhurst Park - geograph.org.uk - 6683601.jpg",
+"File:Fanzone, Selhurst Park - geograph.org.uk - 6683604.jpg",
+"File:Goodwood Selhurst Park Road - geograph.org.uk - 5888901.jpg",
+"File:Goodwood Selhurst Park Road - geograph.org.uk - 5888915.jpg",
+"File:London Selhurst Park crystal palace stadium aerialview.JPG",
+"File:Selhurst Park, South Downs - geograph.org.uk - 2106385.jpg",
+"File:Route of Monarch's Way through Selhurst Park - geograph.org.uk - 5611386.jpg",
+"File:London - approaching Selhurst Park (stadium of Crystal Palace FC) from White Horse Lane - panoramio.jpg",
+"File:Selhurst Park (Crystal Palace FC) from the corner of Park Road - geograph.org.uk - 3648591.jpg",
+"File:Selhurst Park Stadium.jpg",
+"File:A285 east of Selhurst Park - geograph.org.uk - 4019555.jpg",
+"File:Selhurst Park - geograph.org.uk - 2103613.jpg",
+"File:Selhurst Park from Whitehorse Meadow - geograph.org.uk - 3137757.jpg",
+"File:Selhurst Park Road climbing towards Goodwood Racecourse - geograph.org.uk - 6420295.jpg",
+"File:Centenary wall, Selhurst Park - geograph.org.uk - 6683614.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - Main Stand - panoramio.jpg",
+"File:Goodwood Selhurst Park Road - geograph.org.uk - 5888866.jpg",
+"File:Centenary wall, Selhurst Park - geograph.org.uk - 6683622.jpg",
+"File:View south from wood at Selhurst Park - geograph.org.uk - 3842831.jpg",
+"File:Fallen tree in Selhurst Park - geograph.org.uk - 5609442.jpg",
+"File:Droke Hanger, Selhurst Park - geograph.org.uk - 5582640.jpg",
+"File:Goodwood Selhurst Park Road - geograph.org.uk - 5888872.jpg",
+"File:Selhurst Park Wood - geograph.org.uk - 5582618.jpg",
+"File:Selhurst Park.JPG",
+"File:Ploughed Land, Selhurst Park - geograph.org.uk - 225647.jpg",
+"File:Bird Feeders, Selhurst Park - geograph.org.uk - 2106513.jpg",
+"File:Entrance to Selhurst Park - geograph.org.uk - 2970397.jpg",
+"File:Looking back to the northern side of Selhurst Park - geograph.org.uk - 24394.jpg",
+"File:Evening match at Selhurst Park - geograph.org.uk - 5257640.jpg",
+"File:Selhurst Park - geograph.org.uk - 4693322.jpg",
+"File:London Selhurst Park crystal palace stadium aerialview (53284523279).jpg",
+"File:London - Selhurst Park from White Horse Lane - panoramio.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - Holmesdale Stand - panoramio - jeffwarder.jpg",
+"File:Selhurst Park Holmesdale Stand.jpg",
+"File:Crystal Palace v Preston North End. View from upper tier of Holmesdale Stand, Selhurst Park - geograph.org.uk - 2631239.jpg",
+"File:Selhurst Park - geograph.org.uk - 7559168.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - me, a big fan - panoramio.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - the pitch after a Championship game vs Norwich City (1st jan 2008, 1-1) - panoramio.jpg",
+"File:London - Selhurst Park (stadium of Crystal Palace FC) - team shop - panoramio.jpg",
+"File:Thomas Daniell - Preparing for a Hunt at Selhurst Park, Nov 14, 1796 - B2001.2.773 - Yale Center for British Art.jpg"
+]
 ]
 },
 "found": {
@@ -9334,10 +9389,6 @@
 "S3 Graphics chrome 530 GT card (3044640155).jpg",
 "Håkan Lans computer color graphics card Datacolor.jpg"
 ],
-"thing sofi stadium venue": [
-"SoFi Stadium (51133794105).jpg",
-"Aerial view of SoFi Stadium (July 2022).jpg"
-],
 "thing field hospital object": [
 "Slovenian field hospital Role-2 2009.jpg",
 "Field hospital of Nanking.jpg",
@@ -9406,9 +9457,6 @@
 ],
 "person lebron james american basketball player nba forward": [
 "LeBron James (51914946203) (cropped).jpg"
-],
-"thing selhurst park venue": [
-"Holmesdale Stand, Selhurst Park.jpg"
 ],
 "thing incheon international airport object": [
 "Incheon International Airport (49358119047).jpg",
@@ -9575,13 +9623,16 @@
 "thing gucci store object": [
 "Gucci Store at Luxury Row, Waikiki, Hawaii.jpg",
 "Gucci Store In Sydney (262187111).jpeg"
+],
+"thing selhurst park venue": [
+"Holmesdale Stand, Selhurst Park.jpg"
+],
+"thing sofi stadium venue": [
+"SoFi Stadium (51133794105).jpg",
+"Aerial view of SoFi Stadium (July 2022).jpg"
 ]
 },
 "tries": {
-"2026-12-27-2239-1": [
-5,
-"2026-12-30T09:07:56+00:00"
-],
 "2026-12-28-0023-1": [
 5,
 "2026-12-30T09:07:56+00:00"
@@ -9663,8 +9714,8 @@
 "2026-12-30T21:43:14+00:00"
 ],
 "2026-12-29-0631-1": [
-4,
-"2026-12-29T22:28:49+00:00"
+5,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-29-0553-1": [
 4,
@@ -9675,16 +9726,16 @@
 "2026-12-30T21:43:14+00:00"
 ],
 "2026-12-29-0747-3": [
-4,
-"2026-12-29T22:28:49+00:00"
+5,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-29-0747-4": [
-4,
-"2026-12-29T22:28:49+00:00"
+5,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-29-0747-1": [
-4,
-"2026-12-29T22:28:49+00:00"
+5,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-29-0747-5": [
 4,
@@ -9695,8 +9746,8 @@
 "2026-12-29T23:22:18+00:00"
 ],
 "2026-12-29-0854-1": [
-4,
-"2026-12-29T22:28:49+00:00"
+5,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-29-0929-1": [
 4,
@@ -9887,8 +9938,8 @@
 "2026-12-30T21:43:14+00:00"
 ],
 "2026-12-30-0905-2": [
-3,
-"2026-12-30T13:27:33+00:00"
+4,
+"2026-12-30T22:48:51+00:00"
 ],
 "2026-12-30-0943-1": [
 3,

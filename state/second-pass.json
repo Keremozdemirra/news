@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T03:02:34+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T03:03:26+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T03:37:52+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T22:47:50+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T22:48:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/malaysias-anwar-to-meet-king-amid-political-crisis",
-   "headline": "Anwar to meet Malaysia's king as coalition support stays unclear",
-   "claim": "H",
-   "text": "Anwar to meet Malaysia's king as coalition support stays unclear",
-   "why": "Report says BN will remain in government, contradicting 'unclear'",
-   "at": "2026-12-28T02:26:52+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
-   "headline": "Chiefs beat 49ers in NFL game",
-   "claim": "H",
-   "text": "Chiefs beat 49ers in NFL game",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T02:27:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/",
-   "headline": "Japan's life insurers rework policies to win household savings",
-   "claim": "C",
-   "text": "Japan's life insurers rework policies to win savings",
-   "why": "Drops the qualifier 'household' from the cover headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T03:02:34+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "headline": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
-   "claim": "W",
-   "text": "The 619 companies in Hong Kong's IPO queue face regulators seeking tighter oversight of new listings.",
-   "why": "Sources don't say queued companies will face the tighter oversight.",
-   "verdict": "line dropped",
-   "at": "2026-12-28T03:02:34+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/",
-   "headline": "Japan's life insurers rework policies to win household savings",
-   "claim": "H",
-   "text": "Higher interest rates let insurers offer better yen policy returns after years of low yields, as tax-free investment accounts draw more savers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T03:02:34+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
    "headline": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
@@ -3779,6 +3736,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T22:12:51+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261230/p32#a261230p32",
+   "headline": "NSA names P-256 and Ed25519 among algorithms vulnerable to AI discoveries",
+   "claim": "C",
+   "text": "NSA lists P-256 and Ed25519 as vulnerable to AI",
+   "why": "drops 'among', implying only these two algorithms",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T22:47:50+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "headline": "Domyn heads Italy's bid for an EU AI gigafactory",
+   "claim": "H",
+   "text": "Domyn heads Italy's bid for an EU AI gigafactory",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T22:47:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million",
+   "headline": "MAS fines CIMB, CGSI and Raffles Family Office $5.5 million in total",
+   "claim": "H",
+   "text": "MAS fines CIMB, CGSI and Raffles Family Office $5.5 million in total",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T22:47:50+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261230/p32#a261230p32",
+   "headline": "NSA names P-256 and Ed25519 among algorithms vulnerable to AI discoveries",
+   "claim": "H",
+   "text": "NSA names P-256 and Ed25519 among algorithms vulnerable to AI discoveries",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T22:47:50+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Bournemouth beat Crystal Palace 2-0 to end seven-game winless run",
+   "claim": "H",
+   "text": "Bournemouth won at Selhurst Park as David Brooks scored his first league goal in a year, leaving Palace in the drop zone.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T22:48:34+00:00"
   }
  ]
 }
