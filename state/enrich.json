@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T04:11:14+00:00",
-   "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-   "urls": [
-    "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-    "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-28T05:21:18+00:00",
    "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
    "urls": [

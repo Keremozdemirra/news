@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-30-0418-1",
+ "batch": "2026-12-30-0418",
+ "n": 1,
+ "created": "2026-12-30T04:18:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea blocks Naver's takeover of its largest crypto exchange\n\nNaver · Business\n\nRegulators halted the purchase of the country's largest crypto exchange, a deal valued at more than $10 billion. The block threatens to derail the transaction, Bloomberg reported.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-0418-1\n\nSend this on if you follow Naver or South Korea's crypto market.\n\n#naver #crypto #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+  "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+ ],
+ "headlines": [
+  "South Korea blocks Naver's takeover of its largest crypto exchange"
+ ],
+ "share_for": "if you follow Naver or South Korea's crypto market",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.973,
+ "figure": "",
+ "company": "Naver",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Naver headquarters building",
+ "orgs": [
+  "Naver Corp."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Regulators halted the purchase of the country's largest crypto exchange, a deal valued at more than $10 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Naver Corp. is the internet conglomerate behind the bid. The block threatens to derail the transaction, Bloomberg reported.",
+ "supported": "cd3efddef5b2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T03:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-30T03:02:52+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "$10 billion",
+    "quote": "… to derail a deal that’s been valued at more than $10 billion.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+  "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T04:18:26+00:00",
+ "story": ""
+}

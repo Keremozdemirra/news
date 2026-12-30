@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T09:17:36+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T10:26:35+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T10:27:12+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T04:17:47+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T04:18:49+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
-   "headline": "Nigeria's NDC accuses APC and Tinubu over Calabar food stampede",
-   "claim": "S2",
-   "text": "The council ties the charge to the Calabar food stampede, which it calls a tragedy.",
-   "why": "Sources don't say council calls stampede a tragedy",
-   "verdict": "line dropped",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG approves funding for its Australian business as clients leave",
-   "claim": "C",
-   "text": "KPMG approves funding for its Australian business",
-   "why": "drops 'as clients leave' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
-   "claim": "C",
-   "text": "Maldives reassures tourists after US criticizes ban",
-   "why": "drops 'on Christmas' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
    "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
@@ -3765,6 +3738,31 @@
    "text": "Arteta says Dowman needs to feel important at Arsenal",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T03:45:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+   "headline": "South Korea blocks Naver's takeover of its largest crypto exchange",
+   "claim": "C",
+   "text": "South Korea blocks Naver's crypto exchange takeover",
+   "why": "drops 'largest' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T04:17:47+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10984118",
+   "headline": "Samsung Biologics workers approve wage deal with 6.2% raise",
+   "claim": "H",
+   "text": "Samsung Biologics workers approve wage deal with 6.2% raise",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T04:17:47+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "headline": "Arteta hints Arsenal will play teenager Dowman more",
+   "claim": "H",
+   "text": "Arteta hints Arsenal will play teenager Dowman more",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T04:18:49+00:00"
   }
  ]
 }
