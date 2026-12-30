@@ -1,29 +1,5 @@
 {
  "cache": {
-  "6f33b1d503ecc1ce52f9": {
-   "ok": true,
-   "why": "US Capitol building, dome and east front, the institution's own building, clearly visible.",
-   "file": "US Capitol Building, East Front-Senate Side.jpg",
-   "at": "2026-12-15T22:46:08+00:00"
-  },
-  "90232b00dd2efa83229b": {
-   "ok": false,
-   "why": "Fisheye view of server racks with a technician at an observatory; generic stand-in, not Western Australia.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-15T22:46:20+00:00"
-  },
-  "949568568093b4d73fc5": {
-   "ok": false,
-   "why": "Group photo with a 'G20 South Africa 2025' banner, a different summit from this story's; Trump not among the leaders.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-15T22:46:45+00:00"
-  },
-  "d772f97b7a47e880cc61": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers with the Capitol dome small in the distance; blossoms dominate, not the story's subject.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-15T23:23:39+00:00"
-  },
   "20db6c6f96df7746f276": {
    "ok": true,
    "why": "US Capitol dome, the House of Representatives' institution building, which the story is about",
@@ -8999,6 +8975,30 @@
    "why": "Portrait of an elderly woman in a grey sari, identified by file title as Sheikh Hasina, the story's subject.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-30T15:45:27+00:00"
+  },
+  "cbaff5f60cf0b662aa39": {
+   "ok": false,
+   "why": "Disused overgrown railway track in Lebanon; nothing to do with Hezbollah supporters or Beirut road protests.",
+   "file": "Rail road tripoli beirut - panoramio.jpg",
+   "at": "2026-12-30T16:20:22+00:00"
+  },
+  "fa25d9ed6959c5696831": {
+   "ok": true,
+   "why": "Older woman in grey sari and glasses; file title identifies her as Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T16:20:27+00:00"
+  },
+  "8a5c31b31380d5a46b8a": {
+   "ok": true,
+   "why": "Building with a clear red TESLA sign, Tesla headquarters facility; Tesla is named in the story.",
+   "file": "Tesla Visit 3 (9267529364).jpg",
+   "at": "2026-12-30T16:21:29+00:00"
+  },
+  "46a4f8d9c88f9f33a5e8": {
+   "ok": true,
+   "why": "SpaceX headquarters building with large SpaceX sign, the company named in the story.",
+   "file": "Entrance to SpaceX headquarters.jpg",
+   "at": "2026-12-30T16:22:36+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 68,
-   "refused": 28,
+   "calls": 72,
+   "refused": 29,
    "error": 0
   }
  }

@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-30-1621-4",
+ "batch": "2026-12-30-1621",
+ "n": 4,
+ "created": "2026-12-30T16:23:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hezbollah supporters block Beirut roads\n\nHezbollah · World\n\nSupporters burned tires and rubbish containers on major roads, which have since reopened after renewed protests. The protests answer a new step by the Lebanese government, which wants to prosecute Hezbollah members accused of bringing explosives into the country.\n\nReported by Africanews; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-30-1621-4\n\n#hezbollah #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss"
+ ],
+ "headlines": [
+  "Hezbollah supporters block Beirut roads"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.117,
+ "figure": "",
+ "company": "Hezbollah",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Beirut road",
+ "orgs": [
+  "Hezbollah"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Supporters burned tires and rubbish containers on major roads, which have since reopened after renewed protests.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The protests answer a new step by the Lebanese government, which wants to prosecute Hezbollah members accused of bringing explosives into the country.",
+ "supported": "be219f5c5b5b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-30T12:18:53+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-30T15:57:08+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T16:23:04+00:00",
+ "story": ""
+}

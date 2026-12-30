@@ -19,16 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html": {
-  "at": "2026-12-29T15:32:44+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/politics/article/tinubu-proposes-n69-38tn-spending-n41-03tn-revenue-for-2027/": {
-  "at": "2026-12-29T15:32:44+00:00",
-  "n": 1,
-  "why": "same event as story 8"
- },
  "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html": {
   "at": "2026-12-30T04:55:07+00:00",
   "n": 3,
@@ -38,26 +28,6 @@
   "at": "2026-12-29T22:59:49+00:00",
   "n": 2,
   "why": "repeats recent headline R21"
- },
- "https://businessday.ng/africa/article/trumps-military-strikes-nine-countries-targeted-since-his-return-to-office/": {
-  "at": "2026-12-29T16:19:05+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race": {
-  "at": "2026-12-29T16:19:05+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/": {
-  "at": "2026-12-29T16:19:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-oregon-houston-spurs-grizzlies-college-football-nba/": {
-  "at": "2026-12-29T16:19:56+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance": {
   "at": "2026-12-29T16:59:06+00:00",
@@ -368,5 +338,15 @@
   "at": "2026-12-30T15:12:42+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-30T16:21:34+00:00",
+  "n": 4,
+  "why": "repeats recent headline R13"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video": {
+  "at": "2026-12-30T16:21:34+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

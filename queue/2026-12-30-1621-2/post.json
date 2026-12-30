@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-30-1621-2",
+ "batch": "2026-12-30-1621",
+ "n": 2,
+ "created": "2026-12-30T16:22:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic cuts off SpaceX and Tesla from Claude, New York Times reports\n\nAnthropic (NASDAQ: ANT) · AI\n\nThe New York Times reported that SpaceX staff covertly used Anthropic's AI models to train competing products. Anthropic PBC, which develops Claude, cut off access for Elon Musk's SpaceX.\n\nEarlier on BoardRead: On 23 Dec: Anthropic's new Claude models cost the same per token as predecessors.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-1621-2\n\nSend this on if you use Claude or work for Musk's companies.\n\n#anthropic #spacex #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+ ],
+ "headlines": [
+  "Anthropic cuts off SpaceX and Tesla from Claude, New York Times reports"
+ ],
+ "cover": "Anthropic cuts off SpaceX and Tesla, Times reports",
+ "share_for": "if you use Claude or work for Musk's companies",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Entrance to SpaceX headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Entrance to SpaceX headquarters.jpg",
+ "score": 8.122,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "SpaceX Starship",
+ "orgs": [
+  "Anthropic",
+  "SpaceX",
+  "Tesla"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic",
+  "SpaceX",
+  "Tesla"
+ ],
+ "dek": "The New York Times reported that SpaceX staff covertly used Anthropic's AI models to train competing products.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic PBC, which develops Claude, cut off access for Elon Musk's SpaceX.",
+ "supported": "7ba32944a92b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg.com",
+   "2026-12-30T15:58:50+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-30T15:58:50+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-1600-1/",
+  "ref": "2026-12-23-1600-1",
+  "text": "On 23 Dec: Anthropic's new Claude models cost the same per token as predecessors."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+ ],
+ "credit": "Photo: Bruno Sanchez-Andrade Nuño from Washington, DC, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Entrance to SpaceX headquarters.jpg",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-30"
+  },
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-30"
+  },
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Bruno Sanchez-Andrade Nuño from Washington, DC, USA",
+  "licence": "CC BY 2.0",
+  "file": "Entrance to SpaceX headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
+  "title": "Entrance to SpaceX headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T16:22:23+00:00",
+ "story": "",
+ "photo_swapped": {
+  "was": "Tesla Visit 3 (9267529364).jpg",
+  "now": "Entrance to SpaceX headquarters.jpg",
+  "at": "2026-12-30T16:22:45+00:00"
+ }
+}

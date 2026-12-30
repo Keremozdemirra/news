@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-30-1621-1",
+ "batch": "2026-12-30-1621",
+ "n": 1,
+ "created": "2026-12-30T16:22:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Press Information Department",
+    "licence": "Public domain",
+    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg",
+    "title": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bangladesh begins security operation after Hasina's failed return\n\nSheikh Hasina · World\n\nFormer Prime Minister Sheikh Hasina's attempted return from India triggered violence, authorities say. Home Minister Salahuddin Ahmed said Tuesday, Dec. 29, that the operation targets what he called terrorism.\n\nEarlier on BoardRead: BoardRead's 4th report on Sheikh Hasina in seven days. On 29 Dec: Bangladesh voices concern over India's alleged role in Hasina's return bid.\n\nReported by Al Jazeera; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-30-1621-1\n\nSend this on if you work in Bangladesh or India relations.\n\n#hasina #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826",
+  "https://www.straitstimes.com/asia/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india"
+ ],
+ "headlines": [
+  "Bangladesh begins security operation after Hasina's failed return"
+ ],
+ "cover": "Bangladesh opens operation after Hasina's failed return",
+ "share_for": "if you work in Bangladesh or India relations",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "score": 8.525,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sheikh Hasina",
+ "person_role": "Bangladeshi politician, former prime minister",
+ "image_query": "Dhaka skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former Prime Minister Sheikh Hasina's attempted return from India triggered violence, authorities say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Home Minister Salahuddin Ahmed said Tuesday, Dec. 29, that the operation targets what he called terrorism. Hasina's failed return may have spared Dhaka an political crisis, the Straits Times reported. India helped get the ousted leader to the border, which has renewed hostilities and complicated efforts by both governments to repair ties.",
+ "supported": "a65898d8943e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-29T07:42:02+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-30T09:05:00+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-30T10:53:25+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-29-0703-1/",
+  "ref": "2026-12-29-0703-1",
+  "text": "BoardRead's 4th report on Sheikh Hasina in seven days. On 29 Dec: Bangladesh voices concern over India's alleged role in Hasina's return bid."
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826",
+  "https://www.straitstimes.com/asia/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india"
+ ],
+ "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Press Information Department",
+  "licence": "Public domain",
+  "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg",
+  "title": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T16:22:05+00:00",
+ "story": ""
+}

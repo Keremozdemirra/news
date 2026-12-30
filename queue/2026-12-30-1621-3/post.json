@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-30-1621-3",
+ "batch": "2026-12-30-1621",
+ "n": 3,
+ "created": "2026-12-30T16:22:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russia and Ukraine exchange 350 prisoners of war each in Belarus\n\nThe exchange on Wednesday followed long-range bombardments that Moscow and Kyiv launched a few hours earlier. A 48-hour New Year ceasefire follows.\n\nReported by South China Morning Post; Africanews.\nFull article and sources: boardread.news/s/2026-12-30-1621-3\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+  "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks"
+ ],
+ "headlines": [
+  "Russia and Ukraine exchange 350 prisoners of war each in Belarus"
+ ],
+ "cover": "Russia and Ukraine swap 350 prisoners each in Belarus",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.407,
+ "figure": "350",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Belarus border",
+ "orgs": [
+  "Defence Ministry"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Russia's Defence Ministry said the US and the UAE helped arrange the swap.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ukrainian President Volodymyr Zelensky said 350 of his soldiers had returned home. The exchange on Wednesday followed long-range bombardments that Moscow and Kyiv launched a few hours earlier. More swaps are expected during the two-day operation, which would bring the total to 700 soldiers from each side. A 48-hour New Year ceasefire follows.",
+ "supported": "439b15a3b951",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-30T09:30:11+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-30T15:53:31+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "350",
+    "quote": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 44,
+    "s": "350",
+    "quote": "Ukrainian President Volodymyr Zelensky confirmed that 350 soldiers returned home.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 278,
+    "s": "700",
+    "quote": "They are due to exchange 700 soldiers from each side over two …",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 309,
+    "s": "48",
+    "quote": "… side over two days ahead of a 48-hour ceasefire over New Year.",
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+  "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T16:22:55+00:00",
+ "story": ""
+}
