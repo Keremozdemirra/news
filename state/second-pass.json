@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T18:12:31+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T18:14:08+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T18:47:35+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T12:14:14+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T12:16:25+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
-   "headline": "Bunnings warns all online customers their data may have been accessed",
-   "claim": "H",
-   "text": "Bunnings emailed every customer who shopped online after a breach found earlier this month, which suggests it may be bigger than first believed.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T03:37:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "H",
-   "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T03:37:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "C",
-   "text": "China's industrial profits rise 14.8% in 11 months",
-   "why": "drops 'first' and '2026' from the reporting period",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T04:12:12+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says a bug let hackers take corporate cash",
-   "claim": "H",
-   "text": "Coinbase says a bug let hackers take corporate cash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T04:12:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "H",
-   "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T04:12:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "C",
-   "text": "China's industrial profits rise 14.8% in 11 months",
-   "why": "drops 'first' and '2026' from the period",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T04:47:08+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-   "headline": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "claim": "H",
-   "text": "China's industrial profits rise 14.8% in first 11 months of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T04:47:08+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
    "headline": "Coinbase says hackers used a bug to withdraw corporate funds",
@@ -3773,6 +3714,66 @@
    "why": "drops 'in their conferences' scope qualifier; implies overall lead",
    "verdict": "cover dropped",
    "at": "2026-12-30T11:43:09+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+   "headline": "Pakistan's central bank says banks may suspend online services",
+   "claim": "C",
+   "text": "Pakistan central bank says banks may suspend services",
+   "why": "drops 'online' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+   "headline": "Kering shares hit a decade low",
+   "claim": "C",
+   "text": "Kering shares hit decade low after CEO's client remarks",
+   "why": "adds cause 'after CEO's remarks', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids",
+   "headline": "Kyrgyzstan's parliament approves ban on foreigners using surrogate mothers",
+   "claim": "C",
+   "text": "Kyrgyzstan parliament approves ban on foreign surrogacy",
+   "why": "'foreign surrogacy' is vague; headline says foreigners using surrogates",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "headline": "Meta drops appeal of €25 million fine",
+   "claim": "C",
+   "text": "Meta drops appeal of €25 million Italy fine",
+   "why": "adds 'Italy', which headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+   "headline": "Pakistan's central bank says banks may suspend online services",
+   "claim": "H",
+   "text": "Pakistan's central bank says banks may suspend online services",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+   "headline": "Kering shares hit a decade low",
+   "claim": "H",
+   "text": "Kering shares hit a decade low",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T12:14:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "headline": "Meta drops appeal of €25 million fine",
+   "claim": "H",
+   "text": "Meta drops appeal of €25 million fine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T12:14:14+00:00"
   }
  ]
 }

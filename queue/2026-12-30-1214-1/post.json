@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-30-1214-1",
+ "batch": "2026-12-30-1214",
+ "n": 1,
+ "created": "2026-12-30T12:14:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kyrgyzstan's parliament approves ban on foreigners using surrogate mothers\n\nLawmakers voted on Wednesday, a few days after a raid in Bishkek turned up close to two dozen babies. The infants, from newborns to 5 months old, were found at a private residence.\n\nReported by The Straits Times.\nFull article and sources: boardread.news/s/2026-12-30-1214-1\n\nSend this on if you use surrogacy services in Kyrgyzstan.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids"
+ ],
+ "headlines": [
+  "Kyrgyzstan's parliament approves ban on foreigners using surrogate mothers"
+ ],
+ "share_for": "if you use surrogacy services in Kyrgyzstan",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.457,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bishkek",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ban applies to foreign nationals who use the services of surrogate mothers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers voted on Wednesday, a few days after a raid in Bishkek turned up close to two dozen babies. The infants, from newborns to 5 months old, were found at a private residence.",
+ "supported": "a46bf915facb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-30T11:55:55+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T12:14:55+00:00",
+ "story": ""
+}

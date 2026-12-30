@@ -1,23 +1,5 @@
 {
  "cache": {
-  "1a60c4c33e66422bdeec": {
-   "ok": true,
-   "why": "The New York Times building with its name sign, the company at the story's center.",
-   "file": "New York Times Building (new style).jpg",
-   "at": "2026-12-15T17:47:35+00:00"
-  },
-  "fda20dfd219fa860b1ba": {
-   "ok": true,
-   "why": "Japan Tobacco's own Hiroshima building per file title, a named party in the story.",
-   "file": "JT Hiroshima 140803.JPG",
-   "at": "2026-12-15T18:10:10+00:00"
-  },
-  "734697cfc1088635be3f": {
-   "ok": true,
-   "why": "Tesla-branded company building with sign; Anderson is an ex-Tesla executive, so Tesla is named in the story.",
-   "file": "Tesla Visit 3 (9267529364).jpg",
-   "at": "2026-12-15T18:10:22+00:00"
-  },
   "8a02848143c115a3263a": {
    "ok": true,
    "why": "Japan Tobacco International's Geneva headquarters glass facade beside a footbridge, per file title; the company's own building.",
@@ -8999,6 +8981,24 @@
    "why": "Portrait of an elderly woman in a grey sari with glasses, identified by file title as Sheikh Hasina, the story's subject.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-30T11:41:44+00:00"
+  },
+  "90ac4d63a2cf782d090b": {
+   "ok": true,
+   "why": "Portrait of an elderly woman in a grey sari, identified by file title as Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T12:14:21+00:00"
+  },
+  "d877b25bf72f799f19c7": {
+   "ok": true,
+   "why": "Highway sign reading 'Sand Hill Rd 1 mile' on I-280, the story's named place, legible.",
+   "file": "Sand Hill Road - 1 Mile.jpg",
+   "at": "2026-12-30T12:15:13+00:00"
+  },
+  "c53bcca1e1d780aeb82c": {
+   "ok": true,
+   "why": "Easter Road stadium's East Stand, Hibs' home ground, empty green seats and pitch",
+   "file": "Easter Road - East Stand.jpg",
+   "at": "2026-12-30T12:16:42+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 44,
+   "calls": 47,
    "refused": 20,
    "error": 0
   }
