@@ -300,9 +300,9 @@
   "why": "repeats recent headline R32"
  },
  "https://www.koreaherald.com/article/10984177": {
-  "at": "2026-12-30T04:55:07+00:00",
+  "at": "2026-12-30T11:24:18+00:00",
   "n": 1,
-  "why": "repeats recent headline R1"
+  "why": "repeats recent headline R15"
  },
  "https://www.lemonde.fr/en/opinion/article/2026/12/30/guy-sorman-what-donald-trump-wants-in-cuba-is-a-splendid-little-war-to-make-everyone-forget-all-his-other-failures_6816101_23.html": {
   "at": "2026-12-30T05:29:33+00:00",
@@ -368,5 +368,15 @@
   "at": "2026-12-30T10:49:10+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5": {
+  "at": "2026-12-30T11:24:18+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-30T11:26:18+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T17:02:20+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T17:03:42+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T17:36:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T11:23:15+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T11:25:22+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
-   "headline": "Cuba's leader says the island will not surrender to US aggression",
-   "claim": "C",
-   "text": "Cuba's leader says island will not surrender to US",
-   "why": "drops 'aggression' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T03:03:08+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says a bug let hackers take corporate funds",
-   "claim": "H",
-   "text": "Coinbase says a bug let hackers take corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T03:03:08+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
-   "headline": "Cuba's leader says the island will not surrender to US aggression",
-   "claim": "H",
-   "text": "Miguel Díaz-Canel spoke as Trump warned of possible military action, and US lawmakers increasingly urge him against it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T03:03:08+00:00"
-  },
   {
    "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
    "headline": "Electrolux says card details of 18,000 online shoppers may be exposed",
@@ -3774,6 +3748,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T10:48:00+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+   "headline": "Bet365 boss Denise Coates takes £276m in pay and dividends",
+   "claim": "H",
+   "text": "Coates paid herself £276m as Bet365 posted record revenue just above £4bn, lifting her lifetime earnings from the firm past £3bn.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T11:23:15+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jack Moylan says he is living the dream at Cardiff City",
+   "claim": "H",
+   "text": "Moylan is happy at Cardiff as talk links him with a move to Premier League clubs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T11:25:22+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "headline": "Hibs sack under-fire Mackay",
+   "claim": "H",
+   "text": "Hibs sack under-fire Mackay",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T11:25:22+00:00"
   }
  ]
 }

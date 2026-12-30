@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-30-1124-1",
+ "batch": "2026-12-30-1124",
+ "n": 1,
+ "created": "2026-12-30T11:24:35+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bet365 boss Denise Coates takes £276m in pay and dividends\n\nBet365, Denise Coates · Business\n\nCoates paid herself £276m as Bet365 posted record revenue just above £4bn, lifting her lifetime earnings from the firm past £3bn. The business began in a portable building in Stoke-on-Trent, and Coates grew it into a global online gambling company.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-1124-1\n\n#bet365 #coates #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling"
+ ],
+ "links": [
+  "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling"
+ ],
+ "headlines": [
+  "Bet365 boss Denise Coates takes £276m in pay and dividends"
+ ],
+ "cover": "Bet365's Denise Coates takes £276m in pay and dividends",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.212,
+ "figure": "£276m",
+ "company": "Bet365",
+ "ticker": null,
+ "person": "Denise Coates",
+ "person_role": "British businesswoman, Bet365 founder and joint chief executive",
+ "image_query": "Bet365 Stadium",
+ "orgs": [
+  "Bet365"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Bet365"
+ ],
+ "dek": "Coates paid herself £276m as Bet365 posted record revenue just above £4bn, lifting her lifetime earnings from the firm past £3bn.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The business began in a portable building in Stoke-on-Trent, and Coates grew it into a global online gambling company.",
+ "supported": "7277a36afd2e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T10:49:18+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "£276m",
+    "quote": "Bet365 boss receives £276m in pay and dividends …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 20,
+    "s": "£276m",
+    "quote": "Bet365 boss receives £276m in pay and dividends …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "£4bn",
+    "quote": "… reports record revenue of just above £4bn in year to end of …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 124,
+    "s": "£3bn",
+    "quote": "Bet365 boss receives £276m in pay and dividends …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Bet365",
+   "file": "Bet365 Logo.svg",
+   "licence": "Public domain",
+   "creator": ".\n\nThe original uploader was Patrick O'Canada at English Wikipedia.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bet365_Logo.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T11:24:35+00:00",
+ "story": ""
+}

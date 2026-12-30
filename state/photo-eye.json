@@ -1,35 +1,5 @@
 {
  "cache": {
-  "e8365b29f417adf07f5a": {
-   "ok": true,
-   "why": "The New York Times headquarters building with its name sign visible, the story's company.",
-   "file": "New York Times Building (4488915494).jpg",
-   "at": "2026-12-15T17:47:11+00:00"
-  },
-  "eae05084aff614d284af": {
-   "ok": true,
-   "why": "Google's own office building with visible Google sign, a company named in the story",
-   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
-   "at": "2026-12-15T17:47:15+00:00"
-  },
-  "01405c69912ad1fc0973": {
-   "ok": true,
-   "why": "The New York Times Building, the named company's own headquarters, with its sign visible.",
-   "file": "The New York Times Building at sunset, 2021-09-30.jpg",
-   "at": "2026-12-15T17:47:19+00:00"
-  },
-  "ef03a30a419d64fa707d": {
-   "ok": true,
-   "why": "The New York Times' own headquarters building, seen from street level looking up.",
-   "file": "New York Times Building.jpg",
-   "at": "2026-12-15T17:47:24+00:00"
-  },
-  "5d919f7eac5128f7e4e3": {
-   "ok": true,
-   "why": "Google's own building at night with illuminated Google sign, a story subject company",
-   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
-   "at": "2026-12-15T17:47:27+00:00"
-  },
   "5c4aa46a8081d42dd72b": {
    "ok": true,
    "why": "The New York Times Building, the named newspaper's own headquarters, seen from below with signage.",
@@ -8999,6 +8969,36 @@
    "why": "Close portrait of Donald Trump per file title, head of the administration the headline names.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-30T11:05:08+00:00"
+  },
+  "f96d6fd73a79d611eebc": {
+   "ok": true,
+   "why": "Portrait of an older woman in grey sari and glasses, identified by file title as Sheikh Hasina; clear at phone size",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T11:23:20+00:00"
+  },
+  "17b0173e7202214223b3": {
+   "ok": false,
+   "why": "Bon Jovi concert stage with rain-coated crowd at a stadium; not football or Moylan.",
+   "file": "Bon Jovi , Cardiff City Stadium 2013 - panoramio.jpg",
+   "at": "2026-12-30T11:25:40+00:00"
+  },
+  "cec784161cfadc3f3ba2": {
+   "ok": false,
+   "why": "Bon Jovi concert stage with rain-ponchoed crowd at Cardiff City Stadium; not football, cluttered, unclear subject.",
+   "file": "Bon Jovi ,Cardiff City Stadium 2013 - panoramio.jpg",
+   "at": "2026-12-30T11:25:51+00:00"
+  },
+  "71a3fa099d23f6069fb2": {
+   "ok": false,
+   "why": "Bon Jovi concert stage with a rain-clad crowd at a stadium; not Moylan or football.",
+   "file": "Bon Jovi, Cardiff City Stadium 2013 - panoramio.jpg",
+   "at": "2026-12-30T11:26:01+00:00"
+  },
+  "678f5f9c9c288a1aaed9": {
+   "ok": true,
+   "why": "Cardiff City Stadium interior with pitch and CARDIFF CITY FC signage, the team's ground.",
+   "file": "Canton Stand, Cardiff City Stadium - Cardiff City v West Brom, September 28, 2021.jpg",
+   "at": "2026-12-30T11:26:15+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 38,
-   "refused": 17,
+   "calls": 43,
+   "refused": 20,
    "error": 0
   }
  }
