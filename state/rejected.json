@@ -4,11 +4,6 @@
   "n": 3,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html": {
-  "at": "2026-12-29T22:59:49+00:00",
-  "n": 2,
-  "why": "repeats recent headline R21"
- },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
   "at": "2026-12-30T19:51:00+00:00",
   "n": 1,
@@ -18,26 +13,6 @@
   "at": "2026-12-30T06:06:41+00:00",
   "n": 1,
   "why": "not relevant to the audience"
- },
- "https://www.channelnewsasia.com/commentary/bangladesh-sheikh-hasina-return-india-gamble-6741091": {
-  "at": "2026-12-29T22:27:24+00:00",
-  "n": 2,
-  "why": "repeats recent headline R40"
- },
- "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution": {
-  "at": "2026-12-29T22:27:24+00:00",
-  "n": 1,
-  "why": "repeats recent headline R60"
- },
- "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live": {
-  "at": "2026-12-29T22:28:47+00:00",
-  "n": 2,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/": {
-  "at": "2026-12-29T23:02:37+00:00",
-  "n": 1,
-  "why": "same event as story 0"
  },
  "https://www.bloomberg.com/news/articles/2026-12-29/white-house-hails-cuba-strike-as-trump-hosts-regional-leaders": {
   "at": "2026-12-29T23:47:47+00:00",
@@ -240,9 +215,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
-  "at": "2026-12-30T17:00:41+00:00",
+  "at": "2026-12-30T23:25:29+00:00",
   "n": 4,
-  "why": "repeats recent headline R7"
+  "why": "repeats recent headline R20"
  },
  "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video": {
   "at": "2026-12-30T17:00:41+00:00",

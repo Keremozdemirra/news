@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T03:37:52+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T03:38:46+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T04:12:41+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T23:23:46+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T23:27:13+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "headline": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
-   "claim": "H",
-   "text": "Hong Kong IPO proceeds rise 57% year on year to HK$410.3 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T03:02:34+00:00"
-  },
-  {
-   "url": "https://businessday.ng/business-economy/article/weak-project-readiness-investor-concerns-undermine-states-bid-to-attract-fdi/",
-   "headline": "Weak project preparation hurts Nigerian states' bid for foreign investment",
-   "claim": "H",
-   "text": "Weak project preparation hurts Nigerian states' bid for foreign investment",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T03:02:34+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
-   "claim": "W",
-   "text": "Companies in Hong Kong's IPO queue deal with regulators who aim to tighten oversight of listings.",
-   "why": "queued-company consequence not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-28T03:37:52+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
    "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
@@ -3778,6 +3753,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T22:48:34+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million",
+   "headline": "MAS fines CIMB, CGSI and Raffles Family Office $5.5 million in total",
+   "claim": "H",
+   "text": "MAS fines CIMB, CGSI and Raffles Family Office $5.5 million in total",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T23:23:46+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
+   "headline": "Cowboys' George Pickens reportedly fined $100,000",
+   "claim": "C",
+   "text": "Pickens reportedly fined $100,000 over media policy",
+   "why": "adds media-policy reason the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T23:27:13+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
+   "headline": "Cowboys' George Pickens reportedly fined $100,000",
+   "claim": "H",
+   "text": "Cowboys' George Pickens reportedly fined $100,000",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T23:27:13+00:00"
   }
  ]
 }

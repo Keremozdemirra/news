@@ -4079,18 +4079,18 @@
    "alarms": []
   },
   "2026-12-30": {
-   "attempted": 256,
-   "rejected": 144,
-   "voice_rejected": 25,
-   "copied_cut": 105,
+   "attempted": 264,
+   "rejected": 148,
+   "voice_rejected": 27,
+   "copied_cut": 108,
    "rejected_by": {
-    "other": 118,
-    "voice_tells": 25,
+    "other": 120,
+    "voice_tells": 27,
     "fact_mismatch": 2,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 256
+    "claude-sonnet-5-5": 264
    }
   }
  },

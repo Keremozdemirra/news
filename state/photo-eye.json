@@ -1,11 +1,5 @@
 {
  "cache": {
-  "909ebab7b307c86e9fea": {
-   "ok": true,
-   "why": "Spurs player in San Antonio jersey dribbling a basketball; file title identifies Wembanyama.",
-   "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
-   "at": "2026-12-16T05:48:51+00:00"
-  },
   "da598ec887aefe8289c9": {
    "ok": false,
    "why": "Sheraton New York hotel street scene; unrelated to Huang, Nvidia, or the hearing.",
@@ -8999,6 +8993,12 @@
    "why": "Selhurst Park stand at night under floodlights, the match venue named in the story",
    "file": "Holmesdale Stand, Selhurst Park.jpg",
    "at": "2026-12-30T22:48:44+00:00"
+  },
+  "94391893532820553499": {
+   "ok": false,
+   "why": "Aerial of Sofia with the EC's Bulgaria office; a branch, not recognisable as the Commission at phone size.",
+   "file": "The European Commission in Bulgaria (37850509161).jpg",
+   "at": "2026-12-30T23:24:35+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 98,
-   "refused": 36,
+   "calls": 99,
+   "refused": 37,
    "error": 0
   }
  }

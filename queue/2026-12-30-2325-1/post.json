@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-30-2325-1",
+ "batch": "2026-12-30-2325",
+ "n": 1,
+ "created": "2026-12-30T23:26:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NSA names cryptographic algorithms vulnerable to AI-assisted discoveries\n\nThe agency made the list public on Wednesday. Algorithms based on P-256 and Ed25519 are on the list.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-30-2325-1\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261230/p32#a261230p32"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811",
+  "https://www.techmeme.com/261230/p32#a261230p32"
+ ],
+ "headlines": [
+  "NSA names cryptographic algorithms vulnerable to AI-assisted discoveries"
+ ],
+ "cover": "NSA names algorithms vulnerable to AI-assisted finds",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.03,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "National Security Agency building",
+ "orgs": [
+  "National Security Agency",
+  "Reuters"
+ ],
+ "venue": "National Security Agency",
+ "logo_names": [],
+ "dek": "The agency made the list public on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Algorithms based on P-256 and Ed25519 are on the list. The US National Security Agency calls for a faster move to PQC standards.",
+ "supported": "6451f94578a1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T22:01:54+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-30T22:30:00+00:00"
+  ]
+ ],
+ "weight": 6,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T23:26:04+00:00",
+ "story": ""
+}
