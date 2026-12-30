@@ -1,8 +1,4 @@
 {
- "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": {
-  "at": "2026-12-29T14:10:50+00:00",
-  "n": 2
- },
  "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-29T20:25:48+00:00",
   "n": 1
@@ -170,5 +166,9 @@
  "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136": {
   "at": "2026-12-30T14:02:26+00:00",
   "n": 1
+ },
+ "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html": {
+  "at": "2026-12-30T14:36:55+00:00",
+  "n": 2
  }
 }

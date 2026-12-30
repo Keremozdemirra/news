@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T19:58:41+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T19:59:17+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T20:27:40+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 7,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T14:34:58+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T14:39:06+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/life/article/tantita-keeping-pipeline-losses-low-oil-production-high-to-boost-2027-revenue-stream/",
-   "headline": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
-   "claim": "H",
-   "text": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T07:12:14+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Bears and Lions clinch NFL playoff berths",
-   "claim": "H",
-   "text": "Bears and Lions clinch NFL playoff berths",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T07:12:43+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10980775",
-   "headline": "Pokemon cards draw Korean investors",
-   "claim": "H",
-   "text": "A Seoul card shop lists a 2016 Mario Pikachu at 48 million won, though falling prices have given buyers a reality check.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T08:21:46+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Commanders win to keep NFC East title hopes alive",
-   "claim": "H",
-   "text": "Commanders win to keep NFC East title hopes alive",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T10:27:12+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
-   "headline": "Serbia votes for president with Saicic seen as frontrunner",
-   "claim": "C",
-   "text": "Serbia votes with Saicic seen as frontrunner",
-   "why": "drops 'for president' from headline; vote type unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T11:02:13+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
-   "headline": "Serbia votes for president",
-   "claim": "H",
-   "text": "Student-backed candidate Radomir Saicic is the frontrunner, as deadly factory blasts disrupted the campaign before the vote.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T11:36:54+00:00"
-  },
   {
    "url": "https://www.skysports.com/cricket/news/12040/13627797/australia-strike-late-to-remove-opener-devon-conway-as-new-zealand-reach-109-3-on-second-day-of-third-test-in-melbourne",
    "headline": "Australia dismiss Conway late as New Zealand close day two on 109-3",
@@ -3776,6 +3725,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T13:59:08+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+   "headline": "Bangladesh starts security crackdown after Sheikh Hasina's failed return",
+   "claim": "C",
+   "text": "Bangladesh starts crackdown after Hasina return fails",
+   "why": "drops 'security' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T14:34:58+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
+   "headline": "ICE starts futures market tied to US jobs and inflation data",
+   "claim": "C",
+   "text": "ICE starts jobs and inflation futures market",
+   "why": "drops 'US' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T14:34:58+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "headline": "Russia hits Kyiv and other cities with missiles hours before truce",
+   "claim": "C",
+   "text": "Russia hits Kyiv with missiles hours before truce",
+   "why": "drops 'and other cities' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T14:34:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japans-smbc-set-to-invest-up-to-7-4b-in-indias-yes-bank-in-record-cross-border-deal",
+   "headline": "Japan's SMBC set to invest up to $7.4 billion in India's Yes Bank",
+   "claim": "H",
+   "text": "Japan's SMBC set to invest up to $7.4 billion in India's Yes Bank",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T14:34:58+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "headline": "Russia hits Kyiv and other cities with missiles hours before truce",
+   "claim": "H",
+   "text": "Power failed in at least nine Ukrainian regions and one person died, authorities said, as the strikes came ahead of the New Year truce.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T14:34:58+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/",
+   "headline": "Bears coach Ben Johnson says he was not happy with Zaire Franklin's play",
+   "claim": "H",
+   "text": "Johnson disliked Franklin's hold after the whistle, which left Monangai with a sprained MCL and two to four weeks out.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T14:39:06+00:00"
   }
  ]
 }

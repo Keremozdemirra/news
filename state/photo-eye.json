@@ -1,35 +1,5 @@
 {
  "cache": {
-  "55dbc1442539054e7a04": {
-   "ok": true,
-   "why": "Smiling man in suit and blue tie, titled Trump in Oval Office; Trump is named in the headline.",
-   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
-   "at": "2026-12-15T19:22:50+00:00"
-  },
-  "834c7e20c1aa62b593e2": {
-   "ok": false,
-   "why": "Aerial view of a city street and a glass-faceted building; no person, no visible Commission link.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-15T19:52:07+00:00"
-  },
-  "139bc9fcd9641fc49df8": {
-   "ok": true,
-   "why": "East front of the U.S. Capitol, the institution's own building, shown clearly.",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-15T20:05:40+00:00"
-  },
-  "ccfd9df2272293ea18b7": {
-   "ok": true,
-   "why": "The SEC's own headquarters building in Washington, D.C., with its seal and signage visible.",
-   "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
-   "at": "2026-12-15T20:05:57+00:00"
-  },
-  "d9264fbccd8d6e103fc9": {
-   "ok": true,
-   "why": "Bank of Canada head office building in Ottawa, the institution's own headquarters",
-   "file": "Bank of Canada Head Office (46969259934).jpg",
-   "at": "2026-12-15T20:44:12+00:00"
-  },
   "24ae7bc841a60dd4158a": {
    "ok": false,
    "why": "Generic Hanoi skyline at dusk; story is about a trade deal signed in Florida.",
@@ -8999,6 +8969,36 @@
    "why": "Cooling tower of Michigan City Generating Station, Indiana; not NRG's Texas deal, generic power plant stand-in.",
    "file": "Cooling Tower at Michigan City Generating Station - Coal and Natural Gas Fired Power Plant - Indiana (52951498173).jpg",
    "at": "2026-12-30T14:00:46+00:00"
+  },
+  "08e0cb1cabf920ba92d4": {
+   "ok": false,
+   "why": "Commemorative CIA 65th anniversary medallion in an NYSE Euronext box; about the CIA, not ICE or Kalshi.",
+   "file": "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+   "at": "2026-12-30T14:35:32+00:00"
+  },
+  "2cba047b610526989452": {
+   "ok": false,
+   "why": "Street scene where an unnamed man in red shoes dominates; the NYSE facade is only partly visible.",
+   "file": "New York Stock Exchange building, 20231002 171816.jpg",
+   "at": "2026-12-30T14:36:36+00:00"
+  },
+  "80523f9dab8196987e41": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns and American flags, the story's named institution.",
+   "file": "5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
+   "at": "2026-12-30T14:37:20+00:00"
+  },
+  "3e32993f003c137d68f0": {
+   "ok": true,
+   "why": "New York Stock Exchange building facade with columns, pediment and flags, clearly recognisable, matching the story.",
+   "file": "New York Stock Exchange (10197531115).jpg",
+   "at": "2026-12-30T14:37:55+00:00"
+  },
+  "8bcefccb9efdc1255827": {
+   "ok": true,
+   "why": "Basketball player in 2022 All-Star jersey holding a ball; file title names Luka Doncic, the story's subject.",
+   "file": "Luka Doncic (51914012202) (cropped1).jpg",
+   "at": "2026-12-30T14:39:19+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 54,
-   "refused": 23,
+   "calls": 59,
+   "refused": 25,
    "error": 0
   }
  }
