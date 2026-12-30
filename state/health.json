@@ -4,7 +4,6 @@
   "videogate": "2026-12-29T11:44:46+00:00",
   "wf-audit": "2026-12-22T09:14:47+00:00",
   "silent-ig-stories": "2026-12-30T09:06:17+00:00",
-  "silent-fb-stories": "2026-12-30T09:06:17+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00",
   "qa-gate-kept": "2026-12-29T22:36:09+00:00"
  },
@@ -12,7 +11,6 @@
  "reported": [
   "live-verify-unreadable",
   "qa-gate-kept",
-  "silent-fb-stories",
   "silent-ig-stories",
   "trial-unavailable",
   "videogate",
@@ -24,7 +22,6 @@
   "videogate": "The video gate set aside 21 video(s) in 24 hours; latest trial 2026-12-29-1135-1: a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-ig-stories": "No story went out on Instagram for 11 hours (last 29 Dec 23:05 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 11 hours (last 29 Dec 23:05 UTC).",
   "live-verify-unreadable": "21 platform copies could not be read back in 4 tries (e.g. 2026-12-26-0323-1|facebook|1193110029961912); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 2 posts off social in the last 24 hours (web only): 2026-12-29-2227-2 \"Judge says Trump's paid Truth Social feed likely v\": slop: stacked hedges \"Judge says Trump's paid Truth Social feed likely violates Co\"; 2026-12-30-0320-1 'Kim Jong Un calls US strike on Cuba barbaric, cite': other: The cover has no 'boardread.' at top left and no 'boardread.news' at bottom right; 'boardread.' sits at bottom right beside the kicke."
  }
