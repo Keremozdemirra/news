@@ -100,7 +100,7 @@
   "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
  ],
  "photo_truth": {
-  "at": "2026-12-30T15:14:50+00:00",
+  "at": "2026-12-30T15:32:00+00:00",
   "files": {
    "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg": {
     "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
@@ -110,10 +110,10 @@
     "licence": "Public domain",
     "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
     "sha1": "e8d2e29788dedeb65c1936baade8e4d93d7805c2",
-    "checked_at": "2026-12-30T15:14:50+00:00"
+    "checked_at": "2026-12-30T15:32:00+00:00"
    }
   },
-  "drawn_sha256": ""
+  "drawn_sha256": "3d36c1f6a1a49bcff74a444a9d68efbab7bdbd4da779cca98ce0fd7cda0e3529"
  },
- "reaudits": 1
+ "reaudits": 2
 }
