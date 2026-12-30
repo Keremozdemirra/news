@@ -24,7 +24,7 @@
   "videogate": "The video gate set aside 12 video(s) in 24 hours; latest short 2026-12-30-1511-3: a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 12 hours (last at 29 Dec 17:46 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:05 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:13 UTC).",
   "live-verify-unreadable": "20 platform copies could not be read back in 4 tries (e.g. 2026-12-26-follow|og|2026-12-26-follow); nothing was verified or deleted for them.",
   "qa-gate-kept": "The QA gate kept 2 posts off social in the last 24 hours (web only): 2026-12-29-2227-2 \"Judge says Trump's paid Truth Social feed likely v\": slop: stacked hedges \"Judge says Trump's paid Truth Social feed likely violates Co\"; 2026-12-30-0320-1 'Kim Jong Un calls US strike on Cuba barbaric, cite': other: The cover has no 'boardread.' at top left and no 'boardread.news' at bottom right; 'boardread.' sits at bottom right beside the kicke."
  }
