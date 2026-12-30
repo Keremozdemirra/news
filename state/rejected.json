@@ -383,5 +383,10 @@
   "at": "2026-12-30T02:43:13+00:00",
   "n": 2,
   "why": "repeats recent headline R65"
+ },
+ "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": {
+  "at": "2026-12-30T03:43:59+00:00",
+  "n": 4,
+  "why": "repeats recent headline R32"
  }
 }

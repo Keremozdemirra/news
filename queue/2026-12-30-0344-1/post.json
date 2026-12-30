@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-30-0344-1",
+ "batch": "2026-12-30-0344",
+ "n": 1,
+ "created": "2026-12-30T03:44:33+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says Rubio is in talks with Cuban officials after US strikes\n\nDonald Trump · Politics\n\nPresident Donald Trump says Secretary of State Marco Rubio is delivering US terms to Cuban officials in what he calls extremely good talks.\n\nEarlier on BoardRead: BoardRead's 18th report on Donald Trump in seven days. On 28 Dec: Defense experts question Trump's claim that Cuba's drones endanger the US.\n\nReported by Al Jazeera; Financial Times.\nFull article and sources: boardread.news/s/2026-12-30-0344-1\n\nSend this on if you follow US policy on Cuba.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+  "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Trump says Rubio is in talks with Cuban officials after US strikes"
+ ],
+ "cover": "Trump says Rubio is talking with Cuban officials",
+ "share_for": "if you follow US policy on Cuba",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 9.057,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, US head of state",
+ "image_query": "Havana skyline",
+ "orgs": [],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "President Donald Trump says Secretary of State Marco Rubio is delivering US terms to Cuban officials in what he calls extremely good talks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9429c3dc4aea",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-30T02:07:42+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-30T02:59:33+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-28-2307-1/",
+  "ref": "2026-12-28-2307-1",
+  "text": "BoardRead's 18th report on Donald Trump in seven days. On 28 Dec: Defense experts question Trump's claim that Cuba's drones endanger the US."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+  "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T03:44:33+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T08:57:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T08:57:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T09:17:36+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T03:43:21+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T03:45:01+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas",
-   "claim": "H",
-   "text": "Maldives reassures tourists on Christmas",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
-   "claim": "C",
-   "text": "Defense minister reportedly urges Netanyahu probe",
-   "why": "drops 'criminal' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-   "headline": "Israel's defense minister reportedly urges criminal probe of Netanyahu",
-   "claim": "S1",
-   "text": "The account comes from the Times of Israel, which describes Netanyahu as a former prime minister.",
-   "why": "Source doesn't say Times of Israel describes Netanyahu as former PM",
-   "verdict": "line dropped",
-   "at": "2026-12-26T16:28:21+00:00"
-  },
   {
    "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
    "headline": "Nigeria's NDC accuses APC and Tinubu over Calabar food stampede",
@@ -3766,6 +3740,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T03:19:20+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/article/oil-revenue-gap-threatens-nigerias-n69-3trn-2027-spending-plan/",
+   "headline": "Nigeria's N69.3trn 2027 spending plan counts on far more oil income",
+   "claim": "S1",
+   "text": "President Bola Tinubu is wagering that Nigeria's oil fields will produce much more next year than they have so far.",
+   "why": "source cuts off comparison period; 'so far' unsupported",
+   "verdict": "line dropped",
+   "at": "2026-12-30T03:43:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+   "headline": "South Korea blocks Naver's takeover of the country's largest crypto exchange",
+   "claim": "H",
+   "text": "South Korea blocks Naver's takeover of the country's largest crypto exchange",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T03:43:21+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "headline": "Arteta says Dowman needs to feel important at Arsenal",
+   "claim": "H",
+   "text": "Arteta says Dowman needs to feel important at Arsenal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T03:45:01+00:00"
   }
  ]
 }

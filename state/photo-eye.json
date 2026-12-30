@@ -1,11 +1,5 @@
 {
  "cache": {
-  "22b5c109efba9475fc25": {
-   "ok": false,
-   "why": "Engraved portrait of Pope Leo X, a 16th-century pope, not current Pope Leo, on current news.",
-   "file": "Portrait of Pope Leo X MET DP879948.jpg",
-   "at": "2026-12-15T14:10:35+00:00"
-  },
   "b42c95f8aed24f17a901": {
    "ok": true,
    "why": "Clock and statues atop Saint Peter's Basilica, the Vatican's own building",
@@ -8999,6 +8993,12 @@
    "why": "Hong Kong skyline with International Finance Centre tower; generic skyline, not the exchange or either company.",
    "file": "HK International Finance Centre 200809.jpg",
    "at": "2026-12-30T03:20:15+00:00"
+  },
+  "22cb97dc48b7deb7f74c": {
+   "ok": true,
+   "why": "Close-up portrait of the man the file title names as Donald Trump, the story's named subject.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-30T03:43:36+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 6,
+   "calls": 7,
    "refused": 2,
    "error": 0
   }
