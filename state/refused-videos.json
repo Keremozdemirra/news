@@ -1,12 +1,4 @@
 {
- "2026-12-29-1327-1": {
-  "at": "2026-12-29T13:37:06+00:00",
-  "why": "old_design: The headline sits in a solid white rectangle with the photo visible at its left and right edges, which is the rejected boxed-plate look, and there is no 'boardread.' mark at the top left.;"
- },
- "2026-12-29-0703-1": {
-  "at": "2026-12-29T13:56:24+00:00",
-  "why": "other: Two caption lines overlap: 'It fears India' sits on top of 'India may have played', which makes the text garbled and broken.; old_design: The headline sits in a solid white rectangle with the p"
- },
  "2026-12-29-1619-1": {
   "at": "2026-12-29T17:06:26+00:00",
   "why": "old_design: The headline sits in a solid white rectangle over the photo, with photo visible on both sides. This is the rejected boxed plate look, and frames 4 and 6 repeat it.; wrong_subject: The pict"
@@ -30,5 +22,9 @@
  "2026-12-30-0027-2": {
   "at": "2026-12-30T11:16:49+00:00",
   "why": "old_design: The headline sits in a solid off-white boxed plate with the photo visible on its right side, which is the rejected boxed-plate look.; old_design: The headline sits in a solid off-white box"
+ },
+ "2026-12-30-1621-1": {
+  "at": "2026-12-30T16:32:40+00:00",
+  "why": "old_design: The headline sits in a solid white box over the photo with the picture showing around it. This is a boxed plate, not the approved white type on a dark fade, and 'boardread.' is missing fro"
  }
 }
