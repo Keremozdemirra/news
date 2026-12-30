@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T16:30:49+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T16:31:13+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T17:02:20+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T10:48:00+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T10:49:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers exploited a bug to take corporate cash",
-   "claim": "H",
-   "text": "Coinbase says hackers exploited a bug to take corporate cash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T02:27:47+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
-   "headline": "SK Hynix begins making HBM4E chips",
-   "claim": "H",
-   "text": "SK Hynix begins making HBM4E chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T02:27:47+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
    "headline": "Cuba's leader says the island will not surrender to US aggression",
@@ -3772,6 +3756,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T10:13:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+   "headline": "Zelenskyy says Russia launched air strike before truce",
+   "claim": "C",
+   "text": "Zelenskyy says Russia launched massive air strike",
+   "why": "adds 'massive' and drops 'before truce' timing from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T10:48:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+   "headline": "Zelenskyy says Russia launched air strike before truce",
+   "claim": "H",
+   "text": "Zelenskyy said Russia used an air-launched Kinzhal missile in a strike hours before a brief New Year ceasefire.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T10:48:00+00:00"
   }
  ]
 }

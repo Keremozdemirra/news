@@ -1,11 +1,5 @@
 {
  "cache": {
-  "98b0cabba37c5be6ba8a": {
-   "ok": false,
-   "why": "Aerial view of Sofia streets; the EC office is not identifiable and Bulgaria isn't in the story.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-15T17:34:57+00:00"
-  },
   "6f457124120d02530bda": {
    "ok": true,
    "why": "The Berlaymont building in Brussels, the European Commission's headquarters, with EU flags.",
@@ -8999,6 +8993,12 @@
    "why": "The US Capitol dome and wing lit at dusk, the story's named place, clearly recognisable.",
    "file": "The dome of the United States Capitol building.jpg",
    "at": "2026-12-30T10:15:32+00:00"
+  },
+  "b212b6b2fdb094e980fe": {
+   "ok": true,
+   "why": "Official portrait of Volodymyr Zelenskyy, the story's subject, in suit with Ukrainian flag behind, per file title.",
+   "file": "Volodymyr Zelensky Official portrait.jpg",
+   "at": "2026-12-30T10:48:29+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 32,
+   "calls": 33,
    "refused": 17,
    "error": 0
   }

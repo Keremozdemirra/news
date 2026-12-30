@@ -19,11 +19,6 @@
   "n": 3,
   "why": "repeats recent headline R68"
  },
- "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change": {
-  "at": "2026-12-29T10:01:51+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss": {
   "at": "2026-12-29T11:34:51+00:00",
   "n": 2,
@@ -358,5 +353,20 @@
   "at": "2026-12-30T09:43:42+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
+  "at": "2026-12-30T10:48:34+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media": {
+  "at": "2026-12-30T10:48:34+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees": {
+  "at": "2026-12-30T10:49:10+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

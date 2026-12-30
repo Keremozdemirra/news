@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-30-1048-1",
+ "batch": "2026-12-30-1048",
+ "n": 1,
+ "created": "2026-12-30T10:48:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's media regulator revokes Eugene ENT's YTN shareholder approval\n\nYTN · Politics\n\nThe Korea Media and Communications Commission cited flaws in the approval process; three votes backed the reversal after two commissioners walked out. The now-defunct Korea Communications Commission granted the original approval in February 2024.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-30-1048-1\n\n#ytn #eugeneent #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10984624"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10984624"
+ ],
+ "headlines": [
+  "South Korea's media regulator revokes Eugene ENT's YTN shareholder approval"
+ ],
+ "cover": "Korea regulator revokes Eugene ENT's YTN stake approval",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.5,
+ "figure": "",
+ "company": "YTN",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "YTN Tower Seoul",
+ "orgs": [
+  "Korea Media and Communications Commission",
+  "Eugene ENT Co.",
+  "YTN"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Korea Media and Communications Commission cited flaws in the approval process; three votes backed the reversal after two commissioners walked out.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The now-defunct Korea Communications Commission granted the original approval in February 2024. The two commissioners who opposed the reversal walked out of the meeting before the vote.",
+ "supported": "4e8c062eccd4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-30T19:18:36+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10984624"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T10:48:55+00:00",
+ "story": ""
+}
