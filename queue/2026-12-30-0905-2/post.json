@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-30-0905-2",
+ "batch": "2026-12-30-0905",
+ "n": 2,
+ "created": "2026-12-30T09:06:08+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dune: Part Three opens in China on Dec. 31 after premiere is canceled\n\nCostume designer Jacqueline West was quoted saying actor Timothée Chalamet's robe was inspired by a garment the Dalai Lama wore. An official notice and ticket platforms show screenings in mainland China starting Thursday, as planned.\n\nReported by Al Jazeera; The Guardian; Variety.\nFull article and sources: boardread.news/s/2026-12-30-0905-2\n\n#entertainment #culture #media\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+  "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+ ],
+ "headlines": [
+  "Dune: Part Three opens in China on Dec. 31 after premiere is canceled"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.92,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "movie theater",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Costume designer Jacqueline West was quoted saying actor Timothée Chalamet's robe was inspired by a garment the Dalai Lama wore.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An official notice and ticket platforms show screenings in mainland China starting Thursday, as planned. The Beijing premiere and the advance screenings were canceled, which ended nearly two weeks of uncertainty. West made the remark earlier this month. Chalamet plays Paul Atreides in the film.",
+ "supported": "43762a7cfebd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T05:40:44+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-30T08:07:37+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-30T08:32:28+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+  "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+  "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T09:06:08+00:00",
+ "story": ""
+}

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-30-0905-3",
+ "batch": "2026-12-30-0905",
+ "n": 3,
+ "created": "2026-12-30T09:06:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two Taiwan F-16s collide on taxiway at Tucson airport\n\nEmergency crews put out the fires, local station KVOA reported. Two F-16s hit each other while taxiing at Tucson International Airport in Arizona, and both burst into flames.\n\nReported by Al Jazeera; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-30-0905-3\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport"
+ ],
+ "headlines": [
+  "Two Taiwan F-16s collide on taxiway at Tucson airport"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.119,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "F-16 Fighting Falcon",
+ "orgs": [
+  "Tucson International Airport"
+ ],
+ "venue": "Tucson International Airport",
+ "logo_names": [],
+ "dek": "Emergency crews put out the fires, local station KVOA reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Two F-16s hit each other while taxiing at Tucson International Airport in Arizona, and both burst into flames. Later confirmation showed the aircraft belong to Taiwan's air force.",
+ "supported": "3cdb9caaa461",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-30T01:56:58+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-30T04:01:48+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T09:06:15+00:00",
+ "story": ""
+}

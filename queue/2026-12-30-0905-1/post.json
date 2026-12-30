@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-30-0905-1",
+ "batch": "2026-12-30-0905",
+ "n": 1,
+ "created": "2026-12-30T09:05:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Turkey's market regulator adds disclosure rules for listed companies\n\nMSCI · Markets\n\nTurkey's regulator added the requirements to answer index provider MSCI's concerns about how transparent share ownership is. The changes adjust free-float rules, and the aim is to protect the country's status with the index provider.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-0905-1\n\n#msci #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status"
+ ],
+ "headlines": [
+  "Turkey's market regulator adds disclosure rules for listed companies"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.339,
+ "figure": "",
+ "company": "MSCI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Borsa Istanbul",
+ "orgs": [
+  "MSCI Inc."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Turkey's regulator added the requirements to answer index provider MSCI's concerns about how transparent share ownership is.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The changes adjust free-float rules, and the aim is to protect the country's status with the index provider.",
+ "supported": "098e96f9d2a6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T08:01:47+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T09:05:58+00:00",
+ "story": ""
+}

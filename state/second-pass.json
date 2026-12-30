@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T15:07:51+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T15:42:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T15:42:49+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T09:04:03+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T09:07:20+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
-   "headline": "Ivory Coast court suspends largest opposition party's activities",
-   "claim": "C",
-   "text": "Ivory Coast court suspends largest opposition party",
-   "why": "Drops 'activities', so it says the party itself is suspended.",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T19:19:50+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-   "headline": "Sheikh Hasina plans return to Bangladesh",
-   "claim": "C",
-   "text": "Hasina plans Bangladesh return despite death sentence",
-   "why": "adds 'despite death sentence', which H lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T19:56:53+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-   "headline": "Dan Burn starts for Newcastle United against Manchester City",
-   "claim": "S1",
-   "text": "Matthias Jaissle said no risks are being taken in this period.",
-   "why": "Source says they don't want to take risks, not none are taken.",
-   "verdict": "line dropped",
-   "at": "2026-12-26T22:52:13+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says a bug let hackers take corporate funds",
-   "claim": "H",
-   "text": "Coinbase says a bug let hackers take corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T00:07:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/thailand-aims-to-cut-airport-waits-and-lift-tourism-revenue-to-108-billion-in-2027",
-   "headline": "Thailand sets $108 billion tourism revenue goal for 2027",
-   "claim": "H",
-   "text": "Thailand sets $108 billion tourism revenue goal for 2027",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T00:07:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers used a bug to take corporate funds",
-   "claim": "H",
-   "text": "Coinbase says hackers used a bug to take corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T00:42:40+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/thailand-aims-to-cut-airport-waits-and-lift-tourism-revenue-to-108-billion-in-2027",
-   "headline": "Thailand targets $108 billion tourism revenue for 2027",
-   "claim": "H",
-   "text": "Suvarnabhumi airport is handling about 100,000 arriving passengers a day in peak season, and the plan aims to shorten waits there.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T00:42:40+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
    "headline": "Iran's budget official assumes zero oil revenue next year under US blockade",
@@ -3765,6 +3705,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T07:53:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
+   "claim": "W",
+   "text": "Businesses in China face tighter checks on payments that once went through automatically.",
+   "why": "'once' implies automatic payments stopped; sources don't say that",
+   "verdict": "line dropped",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
+   "claim": "C",
+   "text": "Chinese banks tighten payment controls, sources say",
+   "why": "drops 'after AI-driven cyberattacks' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
+   "claim": "S2",
+   "text": "That directive follows a spate of attacks on Indian banks.",
+   "why": "source's directive is India's, not China's",
+   "verdict": "line dropped",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
+   "headline": "Turkey's market regulator adds disclosure rules for listed companies",
+   "claim": "C",
+   "text": "Turkey's market regulator adds disclosure rules",
+   "why": "drops 'for listed companies' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
+   "claim": "H",
+   "text": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
+   "headline": "Turkey's market regulator adds disclosure rules for listed companies",
+   "claim": "H",
+   "text": "Turkey's regulator added the requirements to answer index provider MSCI's concerns about how transparent share ownership is.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T09:04:03+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "headline": "Santos goalkeeper Diógenes missing",
+   "claim": "C",
+   "text": "Diógenes missing after boat accident that kills three",
+   "why": "adds boat accident and three deaths, not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:07:20+00:00"
   }
  ]
 }

@@ -1,23 +1,5 @@
 {
  "cache": {
-  "7ee32afe6114ef5a7cc1": {
-   "ok": true,
-   "why": "Close-up portrait of the named subject, per file title, in dark suit and blue tie",
-   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
-   "at": "2026-12-15T15:21:25+00:00"
-  },
-  "3c23bc3e720b9502cb5b": {
-   "ok": true,
-   "why": "Glass-fronted entrance of a Microsoft campus building, per file title; the company's own building.",
-   "file": "Microsoft building 17 front door.jpg",
-   "at": "2026-12-15T15:21:37+00:00"
-  },
-  "c92db2e23bafdff6ee58": {
-   "ok": true,
-   "why": "Eli Lilly corporate headquarters building with red Lilly signage and an American flag",
-   "file": "Eli Lilly & Company corporate campus, Feb. 2011.jpg",
-   "at": "2026-12-15T15:21:47+00:00"
-  },
   "18dc57428f8790064a0e": {
    "ok": true,
    "why": "Berlaymont building, the European Commission's headquarters in Brussels, with EU flags in front.",
@@ -8999,6 +8981,24 @@
    "why": "Close-up portrait of a man in a black embroidered outfit and cap, identified by file title as Bola Tinubu",
    "file": "Asiwaju Bola Ahmed Tinubu (5980497975) (cropped).jpg",
    "at": "2026-12-30T07:20:27+00:00"
+  },
+  "686afbc8999fc69b90f3": {
+   "ok": false,
+   "why": "Derelict old cinema building in Kherson, Ukraine; unrelated to Dune film's China release.",
+   "file": "Ampir movie theater, Kherson 02.jpg",
+   "at": "2026-12-30T09:04:28+00:00"
+  },
+  "5525b2e94ae3454e3d08": {
+   "ok": true,
+   "why": "Aerial view of Estádio Urbano Caldeira, Santos's home ground, the team named in the story.",
+   "file": "Foto-ROGERIO CASSIMIRO estadio urbano caldeira SANTOS SP-0330 (26033616037).jpg",
+   "at": "2026-12-30T09:07:25+00:00"
+  },
+  "a8055c5a469379517ed4": {
+   "ok": true,
+   "why": "Close-up portrait of a bearded man in a beanie and All-Star jersey, titled as LeBron James.",
+   "file": "LeBron James (51914946203) (cropped).jpg",
+   "at": "2026-12-30T09:07:47+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 17,
-   "refused": 7,
+   "calls": 20,
+   "refused": 8,
    "error": 0
   }
  }
