@@ -1,11 +1,5 @@
 {
  "cache": {
-  "e84e2f866951cbdf2333": {
-   "ok": false,
-   "why": "Old engraved portrait of John Williams, Bishop of Lincoln, a different person than the Fed's Williams.",
-   "file": "Portrait of John Williams, Bishop of Lincoln (4672186).jpg",
-   "at": "2026-12-15T19:21:32+00:00"
-  },
   "185ba7c8ddbcd0d32ce6": {
    "ok": true,
    "why": "Federal Reserve Bank of New York building entrance, the institution's own building, per file title.",
@@ -8999,6 +8993,12 @@
    "why": "New York Stock Exchange entrance with its name carved in stone and US flag, the story's institution.",
    "file": "New York Stock Exchange Entrance.jpg",
    "at": "2026-12-30T12:51:22+00:00"
+  },
+  "27b2784c00043713ce2c": {
+   "ok": true,
+   "why": "Portrait of an older woman in a blue sari, identified by file title as Sheikh Hasina.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T13:25:32+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 51,
+   "calls": 52,
    "refused": 22,
    "error": 0
   }

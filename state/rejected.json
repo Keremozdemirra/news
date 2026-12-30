@@ -19,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba": {
-  "at": "2026-12-29T13:26:43+00:00",
-  "n": 3,
-  "why": "repeats recent headline R55"
- },
  "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/": {
   "at": "2026-12-29T14:10:49+00:00",
   "n": 4,
@@ -363,5 +358,30 @@
   "at": "2026-12-30T12:16:44+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
+  "at": "2026-12-30T13:26:32+00:00",
+  "n": 2,
+  "why": "repeats recent headline R40"
+ },
+ "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-30T13:26:32+00:00",
+  "n": 3,
+  "why": "repeats recent headline R1"
+ },
+ "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire": {
+  "at": "2026-12-30T13:26:32+00:00",
+  "n": 1,
+  "why": "same event as story 5"
+ },
+ "https://www.cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists/": {
+  "at": "2026-12-30T13:27:32+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe": {
+  "at": "2026-12-30T13:27:32+00:00",
+  "n": 1,
+  "why": "headline: drops the source's hedge ('with Everton thought to be willing to pay Fernández’s £29m release clause.'): \"Ever"
  }
 }

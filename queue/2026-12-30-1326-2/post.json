@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-30-1326-2",
+ "batch": "2026-12-30-1326",
+ "n": 2,
+ "created": "2026-12-30T13:27:12+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "State Bank of Pakistan warns some online services may pause\n\nState Bank of Pakistan · Economy\n\nThe State Bank of Pakistan issued the warning on Wednesday and named digital banking and online payments as the services that could face disruptions. Customers' funds and deposits remain safe, it said.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-30-1326-2\n\nSend this on if you bank or pay online in Pakistan.\n\n#banking #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
+  "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks"
+ ],
+ "headlines": [
+  "State Bank of Pakistan warns some online services may pause"
+ ],
+ "cover": "State Bank of Pakistan: some online services may pause",
+ "share_for": "if you bank or pay online in Pakistan",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.835,
+ "figure": "",
+ "company": "State Bank of Pakistan",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone mobile payment",
+ "orgs": [
+  "State Bank of Pakistan"
+ ],
+ "venue": "State Bank of Pakistan",
+ "logo_names": [],
+ "dek": "Banks and payment providers are installing security patches after reports of problems accessing some mobile payment platforms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The State Bank of Pakistan issued the warning on Wednesday and named digital banking and online payments as the services that could face disruptions. The bank tied the upgrades to increased cybersecurity risks. Customers' funds and deposits remain safe, it said.",
+ "supported": "457c7fe56938",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T09:30:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-30T11:13:45+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+  "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T13:27:12+00:00",
+ "story": ""
+}

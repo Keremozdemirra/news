@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T18:48:48+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T19:22:46+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T19:24:28+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T13:25:26+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T13:27:32+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
-   "headline": "Hormuz attacks cause oil spills described as catastrophic",
-   "claim": "H",
-   "text": "Pollution settling on the seabed after the attacks in the Strait of Hormuz puts the food chain and commercial fish stocks at risk.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T06:01:50+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Bears and Lions clinch NFL playoff spots",
-   "claim": "H",
-   "text": "Bears and Lions clinch NFL playoff spots",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T06:02:42+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
-   "headline": "China gets final Zidanku silk manuscript volume back from the US",
-   "claim": "S1",
-   "text": "China's National Cultural Heritage Administration announced the handover on Saturday, closing an effort that ran about 80 years.",
-   "why": "source says 80-year effort; announcement covered first volume",
-   "verdict": "line dropped",
-   "at": "2026-12-27T06:37:20+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
-   "headline": "Caixin says an AI-powered hack hit",
-   "claim": "C",
-   "text": "Caixin says AI hack hit over 50 Chinese payment firms",
-   "why": "adds 'over 50 Chinese payment firms', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T06:37:20+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
    "headline": "Coinbase says hackers used a bug to take corporate funds",
@@ -3774,6 +3739,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T12:49:45+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/myanmar-conflict-peace-talks-rebel-armies-military-6743056",
+   "headline": "At least three major rebel groups skip Myanmar's preliminary peace talks",
+   "claim": "C",
+   "text": "At least three major rebel groups skip Myanmar talks",
+   "why": "drops 'preliminary' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T13:25:26+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+   "headline": "Stock futures hover just above flat before Federal Reserve minutes",
+   "claim": "C",
+   "text": "Stock futures hover above flat before Fed minutes",
+   "why": "drops 'just' from headline; source says only 'above the flatline'",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T13:25:26+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+   "headline": "Stock futures hover just above flat before Federal Reserve minutes",
+   "claim": "H",
+   "text": "Stock futures hover just above flat before Federal Reserve minutes",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T13:25:26+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-6743136",
+   "headline": "Meta withdraws appeal against €25 million fine over Italy election data",
+   "claim": "H",
+   "text": "Meta withdraws appeal against €25 million fine over Italy election data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T13:25:26+00:00"
   }
  ]
 }
