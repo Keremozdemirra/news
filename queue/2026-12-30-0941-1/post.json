@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-30-0941-1",
+ "batch": "2026-12-30-0941",
+ "n": 1,
+ "created": "2026-12-30T09:42:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese banks tighten payment controls after AI-powered attacks, sources say\n\nThe attacks exposed gaps in China's bank-enterprise direct connection model, where companies can pay with no person approving. India has told its banks to run simulated cyberattacks as AI-powered threats grow, sources say.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-30-0941-1\n\nSend this on if you bank in China or run corporate payments.\n\n#banking #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641",
+  "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+  "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+  "https://www.straitstimes.com/asia/south-asia/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
+ ],
+ "headlines": [
+  "Chinese banks tighten payment controls after AI-powered attacks, sources say"
+ ],
+ "share_for": "if you bank in China or run corporate payments",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.048,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "bank branch",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The attacks exposed gaps in China's bank-enterprise direct connection model, where companies can pay with no person approving.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "India has told its banks to run simulated cyberattacks as AI-powered threats grow, sources say.",
+ "supported": "ce4f21da58de",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T08:15:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-30T08:45:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+  "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641",
+  "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+  "https://www.straitstimes.com/asia/south-asia/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T09:42:00+00:00",
+ "story": ""
+}

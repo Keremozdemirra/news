@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T15:42:49+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T16:16:39+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T16:17:44+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,50 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T09:39:30+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T09:43:05+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 1
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
-   "headline": "Iran's budget official assumes zero oil revenue next year under US blockade",
-   "claim": "C",
-   "text": "Iran budget official assumes zero oil revenue next year",
-   "why": "drops 'under US blockade' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T01:17:01+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers exploited a bug to take corporate cash",
-   "claim": "H",
-   "text": "Coinbase says hackers exploited a bug to take corporate cash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T01:17:01+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
-   "headline": "Iran's budget official assumes zero oil revenue next year under US blockade",
-   "claim": "H",
-   "text": "Iran's budget official assumes zero oil revenue next year under US blockade",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T01:17:01+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers used a bug to take corporate funds",
-   "claim": "H",
-   "text": "Coinbase says hackers used a bug to take corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T01:52:43+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
-   "headline": "SK Hynix starts HBM4E output",
-   "claim": "H",
-   "text": "SK Hynix starts HBM4E output",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T01:52:43+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
    "headline": "Iranian budget official assumes zero oil revenue next year under US blockade",
@@ -3767,6 +3726,51 @@
    "why": "adds boat accident and three deaths, not in headline",
    "verdict": "cover dropped",
    "at": "2026-12-30T09:07:20+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "headline": "South Korea set to record no foreign adoptions for first time in 70 years",
+   "claim": "C",
+   "text": "South Korea set for no foreign adoptions first time",
+   "why": "drops 'in 70 years' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:39:30+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks tighten payment controls after AI-powered attacks, sources say",
+   "claim": "C",
+   "text": "Chinese banks tighten payment controls, sources say",
+   "why": "drops 'after AI-powered attacks' causal qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:39:30+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "headline": "Chinese banks tighten payment controls after AI-powered attacks, sources say",
+   "claim": "S2",
+   "text": "The directive follows a series of attacks on Indian banks.",
+   "why": "source says 'amid' attacks, not 'follows'",
+   "verdict": "line dropped",
+   "at": "2026-12-30T09:39:30+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "headline": "Santos goalkeeper Diógenes is missing",
+   "claim": "C",
+   "text": "Diógenes missing after boat accident kills three",
+   "why": "adds three deaths, which the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T09:43:05+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "headline": "Santos goalkeeper Diógenes is missing",
+   "claim": "S2",
+   "text": "Teammate Neymar posted an emotional plea for Diógenes to be found.",
+   "why": "source says Neymar made a plea; copy says he posted it",
+   "verdict": "line dropped",
+   "at": "2026-12-30T09:43:05+00:00"
   }
  ]
 }

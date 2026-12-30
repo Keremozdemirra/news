@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-30-0941-2",
+ "batch": "2026-12-30-0941",
+ "n": 2,
+ "created": "2026-12-30T09:42:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea set to record no foreign adoptions for first time in 70 years\n\nAround 170,000 children and infants have left South Korea for adoption abroad since the 1950s. Seoul had set 2029 as its target for halting placements overseas, after decades of fraud and wrongful family separations.\n\nReported by BBC; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-30-0941-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/east-asia/south-korea-foreign-adoptions-zero-first-time-decades-6740776",
+  "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero"
+ ],
+ "headlines": [
+  "South Korea set to record no foreign adoptions for first time in 70 years"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.808,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Incheon International Airport",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Around 170,000 children and infants have left South Korea for adoption abroad since the 1950s.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Seoul had set 2029 as its target for halting placements overseas, after decades of fraud and wrongful family separations.",
+ "supported": "856daa71fdd3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-29T06:58:45+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-29T14:56:35+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-30T08:25:19+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 65,
+    "s": "70",
+    "quote": "… for first time in 70 years.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 7,
+    "s": "170,000",
+    "quote": "… 1950s, South Korea has sent some 170,000 children and babies abroad for …",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/east-asia/south-korea-foreign-adoptions-zero-first-time-decades-6740776",
+  "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T09:42:03+00:00",
+ "story": ""
+}

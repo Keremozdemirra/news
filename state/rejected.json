@@ -1,18 +1,8 @@
 {
- "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
-  "at": "2026-12-29T09:29:36+00:00",
-  "n": 3,
-  "why": "repeats recent headline R43"
- },
  "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
   "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/29/world/politics/cuba-strikes-democrats-congress/": {
-  "at": "2026-12-29T08:54:24+00:00",
-  "n": 2,
-  "why": "repeats recent headline R42"
  },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/": {
   "at": "2026-12-29T11:34:51+00:00",
@@ -23,11 +13,6 @@
   "at": "2026-12-29T14:48:29+00:00",
   "n": 3,
   "why": "repeats recent headline R59"
- },
- "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-29T09:30:23+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
   "at": "2026-12-29T18:26:57+00:00",
@@ -300,9 +285,9 @@
   "why": "repeats recent headline R10"
  },
  "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html": {
-  "at": "2026-12-30T03:19:57+00:00",
-  "n": 7,
-  "why": "repeats recent headline R25"
+  "at": "2026-12-30T09:41:11+00:00",
+  "n": 3,
+  "why": "repeats recent headline R36"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/": {
   "at": "2026-12-30T08:28:13+00:00",
@@ -358,5 +343,20 @@
   "at": "2026-12-30T08:28:05+00:00",
   "n": 3,
   "why": "repeats recent headline R38"
+ },
+ "https://businessday.ng/news/legal-business/article/2027-appeal-court-ruling-deals-fresh-blow-to-adebutus-ogun-governorship-bid/": {
+  "at": "2026-12-30T09:41:11+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/articles/cmjeqe3l3x8jo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-30T09:43:42+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship": {
+  "at": "2026-12-30T09:43:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

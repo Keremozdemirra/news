@@ -1,47 +1,5 @@
 {
  "cache": {
-  "18dc57428f8790064a0e": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with EU flags in front.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-15T15:22:33+00:00"
-  },
-  "ea21954197d2acd53dde": {
-   "ok": false,
-   "why": "Hockey arena in Rouyn-Noranda named after a sponsor; unrelated to Glencore trade fraud story.",
-   "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
-   "at": "2026-12-15T15:23:15+00:00"
-  },
-  "670ccbec293f5c9b4c29": {
-   "ok": true,
-   "why": "Official portrait of the named Commissioner, per file title, in front of an EU flag.",
-   "file": "Mînzatu EC Portrait 2024.jpg",
-   "at": "2026-12-15T15:53:17+00:00"
-  },
-  "eb4af52cce8c7ca87b02": {
-   "ok": true,
-   "why": "Apple's own headquarters building per the file title, with flags and trees in front.",
-   "file": "Apple Headquarters - panoramio.jpg",
-   "at": "2026-12-15T16:29:37+00:00"
-  },
-  "d85574f21e78dab04a61": {
-   "ok": true,
-   "why": "Aerial view of Apple Park, Apple's own headquarters building, in a story about Apple.",
-   "file": "Apple Park aerial view, June 2024.jpg",
-   "at": "2026-12-15T16:29:40+00:00"
-  },
-  "1a7f3bc80b546b596abb": {
-   "ok": true,
-   "why": "Apple Park's curved glass ring building, Apple's own headquarters, with lawn and orchard.",
-   "file": "Apple Park Inner.jpg",
-   "at": "2026-12-15T16:29:44+00:00"
-  },
-  "11b79456150506c5f5ec": {
-   "ok": false,
-   "why": "Wooden-roofed walkway beside glass and grasses at Apple Park; no Mac mini, Houston or product.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-15T16:29:47+00:00"
-  },
   "b4d9cd7874a58f0af6ab": {
    "ok": false,
    "why": "Generic oil tanker and offshore wind farm at sea; nothing links it to Mercuria or the court case.",
@@ -8999,6 +8957,48 @@
    "why": "Close-up portrait of a bearded man in a beanie and All-Star jersey, titled as LeBron James.",
    "file": "LeBron James (51914946203) (cropped).jpg",
    "at": "2026-12-30T09:07:47+00:00"
+  },
+  "4ebd2df3c0bf28672d65": {
+   "ok": false,
+   "why": "Traveler with backpack and suitcase in an airport hall; generic, person is the main subject, unnamed, not about adoption.",
+   "file": "Incheon International Airport (49358119047).jpg",
+   "at": "2026-12-30T09:40:03+00:00"
+  },
+  "28949fc5cdec828df02a": {
+   "ok": false,
+   "why": "Airport duty-free scene with a robot and shoppers; unrelated to overseas adoption story, generic stand-in.",
+   "file": "Incheon International Airport, South Korea, 10 December 2021.jpg",
+   "at": "2026-12-30T09:40:10+00:00"
+  },
+  "1a82d3d24b225f4dcae1": {
+   "ok": false,
+   "why": "Generic airport terminal corridor with walkway; doesn't show adoption or children, a stand-in for the story.",
+   "file": "Incheon International Airport Seoul Korea - panoramio (3).jpg",
+   "at": "2026-12-30T09:40:18+00:00"
+  },
+  "65971df43cdcf8e61feb": {
+   "ok": false,
+   "why": "A PNC Bank branch in Pittsburgh, USA; the story concerns Chinese banks, so wrong country and company.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01.jpg",
+   "at": "2026-12-30T09:41:00+00:00"
+  },
+  "4faf5861a421b42b1a35": {
+   "ok": false,
+   "why": "A PNC bank branch in Pittsburgh, USA; the story concerns Chinese banks, so wrong country and company.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01-2.jpg",
+   "at": "2026-12-30T09:41:05+00:00"
+  },
+  "aeab16ae3bc7bec4ea3f": {
+   "ok": false,
+   "why": "A US PNC bank branch in Pittsburgh; story concerns Chinese banks, so wrong country and company.",
+   "file": "Pittsburgh National Bank (PNC) branch bank, Oakland, Pittsburgh, 2024-10-01-1.jpg",
+   "at": "2026-12-30T09:41:10+00:00"
+  },
+  "cc07feafbbf5890399bb": {
+   "ok": true,
+   "why": "Exterior of Lumen Field, Seattle Reign's home stadium, with signage visible; the named place.",
+   "file": "Lumen Field @ Seattle (6258750489).jpg",
+   "at": "2026-12-30T09:43:40+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 20,
-   "refused": 8,
+   "calls": 27,
+   "refused": 14,
    "error": 0
   }
  }
