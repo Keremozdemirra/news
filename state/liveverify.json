@@ -1,52 +1,5 @@
 {
  "checked": {
-  "2026-12-26-2142-2|threads|17903965287394531": {
-   "post": "2026-12-26-2142-2",
-   "platform": "threads",
-   "at": "2026-12-26T22:06:08+00:00",
-   "sent": "2026-12-26T21:52:44+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 158574,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.023,
-      "bottom": 39.8,
-      "plate": 0.007,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-26-2142-2|og|2026-12-26-2142-2": {
-   "post": "2026-12-26-2142-2",
-   "platform": "og",
-   "at": "2026-12-26T22:06:08+00:00",
-   "sent": "2026-12-26T21:52:44+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 84964,
-     "signals": {
-      "white": 0.037,
-      "bottom": 38.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-26-top5|instagram|18138569057499943": {
    "post": "2026-12-26-top5",
    "platform": "instagram",
@@ -1923,15 +1876,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-30T12:35:44+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
-  {
    "at": "2026-12-30T13:05:40+00:00",
    "looked": 0,
    "ok": 0,
@@ -2101,8 +2045,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-30T22:05:46+00:00",
+   "looked": 0,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-30T21:35:43+00:00"
+ "last_run": "2026-12-30T22:05:46+00:00"
 }
