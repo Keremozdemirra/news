@@ -83,5 +83,6 @@
  "web_reason": "Sport is a website-only topic and may not enter a social queue",
  "held": [
   "not a news format: 'live updates'"
- ]
+ ],
+ "reaudits": 1
 }
