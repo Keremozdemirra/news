@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T08:22:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T08:57:10+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T03:19:20+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal",
-   "headline": "KPMG approves funding package for its Australian business",
-   "claim": "H",
-   "text": "KPMG approves funding package for its Australian business",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
    "headline": "Maldives reassures tourists on Christmas",
@@ -3765,6 +3757,15 @@
    "text": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T02:43:13+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "headline": "Chinese chip firms CVA and XTX debut strongly in Hong Kong",
+   "claim": "H",
+   "text": "CVA Innovation drew retail orders worth 6,377.59 times the shares offered, the most of any Hong Kong IPO in the second half of 2026.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T03:19:20+00:00"
   }
  ]
 }

@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-30-0320-1",
+ "batch": "2026-12-30-0320",
+ "n": 1,
+ "created": "2026-12-30T03:20:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+   "credit": "Photo: Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Alexei Nikolsky, The Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_April_2019_crop_%28cropped%29_%282%29.jpg",
+    "title": "Kim Jong-un April 2019 crop (cropped) (2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim Jong Un calls US strike on Cuba barbaric, cites good feelings for Trump\n\nKim Jong Un · World\n\nNorth Korean leader Kim Jong Un called the strike a breach of Cuba's sovereignty, state media reported on Wednesday. Kim said on Tuesday that he retains good feelings toward US President Donald Trump.\n\nEarlier on BoardRead: On 22 Dec: Kim Jong Un says North Korea will strengthen its nuclear forces.\n\nReported by The Straits Times; CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-0320-1\n\nSend this on if you track US relations with North Korea or Cuba.\n\n#kimjongun #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/n-korea-s-kim-cites-good-trump-feelings-slams-cuba-strike",
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
+  "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump"
+ ],
+ "headlines": [
+  "Kim Jong Un calls US strike on Cuba barbaric, cites good feelings for Trump"
+ ],
+ "cover": "Kim Jong Un calls US Cuba strike barbaric",
+ "share_for": "if you track US relations with North Korea or Cuba",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+ "score": 9.994,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong Un",
+ "person_role": "North Korean leader, Workers' Party general secretary",
+ "image_query": "Havana Cuba skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "North Korean leader Kim Jong Un called the strike a breach of Cuba's sovereignty, state media reported on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kim said on Tuesday that he retains good feelings toward US President Donald Trump. Kim called his personal relationship with Trump excellent, Bloomberg reported, in remarks it says leave open a possible meeting in the coming year. Washington and Pyongyang can still get on well, Kim said, provided the hostility ends.",
+ "supported": "de62bbabacd0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T01:58:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-30T02:32:55+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-30T03:14:19+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-22-0301-4/",
+  "ref": "2026-12-22-0301-4",
+  "text": "On 22 Dec: Kim Jong Un says North Korea will strengthen its nuclear forces."
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
+  "https://www.bloomberg.com/news/articles/2026-12-30/n-korea-s-kim-cites-good-trump-feelings-slams-cuba-strike",
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111"
+ ],
+ "credit": "Photo: Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Alexei Nikolsky, The Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_April_2019_crop_%28cropped%29_%282%29.jpg",
+  "title": "Kim Jong-un April 2019 crop (cropped) (2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T03:20:37+00:00",
+ "story": "",
+ "qa": {
+  "key": "25c2b5d12cd1732af2dec86e",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The cover has no 'boardread.' at top left and no 'boardread.news' at bottom right; 'boardread.' sits at bottom right beside the kicker, which departs from the approved layout."
+   },
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "The caption has no photo credit line (Alexei Nikolsky, CC BY 4.0, via Wikimedia Commons), although the cover carries no credit and relies on the caption for it."
+   }
+  ],
+  "at": "2026-12-30T03:21:27+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0245,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-30T03:21:27+00:00"
+}

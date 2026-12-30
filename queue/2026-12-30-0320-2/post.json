@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-30-0320-2",
+ "batch": "2026-12-30-0320",
+ "n": 2,
+ "created": "2026-12-30T03:20:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese chip firms CVA and XTX debut strongly in Hong Kong\n\nXTX · Markets\n\nCVA Innovation drew retail orders worth 6,377.59 times the shares offered, the most of any Hong Kong IPO in the second half of 2026. CVA Innovation, a fabless chipmaker, brought in HK$450 million (US$57.4 million) from its listing.\n\nReported by South China Morning Post; CNA.\nFull article and sources: boardread.news/s/2026-12-30-0320-2\n\nSend this on if you follow Hong Kong listings or Chinese chipmakers.\n\n#xtx #semiconductors #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
+  "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+ ],
+ "headlines": [
+  "Chinese chip firms CVA and XTX debut strongly in Hong Kong"
+ ],
+ "cover": "CVA and XTX debut strongly in Hong Kong",
+ "share_for": "if you follow Hong Kong listings or Chinese chipmakers",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.337,
+ "figure": "",
+ "company": "XTX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "CVA Innovation",
+  "XTX"
+ ],
+ "venue": "Stock Exchange of Hong Kong",
+ "logo_names": [],
+ "dek": "CVA Innovation drew retail orders worth 6,377.59 times the shares offered, the most of any Hong Kong IPO in the second half of 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CVA Innovation, a fabless chipmaker, brought in HK$450 million (US$57.4 million) from its listing. Oversubscription in the international tranche came to 0.76 times. Two other companies delayed their debuts at the last minute.",
+ "supported": "a4e693c4de5e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T02:07:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-30T02:27:23+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 51,
+    "s": "450 million",
+    "quote": "… which raised HK$450 million …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 67,
+    "s": "57.4 million",
+    "quote": "… US$57.4 million …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 153,
+    "s": "0.76",
+    "quote": "Its international offering was oversubscribed 0.76 times.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+  "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T03:20:46+00:00",
+ "story": ""
+}

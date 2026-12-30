@@ -241,6 +241,17 @@
    "cost_usd": 0.3409,
    "seconds": 86.6,
    "dry": 0
+  },
+  "2026-12-30": {
+   "calls": 2,
+   "pass": 0,
+   "fail": 2,
+   "error": 0,
+   "cached": 0,
+   "deterministic": 0,
+   "cost_usd": 0.0489,
+   "seconds": 13.5,
+   "dry": 0
   }
  },
  "cache": {
@@ -4465,6 +4476,45 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0295,
    "seconds": 7.7
+  },
+  "a9c123cb9f2a5e334da0a410": {
+   "key": "a9c123cb9f2a5e334da0a410",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The \"boardread.\" mark sits at the right, just above the headline, instead of top left. \"boardread.news\" is missing from the bottom right, so the cover does not match the approved layout."
+    }
+   ],
+   "at": "2026-12-30T03:21:14+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0244,
+   "seconds": 6.9
+  },
+  "25c2b5d12cd1732af2dec86e": {
+   "key": "25c2b5d12cd1732af2dec86e",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The cover has no 'boardread.' at top left and no 'boardread.news' at bottom right; 'boardread.' sits at bottom right beside the kicker, which departs from the approved layout."
+    },
+    {
+     "code": "other",
+     "frame": "card",
+     "detail": "The caption has no photo credit line (Alexei Nikolsky, CC BY 4.0, via Wikimedia Commons), although the cover carries no credit and relies on the caption for it."
+    }
+   ],
+   "at": "2026-12-30T03:21:27+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0245,
+   "seconds": 6.6
   }
  }
 }

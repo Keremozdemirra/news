@@ -1,17 +1,5 @@
 {
  "cache": {
-  "b6feac1fe0542291a5c5": {
-   "ok": true,
-   "why": "Close-up portrait of the story's named subject, identified by file title as Donald Trump, in suit and blue tie.",
-   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
-   "at": "2026-12-15T13:35:02+00:00"
-  },
-  "a753c9a78354c1c7b0b7": {
-   "ok": true,
-   "why": "Scottish Parliament building in Edinburgh, the institution named in the story, with people by the pool.",
-   "file": "2017-08-26 09-09 Schottland 038 Edinburgh, Scottish Parliament Building (36948624113).jpg",
-   "at": "2026-12-15T14:10:30+00:00"
-  },
   "22b5c109efba9475fc25": {
    "ok": false,
    "why": "Engraved portrait of Pope Leo X, a 16th-century pope, not current Pope Leo, on current news.",
@@ -8999,6 +8987,18 @@
    "why": "Close-up portrait of Donald Trump (per file title) in dark suit and blue tie, clear at phone size.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2026-12-30T01:37:36+00:00"
+  },
+  "7237c8c7abd75268a375": {
+   "ok": true,
+   "why": "Close-up portrait of a man in dark jacket; file title identifies him as Kim Jong-un, the story's subject.",
+   "file": "Kim Jong-un April 2019 crop (cropped) (2).jpg",
+   "at": "2026-12-30T03:19:28+00:00"
+  },
+  "257e88c752b8e397e97f": {
+   "ok": false,
+   "why": "Hong Kong skyline with International Finance Centre tower; generic skyline, not the exchange or either company.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-30T03:20:15+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 4,
-   "refused": 1,
+   "calls": 6,
+   "refused": 2,
    "error": 0
   }
  }
