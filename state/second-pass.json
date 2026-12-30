@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T01:17:10+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T01:18:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T01:51:53+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T21:04:20+00:00",
+   "checked": 7,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T21:04:56+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
-   "headline": "Japan's life insurers rework products to win household savings",
-   "claim": "H",
-   "text": "Japan's life insurers rework products to win household savings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T22:02:38+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "headline": "DR Congo Ebola deaths pass 7,000 among nearly 14,000 confirmed cases",
-   "claim": "H",
-   "text": "Officials say the toll reached over half of the confirmed cases, while violence in North Kivu province limits care and surveillance.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T22:02:38+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
-   "headline": "Jets beat Patriots 34-0 in NFL game",
-   "claim": "H",
-   "text": "Jets beat Patriots 34-0 in NFL game",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T22:03:53+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
-   "headline": "Japan's life insurers revamp products to compete for household savings",
-   "claim": "C",
-   "text": "Japan's life insurers revamp products to win savings",
-   "why": "adds 'win', which the headline's 'compete' does not claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T22:38:49+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "headline": "Ebola death toll in DR Congo tops 7,000 out of nearly 14,000 cases",
-   "claim": "H",
-   "text": "Ebola death toll in DR Congo tops 7,000 out of nearly 14,000 cases",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T22:38:49+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
-   "headline": "Arsenal draw 1-1 at Palace, lead cut to four points",
-   "claim": "H",
-   "text": "Axel Disasi headed in a late free-kick equalizer after Kai Havertz's goal, which Thomas Frank said should have been ruled out for handball.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T23:13:08+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
-   "headline": "Cricket South Africa apologizes",
-   "claim": "H",
-   "text": "Cricket South Africa said sorry to an England fan hit on the shoulder when Aiden Markram's bat bounced off a fence into the stand.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T23:47:27+00:00"
-  },
   {
    "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
    "headline": "Jets beat Patriots 34-0",
@@ -3781,6 +3721,63 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T20:22:49+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "headline": "US stocks slip as Fed minutes point to more rate rises",
+   "claim": "H",
+   "text": "US stocks slip as Fed minutes point to more rate rises",
+   "why": "Source says minutes hint at rises; headline states firmer 'point to'.",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+   "headline": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
+   "claim": "C",
+   "text": "Trump proposes ban on $3.13 billion Somalia remittances",
+   "why": "Says the whole $3.13 billion would be banned; H doesn't say so.",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Kering CEO de Meo apologizes for saying top spenders are milked like cows",
+   "claim": "H",
+   "text": "Kering CEO de Meo apologizes for saying top spenders are milked like cows",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "headline": "Italy's EU AI gigafactory bid is led by Domyn",
+   "claim": "H",
+   "text": "Italy's EU AI gigafactory bid is led by Domyn",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
+   "headline": "Israeli intelligence told Trump Iran gave Cuba drones, sources say",
+   "claim": "H",
+   "text": "Israeli intelligence told Trump Iran gave Cuba drones, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+   "headline": "Greece bars children under 15 from social media starting January 1",
+   "claim": "H",
+   "text": "Greece bars children under 15 from social media starting January 1",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+   "headline": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
+   "claim": "H",
+   "text": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:04:20+00:00"
   }
  ]
 }

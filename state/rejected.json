@@ -19,11 +19,6 @@
   "n": 1,
   "why": "repeats recent headline R70"
  },
- "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
-  "at": "2026-12-29T20:25:47+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/": {
   "at": "2026-12-29T21:05:50+00:00",
   "n": 2,
@@ -378,5 +373,15 @@
   "at": "2026-12-30T20:24:06+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket": {
+  "at": "2026-12-30T21:04:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/jesse-legree-transfer-portal-landing-spots/": {
+  "at": "2026-12-30T21:04:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
