@@ -1,14 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": {
-  "at": "2026-12-29T08:17:36+00:00",
-  "n": 5,
-  "why": "repeats recent headline R41"
- },
- "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/": {
-  "at": "2026-12-29T07:47:16+00:00",
-  "n": 5,
-  "why": "repeats recent headline R35"
- },
  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
   "at": "2026-12-29T09:29:36+00:00",
   "n": 3,
@@ -17,16 +7,6 @@
  "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
   "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.businessinsider.com/satellite-images-show-damage-cuba-drone-facility-hit-us-strikes-2026-12": {
-  "at": "2026-12-29T07:03:27+00:00",
-  "n": 2,
-  "why": "repeats recent headline R35"
- },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/": {
-  "at": "2026-12-29T07:04:26+00:00",
-  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/cuba-strikes-democrats-congress/": {
@@ -38,11 +18,6 @@
   "at": "2026-12-29T11:34:51+00:00",
   "n": 2,
   "why": "repeats recent headline R48"
- },
- "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-29T07:04:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": {
   "at": "2026-12-29T14:48:29+00:00",
@@ -330,7 +305,7 @@
   "why": "repeats recent headline R25"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/": {
-  "at": "2026-12-30T02:09:41+00:00",
+  "at": "2026-12-30T08:28:13+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -373,5 +348,15 @@
   "at": "2026-12-30T06:38:23+00:00",
   "n": 1,
   "why": "repeats recent headline R4"
+ },
+ "https://www.channelnewsasia.com/east-asia/japan-cafes-animals-otters-owls-scrutiny-6742706": {
+  "at": "2026-12-30T08:28:05+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.techmeme.com/261230/p10#a261230p10": {
+  "at": "2026-12-30T08:28:05+00:00",
+  "n": 3,
+  "why": "repeats recent headline R38"
  }
 }
