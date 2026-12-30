@@ -12,6 +12,8 @@
  "reported": [
   "live-verify-unreadable",
   "qa-gate-kept",
+  "silent-fb-stories",
+  "silent-ig-stories",
   "trial-unavailable",
   "videogate",
   "wf-audit"
