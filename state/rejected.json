@@ -20,14 +20,9 @@
   "why": "repeats recent headline R21"
  },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
-  "at": "2026-12-30T01:37:39+00:00",
-  "n": 3,
-  "why": "repeats recent headline R23"
- },
- "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live": {
-  "at": "2026-12-29T19:17:10+00:00",
+  "at": "2026-12-30T19:51:00+00:00",
   "n": 1,
-  "why": "headline: numbers not in source ['15', '8'], x_post: numbers not in source ['15', '8'], headline: title case headline, d"
+  "why": "repeats recent headline R70"
  },
  "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194": {
   "at": "2026-12-29T20:23:54+00:00",
@@ -368,5 +363,20 @@
   "at": "2026-12-30T19:16:30+00:00",
   "n": 3,
   "why": "repeats recent headline R9"
+ },
+ "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": {
+  "at": "2026-12-30T19:51:00+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates": {
+  "at": "2026-12-30T19:51:30+00:00",
+  "n": 2,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/": {
+  "at": "2026-12-30T19:51:30+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-30-1951-1",
+ "batch": "2026-12-30-1951",
+ "n": 1,
+ "created": "2026-12-30T19:51:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed minutes show officials expect more rate hikes after December increase\n\nAll officials backed a quarter-point rise to a range of 4.00% to 4.25%, the Federal Open Market Committee minutes show. The Federal Reserve released minutes of its Dec. 8-9 policy meeting on Wednesday.\n\nFrom the release: The Fed generally publishes minutes of each regularly scheduled FOMC meeting about three weeks after the policy decision is made. Source: Federal Reserve Board.\n\nReported by CNBC; The Globe and Mail; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-1951-1\n\nSend this on if you follow Fed rate decisions.\n\n#interestrates #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+  "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+  "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+  "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/"
+ ],
+ "headlines": [
+  "Fed minutes show officials expect more rate hikes after December increase"
+ ],
+ "share_for": "if you follow Fed rate decisions",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.292,
+ "figure": "4.00-4.25%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Federal Reserve",
+  "Federal Open Market Committee"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "All officials backed a quarter-point rise to a range of 4.00% to 4.25%, the Federal Open Market Committee minutes show.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Federal Reserve released minutes of its Dec. 8-9 policy meeting on Wednesday. Almost all officials agreed that further interest rate increases would be needed in their base-case outlooks. Some officials were open to bigger moves.",
+ "supported": "403f3e761b76",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Globe and Mail",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-30T11:49:41+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-30T19:00:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-30T19:43:41+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [
+  {
+   "text": "The Fed generally publishes minutes of each regularly scheduled FOMC meeting about three weeks after the policy decision is made.",
+   "label": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "evidence": "The minutes for each regularly scheduled meeting of the Committee are generally published three weeks after the day of the policy decision. The descriptions of economic and financial conditions contained in these minutes are based solely on the information that was available to the Committee at the time of the meeting.",
+   "kind": "release"
+  },
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "FRED DFEDTARL 2026-12-30 4.00; DFEDTARU 2026-12-30 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-30"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "The Fed generally publishes minutes of each regularly scheduled FOMC meeting about three weeks after the policy decision is made.",
+  "source": "Federal Reserve Board",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "4.00%",
+    "quote": "… approved a quarter-point policy rate increase to 4.00-4.25% range at last session",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+    "primary": {
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+    },
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 65,
+    "s": "4.25%",
+    "quote": "… approved a quarter-point policy rate increase to 4.00-4.25% range at last session",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+    "primary": {
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+    },
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+  "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+  "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+  "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T19:51:14+00:00",
+ "story": ""
+}

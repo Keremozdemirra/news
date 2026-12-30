@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T00:22:06+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T00:24:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T00:46:33+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T19:49:51+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T19:51:30+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-   "headline": "Simrik Air helicopter crashes in eastern Nepal, killing all four aboard",
-   "claim": "H",
-   "text": "The flight left Kathmandu for a hydropower plant in Dolakha district, and the dead were the pilot, a technician and two passengers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-27T20:27:40+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-   "headline": "Simrik Air helicopter crashes in eastern Nepal, killing all four aboard",
-   "claim": "C",
-   "text": "Simrik Air helicopter crash kills all four in Nepal",
-   "why": "drops 'eastern', which the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T21:27:22+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "headline": "DR Congo Ebola deaths pass 7,000 of nearly 14,000 cases",
-   "claim": "H",
-   "text": "DR Congo Ebola deaths pass 7,000 of nearly 14,000 cases",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T21:27:22+00:00"
-  },
   {
    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
    "headline": "Trump says Cuba is building more drones and missiles",
@@ -3782,6 +3756,31 @@
    "why": "drops 'in a year' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-30T18:44:11+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Kering CEO apologizes for saying Gucci's top clients are milked like cows",
+   "claim": "C",
+   "text": "Kering CEO apologizes for saying clients are milked",
+   "why": "drops qualifier 'top', broadening claim to all clients",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T19:49:51+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+   "headline": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
+   "claim": "H",
+   "text": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T19:49:51+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
+   "headline": "Sheinbaum pushes to resume Mexican oil shipments to Cuba",
+   "claim": "H",
+   "text": "Sheinbaum pushes to resume Mexican oil shipments to Cuba",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T19:49:51+00:00"
   }
  ]
 }
