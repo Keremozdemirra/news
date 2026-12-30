@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T13:21:33+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T13:56:55+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T07:53:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "headline": "UK Boxing Day retail footfall falls 11% year on year, MRI Software says",
-   "claim": "H",
-   "text": "UK Boxing Day retail footfall falls 11% year on year, MRI Software says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T18:48:15+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
    "headline": "Ivory Coast court suspends largest opposition party's activities",
@@ -3764,6 +3756,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T07:18:59+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261230/p5#a261230p5",
+   "headline": "China accuses Taiwan of betraying its own interests over US chip bill",
+   "claim": "H",
+   "text": "Beijing says Taiwan backs US chip curbs that would hurt its supply chain, and Trump warns the bill could make an invasion unavoidable.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T07:53:14+00:00"
   }
  ]
 }
