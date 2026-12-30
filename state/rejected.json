@@ -29,21 +29,6 @@
   "n": 2,
   "why": "repeats recent headline R21"
  },
- "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance": {
-  "at": "2026-12-29T16:59:06+00:00",
-  "n": 3,
-  "why": "repeats recent headline R30"
- },
- "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
-  "at": "2026-12-29T16:59:06+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/": {
-  "at": "2026-12-29T16:59:15+00:00",
-  "n": 1,
-  "why": "headline: 10 is provisional in the source and the copy does not say so, x_post: 10 is provisional in the source and the "
- },
  "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html": {
   "at": "2026-12-29T17:43:14+00:00",
   "n": 2,
@@ -265,7 +250,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
-  "at": "2026-12-30T10:48:34+00:00",
+  "at": "2026-12-30T17:00:41+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  },
@@ -346,6 +331,31 @@
  },
  "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video": {
   "at": "2026-12-30T16:21:34+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
+  "at": "2026-12-30T17:00:41+00:00",
+  "n": 4,
+  "why": "repeats recent headline R7"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video": {
+  "at": "2026-12-30T17:00:41+00:00",
+  "n": 1,
+  "why": "repeats recent headline R40"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/": {
+  "at": "2026-12-30T17:02:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/": {
+  "at": "2026-12-30T17:02:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/dylan-raiola-transfer-portal-oregon-qb-with-dante/": {
+  "at": "2026-12-30T17:02:09+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  }

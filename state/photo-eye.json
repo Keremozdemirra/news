@@ -1,11 +1,5 @@
 {
  "cache": {
-  "20db6c6f96df7746f276": {
-   "ok": true,
-   "why": "US Capitol dome, the House of Representatives' institution building, which the story is about",
-   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-   "at": "2026-12-15T23:23:45+00:00"
-  },
   "8836ab5c97d23a0c63bb": {
    "ok": true,
    "why": "Moda Center arena and its sign at dusk, with a MAX train in front.",
@@ -8999,6 +8993,12 @@
    "why": "SpaceX headquarters building with large SpaceX sign, the company named in the story.",
    "file": "Entrance to SpaceX headquarters.jpg",
    "at": "2026-12-30T16:22:36+00:00"
+  },
+  "dbe2a26a02d98223fd27": {
+   "ok": true,
+   "why": "Older-style portrait of Ray Dalio speaking at Web Summit 2018, per file title; he is the story's named subject.",
+   "file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+   "at": "2026-12-30T17:00:37+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 72,
+   "calls": 73,
    "refused": 29,
    "error": 0
   }

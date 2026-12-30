@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-30-1700-2",
+ "batch": "2026-12-30-1700",
+ "n": 2,
+ "created": "2026-12-30T17:01:06+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ray Dalio puts nearly $60 million into Connecticut kids' Trump Accounts\n\nDalio Philanthropies, Ray Dalio · Business\n\nBridgewater founder Ray Dalio and his wife Barbara gave $250 each to nearly 230,000 children, fewer than the 300,000 first estimated. The couple gave through Dalio Philanthropies a year after pledging $75 million for an estimated 300,000 children.\n\nReported by Fortune; Business Insider.\nFull article and sources: boardread.news/s/2026-12-30-1700-2\n\nSend this on if you are a Connecticut parent or follow Trump Accounts.\n\n#raydalio #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/"
+ ],
+ "links": [
+  "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+  "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12"
+ ],
+ "headlines": [
+  "Ray Dalio puts nearly $60 million into Connecticut kids' Trump Accounts"
+ ],
+ "share_for": "if you are a Connecticut parent or follow Trump Accounts",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+ "score": 8.054,
+ "figure": "",
+ "company": "Dalio Philanthropies",
+ "ticker": null,
+ "person": "Ray Dalio",
+ "person_role": "American billionaire investor, Bridgewater founder",
+ "image_query": "",
+ "orgs": [
+  "Dalio Philanthropies",
+  "Bridgewater"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bridgewater founder Ray Dalio and his wife Barbara gave $250 each to nearly 230,000 children, fewer than the 300,000 first estimated.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The couple gave through Dalio Philanthropies a year after pledging $75 million for an estimated 300,000 children. Children born from 2016 through 2024 qualified when their ZIP code's median family income was at most $150,000. Qualifying children numbered just under 230,000.",
+ "supported": "26471b026ae0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-30T13:33:36+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-30T16:14:14+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$60 million",
+    "quote": "Billionaire Ray Dalio delivers nearly $60 million to Trump Accounts …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "$250",
+    "quote": "… putting $250 each in the names of nearly 230 …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 76,
+    "s": "230,000",
+    "quote": "… Accounts, putting $250 each in the names of nearly 230,000 Connecticut kids.",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 109,
+    "s": "300,000",
+    "quote": "… Bridgewater founder pledged $75 million last year for an estimated 300,000 children.",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 67,
+    "s": "$75 million",
+    "quote": "The Bridgewater founder pledged $75 million last year for an estimated 300 …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 96,
+    "s": "300,000",
+    "quote": "… Bridgewater founder pledged $75 million last year for an estimated 300,000 children.",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 216,
+    "s": "$150,000",
+    "quote": "… in ZIP codes with a median family income of $150,000 or less.",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Ray Dalio puts nearly $60 million into Connecticut kids' Trump Accounts",
+  "figure": "$60 million",
+  "rows": [
+   {
+    "outlet": "Fortune",
+    "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+    "span": "Billionaire Ray Dalio delivers nearly $60 million to Trump Accounts",
+    "figure": "$60 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12",
+    "span": "have put nearly $60 million into Connecticut children's Trump Accounts",
+    "figure": "$60 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+  "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12"
+ ],
+ "credit": "Photo: Web Summit, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Web Summit",
+  "licence": "CC BY 2.0",
+  "file": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%2844858045925%29.jpg",
+  "title": "Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 60 million contradicts the 250 and 150000 and 75 million the dek and report state"
+ ]
+}

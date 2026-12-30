@@ -78,29 +78,7 @@
    "urls": [
     "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Alphabet reported revenue of $127.58 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $102.35 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 127577000000; year earlier 2025-07-01 to 2025-09-30 val 102346000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Alphabet reported net income of $26.47 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $34.98 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 26468000000; year earlier 2025-07-01 to 2025-09-30 val 34979000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-29T17:58:43+00:00",
@@ -371,6 +349,25 @@
    "urls": [
     "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
     "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Snap filed an 8-K on Dec 30, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001564408: form 8-K filed 2026-12-30 items 1.01,7.01,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001564408.json"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T16:57:26+00:00",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+    "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
    ],
    "facts": 1,
    "kept": [

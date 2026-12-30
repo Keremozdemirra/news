@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-30-1702-1",
+ "batch": "2026-12-30-1702",
+ "n": 1,
+ "created": "2026-12-30T17:02:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kathryn Nesbitt works men's World Cup with an all-female referee crew\n\nKathryn Nesbitt · Sport\n\nThe former chemist worked the North American tournament in an all-female crew and now takes a break to expect her first child. In 2020, she became the first woman named Major League Soccer's assistant referee of the year.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-1702-1\n\nSend this on if you follow women officials in soccer.\n\n#nesbitt #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
+ ],
+ "headlines": [
+  "Kathryn Nesbitt works men's World Cup with an all-female referee crew"
+ ],
+ "cover": "Nesbitt works men's World Cup in all-female crew",
+ "share_for": "if you follow women officials in soccer",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.54,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kathryn Nesbitt",
+ "person_role": "American soccer referee, Major League Soccer official",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The former chemist worked the North American tournament in an all-female crew and now takes a break to expect her first child.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "In 2020, she became the first woman named Major League Soccer's assistant referee of the year.",
+ "supported": "e834b8c8a1d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T10:00:18+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T17:02:30+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

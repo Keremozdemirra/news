@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T21:27:22+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T21:28:14+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T22:02:38+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,42 +1187,21 @@
    "checked": 6,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T17:00:21+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T17:02:06+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
-   "headline": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
-   "claim": "H",
-   "text": "Lovable draws more than 4,000 users for phone app builds since Dec. 17",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T15:07:51+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
-   "claim": "H",
-   "text": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T16:17:44+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "headline": "Paris department store BHV closes for good after 170 years",
-   "claim": "C",
-   "text": "Paris's BHV department store closes after 170 years",
-   "why": "drops 'for good' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T16:30:49+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "headline": "Google DeepMind adds cryptanalysis safeguards to Gemini",
-   "claim": "H",
-   "text": "Google DeepMind adds cryptanalysis safeguards to Gemini",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T16:30:49+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
    "headline": "Paris department store BHV closes for good after 170 years",
@@ -3777,6 +3744,40 @@
    "text": "Russia's LNG exports rise 12.5% in 2026 days before EU ban",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T16:19:28+00:00"
+  },
+  {
+   "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+   "headline": "Ray Dalio puts nearly $60 million into Connecticut kids' Trump Accounts",
+   "claim": "C",
+   "text": "Ray Dalio puts nearly $60 million into Trump Accounts",
+   "why": "drops Connecticut qualifier, implying all Trump Accounts",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T17:00:21+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "headline": "Cuba's Díaz-Canel says country will not kneel before the empire",
+   "claim": "H",
+   "text": "Cuba's Díaz-Canel says country will not kneel before the empire",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T17:00:21+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
+   "headline": "Russia's LNG exports rise 12.5% in 2026, days before EU ban",
+   "claim": "H",
+   "text": "Russia's LNG exports rise 12.5% in 2026, days before EU ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T17:00:21+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+   "headline": "Kathryn Nesbitt works men's World Cup with an all-female referee crew",
+   "claim": "H",
+   "text": "The former chemist worked the North American tournament in an all-female crew and now takes a break to expect her first child.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T17:02:06+00:00"
   }
  ]
 }

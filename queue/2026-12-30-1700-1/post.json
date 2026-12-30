@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-30-1700-1",
+ "batch": "2026-12-30-1700",
+ "n": 1,
+ "created": "2026-12-30T17:01:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's UMNO defers decision on Anwar's Cabinet offer to Jan. 9\n\nUMNO · Politics\n\nUMNO had until Dec. 31 to answer Prime Minister Anwar Ibrahim, who offered his former deputy Ahmad Zahid Hamidi a new ministerial role. UMNO is a key coalition partner, and Bloomberg says the delay prolongs political uncertainty in the country.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-1700-1\n\nSend this on if you follow Malaysian politics or invest there.\n\n#umno #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government",
+  "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+ ],
+ "headlines": [
+  "Malaysia's UMNO defers decision on Anwar's Cabinet offer to Jan. 9"
+ ],
+ "cover": "Malaysia's UMNO defers Cabinet decision to Jan. 9",
+ "share_for": "if you follow Malaysian politics or invest there",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.126,
+ "figure": "",
+ "company": "UMNO",
+ "ticker": null,
+ "person": "",
+ "person_role": "Malaysian prime minister",
+ "image_query": "",
+ "orgs": [
+  "UMNO"
+ ],
+ "venue": "Parliament of Malaysia",
+ "logo_names": [],
+ "dek": "UMNO had until Dec. 31 to answer Prime Minister Anwar Ibrahim, who offered his former deputy Ahmad Zahid Hamidi a new ministerial role.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "UMNO is a key coalition partner, and Bloomberg says the delay prolongs political uncertainty in the country.",
+ "supported": "303865c4365e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T16:35:43+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-30T16:41:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
+  "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T17:01:06+00:00",
+ "story": ""
+}

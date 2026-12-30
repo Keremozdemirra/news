@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-30-data",
+ "kind": "data",
+ "batch": "2026-12-30-data",
+ "n": 1,
+ "created": "2026-12-30T16:57:21+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-30T16:57:21+00:00",
+ "render_version": 7,
+ "cards": [
+  "chart.jpg",
+  "close.jpg"
+ ],
+ "caption": "Markets close, 30 Dec 2026\n\nChart: USD/CNY, down 0.6% since 2 Oct 2026. 6.7046 on 2 Oct 2026, 6.6621 on 30 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0597 (30 Dec), ▼ 0.0065 (0.6%)\nUSD/JPY: 162.53 (30 Dec), ▼ 0.27 (0.2%)\nGBP/USD: 1.2699 (30 Dec), ▼ 0.0083 (0.6%)\nEUR/GBP: 0.8345 (30 Dec), ▲ 0.0003 (0.04%)\nEUR/TRY: 54.7889 (30 Dec), ▼ 0.3094 (0.6%)\n\nRates\nECB deposit rate: 2.75%, unchanged since 23 Dec\nUS 2-year: 4.85% (29 Dec), unchanged\nUS 10-year: 5.07% (29 Dec), ▲ 0.03\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD, USD/CNY calculated from ECB reference rates.",
+ "urls": [],
+ "headlines": [
+  "Markets close, 30 Dec 2026"
+ ],
+ "topic": "Markets",
+ "series": "usdcny",
+ "story": "",
+ "chart_last": {
+  "date": "2026-12-30",
+  "value": 6.662074171935453
+ },
+ "asof": {
+  "eurusd": "2026-12-30",
+  "usdjpy": "2026-12-30",
+  "gbpusd": "2026-12-30",
+  "eurgbp": "2026-12-30",
+  "eurtry": "2026-12-30",
+  "dfr": "2026-12-23",
+  "ust2": "2026-12-29",
+  "ust10": "2026-12-29"
+ },
+ "alts": [
+  "Line chart of USD/CNY over three months: Down 0.6% since 2 Oct 2026, from 6.7046 · 2 Oct 2026 to 6.6621 · 30 Dec 2026.",
+  "Markets close, 30 Dec 2026: EUR/USD 1.0597, ▼ 0.0065 (0.6%); USD/JPY 162.53, ▼ 0.27 (0.2%); GBP/USD 1.2699, ▼ 0.0083 (0.6%); EUR/GBP 0.8345, ▲ 0.0003 (0.04%); EUR/TRY 54.7889, ▼ 0.3094 (0.6%); ECB deposit rate 2.75%, unchanged; US 2-year 4.85%, unchanged; US 10-year 5.07%, ▲ 0.03."
+ ]
+}
