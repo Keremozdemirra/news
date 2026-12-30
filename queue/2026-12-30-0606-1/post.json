@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-30-0606-1",
+ "batch": "2026-12-30-0606",
+ "n": 1,
+ "created": "2026-12-30T06:06:05+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong heads for most mandatory delistings in three years\n\nCompanies hoping to resume trading now face a higher bar set by regulators. The delistings cast a shadow over mainland Chinese firms attempting to float.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-30-0606-1\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules"
+ ],
+ "links": [
+  "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules"
+ ],
+ "headlines": [
+  "Hong Kong heads for most mandatory delistings in three years"
+ ],
+ "cover": "Hong Kong mandatory delistings head for three-year high",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.496,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Exchange Square Hong Kong",
+ "orgs": [],
+ "venue": "Stock Exchange of Hong Kong",
+ "logo_names": [],
+ "dek": "Delistings are set for a three-year high as regulators tighten enforcement, and the wave is expected to run into next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Companies hoping to resume trading now face a higher bar set by regulators. Long trading suspensions are likely to persist. Hong Kong's IPO market is booming and is set to be the world's second largest by fundraising size. The delistings cast a shadow over mainland Chinese firms attempting to float.",
+ "supported": "fd7abedafec3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-30T06:00:08+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T06:06:05+00:00",
+ "story": ""
+}

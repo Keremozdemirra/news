@@ -1,11 +1,5 @@
 {
  "cache": {
-  "e619964ef088e3a90720": {
-   "ok": true,
-   "why": "Aerial view of Meta's Facebook campus in Menlo Park, the company's own headquarters.",
-   "file": "Facebook Campus, Menlo Park, CA.jpg",
-   "at": "2026-12-15T14:47:53+00:00"
-  },
   "2908f1db6ce4a98b2482": {
    "ok": true,
    "why": "MetLife Building tower in Manhattan, the company's named headquarters building, seen from street level.",
@@ -8999,6 +8993,12 @@
    "why": "Close portrait of a young man in a dark jacket outdoors; the file title names him as Alexandr Wang, the story's subject.",
    "file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
    "at": "2026-12-30T05:29:22+00:00"
+  },
+  "c8a0cb8ca2ca6d7b66f3": {
+   "ok": false,
+   "why": "Hong Kong skyline with International Finance Centre tower; generic stand-in, not the Stock Exchange's building.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2026-12-30T06:05:58+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 12,
-   "refused": 3,
+   "calls": 13,
+   "refused": 4,
    "error": 0
   }
  }

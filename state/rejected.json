@@ -44,11 +44,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html": {
-  "at": "2026-12-29T05:53:49+00:00",
-  "n": 3,
-  "why": "repeats recent headline R11"
- },
  "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": {
   "at": "2026-12-29T06:30:51+00:00",
   "n": 2,
@@ -280,7 +275,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/": {
-  "at": "2026-12-29T21:40:07+00:00",
+  "at": "2026-12-30T06:06:41+00:00",
   "n": 1,
   "why": "not relevant to the audience"
  },
@@ -378,5 +373,15 @@
   "at": "2026-12-30T05:31:14+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/east-asia/hong-kong-kowloon-tong-train-station-mtr-suspicious-luggage-bomb-squad-6742521": {
+  "at": "2026-12-30T06:05:50+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/": {
+  "at": "2026-12-30T06:05:50+00:00",
+  "n": 1,
+  "why": "repeats recent headline R18"
  }
 }
