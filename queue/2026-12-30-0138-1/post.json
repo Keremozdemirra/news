@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-30-0138-1",
+ "batch": "2026-12-30-0138",
+ "n": 1,
+ "created": "2026-12-30T01:38:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google says hacker took code for two Gemini AI models\n\nGoogle · AI\n\nThe hacker used an employee credential to enter a cloud testing environment and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon. The intruder obtained the code on Thursday and Friday of last week.\n\nEarlier on BoardRead: On 21 Dec: Google deletes blog post saying AI is breaking the web's 25-year contract.\n\nReported by The Japan Times; CNA; Bloomberg; Engadget and 9 more.\nFull article and sources: boardread.news/s/2026-12-30-0138-1\n\nSend this on if you rely on Google's Gemini models.\n\n#google #cybersecurity #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+  "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+  "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+  "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+  "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+  "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+  "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+  "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREplNjJjOGZfQmc3Z2hnNVlYc1A0Tm9pQ1VJLXJYd08zQ2YtTFYxaXNOWUtWV1NuY3AwSXV2b2lwT2JaNkdhT0pSUUtiQVM3RWY5WExyeURRbkxja2dVcWJEZjBmRmtIcnlwOEdqMGZzYV8xU0ZrTkJoUmthX2RRbktXeXJ1a2daZWxmUVkza0dQWXZuWlVRTV8zcVItNXNDMWNLVHVabDlLVlk3cGdVdkh5ZnUwRW9vTG0w?oc=5",
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+  "https://www.lemonde.fr/en/pixels/article/2026/12/30/google-says-hacker-accessed-code-from-two-ai-models_6815998_13.html",
+  "https://www.smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "headlines": [
+  "Google says hacker took code for two Gemini AI models"
+ ],
+ "share_for": "if you rely on Google's Gemini models",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 12.756,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Google data center",
+ "orgs": [
+  "Google",
+  "Alphabet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The hacker used an employee credential to enter a cloud testing environment and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Google disclosed the breach on Tuesday in a blog post and in a filing. The intruder obtained the code on Thursday and Friday of last week. Google says the intruder accessed no customer or training data. Alphabet owns Google, and both models are popular and were released recently.",
+ "supported": "44bf9677c274",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA",
+  "Bloomberg",
+  "Engadget",
+  "Mint",
+  "The New York Times",
+  "South China Morning Post",
+  "CNBC",
+  "Business Insider",
+  "The Decoder",
+  "The Sydney Morning Herald",
+  "Le Monde in English",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-29T14:21:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-29T15:15:16+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-29T16:10:24+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-29T18:54:05+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-29T19:17:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-29T20:56:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-29T21:08:46+00:00"
+  ],
+  [
+   "Security Affairs",
+   "2026-12-29T21:24:44+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-29T22:13:28+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-30T00:31:00+00:00"
+  ]
+ ],
+ "consequence": "Other AI developers now have a confirmed case of an outsider taking model code from a major firm.",
+ "so_what_pass": "yes",
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-21-1456-3/",
+  "ref": "2026-12-21-1456-3",
+  "text": "On 21 Dec: Google deletes blog post saying AI is breaking the web's 25-year contract."
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+  "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+  "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+  "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+  "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T01:38:24+00:00",
+ "story": ""
+}

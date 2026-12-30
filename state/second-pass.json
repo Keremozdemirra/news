@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T07:12:43+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T07:46:39+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T01:35:55+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-   "headline": "Israeli defense minister reportedly seeks probe of Netanyahu",
-   "claim": "C",
-   "text": "Israeli defense chief reportedly seeks Netanyahu probe",
-   "why": "Source says defence minister; 'chief' not stated",
-   "verdict": "cover dropped",
-   "at": "2026-12-26T15:53:19+00:00"
-  },
   {
    "url": "https://businessday.ng/life/article/calabar-food-stampede-tragedy-apc-tinubu-weaponising-hunger-for-votes-ndc/",
    "headline": "Nigeria's NDC accuses APC and Tinubu of weaponizing hunger for votes",
@@ -3766,6 +3757,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T00:58:03+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+   "headline": "Mongolia installs 11-year-old as highest Buddhist leader",
+   "claim": "H",
+   "text": "Mongolia installs 11-year-old as highest Buddhist leader",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T01:35:55+00:00"
   }
  ]
 }

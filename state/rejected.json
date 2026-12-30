@@ -24,11 +24,6 @@
   "n": 3,
   "why": "headline: title case headline, not relevant to the audience"
  },
- "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html": {
-  "at": "2026-12-29T01:36:27+00:00",
-  "n": 2,
-  "why": "repeats recent headline R23"
- },
  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html": {
   "at": "2026-12-29T04:15:45+00:00",
   "n": 2,
@@ -53,16 +48,6 @@
   "at": "2026-12-29T07:04:26+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/29/world/politics/europe-rally-us-strikes-cuba/": {
-  "at": "2026-12-29T01:36:27+00:00",
-  "n": 2,
-  "why": "repeats recent headline R23"
- },
- "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss": {
-  "at": "2026-12-29T01:36:27+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/29/world/politics/cuba-strikes-democrats-congress/": {
   "at": "2026-12-29T08:54:24+00:00",
@@ -280,9 +265,9 @@
   "why": "repeats recent headline R47"
  },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
-  "at": "2026-12-29T19:14:48+00:00",
+  "at": "2026-12-30T01:37:39+00:00",
   "n": 3,
-  "why": "repeats recent headline R8"
+  "why": "repeats recent headline R23"
  },
  "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live": {
   "at": "2026-12-29T19:17:10+00:00",
@@ -383,5 +368,20 @@
   "at": "2026-12-30T00:58:19+00:00",
   "n": 1,
   "why": "repeats recent headline R5"
+ },
+ "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-30T01:37:39+00:00",
+  "n": 7,
+  "why": "same event as story 0"
+ },
+ "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1": {
+  "at": "2026-12-30T01:37:39+00:00",
+  "n": 2,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/": {
+  "at": "2026-12-30T01:37:39+00:00",
+  "n": 2,
+  "why": "repeats recent headline R10"
  }
 }
