@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-30-2023-1",
+ "batch": "2026-12-30-2023",
+ "n": 1,
+ "created": "2026-12-30T20:23:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+   "credit": "Photo: Eneas De Troya, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Eneas De Troya",
+    "licence": "CC BY 4.0",
+    "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_el_21_de_enero_de_2026_%28cropped%29.jpg",
+    "title": "Claudia Sheinbaum el 21 de enero de 2026 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mexico's Sheinbaum pushes to revive Cuba oil shipments despite US tariff risk\n\nClaudia Sheinbaum · Politics\n\nSheinbaum frames the oil aid to Havana as humanitarian policy, and she accepts that Washington could add sanctions as well as tariffs. Sheinbaum is prepared to stand by Havana, with additional US sanctions a risk.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-2023-1\n\nSend this on if you trade with Mexico or Cuba.\n\n#sheinbaum #tariffs #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat"
+ ],
+ "headlines": [
+  "Mexico's Sheinbaum pushes to revive Cuba oil shipments despite US tariff risk"
+ ],
+ "share_for": "if you trade with Mexico or Cuba",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+ "score": 8.139,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Claudia Sheinbaum",
+ "person_role": "Mexican president, head of government of Mexico",
+ "image_query": "oil tanker",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sheinbaum frames the oil aid to Havana as humanitarian policy, and she accepts that Washington could add sanctions as well as tariffs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sheinbaum is prepared to stand by Havana, with additional US sanctions a risk.",
+ "supported": "6fed26d71aae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T19:22:22+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat"
+ ],
+ "credit": "Photo: Eneas De Troya, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Eneas De Troya",
+  "licence": "CC BY 4.0",
+  "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_el_21_de_enero_de_2026_%28cropped%29.jpg",
+  "title": "Claudia Sheinbaum el 21 de enero de 2026 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T20:23:27+00:00",
+ "story": ""
+}

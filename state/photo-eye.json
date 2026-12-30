@@ -1,11 +1,5 @@
 {
  "cache": {
-  "e5c2909d2cab0f33bafe": {
-   "ok": true,
-   "why": "The Toronto Stock Exchange building with its name on the facade, which the story names.",
-   "file": "Toronto Stock Exchange.jpg",
-   "at": "2026-12-16T02:51:50+00:00"
-  },
   "907bce8de8fd010760b3": {
    "ok": true,
    "why": "Oracle's own building at night with the ORACLE sign visible, matching the story's company",
@@ -8999,6 +8993,12 @@
    "why": "Gucci storefront with visible Gucci signs and a queue of shoppers, Sydney street",
    "file": "Gucci Store In Sydney (262187111).jpeg",
    "at": "2026-12-30T19:50:57+00:00"
+  },
+  "e017eab9bac177112a84": {
+   "ok": true,
+   "why": "Close-up portrait of a smiling woman at microphones; file title names Claudia Sheinbaum, the story's subject.",
+   "file": "Claudia Sheinbaum el 21 de enero de 2026 (cropped).jpg",
+   "at": "2026-12-30T20:22:55+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 83,
+   "calls": 84,
    "refused": 34,
    "error": 0
   }

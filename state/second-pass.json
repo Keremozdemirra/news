@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T00:46:33+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T00:47:51+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T01:17:10+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T20:22:49+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T20:24:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "headline": "Trump says Cuba is building more drones and missiles",
-   "claim": "S1",
-   "text": "Fox correspondent Trey Yingst, reporting from Tel Aviv, said Trump called the drones and missiles a direct threat to the United States and is not happy about them.",
-   "why": "source hedges 'reportedly'; attribution to Yingst not in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-27T22:02:38+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
-   "headline": "Japan's life insurers rework products to win household savings",
-   "claim": "C",
-   "text": "Japan life insurers rework products to win savings",
-   "why": "drops 'household' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T22:02:38+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
    "headline": "Japan's life insurers rework products to win household savings",
@@ -3781,6 +3763,24 @@
    "text": "Sheinbaum pushes to resume Mexican oil shipments to Cuba",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T19:49:51+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
+   "headline": "Mexico's Sheinbaum pushes to revive Cuba oil shipments despite US tariff risk",
+   "claim": "C",
+   "text": "Sheinbaum pushes Cuba oil shipments despite tariffs",
+   "why": "drops 'risk', implying tariffs are already imposed",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T20:22:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
+   "headline": "Mexico's Sheinbaum pushes to revive Cuba oil shipments despite US tariff risk",
+   "claim": "H",
+   "text": "Sheinbaum frames the oil aid to Havana as humanitarian policy, and she accepts that Washington could add sanctions as well as tariffs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T20:22:49+00:00"
   }
  ]
 }
