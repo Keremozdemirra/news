@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T07:12:14+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T07:12:43+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T00:58:03+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
-   "headline": "Maldives reassures tourists on Christmas after US criticizes ban",
-   "claim": "H",
-   "text": "Maldives reassures tourists on Christmas after US criticizes ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-26T15:19:29+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
    "headline": "Israeli defense minister reportedly seeks probe of Netanyahu",
@@ -3765,6 +3757,15 @@
    "why": "adds 'after strikes', which the headline lacks",
    "verdict": "cover dropped",
    "at": "2026-12-30T00:24:48+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
+   "headline": "Trump received Israeli intelligence on Iran drones in Cuba, sources say",
+   "claim": "H",
+   "text": "The briefing said Iran had sent drones to Cuba that could hit the U.S., and Trump has cited a drone danger to defend Monday's airstrikes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T00:58:03+00:00"
   }
  ]
 }

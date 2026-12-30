@@ -1,11 +1,5 @@
 {
  "cache": {
-  "503f4f864ba7c0d35ce7": {
-   "ok": false,
-   "why": "Dim photo of a 1946 typed IMF Articles of Agreement document in a museum display case.",
-   "file": "Articles of Agreement of the International Monetary Fund.jpg",
-   "at": "2026-12-15T13:08:03+00:00"
-  },
   "4114619d464783be142c": {
    "ok": true,
    "why": "Concrete headquarters building of the International Monetary Fund, the institution named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "The International Space Station in orbit above Earth, the subject of the ISS repair story.",
    "file": "STS-134 International Space Station after undocking.jpg",
    "at": "2026-12-30T00:26:44+00:00"
+  },
+  "c05bd1177f59b441549d": {
+   "ok": true,
+   "why": "Close-up portrait of a man in suit and blue tie, filed as Donald Trump, the story's subject",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-30T00:58:08+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 2,
+   "calls": 3,
    "refused": 1,
    "error": 0
   }
