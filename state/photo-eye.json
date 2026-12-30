@@ -1,23 +1,5 @@
 {
  "cache": {
-  "661a231b03f83eee6ccb": {
-   "ok": true,
-   "why": "Close-up portrait of a gray-haired man in glasses; file title identifies Jensen Huang, the story's subject.",
-   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
-   "at": "2026-12-15T23:53:59+00:00"
-  },
-  "51ca0fdf2fdecb7dd61c": {
-   "ok": true,
-   "why": "Exterior of Estadio de La Romareda, Real Zaragoza's ground, where the match was played.",
-   "file": "Zaragoza - Estadio de La Romareda 2.jpg",
-   "at": "2026-12-16T00:31:07+00:00"
-  },
-  "06cb5903f54737c15a9f": {
-   "ok": false,
-   "why": "Cherry blossoms and strolling pedestrians with the Capitol dome small in the distance; no Huang or Nvidia.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-16T01:05:42+00:00"
-  },
   "26c512fb889d68437c7a": {
    "ok": true,
    "why": "US Capitol dome, the building housing the House named in the story",
@@ -8999,6 +8981,24 @@
    "why": "Aerial view of Beirut airport and city; not protests, road blockades or Hezbollah, so a generic stand-in.",
    "file": "ISS-65 Beirut Rafic Hariri International Airport, Lebanon.jpg",
    "at": "2026-12-30T17:13:29+00:00"
+  },
+  "56f1f080881a52772e7a": {
+   "ok": false,
+   "why": "Paris square with a statue, lamp post and bikes; the Assembly facade is only a side strip.",
+   "file": "P1020489 Paris VII Place du Palais-Bourbon rwk.JPG",
+   "at": "2026-12-30T17:33:57+00:00"
+  },
+  "331fdc17a908125e0652": {
+   "ok": false,
+   "why": "Pont de la Concorde bridge dominates; the National Assembly facade is small and distant across the river.",
+   "file": "Pont de la Concorde Palais Bourbon Paris.jpg",
+   "at": "2026-12-30T17:34:05+00:00"
+  },
+  "70115c1c8278bdfbf3a0": {
+   "ok": false,
+   "why": "Paris square with café terraces and cobblestones; Assembly building only a partial strip at right, hard to recognise.",
+   "file": "Place du Palais-Bourbon, Paris 7e.jpg",
+   "at": "2026-12-30T17:34:14+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 74,
-   "refused": 30,
+   "calls": 77,
+   "refused": 33,
    "error": 0
   }
  }

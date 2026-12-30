@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T22:02:38+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T22:03:53+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T22:38:49+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,41 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T17:33:42+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T17:35:12+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "headline": "Paris department store BHV closes for good after 170 years",
-   "claim": "H",
-   "text": "Paris department store BHV closes for good after 170 years",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T16:30:49+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
-   "claim": "H",
-   "text": "Atkinson's fifty gives England a narrow first-innings lead in Centurion Test",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T16:31:13+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "headline": "Ebola kills more than 7,000 in DR Congo",
-   "claim": "H",
-   "text": "Ebola kills more than 7,000 in DR Congo",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T18:12:31+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-   "headline": "South Africa apologize after Aiden Markram's bat hits England fan",
-   "claim": "H",
-   "text": "South Africa apologize after Aiden Markram's bat hits England fan",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T18:14:08+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
    "headline": "US lawmakers warn against military action in Cuba",
@@ -3778,6 +3746,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T17:02:06+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "headline": "Díaz-Canel says Cuba will not kneel before the empire",
+   "claim": "H",
+   "text": "Díaz-Canel says Cuba will not kneel before the empire",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T17:33:42+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/france/article/2026/12/30/french-pm-blames-ai-for-wave-of-cyberattacks-after-parliament-site-struck_6816592_7.html",
+   "headline": "French prime minister blames AI for a wave of cyberattacks",
+   "claim": "H",
+   "text": "FrenchBreaches says the same person or group likely carried out an earlier attack on a state property registry.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T17:33:42+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
+   "headline": "Russia raises LNG exports 12.5% in 2026 before EU ban",
+   "claim": "H",
+   "text": "Russia raises LNG exports 12.5% in 2026 before EU ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T17:33:42+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+   "headline": "Bristol City hire Aaron Ramsey",
+   "claim": "C",
+   "text": "Bristol City hire Ramsey on three-and-a-half-year deal",
+   "why": "adds three-and-a-half-year contract length not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T17:35:12+00:00"
   }
  ]
 }

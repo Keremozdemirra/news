@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-30-1735-1",
+ "batch": "2026-12-30-1735",
+ "n": 1,
+ "created": "2026-12-30T17:35:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bristol City hire Aaron Ramsey\n\nBristol City, Aaron Ramsey · Sport\n\nFormer Wales captain Aaron Ramsey leaves Oxford United for a Bristol City side 23rd in the Championship and winless in 11 games. Ramsey, a former Arsenal midfielder, is tasked with preserving the club's Championship status.\n\nReported by BBC Sport; Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-1735-1\n\nSend this on if you follow Bristol City or the Championship.\n\n#bristolcity #aaronramsey #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
+  "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united"
+ ],
+ "headlines": [
+  "Bristol City hire Aaron Ramsey"
+ ],
+ "share_for": "if you follow Bristol City or the Championship",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.916,
+ "figure": "",
+ "company": "Bristol City",
+ "ticker": null,
+ "person": "Aaron Ramsey",
+ "person_role": "Welsh football manager, Bristol City head coach",
+ "image_query": "Ashton Gate Stadium",
+ "orgs": [],
+ "venue": "Ashton Gate Stadium",
+ "logo_names": [],
+ "dek": "Former Wales captain Aaron Ramsey leaves Oxford United for a Bristol City side 23rd in the Championship and winless in 11 games.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ramsey, a former Arsenal midfielder, is tasked with preserving the club's Championship status. Ramsey wants courage from the squad.",
+ "supported": "9bbf81fb9fc3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-30T17:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-30T17:00:26+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-30T17:00:58+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 119,
+    "s": "11",
+    "quote": "… United He wants ‘courage’ from squad 11 games without a win Aaron …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
+  "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "held": [
+  "voice: title case headline"
+ ]
+}

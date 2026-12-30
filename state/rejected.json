@@ -270,7 +270,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T11:26:18+00:00",
+  "at": "2026-12-30T17:35:27+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -358,5 +358,15 @@
   "at": "2026-12-30T17:02:09+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement": {
+  "at": "2026-12-30T17:34:16+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court": {
+  "at": "2026-12-30T17:34:16+00:00",
+  "n": 1,
+  "why": "x_post: points back 'They', not relevant to the audience"
  }
 }
