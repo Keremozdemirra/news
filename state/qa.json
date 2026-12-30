@@ -247,7 +247,7 @@
    "pass": 1,
    "fail": 6,
    "error": 0,
-   "cached": 4,
+   "cached": 6,
    "deterministic": 1,
    "cost_usd": 0.1678,
    "seconds": 44.4,

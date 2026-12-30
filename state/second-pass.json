@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T02:26:52+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T02:27:33+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T03:02:34+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T22:12:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T22:13:45+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-   "headline": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
-   "claim": "H",
-   "text": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T00:46:33+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/malaysias-anwar-to-meet-king-amid-political-crisis",
    "headline": "Anwar to meet Malaysia's king as coalition support stays unclear",
@@ -3778,6 +3770,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-30T21:42:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luca-de-meo-apology-6743781",
+   "headline": "Kering CEO Luca de Meo apologizes for comments on Gucci clients",
+   "claim": "H",
+   "text": "De Meo apologized after a leaked video caught him calling Gucci's biggest spenders crazies, and Kering shares slid.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T22:12:51+00:00"
   }
  ]
 }

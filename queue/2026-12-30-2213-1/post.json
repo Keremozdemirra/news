@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-30-2213-1",
+ "batch": "2026-12-30-2213",
+ "n": 1,
+ "created": "2026-12-30T22:13:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kering CEO Luca de Meo apologizes for comments on Gucci clients\n\nKering, Luca de Meo · Business\n\nDe Meo apologized after a leaked video caught him calling Gucci's biggest spenders crazies, and Kering shares slid. Kering shares slid after the comments emerged, The Guardian reported.\n\nEarlier on BoardRead: On 30 Dec: Kering shares fall after CEO says group milks top clients like cows.\n\nReported by CNA; The Guardian.\nFull article and sources: boardread.news/s/2026-12-30-2213-1\n\nSend this on if you hold Kering shares or sell luxury goods.\n\n#kering #lucademeo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luca-de-meo-apology-6743781"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luca-de-meo-apology-6743781",
+  "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+ ],
+ "headlines": [
+  "Kering CEO Luca de Meo apologizes for comments on Gucci clients"
+ ],
+ "cover": "Kering CEO apologizes for Gucci client comments",
+ "share_for": "if you hold Kering shares or sell luxury goods",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.099,
+ "figure": "",
+ "company": "Kering",
+ "ticker": null,
+ "person": "Luca de Meo",
+ "person_role": "Italian business executive, Kering chief executive",
+ "image_query": "Gucci store",
+ "orgs": [
+  "Kering",
+  "Gucci"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "De Meo apologized after a leaked video caught him calling Gucci's biggest spenders crazies, and Kering shares slid.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "In it, he said Gucci chose to milk its top clients like cows. Kering shares slid after the comments emerged, The Guardian reported.",
+ "supported": "86e7621918b9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T17:57:32+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-30T21:45:39+00:00"
+  ]
+ ],
+ "consequence": "Kering shareholders see the share price slide after the chief executive's leaked comments about Gucci's top clients.",
+ "so_what_pass": "yes",
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-30-1251-1/",
+  "ref": "2026-12-30-1251-1",
+  "text": "On 30 Dec: Kering shares fall after CEO says group milks top clients like cows."
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luca-de-meo-apology-6743781",
+  "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T22:13:26+00:00",
+ "story": ""
+}
