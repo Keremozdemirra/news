@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-30-1511-1",
+ "batch": "2026-12-30-1511",
+ "n": 1,
+ "created": "2026-12-30T15:12:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+    "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Experts say Trump's tariffs have met none of their stated goals\n\nDonald Trump · Economy\n\nAfter nearly two years, the tariffs have not delivered the more manufacturing, jobs or tax revenue they were meant to bring. Experts describe the record as an \"abject failure\" in achieving any goal.\n\nReported by Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-30-1511-1\n\n#donaldtrump #tariffs #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
+ ],
+ "headlines": [
+  "Experts say Trump's tariffs have met none of their stated goals"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "score": 8.192,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, Republican politician",
+ "image_query": "shipping container port",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "After nearly two years, the tariffs have not delivered the more manufacturing, jobs or tax revenue they were meant to bring.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Experts describe the record as an \"abject failure\" in achieving any goal.",
+ "supported": "954ccc03fc9c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-30T14:26:40+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+  "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: ink within 72 px of the left edge: 6 px at x 69 to 69, y 661 to 666"
+ ]
+}

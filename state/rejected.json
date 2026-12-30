@@ -4,11 +4,6 @@
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": {
-  "at": "2026-12-29T14:48:29+00:00",
-  "n": 3,
-  "why": "repeats recent headline R59"
- },
  "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
   "at": "2026-12-29T18:26:57+00:00",
   "n": 3,
@@ -18,21 +13,6 @@
   "at": "2026-12-29T19:51:57+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba": {
-  "at": "2026-12-29T14:48:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R55"
- },
- "http://www.africanews.com/2026/12/29/trump-warns-of-further-action-against-cuba-as-new-yorkers-protest-us-strikes/": {
-  "at": "2026-12-29T14:48:29+00:00",
-  "n": 2,
-  "why": "repeats recent headline R59"
- },
- "http://www.africanews.com/2026/12/29/shocking-somalis-fear-impact-of-us-ban-on-cash-transfers/": {
-  "at": "2026-12-29T14:48:29+00:00",
-  "n": 1,
-  "why": "repeats recent headline R77"
  },
  "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing": {
   "at": "2026-12-29T21:07:14+00:00",
@@ -240,9 +220,9 @@
   "why": "repeats recent headline R10"
  },
  "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html": {
-  "at": "2026-12-30T12:51:29+00:00",
-  "n": 5,
-  "why": "repeats recent headline R46"
+  "at": "2026-12-30T15:11:20+00:00",
+  "n": 6,
+  "why": "repeats recent headline R56"
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/": {
   "at": "2026-12-30T08:28:13+00:00",
@@ -378,5 +358,15 @@
   "at": "2026-12-30T14:02:26+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/": {
+  "at": "2026-12-30T15:11:20+00:00",
+  "n": 2,
+  "why": "same event as story 4"
+ },
+ "https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/": {
+  "at": "2026-12-30T15:12:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

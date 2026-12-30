@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T15:01:08+00:00",
-   "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-28T21:01:18+00:00",
    "url": "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml",
    "urls": [
@@ -370,6 +362,25 @@
      "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
      "src": "bls",
      "period": "2026-11"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-30T15:06:46+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/",
+   "urls": [
+    "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
+    "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Snap filed an 8-K on Dec 30, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
+     "evidence": "SEC EDGAR submissions CIK0001564408: form 8-K filed 2026-12-30 items 1.01,7.01,9.01",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/submissions/CIK0001564408.json"
     }
    ]
   }

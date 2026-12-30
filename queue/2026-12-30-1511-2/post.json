@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-30-1511-2",
+ "batch": "2026-12-30-1511",
+ "n": 2,
+ "created": "2026-12-30T15:12:21+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Snap settles with state attorneys general over teen use of Snapchat\n\nSnap (NYSE: SNAP) · Business\n\nMore than three dozen state attorneys general are party to the agreement, which settles claims over U.S. child and teen use of Snapchat. Variety reports the payment at up to $500 million and says Snapchat will automatically blur nude photos for teen users.\n\nReported by The New York Times; Variety; CNA; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-30-1511-2\n\n#snap #snapchat #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+ ],
+ "links": [
+  "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+  "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+  "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
+  "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
+ ],
+ "headlines": [
+  "Snap settles with state attorneys general over teen use of Snapchat"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.143,
+ "figure": "",
+ "company": "Snap",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "SNAP"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Snapchat",
+ "orgs": [
+  "Snap",
+  "Snapchat"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Snap"
+ ],
+ "dek": "More than three dozen state attorneys general are party to the agreement, which settles claims over U.S. child and teen use of Snapchat.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Variety reports the payment at up to $500 million and says Snapchat will automatically blur nude photos for teen users.",
+ "supported": "c686049802b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Variety",
+  "CNA",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-30T14:46:52+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-30T14:56:48+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 37,
+    "s": "$500 million",
+    "quote": "Snap to Pay up to $500 Million to Settle States’ Claims Regarding …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+  "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+  "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-in-us-teen-safety-harm-settlement-6743306",
+  "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Snap",
+   "file": "Snap Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Snap Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snap_Inc._logo.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T15:12:21+00:00",
+ "story": ""
+}

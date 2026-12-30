@@ -1,35 +1,5 @@
 {
  "cache": {
-  "24ae7bc841a60dd4158a": {
-   "ok": false,
-   "why": "Generic Hanoi skyline at dusk; story is about a trade deal signed in Florida.",
-   "file": "Purple haze of Hanoi Skyline (22507027147).jpg",
-   "at": "2026-12-15T21:19:21+00:00"
-  },
-  "559497913873000ee25e": {
-   "ok": false,
-   "why": "Night skyline of Hanoi's Truc Bach Lake; a generic skyline, not tied to the G20 Florida story.",
-   "file": "Hanoi skyline (22813421939).jpg",
-   "at": "2026-12-15T21:19:24+00:00"
-  },
-  "296619549c12b33ab179": {
-   "ok": true,
-   "why": "Man in brown hat and sunglasses, file titled Johnny Depp 2009, the story's named subject.",
-   "file": "Johnny Depp 2009.jpg",
-   "at": "2026-12-15T21:20:00+00:00"
-  },
-  "6e7eb7c9c1c9fdfa7e81": {
-   "ok": false,
-   "why": "Night view of Grand Central Terminal and Chrysler Building in New York, unrelated to Stellantis plant pauses.",
-   "file": "Chrysler Building (3).jpg",
-   "at": "2026-12-15T22:00:02+00:00"
-  },
-  "612c78adc17c0864f7ef": {
-   "ok": false,
-   "why": "Three unnamed men on a New York street; unrelated to Stellantis plants.",
-   "file": "New York City, 1 Aug 08 (2724430981).jpg",
-   "at": "2026-12-15T22:00:06+00:00"
-  },
   "c3af050d7b87edbc6075": {
    "ok": false,
    "why": "Chrysler Building in Manhattan skyline; a landmark, not Stellantis's plants or product, so a generic stand-in.",
@@ -8999,6 +8969,36 @@
    "why": "Basketball player in 2022 All-Star jersey holding a ball; file title names Luka Doncic, the story's subject.",
    "file": "Luka Doncic (51914012202) (cropped1).jpg",
    "at": "2026-12-30T14:39:19+00:00"
+  },
+  "7ac21f5f1051d5864466": {
+   "ok": true,
+   "why": "Older-dated portrait of an elderly woman in a blue sari with glasses, identified by file title as Sheikh Hasina, the story's subject.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T15:09:42+00:00"
+  },
+  "3810127575ddb27957b9": {
+   "ok": true,
+   "why": "Official portrait of the story's named subject, Donald Trump, per file title; close-up, clear at phone size",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-30T15:11:17+00:00"
+  },
+  "b3ed5ecc32defcc9570a": {
+   "ok": false,
+   "why": "Old Senate Chamber interior in the Capitol, not the Supreme Court; no justices or court building.",
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "at": "2026-12-30T15:11:42+00:00"
+  },
+  "c902543e066ce1554a65": {
+   "ok": false,
+   "why": "Old Senate Chamber interior, not the Supreme Court; different institution than the story's.",
+   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
+   "at": "2026-12-30T15:11:47+00:00"
+  },
+  "17069a8485eb7e3e95a2": {
+   "ok": false,
+   "why": "Gloved hands troweling mortar on marble; a masonry detail, not the justices or court",
+   "file": "Repairing Mortar Joints of Supreme Court Building (8591735325).jpg",
+   "at": "2026-12-30T15:13:04+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 59,
-   "refused": 25,
+   "calls": 64,
+   "refused": 28,
    "error": 0
   }
  }

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-30-1511-3",
+ "batch": "2026-12-30-1511",
+ "n": 3,
+ "created": "2026-12-30T15:12:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 36% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Times analysis finds Supreme Court justices' appearances highly choreographed\n\nThe nine justices often appear before like-minded crowds, and some events are unannounced, the analysis found. The justices are often shielded from a public that is increasingly skeptical.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-30-1511-3\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+ ],
+ "headlines": [
+  "Times analysis finds Supreme Court justices' appearances highly choreographed"
+ ],
+ "cover": "Times: justices' appearances are highly choreographed",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.446,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The nine justices often appear before like-minded crowds, and some events are unannounced, the analysis found.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The justices are often shielded from a public that is increasingly skeptical.",
+ "supported": "000458f352c3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-30T14:46:48+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T15:12:33+00:00",
+ "story": ""
+}
