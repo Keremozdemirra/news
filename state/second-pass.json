@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T19:24:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T19:58:41+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,42 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T13:59:08+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says hackers used a bug to take corporate funds",
-   "claim": "H",
-   "text": "Coinbase says hackers used a bug to take corporate funds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T06:37:20+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "headline": "Bears and Lions clinch NFL playoff spots",
-   "claim": "H",
-   "text": "Bears and Lions clinch NFL playoff spots",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T06:38:40+00:00"
-  },
-  {
-   "url": "https://businessday.ng/life/article/tantita-keeping-pipeline-losses-low-oil-production-high-to-boost-2027-revenue-stream/",
-   "headline": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
-   "claim": "C",
-   "text": "Tantita says low pipeline losses aid Nigeria revenue",
-   "why": "Drops '2027' qualifier, so revenue claim is broader than headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-27T07:12:14+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-   "headline": "Coinbase says a bug let hackers take corporate cash",
-   "claim": "H",
-   "text": "Coinbase says a bug let hackers take corporate cash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T07:12:14+00:00"
-  },
   {
    "url": "https://businessday.ng/life/article/tantita-keeping-pipeline-losses-low-oil-production-high-to-boost-2027-revenue-stream/",
    "headline": "Tantita says low pipeline losses support Nigeria's 2027 oil revenue",
@@ -3773,6 +3740,42 @@
    "text": "Meta withdraws appeal against €25 million fine over Italy election data",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T13:25:26+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/article-investors-eye-space-as-extension-of-ai-infrastructure-bets/",
+   "headline": "Investors look to space",
+   "claim": "C",
+   "text": "Investors look to space as AI infrastructure bet",
+   "why": "adds 'as AI infrastructure bet', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T13:59:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "headline": "Russia fires missiles across Ukraine hours before New Year truce",
+   "claim": "C",
+   "text": "Russia fires missiles at Ukraine before New Year truce",
+   "why": "drops 'hours' and 'across' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T13:59:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "headline": "Russia fires missiles across Ukraine hours before New Year truce",
+   "claim": "H",
+   "text": "Ukrainian officials said one person died on Wednesday, and nine regions lost power as the strikes hit heat and electricity supplies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T13:59:08+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "headline": "Alibaba releases Qwen-Image-3.5 for image generation and editing",
+   "claim": "H",
+   "text": "Alibaba says the model keeps image details intact over hundreds of edits, accepts up to 10 reference images and makes transparent backgrounds natively.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T13:59:08+00:00"
   }
  ]
 }

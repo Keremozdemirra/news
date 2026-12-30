@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-30-1402-3",
+ "batch": "2026-12-30-1402",
+ "n": 3,
+ "created": "2026-12-30T14:03:06+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NRG signs 15-year deal to supply about 1 GW to an AI hyperscaler\n\nNRG Energy · Business\n\nNRG Energy signed the contract on Wednesday with a cloud and AI hyperscaler in Texas, which the company did not name. The power would come from a gas plant that NRG plans to build in Texas at a cost of $3.2 billion.\n\nReported by Reuters; CNBC.\nFull article and sources: boardread.news/s/2026-12-30-1402-3\n\nSend this on if you invest in power utilities or AI data centers.\n\n#nrgenergy #dealmaking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261230/p21#a261230p21"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+  "https://www.techmeme.com/261230/p21#a261230p21"
+ ],
+ "headlines": [
+  "NRG signs 15-year deal to supply about 1 GW to an AI hyperscaler"
+ ],
+ "cover": "NRG signs 15-year power deal for about 1 GW",
+ "share_for": "if you invest in power utilities or AI data centers",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "",
+ "company": "NRG Energy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "natural gas power plant",
+ "orgs": [
+  "NRG Energy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NRG Energy signed the contract on Wednesday with a cloud and AI hyperscaler in Texas, which the company did not name.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The power would come from a gas plant that NRG plans to build in Texas at a cost of $3.2 billion.",
+ "supported": "7113d37f964b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-30T13:15:44+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-30T13:30:01+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "15",
+    "quote": "NRG signs a 15-year deal to supply ~1GW of power to an …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261230/p21#a261230p21",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 84,
+    "s": "$3.2 billion",
+    "quote": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T14:03:06+00:00",
+ "story": ""
+}

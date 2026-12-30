@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-30-1402-2",
+ "batch": "2026-12-30-1402",
+ "n": 2,
+ "created": "2026-12-30T14:02:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 27% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Investors look to space\n\nBackers see satellites and the data they produce as a key infrastructure layer for the world economy. Space is being treated as an extension of the bets investors have already placed on AI infrastructure.\n\nReported by The Globe and Mail; CNA.\nFull article and sources: boardread.news/s/2026-12-30-1402-2\n\nSend this on if you invest in AI infrastructure or satellite companies.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/investing/article-investors-eye-space-as-extension-of-ai-infrastructure-bets/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+  "https://www.channelnewsasia.com/business/analysisinvestors-eye-space-extension-ai-infrastructure-bets-6743106",
+  "https://www.theglobeandmail.com/investing/article-investors-eye-space-as-extension-of-ai-infrastructure-bets/"
+ ],
+ "headlines": [
+  "Investors look to space"
+ ],
+ "share_for": "if you invest in AI infrastructure or satellite companies",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.956,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite in orbit",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Backers see satellites and the data they produce as a key infrastructure layer for the world economy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Space is being treated as an extension of the bets investors have already placed on AI infrastructure.",
+ "supported": "b236bf8122d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T11:02:16+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-30T12:03:24+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-30T13:40:22+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/investing/article-investors-eye-space-as-extension-of-ai-infrastructure-bets/",
+  "https://www.channelnewsasia.com/business/analysisinvestors-eye-space-extension-ai-infrastructure-bets-6743106"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T14:02:57+00:00",
+ "story": ""
+}

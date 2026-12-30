@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-30-1402-1",
+ "batch": "2026-12-30-1402",
+ "n": 1,
+ "created": "2026-12-30T14:02:51+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's market regulator sets rules on food delivery customer subsidies\n\nThe rules target intense competition among delivery companies to subsidize customers. China's market regulator held a series of investigations into the sector before issuing the rules, deepening its crackdown.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-30-1402-1\n\nSend this on if you run or invest in food delivery companies.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition"
+ ],
+ "headlines": [
+  "China's market regulator sets rules on food delivery customer subsidies"
+ ],
+ "cover": "China sets rules on food delivery customer subsidies",
+ "share_for": "if you run or invest in food delivery companies",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.41,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "food delivery courier",
+ "orgs": [],
+ "venue": "State Administration for Market Regulation",
+ "logo_names": [],
+ "dek": "The rules target intense competition among delivery companies to subsidize customers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China's market regulator held a series of investigations into the sector before issuing the rules, deepening its crackdown.",
+ "supported": "eaf92d5cd575",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T13:23:24+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-30T14:02:51+00:00",
+ "story": ""
+}

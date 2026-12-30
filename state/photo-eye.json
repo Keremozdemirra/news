@@ -1,17 +1,5 @@
 {
  "cache": {
-  "185ba7c8ddbcd0d32ce6": {
-   "ok": true,
-   "why": "Federal Reserve Bank of New York building entrance, the institution's own building, per file title.",
-   "file": "Federal Reserve Bank of New York Building - Entrance (48126532156).jpg",
-   "at": "2026-12-15T19:21:41+00:00"
-  },
-  "54d716724bd88268a079": {
-   "ok": true,
-   "why": "Aerial view of a Google data center, the company's own facility, at sunset.",
-   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
-   "at": "2026-12-15T19:22:29+00:00"
-  },
   "55dbc1442539054e7a04": {
    "ok": true,
    "why": "Smiling man in suit and blue tie, titled Trump in Oval Office; Trump is named in the headline.",
@@ -8999,6 +8987,18 @@
    "why": "Portrait of an older woman in a blue sari, identified by file title as Sheikh Hasina.",
    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
    "at": "2026-12-30T13:25:32+00:00"
+  },
+  "70fbe7c99732ea95a1c7": {
+   "ok": true,
+   "why": "Portrait of an older woman in a blue shawl and glasses, identified by file title as Sheikh Hasina.",
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "at": "2026-12-30T13:59:45+00:00"
+  },
+  "f2db54b6199667a0bd01": {
+   "ok": false,
+   "why": "Cooling tower of Michigan City Generating Station, Indiana; not NRG's Texas deal, generic power plant stand-in.",
+   "file": "Cooling Tower at Michigan City Generating Station - Coal and Natural Gas Fired Power Plant - Indiana (52951498173).jpg",
+   "at": "2026-12-30T14:00:46+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 52,
-   "refused": 22,
+   "calls": 54,
+   "refused": 23,
    "error": 0
   }
  }

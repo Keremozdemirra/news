@@ -365,9 +365,9 @@
   "why": "repeats recent headline R40"
  },
  "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T13:26:32+00:00",
-  "n": 3,
-  "why": "repeats recent headline R1"
+  "at": "2026-12-30T14:02:26+00:00",
+  "n": 4,
+  "why": "repeats recent headline R3"
  },
  "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire": {
   "at": "2026-12-30T13:26:32+00:00",
@@ -383,5 +383,10 @@
   "at": "2026-12-30T13:27:32+00:00",
   "n": 1,
   "why": "headline: drops the source's hedge ('with Everton thought to be willing to pay Fernández’s £29m release clause.'): \"Ever"
+ },
+ "https://businessday.ng/energy/article/inside-10-executives-behind-nigerias-oil-gas-shift-in-2026/": {
+  "at": "2026-12-30T14:02:26+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }

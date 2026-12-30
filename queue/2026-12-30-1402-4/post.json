@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-30-1402-4",
+ "batch": "2026-12-30-1402",
+ "n": 4,
+ "created": "2026-12-30T14:03:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Alibaba releases Qwen-Image-3.5 for image generation and editing\n\nAlibaba · AI\n\nAlibaba says the model keeps image details intact over hundreds of edits, accepts up to 10 reference images and makes transparent backgrounds natively. Transparent backgrounds are supported natively, so files with see-through areas come straight from the model.\n\nReported by The Decoder; Qwen.\nFull article and sources: boardread.news/s/2026-12-30-1402-4\n\nSend this on if you build with image AI or compete with Alibaba.\n\n#alibaba #qwen #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+ ],
+ "links": [
+  "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+  "https://www.techmeme.com/261230/p19#a261230p19"
+ ],
+ "headlines": [
+  "Alibaba releases Qwen-Image-3.5 for image generation and editing"
+ ],
+ "share_for": "if you build with image AI or compete with Alibaba",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.09,
+ "figure": "",
+ "company": "Alibaba",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Alibaba",
+  "Qwen"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Alibaba"
+ ],
+ "dek": "Alibaba says the model keeps image details intact over hundreds of edits, accepts up to 10 reference images and makes transparent backgrounds natively.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Transparent backgrounds are supported natively, so files with see-through areas come straight from the model.",
+ "supported": "b44c31db2141",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "Qwen"
+ ],
+ "coverage": [
+  [
+   "Qwen",
+   "2026-12-30T12:35:01+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-30T13:26:54+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Alibaba",
+   "file": "Alibaba en logo.svg",
+   "licence": "Public domain",
+   "creator": "Alibaba Group Holding Limited",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alibaba_en_logo.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T14:03:16+00:00",
+ "story": ""
+}
