@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-30-0720-1",
+ "batch": "2026-12-30-0720",
+ "n": 1,
+ "created": "2026-12-30T07:21:00+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says\n\nOracle (NYSE: ORCL) · Business\n\nFilings show Oracle is borrowing $15.7 billion from Broadcom, The Information reported. The custom processors could reduce OpenAI's reliance on Nvidia for inference.\n\nEarlier on BoardRead: On 17 Dec: FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico.\n\nReported by CNBC; The Information.\nFull article and sources: boardread.news/s/2026-12-30-0720-1\n\nSend this on if you supply chips to OpenAI or Oracle.\n\n#oracle #broadcom #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+  "https://www.techmeme.com/261230/p4#a261230p4"
+ ],
+ "headlines": [
+  "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says"
+ ],
+ "cover": "Oracle borrows $15.7 billion from Broadcom, report says",
+ "share_for": "if you supply chips to OpenAI or Oracle",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.025,
+ "figure": "$15.7B",
+ "company": "Oracle",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ORCL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Oracle",
+  "Broadcom",
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Oracle",
+  "Broadcom"
+ ],
+ "dek": "Filings show Oracle is borrowing $15.7 billion from Broadcom, The Information reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sources say Oracle intends to buy the chips. The chips are Jalapeño data center processors that OpenAI developed together with Broadcom. After buying the hardware, Oracle could lease it to OpenAI. The custom processors could reduce OpenAI's reliance on Nvidia for inference.",
+ "supported": "7659eccd0e3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Information"
+ ],
+ "coverage": [
+  [
+   "The Information",
+   "2026-12-30T06:10:16+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-30T06:23:11+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-17-1848-1/",
+  "ref": "2026-12-17-1848-1",
+  "text": "On 17 Dec: FERC approves gas pipeline for Oracle's OpenAI data center in New Mexico."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "$15.7 billion",
+    "quote": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 33,
+    "s": "$15.7 billion",
+    "quote": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says",
+  "figure": "$15.7 billion",
+  "rows": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "span": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips",
+    "figure": "$15.7 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Information",
+    "url": "https://www.techmeme.com/261230/p4#a261230p4",
+    "span": "Oracle is borrowing $15.7B from Broadcom",
+    "figure": "$15.7 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Oracle",
+   "file": "Oracle logo.svg",
+   "licence": "Public domain",
+   "creator": "Oracle Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+   "retrieved": "2026-12-30"
+  },
+  {
+   "name": "Broadcom",
+   "file": "Broadcom logo (2016-present).svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Broadcom_logo_%282016-present%29.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T07:21:00+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

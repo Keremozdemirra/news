@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T12:48:17+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T13:21:33+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T07:18:59+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "headline": "Hezbollah supporters block roads to Beirut airport again",
-   "claim": "W",
-   "text": "Travelers to Beirut's airport have to cover part of the trip on foot while roads stay blocked.",
-   "why": "Sources say roads are blocked now, not that they stay blocked",
-   "verdict": "line dropped",
-   "at": "2026-12-26T18:48:15+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "headline": "Hezbollah supporters block roads to Beirut airport again",
-   "claim": "H",
-   "text": "Travellers had to haul their luggage on foot as the blockades marked the sharpest clash between Hezbollah and the government in years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-26T18:48:15+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
    "headline": "UK Boxing Day retail footfall falls 11% year on year, MRI Software says",
@@ -3764,6 +3746,24 @@
    "text": "Nigeria's Tinubu orders comprehensive probe of Owerri air crash",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T06:38:23+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261230/p5#a261230p5",
+   "headline": "China says Taiwan betrays its own interests over US AI chip bill",
+   "claim": "H",
+   "text": "Beijing said Wednesday the US curbs would hit Taiwan's chip supply chain, and Trump has warned the bill could invite an invasion.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T07:18:59+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612300089.html",
+   "headline": "Nigeria's Tinubu orders comprehensive probe into Owerri air crash",
+   "claim": "H",
+   "text": "Tinubu ordered top medical care for the sole survivor and mourned the four crew members killed in the Owerri crash.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T07:18:59+00:00"
   }
  ]
 }
