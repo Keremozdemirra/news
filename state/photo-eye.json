@@ -1,17 +1,5 @@
 {
  "cache": {
-  "9f677e8606ec370ff221": {
-   "ok": true,
-   "why": "Smiling man in glasses and grey blazer; file title identifies Albanese, the story's subject.",
-   "file": "Anthony Albanese-CHOGM 2024.jpg",
-   "at": "2026-12-16T01:39:56+00:00"
-  },
-  "0eae06258ca0222d8f81": {
-   "ok": true,
-   "why": "Close-up portrait of Mark Carney, named in the headline, per the file title.",
-   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
-   "at": "2026-12-16T01:40:26+00:00"
-  },
   "8385b0d62c5cee3d1995": {
    "ok": true,
    "why": "Yellow road sign with penguins and the Oracle logo, clearly the company's own branding.",
@@ -8999,6 +8987,18 @@
    "why": "Young jockey in purple silks and cap being interviewed at a racecourse; file title names Billy Loughnane.",
    "file": "Billy Loughnane.jpg",
    "at": "2026-12-30T18:09:31+00:00"
+  },
+  "7a5a96f5eb7b7e10169b": {
+   "ok": true,
+   "why": "An LNG carrier with spherical tanks at a jetty, the very subject of the LNG export story.",
+   "file": "LNG Carrier Fuji Lng.jpg",
+   "at": "2026-12-30T18:43:00+00:00"
+  },
+  "ab062da61d4d831d9ff4": {
+   "ok": true,
+   "why": "Young jockey in purple silks being interviewed on camera at a racecourse; file title names Billy Loughnane.",
+   "file": "Billy Loughnane.jpg",
+   "at": "2026-12-30T18:44:14+00:00"
   }
  },
  "days": {
@@ -9103,7 +9103,7 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 80,
+   "calls": 82,
    "refused": 34,
    "error": 0
   }

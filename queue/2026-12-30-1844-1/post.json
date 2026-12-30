@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-30-1844-1",
+ "batch": "2026-12-30-1844",
+ "n": 1,
+ "created": "2026-12-30T18:44:36+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Billy Loughnane.jpg",
+   "credit": "Photo: Southdevonian, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Southdevonian",
+    "licence": "CC0",
+    "file": "Billy Loughnane.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Billy_Loughnane.jpg",
+    "title": "Billy Loughnane",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Billy Loughnane passes AP McCoy's record of 306 winners in a year\n\nBilly Loughnane · Sport\n\nMcCoy's mark from 2002 had stood for 24 years, and it covers winners in a single code within Great Britain over one calendar year. His 2026 chase of personal milestones is over.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-30-1844-1\n\nSend this on if you follow horse racing or jockey records.\n\n#loughnane #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year"
+ ],
+ "headlines": [
+  "Billy Loughnane passes AP McCoy's record of 306 winners in a year"
+ ],
+ "share_for": "if you follow horse racing or jockey records",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Billy Loughnane.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Billy Loughnane.jpg",
+ "score": 8.513,
+ "figure": "306",
+ "company": "",
+ "ticker": null,
+ "person": "Billy Loughnane",
+ "person_role": "Irish jockey based in Great Britain, flat racing",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Loughnane reached the record on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Loughnane was born in Tipperary. McCoy's mark from 2002 had stood for 24 years, and it covers winners in a single code within Great Britain over one calendar year. His 2026 chase of personal milestones is over.",
+ "supported": "7a3511d5b672",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-30T09:44:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-30T17:43:41+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "306",
+    "quote": "… finally passing Sir AP McCoy's 2002 total of 306 winners.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "24",
+    "quote": "… Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in …",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/racing/news/12040/13628601/billy-loughnane-champion-jockey-breaks-record-for-most-winners-in-a-calendar-year"
+ ],
+ "credit": "Photo: Southdevonian, CC0, via Wikimedia Commons",
+ "credit_file": "Billy Loughnane.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Southdevonian",
+  "licence": "CC0",
+  "file": "Billy Loughnane.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Billy_Loughnane.jpg",
+  "title": "Billy Loughnane",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T18:44:36+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

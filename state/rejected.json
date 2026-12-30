@@ -1,9 +1,4 @@
 {
- "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
-  "at": "2026-12-29T18:26:57+00:00",
-  "n": 3,
-  "why": "repeats recent headline R68"
- },
  "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football": {
   "at": "2026-12-29T19:51:57+00:00",
   "n": 1,
@@ -28,11 +23,6 @@
   "at": "2026-12-29T19:14:48+00:00",
   "n": 2,
   "why": "repeats recent headline R13"
- },
- "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure": {
-  "at": "2026-12-29T18:26:57+00:00",
-  "n": 2,
-  "why": "repeats recent headline R47"
  },
  "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
   "at": "2026-12-30T01:37:39+00:00",
@@ -363,5 +353,20 @@
   "at": "2026-12-30T18:08:40+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor": {
+  "at": "2026-12-30T18:43:02+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html": {
+  "at": "2026-12-30T18:43:02+00:00",
+  "n": 2,
+  "why": "repeats recent headline R72"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live": {
+  "at": "2026-12-30T18:44:18+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

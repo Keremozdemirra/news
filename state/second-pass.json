@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T23:11:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T23:13:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T23:46:29+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T18:42:33+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T18:44:11+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-   "headline": "South Africa apologizes to England fan struck by Markram's thrown bat",
-   "claim": "H",
-   "text": "South Africa apologizes to England fan struck by Markram's thrown bat",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T19:59:17+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
    "headline": "Simrik Air helicopter crashes in eastern Nepal, killing all four aboard",
@@ -3781,6 +3773,15 @@
    "text": "Russia's LNG exports are up 12.5% in 2026 with EU ban days away",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T18:08:21+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+   "headline": "Billy Loughnane passes AP McCoy's record of 306 winners in a year",
+   "claim": "C",
+   "text": "Loughnane passes McCoy's record of 306 winners",
+   "why": "drops 'in a year' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T18:44:11+00:00"
   }
  ]
 }

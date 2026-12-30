@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-30-1843-1",
+ "batch": "2026-12-30-1843",
+ "n": 1,
+ "created": "2026-12-30T18:43:34+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic saw failed hacking attempts around Google AI breach, source says\n\nAnthropic (NASDAQ: ANT) · AI\n\nA source says the attempts did not succeed and came around the same time as the breach at Google.\n\nReported by Mint; CNA.\nFull article and sources: boardread.news/s/2026-12-30-1843-1\n\nSend this on if you use Anthropic or Google AI tools.\n\n#anthropic #google #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
+  "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+ ],
+ "headlines": [
+  "Anthropic saw failed hacking attempts around Google AI breach, source says"
+ ],
+ "cover": "Anthropic saw failed hacking attempts, source says",
+ "share_for": "if you use Anthropic or Google AI tools",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.154,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Anthropic",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic",
+  "Google"
+ ],
+ "dek": "A source says the attempts did not succeed and came around the same time as the breach at Google.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f43fac08e7e4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T18:33:52+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-30T18:35:46+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
+  "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-30"
+  },
+  {
+   "name": "Google",
+   "file": "Google 2026 logo.svg",
+   "licence": "Public domain",
+   "creator": "Google LLC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-30T18:43:34+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
