@@ -1,9 +1,4 @@
 {
- "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing": {
-  "at": "2026-12-29T21:07:14+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html": {
   "at": "2026-12-30T04:55:07+00:00",
   "n": 3,
@@ -18,41 +13,6 @@
   "at": "2026-12-30T19:51:00+00:00",
   "n": 1,
   "why": "repeats recent headline R70"
- },
- "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/": {
-  "at": "2026-12-29T21:05:50+00:00",
-  "n": 2,
-  "why": "same event as story 1"
- },
- "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-29T21:05:50+00:00",
-  "n": 2,
-  "why": "same event as story 1"
- },
- "https://www.bloomberg.com/news/videos/2026-12-29/balance-of-power-12-29-2026-video": {
-  "at": "2026-12-29T21:05:50+00:00",
-  "n": 1,
-  "why": "repeats recent headline R74"
- },
- "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike": {
-  "at": "2026-12-29T21:05:50+00:00",
-  "n": 2,
-  "why": "repeats recent headline R74"
- },
- "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": {
-  "at": "2026-12-29T21:39:22+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html": {
-  "at": "2026-12-29T21:39:22+00:00",
-  "n": 3,
-  "why": "same event as story 5"
- },
- "https://mexiconewsdaily.com/news/queretaro-lawmakers-fireworks-ban-concern-for-animals/": {
-  "at": "2026-12-29T21:39:22+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/": {
   "at": "2026-12-30T06:06:41+00:00",
@@ -383,5 +343,10 @@
   "at": "2026-12-30T21:04:56+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1": {
+  "at": "2026-12-30T21:39:52+00:00",
+  "n": 2,
+  "why": "repeats recent headline R2"
  }
 }

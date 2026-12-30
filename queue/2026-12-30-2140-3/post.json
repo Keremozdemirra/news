@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-30-2140-3",
+ "batch": "2026-12-30-2140",
+ "n": 3,
+ "created": "2026-12-30T21:41:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Smartphone Use.jpg",
+   "credit": "Photo: Océanos y dados, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Océanos y dados",
+    "licence": "CC0",
+    "file": "Smartphone Use.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+    "title": "Smartphone Use",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Greece bans social media for under-15s from January 1\n\nGreece joins a group of countries that have adopted or announced bans on social media. Australia, the UK, Italy, France and Norway are among the countries with such bans already in place or announced.\n\nReported by Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-30-2140-3\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+ ],
+ "headlines": [
+  "Greece bans social media for under-15s from January 1"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Smartphone Use.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Smartphone Use.jpg",
+ "score": 8.333,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Greece joins a group of countries that have adopted or announced bans on social media.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia, the UK, Italy, France and Norway are among the countries with such bans already in place or announced.",
+ "supported": "510a705d6c70",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-30T20:35:04+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+ ],
+ "credit": "Photo: Océanos y dados, CC0, via Wikimedia Commons",
+ "credit_file": "Smartphone Use.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Océanos y dados",
+  "licence": "CC0",
+  "file": "Smartphone Use.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+  "title": "Smartphone Use",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T21:41:51+00:00",
+ "story": ""
+}

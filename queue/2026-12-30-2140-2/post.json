@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-30-2140-2",
+ "batch": "2026-12-30-2140",
+ "n": 2,
+ "created": "2026-12-30T21:41:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg",
+    "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump plans to ban US remittances to Somalia\n\nDonald Trump · Politics\n\nSomalia took in $3.13 billion in remittances in 2025, money that has kept families afloat through decades of conflict.\n\nReported by The New York Times; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-30-2140-2\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+ ],
+ "headlines": [
+  "Trump plans to ban US remittances to Somalia"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+ "score": 9.627,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, US president",
+ "image_query": "Mogadishu",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Somalia took in $3.13 billion in remittances in 2025, money that has kept families afloat through decades of conflict.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3ef7beb3f066",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-30T19:21:54+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-30T21:21:14+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 16,
+    "s": "$3.13 billion",
+    "quote": "Somalia received $3.13 billion in remittances in 2025 …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg",
+  "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T21:41:32+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-30-2143-1",
+ "batch": "2026-12-30-2143",
+ "n": 1,
+ "created": "2026-12-30T21:43:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal lead Fulham 2-1 in the Premier League live updates\n\nPremier League · Sport\n\nArsenal are 2-1 up on Fulham, and Manchester United lead Sunderland 2-0 in the other Premier League game on the live blog. Thomas Frank says Crystal Palace's fighting spirit will matter to their hopes of avoiding relegation.\n\nReported by The Guardian; ESPN.\nFull article and sources: boardread.news/s/2026-12-30-2143-1\n\nSend this on if you follow the Premier League table.\n\n#premierleague #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+  "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+ ],
+ "headlines": [
+  "Arsenal lead Fulham 2-1 in the Premier League live updates"
+ ],
+ "share_for": "if you follow the Premier League table",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.664,
+ "figure": "",
+ "company": "Premier League",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Arsenal are 2-1 up on Fulham, and Manchester United lead Sunderland 2-0 in the other Premier League game on the live blog.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thomas Frank says Crystal Palace's fighting spirit will matter to their hopes of avoiding relegation.",
+ "supported": "829f3a3affaf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-30T18:47:39+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-30T21:20:39+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+  "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "held": [
+  "not a news format: 'live updates'"
+ ]
+}

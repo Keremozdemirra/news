@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T01:51:53+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T01:52:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T02:26:52+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T21:38:53+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T21:42:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/nfl/live-blog/12040/13627907/nfl-2026-results-new-york-jets-shock-new-england-patriots-in-34-0-blowout-as-pittsburgh-steelers-lose-to-carolina-panthers",
-   "headline": "Jets beat Patriots 34-0",
-   "claim": "H",
-   "text": "Jets beat Patriots 34-0",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T23:47:27+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766",
-   "headline": "Mistral AI says a November security incident hit some sandboxes",
-   "claim": "C",
-   "text": "Mistral AI says November incident hit sandboxes",
-   "why": "drops 'some', implying all sandboxes were hit",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T00:22:06+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-   "headline": "Bank of Japan summarizes opinions from its December policy meeting",
-   "claim": "H",
-   "text": "Bank of Japan summarizes opinions from its December policy meeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T00:22:06+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
-   "headline": "Beau Greaves beats Jack Drayton 4-2, first woman in PDC World last 16",
-   "claim": "H",
-   "text": "Greaves finished the match on double four at Alexandra Palace, her third win of the event, which is a first for a woman.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T00:24:46+00:00"
-  },
-  {
-   "url": "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/",
-   "headline": "Arsenal draw with Crystal Palace, lead at top cut to four points",
-   "claim": "H",
-   "text": "Arsenal's lead shrank to four points when Axel Disasi headed in a free-kick, answering Kai Havertz's disputed opener.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T00:24:46+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-   "headline": "Vance and Bessent send Iran letter proposing direct talks",
-   "claim": "S2",
-   "text": "It says direct talks are needed to head off escalation.",
-   "why": "Source says talks proposed to avoid escalation, not needed.",
-   "verdict": "line dropped",
-   "at": "2026-12-28T00:46:33+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
    "headline": "Bank of Japan summary lists opinions from December 17 and 18 policy meeting",
@@ -3778,6 +3726,58 @@
    "text": "Trump proposes ban on remittances to Somalia, which got $3.13 billion in 2025",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T21:04:20+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+   "headline": "Trump reportedly warns lawmakers a Chinese attack on Taiwan is inevitable",
+   "claim": "C",
+   "text": "Trump reportedly warns Taiwan attack is inevitable",
+   "why": "drops 'Chinese' actor; 'Taiwan attack' reads as Taiwan attacking",
+   "verdict": "cover dropped",
+   "at": "2026-12-30T21:38:53+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+   "headline": "Trump plans to ban US remittances to Somalia",
+   "claim": "H",
+   "text": "Somalia took in $3.13 billion in remittances in 2025, money that has kept families afloat through decades of conflict.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T21:38:53+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+   "headline": "Domyn heads Italy's bid for an EU AI gigafactory",
+   "claim": "H",
+   "text": "Domyn heads Italy's bid for an EU AI gigafactory",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:38:53+00:00"
+  },
+  {
+   "url": "https://fortune.com/article/sp-500-death-cross-liberation-day-buying-opportunity-lpl/",
+   "headline": "S&P 500 forms first death cross since Trump's Liberation Day tariffs",
+   "claim": "H",
+   "text": "S&P 500 forms first death cross since Trump's Liberation Day tariffs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T21:38:53+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+   "headline": "Arsenal lead Fulham 2-1 in the Premier League live updates",
+   "claim": "S2",
+   "text": "Adam Wharton is among the senior players whose form has picked up over recent weeks, which pleases Frank.",
+   "why": "source says 'big players', not 'senior players'",
+   "verdict": "line dropped",
+   "at": "2026-12-30T21:42:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+   "headline": "Arsenal lead Fulham 2-1 in the Premier League live updates",
+   "claim": "H",
+   "text": "Arsenal are 2-1 up on Fulham, and Manchester United lead Sunderland 2-0 in the other Premier League game on the live blog.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-30T21:42:41+00:00"
   }
  ]
 }
