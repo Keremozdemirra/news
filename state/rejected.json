@@ -1,9 +1,4 @@
 {
- "https://www.batimes.com.ar/news/economy/winners-and-losers-of-mileis-economic-model-in-2026.phtml": {
-  "at": "2026-12-29T17:43:14+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": {
   "at": "2026-12-29T18:26:57+00:00",
   "n": 3,
@@ -28,21 +23,6 @@
   "at": "2026-12-29T22:59:49+00:00",
   "n": 2,
   "why": "repeats recent headline R21"
- },
- "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html": {
-  "at": "2026-12-29T17:43:14+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news": {
-  "at": "2026-12-29T17:43:58+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
- "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/": {
-  "at": "2026-12-29T18:02:16+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
   "at": "2026-12-29T19:14:48+00:00",
@@ -368,5 +348,20 @@
   "at": "2026-12-30T17:34:16+00:00",
   "n": 1,
   "why": "x_post: points back 'They', not relevant to the audience"
+ },
+ "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video": {
+  "at": "2026-12-30T18:08:40+00:00",
+  "n": 3,
+  "why": "repeats recent headline R20"
+ },
+ "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html": {
+  "at": "2026-12-30T18:08:40+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://allafrica.com/stories/202612300332.html": {
+  "at": "2026-12-30T18:08:40+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

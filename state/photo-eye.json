@@ -1,23 +1,5 @@
 {
  "cache": {
-  "26c512fb889d68437c7a": {
-   "ok": true,
-   "why": "US Capitol dome, the building housing the House named in the story",
-   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
-   "at": "2026-12-16T01:05:51+00:00"
-  },
-  "63138505330526b935f9": {
-   "ok": true,
-   "why": "G20 South Africa 2025 Leaders' Summit family photo with banner, the very event in the story.",
-   "file": "G20 South Africa leaders photo 000186343.jpg",
-   "at": "2026-12-16T01:06:23+00:00"
-  },
-  "53ef596fc3e5af852437": {
-   "ok": true,
-   "why": "Smiling man in black cap and jersey; file title identifies Deion Sanders, the story's named subject.",
-   "file": "Deion Sanders (17952279314) (cropped).jpg",
-   "at": "2026-12-16T01:07:42+00:00"
-  },
   "9f677e8606ec370ff221": {
    "ok": true,
    "why": "Smiling man in glasses and grey blazer; file title identifies Albanese, the story's subject.",
@@ -8999,6 +8981,24 @@
    "why": "Paris square with café terraces and cobblestones; Assembly building only a partial strip at right, hard to recognise.",
    "file": "Place du Palais-Bourbon, Paris 7e.jpg",
    "at": "2026-12-30T17:34:14+00:00"
+  },
+  "956441fa5808cc60896c": {
+   "ok": true,
+   "why": "Portrait of a smiling man in suit and red tie, file title names Díaz-Canel, the story's subject.",
+   "file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+   "at": "2026-12-30T18:08:25+00:00"
+  },
+  "e2c243e935ef21db692b": {
+   "ok": false,
+   "why": "Tanker at sea in the North Sea with wind turbines; not Middle East, and wind farm distracts.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2026-12-30T18:08:36+00:00"
+  },
+  "eac291fcf8d31866171a": {
+   "ok": true,
+   "why": "Young jockey in purple silks and cap being interviewed at a racecourse; file title names Billy Loughnane.",
+   "file": "Billy Loughnane.jpg",
+   "at": "2026-12-30T18:09:31+00:00"
   }
  },
  "days": {
@@ -9103,8 +9103,8 @@
    "error": 1
   },
   "2026-12-30": {
-   "calls": 77,
-   "refused": 33,
+   "calls": 80,
+   "refused": 34,
    "error": 0
   }
  }

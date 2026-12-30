@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-27T22:38:49+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-27T22:40:30+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-27T23:11:41+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T18:08:21+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-30T18:09:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-   "headline": "US lawmakers warn against military action in Cuba",
-   "claim": "H",
-   "text": "US lawmakers warn against military action in Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T18:47:35+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-   "headline": "US lawmakers warn against military action on Cuba",
-   "claim": "H",
-   "text": "US lawmakers warn against military action on Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-27T19:22:46+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
    "headline": "South Africa apologizes to England fan struck by Markram's thrown bat",
@@ -3780,6 +3764,23 @@
    "why": "adds three-and-a-half-year contract length not in headline",
    "verdict": "cover dropped",
    "at": "2026-12-30T17:35:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+   "headline": "Covert Middle East oil transfers expand",
+   "claim": "S1",
+   "text": "Iranian strikes on tankers this month rank among the heaviest so far, yet the transfer operation has grown anyway.",
+   "why": "source says 'some of the heaviest', not 'among the heaviest so far'",
+   "verdict": "line dropped",
+   "at": "2026-12-30T18:08:21+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
+   "headline": "Russia's LNG exports are up 12.5% in 2026 with EU ban days away",
+   "claim": "H",
+   "text": "Russia's LNG exports are up 12.5% in 2026 with EU ban days away",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-30T18:08:21+00:00"
   }
  ]
 }

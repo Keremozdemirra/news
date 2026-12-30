@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-30-1808-1",
+ "batch": "2026-12-30-1808",
+ "n": 1,
+ "created": "2026-12-30T18:09:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Díaz-Canel says Cuba will not kneel to the US after Havana strike\n\nMiguel Díaz-Canel · World\n\nThe US military hit a shipyard in Havana two days before the Cuban president spoke. The FT reads his remarks as a defiant sign that Cuba's communist government will not give in to demands from Washington.\n\nEarlier on BoardRead: On 28 Dec: Cuba cuts diplomatic ties with the US after airstrike on Havana.\n\nReported by Financial Times; BBC.\nFull article and sources: boardread.news/s/2026-12-30-1808-1\n\nSend this on if you trade with Cuba or follow US policy.\n\n#diazcanel #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Díaz-Canel says Cuba will not kneel to the US after Havana strike"
+ ],
+ "cover": "Díaz-Canel says Cuba will not kneel to US",
+ "share_for": "if you trade with Cuba or follow US policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+ "score": 9.116,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Miguel Díaz-Canel",
+ "person_role": "Cuban president, Communist Party leader",
+ "image_query": "Havana harbor",
+ "orgs": [
+  "US military"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The US military hit a shipyard in Havana two days before the Cuban president spoke.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The FT reads his remarks as a defiant sign that Cuba's communist government will not give in to demands from Washington.",
+ "supported": "57b9f7c95d9a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-30T16:12:12+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-30T17:46:45+00:00"
+  ]
+ ],
+ "consequence": "Washington faces a Cuban government that publicly rejects its demands.",
+ "so_what_pass": "yes",
+ "weight": 7,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-28-1504-1/",
+  "ref": "2026-12-28-1504-1",
+  "text": "On 28 Dec: Cuba cuts diplomatic ties with the US after airstrike on Havana."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+  "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Palácio do Planalto, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Palácio do Planalto",
+  "licence": "CC BY 2.0",
+  "file": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526820_%28cropped%29.jpg",
+  "title": "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-30T18:09:06+00:00",
+ "story": ""
+}
