@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-31-1127-1",
+ "batch": "2026-12-31-1127",
+ "n": 1,
+ "created": "2026-12-31T11:27:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic says security is its top priority next year\n\nAnthropic (NASDAQ: ANT), Dario Amodei · AI\n\nAmodei is putting security first in the new year, moving top developers into it and backing tying lab compute to security milestones. Google did not keep hackers out this week, while Anthropic did, and Amodei adds that luck can matter greatly.\n\nReported by The Decoder.\nFull article and sources: boardread.news/s/2026-12-31-1127-1\n\nSend this on if you build or buy AI models.\n\n#anthropic #darioamodei #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+ ],
+ "links": [
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "https://www.techmeme.com/261230/p36#a261230p36"
+ ],
+ "headlines": [
+  "Anthropic says security is its top priority next year"
+ ],
+ "share_for": "if you build or buy AI models",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.132,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "Dario Amodei",
+ "person_role": "American AI executive, Anthropic CEO",
+ "image_query": "server room",
+ "orgs": [
+  "Anthropic",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Amodei is putting security first in the new year, moving top developers into it and backing tying lab compute to security milestones.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Google did not keep hackers out this week, while Anthropic did, and Amodei adds that luck can matter greatly.",
+ "supported": "e91596379d1a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder"
+ ],
+ "coverage": [
+  [
+   "@darioamodei",
+   "2026-12-31T02:35:01+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-31T11:07:55+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-31"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-31T11:27:56+00:00",
+ "story": ""
+}

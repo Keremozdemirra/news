@@ -14,11 +14,6 @@
   "n": 6,
   "why": "repeats recent headline R56"
  },
- "https://www.koreaherald.com/article/10984177": {
-  "at": "2026-12-30T11:24:18+00:00",
-  "n": 1,
-  "why": "repeats recent headline R15"
- },
  "https://www.koreaherald.com/article/10984366": {
   "at": "2026-12-30T12:51:29+00:00",
   "n": 1,
@@ -27,21 +22,6 @@
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
   "at": "2026-12-31T06:03:47+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media": {
-  "at": "2026-12-30T10:48:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R17"
- },
- "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees": {
-  "at": "2026-12-30T10:49:10+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5": {
-  "at": "2026-12-30T11:24:18+00:00",
-  "n": 1,
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss": {
@@ -292,6 +272,11 @@
  "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf": {
   "at": "2026-12-31T10:09:08+00:00",
   "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html": {
+  "at": "2026-12-31T11:27:31+00:00",
+  "n": 2,
   "why": "not relevant to the audience"
  }
 }

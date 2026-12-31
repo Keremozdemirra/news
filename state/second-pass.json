@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T11:33:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T12:08:05+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,44 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T11:25:01+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
-   "headline": "South Africa are 92-2",
-   "claim": "C",
-   "text": "South Africa are 92-2 after 25 overs against England",
-   "why": "adds 'after 25 overs against England', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T11:33:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
-   "headline": "Lawmakers swiftly criticize US strike on Cuba",
-   "claim": "H",
-   "text": "Lawmakers swiftly criticize US strike on Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T12:08:05+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/lifestyle/arts/article/3379510/hamilton-tour-dates-cancelled-hong-kong-and-mainland-china",
-   "headline": "Hamilton cancels China and Hong Kong tour dates after approvals fall through",
-   "claim": "C",
-   "text": "Hamilton cancels China and Hong Kong tour dates",
-   "why": "drops 'after approvals fall through' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T12:44:04+00:00"
-  },
-  {
-   "url": "https://businessday.ng/politics/article/csos-sue-inec-over-proposed-eec8a-form-warn-of-threat-to-2027-election-credibility/",
-   "headline": "Civil society groups sue Nigeria's electoral commission over EEC8A form",
-   "claim": "C",
-   "text": "Groups sue Nigeria's electoral body over EEC8A form",
-   "why": "drops 'civil society' qualifier; 'Groups' is broader",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T12:44:04+00:00"
-  },
   {
    "url": "https://businessday.ng/politics/article/csos-sue-inec-over-proposed-eec8a-form-warn-of-threat-to-2027-election-credibility/",
    "headline": "Civil society groups sue Nigeria's electoral commission over EEC8A form",
@@ -3781,6 +3746,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T10:09:52+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985376",
+   "headline": "South Korea weighs national cybersecurity agency under Prime Minister's Office",
+   "claim": "C",
+   "text": "South Korea weighs national cybersecurity agency",
+   "why": "drops 'under Prime Minister's Office' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T11:25:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+   "headline": "Emerging-market stocks head for a fourth straight annual gain",
+   "claim": "C",
+   "text": "Emerging-market stocks head for fourth annual gain",
+   "why": "drops 'straight' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T11:25:01+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "headline": "Anthropic says security is its top priority next year",
+   "claim": "H",
+   "text": "Amodei is putting security first in the new year, moving top developers into it and backing tying lab compute to security milestones.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T11:25:01+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985376",
+   "headline": "South Korea weighs national cybersecurity agency under Prime Minister's Office",
+   "claim": "H",
+   "text": "South Korea weighs national cybersecurity agency under Prime Minister's Office",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T11:25:01+00:00"
   }
  ]
 }
