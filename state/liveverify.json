@@ -1,69 +1,5 @@
 {
  "checked": {
-  "2026-12-27-1737-1|threads|18085518572753862": {
-   "post": "2026-12-27-1737-1",
-   "platform": "threads",
-   "at": "2026-12-27T18:35:53+00:00",
-   "sent": "2026-12-27T18:22:14+00:00",
-   "findings": [
-    {
-     "code": "dead_space",
-     "detail": "an empty band 22% of the height",
-     "severity": "note",
-     "asset": "threads image 1"
-    }
-   ],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "640x800",
-     "bytes": 57242,
-     "signals": {
-      "white": 0.0,
-      "bottom": 1.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-27-1737-1|facebook|4662150987377348": {
-   "post": "2026-12-27-1737-1",
-   "platform": "facebook",
-   "at": "2026-12-27T20:05:42+00:00",
-   "sent": "2026-12-27T18:22:20+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "facebook GET post: HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (full_picture)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYgC"
-  },
-  "2026-12-27-1737-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5oalzvubt2v": {
-   "post": "2026-12-27-1737-1",
-   "platform": "bluesky",
-   "at": "2026-12-27T18:35:53+00:00",
-   "sent": "2026-12-27T18:22:33+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "bluesky video thumbnail",
-     "size": "1080x1350",
-     "bytes": 121273,
-     "signals": {
-      "white": 0.0,
-      "bottom": 1.7,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-27-top5|instagram|18125539948760853": {
    "post": "2026-12-27-top5",
    "platform": "instagram",
@@ -1969,12 +1905,12 @@
   "2026-12-31-data|og|2026-12-31-data": {
    "post": "2026-12-31-data",
    "platform": "og",
-   "at": "2026-12-31T18:05:59+00:00",
+   "at": "2026-12-31T18:35:48+00:00",
    "sent": "2026-12-31T16:51:11+00:00",
    "findings": [],
    "assets": [],
-   "status": "retry",
-   "tries": 3,
+   "status": "unverified",
+   "tries": 4,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-31-0527-5|facebook|1508957942295455_122118424719564316": {
@@ -2005,15 +1941,6 @@
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-31T09:05:51+00:00",
-   "looked": 3,
-   "ok": 2,
-   "flaw": 0,
-   "unreadable": 1,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-31T09:35:42+00:00",
    "looked": 1,
@@ -2184,8 +2111,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-31T18:35:48+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-31T18:05:59+00:00"
+ "last_run": "2026-12-31T18:35:48+00:00"
 }
