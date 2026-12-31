@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T07:44:07+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T07:54:51+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,18 +1193,15 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T04:12:52+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
-   "headline": "Microsoft's Nadella says AI may not leave humanity better off",
-   "claim": "H",
-   "text": "In a Sunday X post, Nadella questioned whether AI will leave people better off and compared the boom to the Renaissance.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T07:54:51+00:00"
-  },
   {
    "url": "https://businessday.ng/companies/article/ten-ngx-companies-face-shareholding-shake-up-over-free-float-rules/",
    "headline": "Regulators press ten NGX companies to raise free float",
@@ -3773,6 +3764,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
+   "headline": "Xi tells Putin China will keep close exchanges with Russia in 2027",
+   "claim": "H",
+   "text": "Xi tells Putin China will keep close exchanges with Russia in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T04:12:52+00:00"
   }
  ]
 }
