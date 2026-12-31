@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T15:38:24+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T16:13:18+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T16:15:00+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T17:22:30+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T17:24:43+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-   "headline": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
-   "claim": "H",
-   "text": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T17:27:41+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
-   "headline": "Sources say TIM drops board review of Italy's AI gigafactory bid",
-   "claim": "C",
-   "text": "Sources say TIM drops Italy's AI gigafactory bid review",
-   "why": "Drops 'board'; reads as if the bid itself was dropped",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10982145",
-   "headline": "South Korea expects limited impact on its firms from US Cuba strike",
-   "claim": "C",
-   "text": "South Korea expects limited impact from US Cuba strike",
-   "why": "Drops 'on its firms'; broadens to any impact",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
    "headline": "Lawmakers rebuke Trump for Cuba strike without authorization",
@@ -3785,6 +3759,30 @@
    "text": "France's Interior Ministry suspends ID agency website after cyberattack",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T16:12:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
+   "headline": "Crude rises, yields surge, stocks fall before 2026's final trading day",
+   "claim": "H",
+   "text": "Crude rises, yields surge, stocks fall before 2026's final trading day",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T17:22:30+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Arsenal's Max Dowman signs first professional contract to 2029",
+   "claim": "H",
+   "text": "Arsenal's Max Dowman signs first professional contract to 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T17:24:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+   "headline": "Kobbie Mainoo says Pochettino's methods have clicked at Manchester United",
+   "claim": "H",
+   "text": "Kobbie Mainoo says Pochettino's methods have clicked at Manchester United",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T17:24:43+00:00"
   }
  ]
 }

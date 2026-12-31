@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T16:57:09+00:00",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-   "urls": [
-    "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-29T17:58:43+00:00",
    "url": "https://www.theglobeandmail.com/business/article-nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
    "urls": [
@@ -120,17 +112,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
     "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Snap filed an 8-K on Dec 30, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001564408: form 8-K filed 2026-12-30 items 1.01,7.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001564408.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-30T18:06:41+00:00",
