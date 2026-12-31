@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-30-1808-1: already on the channel: Britain: We Can't Support Trump's Cuba Strike",
+ "build_error": "2026-12-31-0041-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1413,7 +1413,8 @@
    "2026-12-31-0714-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-30-1951-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-30-2325-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-1808-1": "already on the channel: Britain: We Can't Support Trump's Cuba Strike"
+   "2026-12-30-1808-1": "already on the channel: Britain: We Can't Support Trump's Cuba Strike",
+   "2026-12-31-0041-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
