@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-31-1044-1",
+ "batch": "2026-12-31-1044",
+ "n": 1,
+ "created": "2026-12-31T10:44:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Avalanche hits Indian Kashmir village, many feared dead\n\nThe toll is yet to be confirmed, but Kashmir Chief Minister Omar Abdullah says all indications are that it will pass 60. The BBC put the toll at 28 dead with more than 60 missing.\n\nReported by BBC; Al Jazeera; The Straits Times; CNA and 2 more.\nFull article and sources: boardread.news/s/2026-12-31-1044-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431",
+  "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+  "https://www.straitstimes.com/asia/south-asia/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says",
+  "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+ ],
+ "headlines": [
+  "Avalanche hits Indian Kashmir village, many feared dead"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.593,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Himalayan avalanche",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The toll is yet to be confirmed, but Kashmir Chief Minister Omar Abdullah says all indications are that it will pass 60.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The avalanche struck Gund Gul Sheikh early on Thursday, in a village that heavy snowfall had isolated for a week. A senior official said many houses there are likely buried. The BBC put the toll at 28 dead with more than 60 missing. Thousands of people are stranded in the region, and the heaviest snowfall in decades is slowing rescue work. At least 25 people had already died in weather-related incidents there.",
+ "supported": "ef50d64f1d09",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA",
+  "The Guardian",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-31T07:46:48+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-31T08:26:47+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-31T08:42:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-31T09:08:50+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-31T10:23:12+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-31T10:33:42+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 117,
+    "s": "60",
+    "quote": "More than 60 people are feared dead after an avalanche buried a …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 351,
+    "s": "25",
+    "quote": "… the Himalayan ⁠region where ​at least 25 people have already died in …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431",
+  "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+  "https://www.straitstimes.com/asia/south-asia/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T10:44:40+00:00",
+ "story": ""
+}
