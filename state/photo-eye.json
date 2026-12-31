@@ -1,29 +1,5 @@
 {
  "cache": {
-  "9de6815c776389acf2fd": {
-   "ok": false,
-   "why": "Grass labyrinth with a snail sculpture; nothing connects it to EA, Savvy, or PIF.",
-   "file": "2010-365-217 Labyrinth Here? (4864861493).jpg",
-   "at": "2026-12-16T13:37:33+00:00"
-  },
-  "0c9cd5f64ad1622cd97e": {
-   "ok": true,
-   "why": "Golfer mid-swing at the Players Championship, file title names Rory McIlroy, the story's subject.",
-   "file": "Players Championship - 2014 - Rory McIlroy (14165373965) (cropped).jpg",
-   "at": "2026-12-16T14:05:58+00:00"
-  },
-  "b750c32455ce2cef4270": {
-   "ok": true,
-   "why": "U.S. Capitol building, the House's own institution, clear daytime front view",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-16T14:40:10+00:00"
-  },
-  "569890e2c69b25b7e62b": {
-   "ok": true,
-   "why": "The U.S. Capitol dome, the House's own building, under a blue sky.",
-   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-   "at": "2026-12-16T14:40:15+00:00"
-  },
   "cbf5c86cee86915a8ec3": {
    "ok": true,
    "why": "East front of the U.S. Capitol, the House's own building, clear daytime shot.",
@@ -8999,6 +8975,30 @@
    "why": "Black 'Diplomatic Intelligence Service' passport booklet, unrelated to French Interior Ministry's ID agency; wrong organisation.",
    "file": "Dis passport.jpg",
    "at": "2026-12-31T16:47:32+00:00"
+  },
+  "bb04c087d4e5f649c73c": {
+   "ok": false,
+   "why": "Park lawn and trees with a small, distant Sky Tower; no fireworks or event, generic scene.",
+   "file": "Sky Tower, Auckland, Novi Zeland.jpg",
+   "at": "2026-12-31T17:58:16+00:00"
+  },
+  "cb59db8a950800069ea5": {
+   "ok": true,
+   "why": "Auckland's Sky Tower seen from its base; Auckland is named in the headline's New Year fireworks story.",
+   "file": "Sky Tower from the base, Auckland, New Zealand.jpg",
+   "at": "2026-12-31T17:58:22+00:00"
+  },
+  "3e588802795415626beb": {
+   "ok": true,
+   "why": "Old Trafford stadium interior with pitch and stands, sign reading Old Trafford Manchester, Man Utd's ground",
+   "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+   "at": "2026-12-31T17:59:57+00:00"
+  },
+  "79354af5cd1fae11c7e3": {
+   "ok": true,
+   "why": "Old Trafford stadium stands and pitch, Manchester United's ground, matching the story's named place.",
+   "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+   "at": "2026-12-31T18:00:44+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 54,
-   "refused": 33,
+   "calls": 58,
+   "refused": 34,
    "error": 0
   }
  }

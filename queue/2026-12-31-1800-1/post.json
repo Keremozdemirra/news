@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-31-1800-1",
+ "batch": "2026-12-31-1800",
+ "n": 1,
+ "created": "2026-12-31T18:00:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%282%29_%287677835548%29.jpg",
+    "title": "2012 Olympic Football - Old Trafford (2) (7677835548)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mainoo says Pochettino's methods took 10 games to work at Man Utd\n\nManchester United, Kobbie Mainoo · Sport\n\nKobbie Mainoo, a Manchester United player, says the methods of head coach Mauricio Pochettino finally work, after a spell of 10 games. Pochettino's revival has lifted off, The Telegraph says, and 2027 already looks better than 2026 for United.\n\nReported by BBC Sport; The Telegraph; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-31-1800-1\n\nSend this on if you follow Manchester United.\n\n#manchesterunited #mainoo #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+  "https://www.telegraph.co.uk/football/2026/12/30/man-utd-vs-sunderland-live-score-latest-premier-league/"
+ ],
+ "headlines": [
+  "Mainoo says Pochettino's methods took 10 games to work at Man Utd"
+ ],
+ "cover": "Mainoo says Pochettino's methods took 10 games to work",
+ "share_for": "if you follow Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+ "score": 8.158,
+ "figure": "10",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Kobbie Mainoo",
+ "person_role": "English footballer, Manchester United midfielder",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "Two wins and two clean sheets since have lifted the team up the standings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kobbie Mainoo, a Manchester United player, says the methods of head coach Mauricio Pochettino finally work, after a spell of 10 games. Pochettino's revival has lifted off, The Telegraph says, and 2027 already looks better than 2026 for United.",
+ "supported": "8d2ae1c897ab",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Telegraph",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-30T23:56:18+00:00"
+  ],
+  [
+   "The Telegraph",
+   "2026-12-31T07:58:09+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-31T12:00:00+00:00"
+  ]
+ ],
+ "weight": 1,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+  "https://www.telegraph.co.uk/football/2026/12/30/man-utd-vs-sunderland-live-score-latest-premier-league/"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%282%29_%287677835548%29.jpg",
+  "title": "2012 Olympic Football - Old Trafford (2) (7677835548)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T18:00:16+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

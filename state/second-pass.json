@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T16:15:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T16:47:50+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T16:48:30+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T17:57:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T17:59:42+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "headline": "Lawmakers rebuke Trump for Cuba strike without authorization",
-   "claim": "H",
-   "text": "Lawmakers rebuke Trump for Cuba strike without authorization",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
    "headline": "Court papers show push to lower AI safety standards",
@@ -3783,6 +3775,15 @@
    "text": "Kobbie Mainoo says Pochettino's methods have clicked at Manchester United",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T17:24:43+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+   "headline": "Auckland and Sydney welcome 2027 with fireworks under heightened security",
+   "claim": "C",
+   "text": "Auckland and Sydney welcome 2027 with fireworks",
+   "why": "drops 'under heightened security' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T17:57:01+00:00"
   }
  ]
 }

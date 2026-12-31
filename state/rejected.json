@@ -9,45 +9,10 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T17:35:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
   "at": "2026-12-30T23:25:29+00:00",
   "n": 4,
   "why": "repeats recent headline R20"
- },
- "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video": {
-  "at": "2026-12-30T17:00:41+00:00",
-  "n": 1,
-  "why": "repeats recent headline R40"
- },
- "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/": {
-  "at": "2026-12-30T17:02:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/": {
-  "at": "2026-12-30T17:02:09+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/college-football/news/dylan-raiola-transfer-portal-oregon-qb-with-dante/": {
-  "at": "2026-12-30T17:02:09+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement": {
-  "at": "2026-12-30T17:34:16+00:00",
-  "n": 1,
-  "why": "repeats recent headline R9"
- },
- "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court": {
-  "at": "2026-12-30T17:34:16+00:00",
-  "n": 1,
-  "why": "x_post: points back 'They', not relevant to the audience"
  },
  "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video": {
   "at": "2026-12-30T18:08:40+00:00",
@@ -253,5 +218,10 @@
   "at": "2026-12-31T16:47:37+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video": {
+  "at": "2026-12-31T17:58:31+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }
