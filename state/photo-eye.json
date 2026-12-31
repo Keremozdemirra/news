@@ -1,29 +1,5 @@
 {
  "cache": {
-  "b02c6a32d50ab980694f": {
-   "ok": true,
-   "why": "Google's own office building with visible Google logo, matching the story about the company.",
-   "file": "Google Head Office Kondapur Hyderabad.jpg",
-   "at": "2026-12-16T19:11:53+00:00"
-  },
-  "d9461f28c6e67680397e": {
-   "ok": true,
-   "why": "Google's own building entrance with logo sign reading 'Google Docks', company premises.",
-   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
-   "at": "2026-12-16T19:11:58+00:00"
-  },
-  "9d7e85bb1af228862ca7": {
-   "ok": true,
-   "why": "Google's own office building at night with illuminated Google sign, clearly visible",
-   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
-   "at": "2026-12-16T19:12:02+00:00"
-  },
-  "dd53195c7b5957a5a4e8": {
-   "ok": true,
-   "why": "Modern glass-and-metal Googleplex campus building, per file title; the company's own building.",
-   "file": "Googleplex (4104387867).jpg",
-   "at": "2026-12-16T19:12:09+00:00"
-  },
   "164627b3c5cb973df0fe": {
    "ok": true,
    "why": "The Federal Trade Commission's own headquarters building, per the file title, in daylight.",
@@ -8999,6 +8975,30 @@
    "why": "Generic server racks in a DHL Netherlands server room; not Virginia, a stand-in image.",
    "file": "DHL Netherlands local site computer room server racks - IMG 3297.jpg",
    "at": "2026-12-31T22:21:44+00:00"
+  },
+  "9cf3c1f941f24339c815": {
+   "ok": true,
+   "why": "Official 2026 portrait of President Trump, the story's named subject, leaning on a desk before flags.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-31T22:29:06+00:00"
+  },
+  "4ff3b2261ea18a13cbe0": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump per file title, in suit, blue tie and flag pin; he is the story's subject.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-31T22:29:12+00:00"
+  },
+  "31d7f1ff1829c92d0b55": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue striped tie; file title names Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-31T22:29:18+00:00"
+  },
+  "8ddcb3fea5e7feeebd9f": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue tie in Oval Office; file title names Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-31T22:29:24+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 88,
+   "calls": 92,
    "refused": 48,
    "error": 0
   }

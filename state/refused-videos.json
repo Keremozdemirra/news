@@ -10,5 +10,9 @@
  "2026-12-31-2150-3": {
   "at": "2026-12-31T22:10:12+00:00",
   "why": "old_design: The headline sits in a solid white box with black type over the photo, not white type on a soft black fade, which is a rejected boxed-plate look.; other: \"boardread.\" sits at the bottom le"
+ },
+ "2026-12-31-2222-1": {
+  "at": "2026-12-31T22:32:50+00:00",
+  "why": "old_design: The headline sits in a solid white rectangle with black bold text over the photo, which is not the approved white-type-on-dark-fade look.; text_on_face: The white headline box starts below"
  }
 }

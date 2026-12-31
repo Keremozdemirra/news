@@ -254,14 +254,14 @@
    "dry": 0
   },
   "2026-12-31": {
-   "calls": 6,
+   "calls": 7,
    "pass": 1,
-   "fail": 5,
+   "fail": 6,
    "error": 0,
    "cached": 7,
    "deterministic": 0,
-   "cost_usd": 0.1664,
-   "seconds": 49.3,
+   "cost_usd": 0.1974,
+   "seconds": 57.2,
    "dry": 0
   }
  },
@@ -4728,6 +4728,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0323,
    "seconds": 9.8
+  },
+  "f311d020f5f77231a22d3637": {
+   "key": "f311d020f5f77231a22d3637",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "video frame6",
+     "detail": "The headline sits in a solid white rectangle with black bold text over the photo, which is not the approved white-type-on-dark-fade look."
+    },
+    {
+     "code": "text_on_face",
+     "frame": "video frame6",
+     "detail": "The white headline box starts below the eyes and nose and covers the lower face (mouth and chin area) of the zoomed portrait."
+    }
+   ],
+   "at": "2026-12-31T22:32:41+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.031,
+   "seconds": 7.9
   }
  }
 }
