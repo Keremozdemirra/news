@@ -1,17 +1,5 @@
 {
  "cache": {
-  "60843bb827b031d889c2": {
-   "ok": false,
-   "why": "Generic drive-in theater screens at sunset; not Disney, Marvel, or the film's Infinity Vision screening.",
-   "file": "(Drive-in Movie Theater Screens at Sunset) - DPLA - 43f5988384039db1d96b432b52a39e71.jpg",
-   "at": "2026-12-16T12:55:46+00:00"
-  },
-  "16c209a7e06450259cc1": {
-   "ok": true,
-   "why": "General Motors Canada headquarters building with GM sign and logo, the company named in the story.",
-   "file": "GeneralMotorsCanada3.jpg",
-   "at": "2026-12-16T13:37:13+00:00"
-  },
   "9de6815c776389acf2fd": {
    "ok": false,
    "why": "Grass labyrinth with a snail sculpture; nothing connects it to EA, Savvy, or PIF.",
@@ -8999,6 +8987,18 @@
    "why": "Unmarked tower in Seoul government complex; reads as generic office block, not clearly the named offices.",
    "file": "Government Complex Seoul Main Building.jpg",
    "at": "2026-12-31T13:44:41+00:00"
+  },
+  "b673f0fd694cc774636f": {
+   "ok": false,
+   "why": "Four passports from Spain, France, Israel and the US; mixed countries, not France's ID agency.",
+   "file": "Four Different Passports.jpg",
+   "at": "2026-12-31T16:47:26+00:00"
+  },
+  "38a6fdd154561da63261": {
+   "ok": false,
+   "why": "Black 'Diplomatic Intelligence Service' passport booklet, unrelated to French Interior Ministry's ID agency; wrong organisation.",
+   "file": "Dis passport.jpg",
+   "at": "2026-12-31T16:47:32+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 52,
-   "refused": 31,
+   "calls": 54,
+   "refused": 33,
    "error": 0
   }
  }

@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R70"
  },
- "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html": {
-  "at": "2026-12-30T15:11:20+00:00",
-  "n": 6,
-  "why": "repeats recent headline R56"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
   "at": "2026-12-31T06:03:47+00:00",
   "n": 2,
@@ -18,26 +13,6 @@
   "at": "2026-12-30T17:35:27+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/": {
-  "at": "2026-12-30T15:11:20+00:00",
-  "n": 2,
-  "why": "same event as story 4"
- },
- "https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/": {
-  "at": "2026-12-30T15:12:42+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-30T16:21:34+00:00",
-  "n": 4,
-  "why": "repeats recent headline R13"
- },
- "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video": {
-  "at": "2026-12-30T16:21:34+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
   "at": "2026-12-30T23:25:29+00:00",
@@ -273,5 +248,10 @@
   "at": "2026-12-31T14:56:57+00:00",
   "n": 1,
   "why": "repeats recent headline R17"
+ },
+ "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html": {
+  "at": "2026-12-31T16:47:37+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

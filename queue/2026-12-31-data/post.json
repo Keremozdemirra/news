@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-31-data",
+ "kind": "data",
+ "batch": "2026-12-31-data",
+ "n": 1,
+ "created": "2026-12-31T16:46:42+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-31T16:46:42+00:00",
+ "render_version": 7,
+ "cards": [
+  "chart.jpg",
+  "close.jpg"
+ ],
+ "caption": "Markets close, 31 Dec 2026\n\nChart: Brent, down 26.6% since 28 Sep 2026. $119.97 on 28 Sep 2026, $88.09 on 29 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0585 (31 Dec), ▼ 0.0012 (0.1%)\nUSD/JPY: 162.60 (31 Dec), ▲ 0.07 (0.04%)\nGBP/USD: 1.2707 (31 Dec), ▲ 0.0008 (0.06%)\nEUR/GBP: 0.8330 (31 Dec), ▼ 0.0015 (0.2%)\nEUR/TRY: 54.8701 (31 Dec), ▲ 0.0812 (0.1%)\n\nRates and energy\nECB deposit rate: 2.75%, unchanged since 23 Dec\nUS 2-year: 4.83% (30 Dec), ▼ 0.02\nUS 10-year: 5.06% (30 Dec), ▼ 0.01\nBrent: $88.09 (29 Dec), ▼ 2.02 (2.2%)\nWTI: $80.90 (29 Dec), ▼ 1.52 (1.8%)\nNatural gas: $2.62 (29 Dec), ▼ 0.08 (3.0%)\n\nSource: ECB, U.S. Treasury, U.S. Energy Information Administration. USD/JPY, GBP/USD calculated from ECB reference rates.",
+ "urls": [],
+ "headlines": [
+  "Markets close, 31 Dec 2026"
+ ],
+ "topic": "Markets",
+ "series": "brent",
+ "story": "",
+ "chart_last": {
+  "date": "2026-12-29",
+  "value": 88.09
+ },
+ "asof": {
+  "eurusd": "2026-12-31",
+  "usdjpy": "2026-12-31",
+  "gbpusd": "2026-12-31",
+  "eurgbp": "2026-12-31",
+  "eurtry": "2026-12-31",
+  "dfr": "2026-12-23",
+  "ust2": "2026-12-30",
+  "ust10": "2026-12-30",
+  "brent": "2026-12-29",
+  "wti": "2026-12-29",
+  "henryhub": "2026-12-29"
+ },
+ "alts": [
+  "Line chart of Brent over three months: Down 26.6% since 28 Sep 2026, from $119.97 · 28 Sep 2026 to $88.09 · 29 Dec 2026.",
+  "Markets close, 31 Dec 2026: EUR/USD 1.0585, ▼ 0.0012 (0.1%); USD/JPY 162.60, ▲ 0.07 (0.04%); GBP/USD 1.2707, ▲ 0.0008 (0.06%); EUR/GBP 0.8330, ▼ 0.0015 (0.2%); EUR/TRY 54.8701, ▲ 0.0812 (0.1%); ECB deposit rate 2.75%, unchanged; US 2-year 4.83%, ▼ 0.02; US 10-year 5.06%, ▼ 0.01; Brent $88.09, ▼ 2.02 (2.2%); WTI $80.90, ▼ 1.52 (1.8%); Natural gas $2.62, ▼ 0.08 (3.0%)."
+ ]
+}

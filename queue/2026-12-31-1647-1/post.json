@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-31-1647-1",
+ "batch": "2026-12-31-1647",
+ "n": 1,
+ "created": "2026-12-31T16:47:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France says passport and ID agency breach appears to expose data\n\nThe ministry took the website of the agency that handles identification documents offline for users on Thursday. The Interior Ministry says personal information seems to have been compromised in the breach.\n\nReported by Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-31-1647-1\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261231/p11#a261231p11"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061",
+  "https://www.techmeme.com/261231/p11#a261231p11"
+ ],
+ "headlines": [
+  "France says passport and ID agency breach appears to expose data"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.111,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "passport",
+ "orgs": [
+  "France's Interior Ministry"
+ ],
+ "venue": "Ministry of the Interior (France)",
+ "logo_names": [],
+ "dek": "The ministry took the website of the agency that handles identification documents offline for users on Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Interior Ministry says personal information seems to have been compromised in the breach.",
+ "supported": "aeefc2e7f858",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-31T15:57:46+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-31T16:25:03+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T16:47:45+00:00",
+ "story": ""
+}
