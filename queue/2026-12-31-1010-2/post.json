@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-31-1010-2",
+ "batch": "2026-12-31-1010",
+ "n": 2,
+ "created": "2026-12-31T10:11:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia coach Andrew McDonald urges Steve Smith to keep playing\n\nAustralia, Steve Smith · Sport\n\nMcDonald says the 39-year-old spinner Nathan Lyon is in Australia's plans for the India tour that begins next month. Lyon, 39, has 577 Test wickets but was left out of the trans-Tasman series against New Zealand.\n\nReported by Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-1010-2\n\nSend this on if you follow Australia cricket or the India tour.\n\n#australia #stevesmith #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour"
+ ],
+ "links": [
+  "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour",
+  "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald"
+ ],
+ "headlines": [
+  "Australia coach Andrew McDonald urges Steve Smith to keep playing"
+ ],
+ "cover": "Australia's McDonald urges Smith to keep playing",
+ "share_for": "if you follow Australia cricket or the India tour",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.741,
+ "figure": "",
+ "company": "Australia",
+ "ticker": null,
+ "person": "Steve Smith",
+ "person_role": "Australian cricketer, Test batter",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "McDonald says the 39-year-old spinner Nathan Lyon is in Australia's plans for the India tour that begins next month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lyon, 39, has 577 Test wickets but was left out of the trans-Tasman series against New Zealand. Selectors picked four other slow bowlers for that series. Australia are set to add Lyon to their group of spinners for India, the Guardian reported.",
+ "supported": "cb8ede824c95",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T04:37:39+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-31T07:20:00+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 18,
+    "s": "39",
+    "quote": "The 39-year-old has not been called up for the trans-Tasman series against …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 6,
+    "s": "39",
+    "quote": "The 39-year-old has not been called up for the trans-Tasman series against …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 14,
+    "s": "577",
+    "quote": "… would not have a chance to add to his 577 Test wickets.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour",
+  "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T10:11:07+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

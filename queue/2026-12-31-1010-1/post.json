@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-31-1010-1",
+ "batch": "2026-12-31-1010",
+ "n": 1,
+ "created": "2026-12-31T10:10:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "credit": "Photo: Matt Brown, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Matt Brown",
+    "licence": "CC BY 2.0",
+    "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+    "title": "Arsenal dressing room Emirates Stadium 2024-04-26",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "RB Leipzig rule out January sale of Arsenal target Antonio Nusa\n\nArsenal, Antonio Nusa · Sport\n\nThe Bundesliga club puts a €100m price on the Norway forward, and Arsenal are looking for a different kind of attacker after the summer exits. Mikel Arteta decided against adding an extra attacker in the summer, after Gabriel Martinelli, Leandro Trossard and Gabriel Jesus left Arsenal.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-1010-1\n\nSend this on if you follow Arsenal or the January window.\n\n#arsenal #antonionusa #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
+ ],
+ "headlines": [
+  "RB Leipzig rule out January sale of Arsenal target Antonio Nusa"
+ ],
+ "cover": "Leipzig rule out January sale of Arsenal target Nusa",
+ "share_for": "if you follow Arsenal or the January window",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+ "score": 8.525,
+ "figure": "€100m",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Antonio Nusa",
+ "person_role": "Norwegian forward, RB Leipzig",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "The Bundesliga club puts a €100m price on the Norway forward, and Arsenal are looking for a different kind of attacker after the summer exits.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mikel Arteta decided against adding an extra attacker in the summer, after Gabriel Martinelli, Leandro Trossard and Gabriel Jesus left Arsenal.",
+ "supported": "df517c082746",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T07:00:46+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 27,
+    "s": "€100m",
+    "quote": "… RB Leipzig value him at €100m …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants"
+ ],
+ "credit": "Photo: Matt Brown, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Matt Brown",
+  "licence": "CC BY 2.0",
+  "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+  "title": "Arsenal dressing room Emirates Stadium 2024-04-26",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T10:10:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

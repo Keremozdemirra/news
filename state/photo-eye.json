@@ -1,11 +1,5 @@
 {
  "cache": {
-  "b89027f70af99ec23eea": {
-   "ok": true,
-   "why": "Arsenal dressing room at Emirates Stadium with shirts and 'We Are The Arsenal' banner",
-   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
-   "at": "2026-12-16T10:33:20+00:00"
-  },
   "629cce52d867965d1f40": {
    "ok": true,
    "why": "Aerial view of the European Commission's own representation building in Sofia, the organisation named in the story.",
@@ -8999,6 +8993,12 @@
    "why": "Close-up portrait of Donald Trump (per file title), the president who signed the law named in the headline.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-31T09:07:26+00:00"
+  },
+  "1a6e109a78305af74891": {
+   "ok": true,
+   "why": "Arsenal's home dressing room at Emirates Stadium, 'We Are The Arsenal' banner and shirts visible, matching the club.",
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "at": "2026-12-31T10:10:35+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 34,
+   "calls": 35,
    "refused": 20,
    "error": 0
   }

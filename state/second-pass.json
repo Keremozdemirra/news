@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T10:57:35+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T10:58:43+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T11:33:05+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T10:08:56+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T10:09:52+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "claim": "H",
-   "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T10:23:35+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
-   "headline": "Thailand's Supreme Court suspends 25 senators",
-   "claim": "C",
-   "text": "Thai court suspends 25 senators over 2024 vote case",
-   "why": "adds '2024 vote case' detail the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T10:57:35+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "claim": "H",
-   "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T10:57:35+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-   "headline": "Bing Crosby tops US album chart for first time in 69 years",
-   "claim": "C",
-   "text": "Bing Crosby tops US album chart after 69 years",
-   "why": "drops 'first time' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T11:33:05+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
-   "headline": "PhonePe reports first-half profit, with revenue up 25%",
-   "claim": "H",
-   "text": "PhonePe reports first-half profit, with revenue up 25%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T11:33:05+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "claim": "H",
-   "text": "Prysmian to buy TKH Group's optical fibre business for $240 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T11:33:05+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
    "headline": "South Africa are 92-2",
@@ -3778,6 +3728,59 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T08:58:47+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "headline": "About 60 feared dead",
+   "claim": "C",
+   "text": "About 60 feared dead in Kashmir village avalanche",
+   "why": "adds location and cause missing from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T10:08:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "headline": "10-year Treasury yield tops 5.1%",
+   "claim": "C",
+   "text": "10-year Treasury yield tops 5.1% as oil rises",
+   "why": "adds 'as oil rises', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T10:08:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "headline": "10-year Treasury yield tops 5.1%",
+   "claim": "S1",
+   "text": "Bloomberg reported that President Donald Trump is weighing renewed military strikes on Iran, which lifted oil prices, pushed Treasuries lower and revived inflation worries.",
+   "why": "source says 'was weighing'; copy says 'is weighing'",
+   "verdict": "line dropped",
+   "at": "2026-12-31T10:08:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "headline": "10-year Treasury yield tops 5.1%",
+   "claim": "H",
+   "text": "10-year Treasury yield tops 5.1%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T10:08:56+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+   "headline": "RB Leipzig rule out January sale of Arsenal target Antonio Nusa",
+   "claim": "H",
+   "text": "The Bundesliga club puts a €100m price on the Norway forward, and Arsenal are looking for a different kind of attacker after the summer exits.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T10:09:52+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13628819/australia-coach-urges-steve-smith-to-play-on-amid-retirement-rumours-says-nathan-lyon-in-plans-for-india-test-tour",
+   "headline": "Australia coach Andrew McDonald urges Steve Smith to keep playing",
+   "claim": "H",
+   "text": "McDonald says the 39-year-old spinner Nathan Lyon is in Australia's plans for the India tour that begins next month.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T10:09:52+00:00"
   }
  ]
 }
