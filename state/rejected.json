@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R70"
  },
- "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
-  "at": "2026-12-30T14:36:54+00:00",
-  "n": 5,
-  "why": "repeats recent headline R53"
- },
  "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html": {
   "at": "2026-12-30T15:11:20+00:00",
   "n": 6,
@@ -23,16 +18,6 @@
   "at": "2026-12-30T17:35:27+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T14:02:26+00:00",
-  "n": 4,
-  "why": "repeats recent headline R3"
- },
- "https://businessday.ng/energy/article/inside-10-executives-behind-nigerias-oil-gas-shift-in-2026/": {
-  "at": "2026-12-30T14:02:26+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
  },
  "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/": {
   "at": "2026-12-30T15:11:20+00:00",
@@ -283,5 +268,10 @@
   "at": "2026-12-31T13:44:43+00:00",
   "n": 1,
   "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend": {
+  "at": "2026-12-31T14:56:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R17"
  }
 }

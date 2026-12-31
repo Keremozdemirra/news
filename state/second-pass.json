@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T13:17:54+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T13:53:18+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T13:53:51+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T14:56:57+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T14:57:47+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-   "headline": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
-   "claim": "C",
-   "text": "Researchers detail effort to lower AI safety standards",
-   "why": "drops 'former OpenAI and Anthropic' attribution; adds 'AI'",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T17:27:41+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10982145",
    "headline": "South Korea says Cuba strike will have limited impact on its companies",
@@ -3785,6 +3776,14 @@
    "text": "US stock futures fall",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T13:44:19+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+   "headline": "Daniel Farke extends Leeds contract to the summer of 2029",
+   "claim": "H",
+   "text": "Daniel Farke extends Leeds contract to the summer of 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T14:57:47+00:00"
   }
  ]
 }
