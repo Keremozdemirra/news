@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-31-0527-1",
+ "batch": "2026-12-31-0527",
+ "n": 1,
+ "created": "2026-12-31T05:27:37+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump signs law banning Chinese cars through at least 2042\n\nThe law lets the Commerce Department extend the ban indefinitely after lawmakers raised national security and job concerns. A White House official told Reuters that Trump signed the legislation Wednesday, setting the ban through at least 2042.\n\nReported by CNBC; CNA; Bangkok Post; The Globe and Mail.\nFull article and sources: boardread.news/s/2026-12-31-0527-1\n\nSend this on if you sell cars or build them in the US.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
+  "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
+  "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+  "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+ ],
+ "headlines": [
+  "Trump signs law banning Chinese cars through at least 2042"
+ ],
+ "cover": "Trump bans Chinese cars through at least 2042",
+ "share_for": "if you sell cars or build them in the US",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.105,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric vehicle",
+ "orgs": [
+  "Commerce Department"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The law lets the Commerce Department extend the ban indefinitely after lawmakers raised national security and job concerns.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A White House official told Reuters that Trump signed the legislation Wednesday, setting the ban through at least 2042. Chinese automakers could be locked out of the American market for a generation or longer, CNA reported.",
+ "supported": "70c3b673e6cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA",
+  "Bangkok Post",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-31T03:13:00+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-31T04:37:00+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-31T05:01:28+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-31T05:07:09+00:00"
+  ]
+ ],
+ "consequence": "Chinese carmakers lose the US market while the ban stands, and the Commerce Department can extend it.",
+ "so_what_pass": "yes",
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+  "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
+  "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
+  "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T05:27:37+00:00",
+ "story": ""
+}

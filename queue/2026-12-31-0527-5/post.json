@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-31-0527-5",
+ "batch": "2026-12-31-0527",
+ "n": 5,
+ "created": "2026-12-31T05:28:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "credit": "Photo: Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office",
+    "licence": "CC BY 4.0",
+    "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg",
+    "title": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's Takaichi says stock gains can help the wider economy\n\nSanae Takaichi · Markets\n\nJapanese Prime Minister Sanae Takaichi made the remarks at the Tokyo Stock Exchange's year-end closing ceremony. Takaichi said rising share prices and strong earnings bring in more tax revenue that can go back to the public.\n\nEarlier on BoardRead: On 23 Dec: Japan plans record budget of more than ¥150 trillion.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0527-5\n\nSend this on if you invest in Japanese stocks.\n\n#takaichi #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/31/markets/takaichi-stock-gain-economy/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy",
+  "https://www.japantimes.co.jp/business/2026/12/31/markets/takaichi-stock-gain-economy/"
+ ],
+ "headlines": [
+  "Japan's Takaichi says stock gains can help the wider economy"
+ ],
+ "cover": "Takaichi says stock gains can help the wider economy",
+ "share_for": "if you invest in Japanese stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+ "score": 8.387,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sanae Takaichi",
+ "person_role": "Japanese prime minister, Liberal Democratic Party leader",
+ "image_query": "Tokyo Stock Exchange",
+ "orgs": [
+  "Tokyo Stock Exchange"
+ ],
+ "venue": "Tokyo Stock Exchange",
+ "logo_names": [],
+ "dek": "Japanese Prime Minister Sanae Takaichi made the remarks at the Tokyo Stock Exchange's year-end closing ceremony.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Takaichi said rising share prices and strong earnings bring in more tax revenue that can go back to the public.",
+ "supported": "4f6f3bcae8fd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T06:58:35+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-31T04:51:00+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-0757-2/",
+  "ref": "2026-12-23-0757-2",
+  "text": "On 23 Dec: Japan plans record budget of more than ¥150 trillion."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/31/markets/takaichi-stock-gain-economy/",
+  "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy"
+ ],
+ "credit": "Photo: Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office",
+  "licence": "CC BY 4.0",
+  "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg",
+  "title": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T05:28:16+00:00",
+ "story": ""
+}

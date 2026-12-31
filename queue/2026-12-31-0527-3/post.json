@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-31-0527-3",
+ "batch": "2026-12-31-0527",
+ "n": 3,
+ "created": "2026-12-31T05:27:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump signs law banning prediction market bets on war and death\n\nTrump signed the bipartisan ban for regulated platforms like Kalshi and Polymarket, which gambling industry advocates opposed. The law applies to prediction markets registered with the Commodity Futures Trading Commission, such as Kalshi and Polymarket.\n\nReported by Engadget; The Verge; Business Insider; Axios and 1 more.\nFull article and sources: boardread.news/s/2026-12-31-0527-3\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+  "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12",
+  "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+  "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+ ],
+ "headlines": [
+  "Trump signs law banning prediction market bets on war and death"
+ ],
+ "cover": "Trump bans prediction market bets on war and death",
+ "share_for": "if you work in prediction markets or gambling",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.129,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Commodity Futures Trading Commission",
+  "Kalshi",
+  "Polymarket"
+ ],
+ "venue": "Commodity Futures Trading Commission",
+ "logo_names": [],
+ "dek": "Trump signed the bipartisan ban for regulated platforms like Kalshi and Polymarket, which gambling industry advocates opposed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The law applies to prediction markets registered with the Commodity Futures Trading Commission, such as Kalshi and Polymarket. The commission already had power to block wagers on activities found to be against the public interest.",
+ "supported": "323074e36621",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The Verge",
+  "Business Insider",
+  "Axios",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-30T18:25:25+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-30T18:39:43+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-30T20:34:38+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-31T04:30:42+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-31T05:06:20+00:00"
+  ]
+ ],
+ "consequence": "Prediction market operators such as Kalshi and Polymarket can no longer list contracts tied to war or individual deaths.",
+ "so_what_pass": "yes",
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+  "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+  "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12",
+  "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T05:27:46+00:00",
+ "story": ""
+}

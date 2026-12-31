@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-31-0527-4",
+ "batch": "2026-12-31-0527",
+ "n": 4,
+ "created": "2026-12-31T05:27:58+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump imposes 15% tariff on refined copper from Jan. 1\n\nCopper prices jumped after the announcement, which follows 18 months in which quantities of the metal were drawn to the US. The 15% levy applies to imports of refined copper and starts Jan. 1.\n\nBoardRead check: Copper averaged $13,109 a tonne in November 2026, against $14,508 in October. Source: World Bank.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0527-4\n\nSend this on if you buy or trade copper.\n\n#tariffs #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+  "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+ ],
+ "headlines": [
+  "Trump imposes 15% tariff on refined copper from Jan. 1"
+ ],
+ "share_for": "if you buy or trade copper",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.022,
+ "figure": "15%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "copper cathode",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Copper prices jumped after the announcement, which follows 18 months in which quantities of the metal were drawn to the US.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The 15% levy applies to imports of refined copper and starts Jan. 1.",
+ "supported": "9b910779eab7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-31T02:57:44+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-31T04:26:46+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Copper averaged $13,109 a tonne in November 2026, against $14,508 in October.",
+  "source": "World Bank",
+  "url": "https://www.worldbank.org/en/research/commodity-markets"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 14,
+    "s": "15%",
+    "quote": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 59,
+    "s": "18",
+    "quote": "… from Jan. 1, capping a turbulent 18 months for the metal that …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 4,
+    "s": "15%",
+    "quote": "15% levy on refined metal to take effect in January",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Trump imposes 15% tariff on refined copper from Jan. 1",
+  "figure": "15%",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+    "span": "15% levy on refined metal to take effect in January",
+    "figure": "15%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+    "span": "The Trump administration will impose a 15% tariff on imports of refined",
+    "figure": "15%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+  "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T05:27:58+00:00",
+ "story": ""
+}

@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-31-0527-2",
+ "batch": "2026-12-31-0527",
+ "n": 2,
+ "created": "2026-12-31T05:27:43+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Oil rises on year's last trading day on report of possible Iran strikes\n\nPrices rose as the year closed on word the US may resume attacks on Iran, with the market bracing for oversupply in 2027.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0527-2\n\nSend this on if you trade oil or follow Iran.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+  "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+ ],
+ "headlines": [
+  "Oil rises on year's last trading day on report of possible Iran strikes"
+ ],
+ "share_for": "if you trade oil or follow Iran",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.078,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prices rose as the year closed on word the US may resume attacks on Iran, with the market bracing for oversupply in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "fd0bc5fb08d2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T23:01:59+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-31T04:47:44+00:00"
+  ]
+ ],
+ "weight": 6,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+  "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T05:27:43+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

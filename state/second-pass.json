@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T07:55:39+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T08:37:56+00:00",
    "checked": 4,
    "held": 3,
@@ -1199,42 +1193,15 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T05:24:05+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/cabinet-paper-on-monthly-rts-link-pass-being-prepared-says-malaysian-transport-minister",
-   "headline": "Malaysia drafts Cabinet paper on monthly RTS Link pass",
-   "claim": "H",
-   "text": "Malaysia drafts Cabinet paper on monthly RTS Link pass",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T08:37:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/philippine-central-bank-bangko-sentral-pilipinas-bond-loss-relief-banks",
-   "headline": "Philippine central bank weighs ending bond-loss relief for banks",
-   "claim": "H",
-   "text": "Philippine central bank weighs ending bond-loss relief for banks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T08:37:56+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "headline": "Prysmian buys TKH Group's optical fibre business for $240 million",
-   "claim": "C",
-   "text": "Prysmian buys TKH optical fibre unit for $240 million",
-   "why": "source says pending acquisition; cover says completed purchase",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T09:12:59+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-   "headline": "Prysmian buys TKH Group's optical fibre business for $240 million",
-   "claim": "H",
-   "text": "Prysmian buys TKH Group's optical fibre business for $240 million",
-   "why": "source says 'to acquire' (pending); headline says 'buys' (completed)",
-   "at": "2026-12-28T09:12:59+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
    "headline": "Sumitomo Mitsui set to buy controlling stake in India's Yes Bank",
@@ -3774,6 +3741,41 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T04:47:41+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+   "headline": "Oil rises on year's last trading day on report of possible Iran strikes",
+   "claim": "C",
+   "text": "Oil rises on report of possible Iran strikes",
+   "why": "drops 'on year's last trading day' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T05:24:05+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+   "headline": "Trump signs law banning prediction market bets on war and death",
+   "claim": "H",
+   "text": "Trump signed the bipartisan ban for regulated platforms like Kalshi and Polymarket, which gambling industry advocates opposed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T05:24:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+   "headline": "Oil rises on year's last trading day on report of possible Iran strikes",
+   "claim": "H",
+   "text": "Prices rose as the year closed on word the US may resume attacks on Iran, with the market bracing for oversupply in 2027.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T05:24:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
+   "headline": "UK financial regulator's fines fall to the lowest level since 2007",
+   "claim": "H",
+   "text": "UK financial regulator's fines fall to the lowest level since 2007",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T05:24:05+00:00"
   }
  ]
 }
