@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T09:12:59+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T09:14:18+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T07:13:00+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
-   "headline": "China's top legislature starts reviewing its first comprehensive AI law",
-   "claim": "C",
-   "text": "China's legislature reviews first comprehensive AI law",
-   "why": "Drops 'starts' and 'top'; copy no longer says review has just begun.",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T10:23:35+00:00"
-  },
   {
    "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamic-group",
    "headline": "Indonesia officially recognizes successor to banned hardline Islamic group",
@@ -3777,6 +3768,15 @@
    "text": "Cambodia detains North Korean in crypto case worth over $1.2 billion",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T06:38:50+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
+   "headline": "Hong Kong's crypto-asset reporting rules take effect Friday",
+   "claim": "H",
+   "text": "Hong Kong financial institutions and crypto trading platforms must gather client transaction data and send it to tax authorities yearly.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T07:13:00+00:00"
   }
  ]
 }

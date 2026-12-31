@@ -1,17 +1,5 @@
 {
  "cache": {
-  "03580f0c5b9bd677532a": {
-   "ok": true,
-   "why": "Google's own office building with visible Google sign, matching the story's company",
-   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
-   "at": "2026-12-16T08:59:51+00:00"
-  },
-  "f7bb59c4d4d8a34390c0": {
-   "ok": true,
-   "why": "Google's own office building at night with its illuminated Google sign clearly visible.",
-   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
-   "at": "2026-12-16T08:59:57+00:00"
-  },
   "14a46047a23abdca8de8": {
    "ok": false,
    "why": "Woolworths food store in Johannesburg, South Africa, a different company from the ASX-listed Australian Woolworths.",
@@ -8999,6 +8987,18 @@
    "why": "Generic London skyline with Gherkin and Tower 42 from the Thames; not the FCA's building.",
    "file": "London financial district.jpg",
    "at": "2026-12-31T06:03:45+00:00"
+  },
+  "0bf67b644e9a510e2b3a": {
+   "ok": false,
+   "why": "Generic library bookshelves at JK Lakshmipat University; unrelated to Kailum Graves or the story.",
+   "file": "Books in Library of jklu.jpg",
+   "at": "2026-12-31T07:13:55+00:00"
+  },
+  "6c42c5d3ee59f200f3cd": {
+   "ok": false,
+   "why": "Phone with Bitcoin Cash wallet QR code, whitepaper and coins; generic crypto stand-in, not Hong Kong.",
+   "file": "Bitcoin Cash wallet and whitepaper 2.jpg",
+   "at": "2026-12-31T07:14:14+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 22,
-   "refused": 15,
+   "calls": 24,
+   "refused": 17,
    "error": 0
   }
  }

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-31-0714-2",
+ "batch": "2026-12-31-0714",
+ "n": 2,
+ "created": "2026-12-31T07:14:58+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kailum Graves denies using AI in award-winning writing\n\nKailum Graves · Business\n\nThe author is under scrutiny over possible AI use in the writing. Graves says, \"I wrote my stories myself.\"\n\nReported by The Straits Times; The New York Times.\nFull article and sources: boardread.news/s/2026-12-31-0714-2\n\n#graves #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/award-winning-australian-author-accused-of-using-ai-in-writing"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZjVrTGlkSkYtVTFvRHBVdEk0YVRBT0lrVzIxTDI0Nko3RllBMzJpbWJwMWRZS1QxbHFLbU1vNFVYNThzOTdLMWJZajYzeGZoencxbjhOQm0tOXZyb2hzbzZLemk0UW53bUJDX0pVemxkdW9MZ2pFOUVLTlhDSFlLR01mMUliVlpmQ0dodlhxUHctSEttU19yVGxLeXprM09yQUNzRFFGUVRUVkh0SkNwVlJjaWlQdHBrV1Z5dDlaYWRiWVhpZmhJ?oc=5",
+  "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+  "https://www.straitstimes.com/asia/australianz/award-winning-australian-author-accused-of-using-ai-in-writing"
+ ],
+ "headlines": [
+  "Kailum Graves denies using AI in award-winning writing"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.933,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kailum Graves",
+ "person_role": "Australian author, short story prize winner",
+ "image_query": "books library",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Graves has won several literary awards this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The author is under scrutiny over possible AI use in the writing. Graves says, \"I wrote my stories myself.\"",
+ "supported": "edfa23cf1e61",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-30T13:42:03+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-31T01:20:00+00:00"
+  ],
+  [
+   "New Age BD",
+   "2026-12-31T06:47:00+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/award-winning-australian-author-accused-of-using-ai-in-writing",
+  "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T07:14:58+00:00",
+ "story": ""
+}
