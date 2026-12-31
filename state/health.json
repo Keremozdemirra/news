@@ -28,7 +28,7 @@
   "videogate": "The video gate set aside 1 video(s) in 24 hours; latest short 2026-12-30-1511-3: a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-bluesky": "Bluesky has sent nothing for 19 hours (last at 29 Dec 18:03 UTC).",
-  "silent-telegram": "Telegram has sent nothing for 13 hours (last at 30 Dec 09:21 UTC).",
+  "silent-telegram": "Telegram has sent nothing for 14 hours (last at 30 Dec 09:21 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Trump signs ban on war and death bets on prediction markets (3 newsrooms, dropped as: select: skip topic 'death').",
   "strong-story-held": "2 strong stories are held and nothing on the story is out: 2026-12-30-2143-1 (9.7) 'Arsenal lead Fulham 2-1 in the Premier League live updates': not a news format: 'live updates'; 2026-12-30-1735-1 (8.9) 'Bristol City hire Aaron Ramsey': voice: title case headline.",
   "live-verify-unreadable": "25 platform copies could not be read back in 4 tries (e.g. 2026-12-27-week|og|2026-12-27-week); nothing was verified or deleted for them.",
