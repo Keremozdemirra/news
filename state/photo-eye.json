@@ -1,47 +1,5 @@
 {
  "cache": {
-  "904d30547d1e24464983": {
-   "ok": true,
-   "why": "Von der Leyen (Commission head) and Metsola (Parliament president) meeting at Strasbourg plenary, both institutions in the story",
-   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
-   "at": "2026-12-16T09:58:17+00:00"
-  },
-  "0c502f2351f30aa17af7": {
-   "ok": false,
-   "why": "Aerial of Sofia city blocks; the Commission's Bulgaria office is not recognisable, and the story is Brussels.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-16T09:58:34+00:00"
-  },
-  "82e6ee87372ccfc8e39a": {
-   "ok": true,
-   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags in front.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-16T09:58:38+00:00"
-  },
-  "b8c05c7209163072266c": {
-   "ok": true,
-   "why": "Formal portrait of a man in glasses and suit, identified by file title as Andy Burnham, named in story.",
-   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4).jpg",
-   "at": "2026-12-16T10:30:49+00:00"
-  },
-  "93d75c0c40cd16616633": {
-   "ok": true,
-   "why": "Portrait of a smiling man in a dark jacket and blue check shirt; file title names Andy Burnham, the story's subject.",
-   "file": "Andy Burnham.jpg",
-   "at": "2026-12-16T10:31:00+00:00"
-  },
-  "5393fda8ff09d1745afc": {
-   "ok": true,
-   "why": "Bank Indonesia's own office building in Medan, with a flagpole and crowd in front.",
-   "file": "Kantor Bank Indonesia.jpg",
-   "at": "2026-12-16T10:31:09+00:00"
-  },
-  "0555377e7b18c22a6556": {
-   "ok": true,
-   "why": "Bank of England's own building facade in London, dusk, clearly the institution's headquarters.",
-   "file": "Bank of England (24350138772).jpg",
-   "at": "2026-12-16T10:31:19+00:00"
-  },
   "b89027f70af99ec23eea": {
    "ok": true,
    "why": "Arsenal dressing room at Emirates Stadium with shirts and 'We Are The Arsenal' banner",
@@ -8999,6 +8957,48 @@
    "why": "Crowd in white shirts stretching at an outdoor fitness event in Cotonou; unrelated to the coup arrests.",
    "file": "La nocturne de Cotonou 10.jpg",
    "at": "2026-12-31T07:18:51+00:00"
+  },
+  "ed798097b3d1c7ac2966": {
+   "ok": true,
+   "why": "CFTC building entrance with the agency's seal and name sign, the regulator named in the story.",
+   "file": "Commodity Futures Trading Commission entrance Washington DC 2026-03-15 08-47-48.jpg",
+   "at": "2026-12-31T09:06:36+00:00"
+  },
+  "d51a29e4356bebab6aac": {
+   "ok": true,
+   "why": "Official-style portrait of the president, per file title, who signed the law in the story.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2026-12-31T09:06:47+00:00"
+  },
+  "a7d88c964d69ce10de10": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of President Trump, named in the story, leaning on a desk; clear at phone size.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+   "at": "2026-12-31T09:06:56+00:00"
+  },
+  "70127dd40bb0a0d0dbba": {
+   "ok": true,
+   "why": "Black-and-white 2026 portrait of President Trump, who signed the law, leaning on a desk; clear at phone size.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-31T09:07:04+00:00"
+  },
+  "a8ef01fd9d6a5be7eeb8": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump per file title, the president named in the headline, clear at phone size.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-31T09:07:12+00:00"
+  },
+  "c52d27307c77662672b0": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump, per file title, the president who signed the law.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-31T09:07:19+00:00"
+  },
+  "b3f7d5b01098ed1565bf": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump (per file title), the president who signed the law named in the headline.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-31T09:07:26+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 27,
+   "calls": 34,
    "refused": 20,
    "error": 0
   }

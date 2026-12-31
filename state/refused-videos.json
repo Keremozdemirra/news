@@ -1,20 +1,4 @@
 {
- "2026-12-29-1619-1": {
-  "at": "2026-12-29T17:06:26+00:00",
-  "why": "old_design: The headline sits in a solid white rectangle over the photo, with photo visible on both sides. This is the rejected boxed plate look, and frames 4 and 6 repeat it.; wrong_subject: The pict"
- },
- "2026-12-29-1743-2": {
-  "at": "2026-12-29T18:13:49+00:00",
-  "why": "old_design: A yellow highlight sits behind \"$1.3B\", and the text is in a solid white boxed plate with the photo visible on both sides, which is not the approved full-bleed fade look.; old_design: The "
- },
- "2026-12-29-2105-1": {
-  "at": "2026-12-29T21:30:03+00:00",
-  "why": "old_design: The headline sits in a solid white box with dark text over the photo, a boxed plate on a light field, not white type on a dark fade. Frames 5 and 6 do the same.; other: \"boardread.\" sits l"
- },
- "2026-12-29-2320-1": {
-  "at": "2026-12-29T23:28:53+00:00",
-  "why": "old_design: The headline sits in a solid white boxed plate with the photo visible on the right, which is the rejected boxed-plate look.; old_design: The headline is in a white rectangular plate over t"
- },
  "2026-12-29-1950-2": {
   "at": "2026-12-30T11:08:03+00:00",
   "why": "cut_text: The black 'boardread.' wordmark at the top left is clipped to 'boardrea' and sits on the dark jacket and hair, so it is not fully readable.; text_on_face: A white box holding the headline te"
@@ -26,5 +10,9 @@
  "2026-12-30-1621-1": {
   "at": "2026-12-30T16:32:40+00:00",
   "why": "old_design: The headline sits in a solid white box over the photo with the picture showing around it. This is a boxed plate, not the approved white type on a dark fade, and 'boardread.' is missing fro"
+ },
+ "2026-12-31-0527-3": {
+  "at": "2026-12-31T09:11:53+00:00",
+  "why": "other: The line is set in black type on a solid white box over the photo instead of white type on a dark fade, and this frame has no 'boardread.' mark anywhere, so it does not match the approved look."
  }
 }
