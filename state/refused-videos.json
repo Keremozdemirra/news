@@ -14,5 +14,9 @@
  "2026-12-31-2222-1": {
   "at": "2026-12-31T22:32:50+00:00",
   "why": "old_design: The headline sits in a solid white rectangle with black bold text over the photo, which is not the approved white-type-on-dark-fade look.; text_on_face: The white headline box starts below"
+ },
+ "2026-12-31-2253-1": {
+  "at": "2026-12-31T23:08:17+00:00",
+  "why": "old_design: The headline sits in a solid off-white boxed plate with the photo visible on both its left and right sides, which is the rejected boxed-plate look.; old_design: The text sits in the same s"
  }
 }

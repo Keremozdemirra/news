@@ -254,14 +254,14 @@
    "dry": 0
   },
   "2026-12-31": {
-   "calls": 7,
+   "calls": 8,
    "pass": 1,
-   "fail": 6,
+   "fail": 7,
    "error": 0,
    "cached": 7,
    "deterministic": 0,
-   "cost_usd": 0.1974,
-   "seconds": 57.2,
+   "cost_usd": 0.2236,
+   "seconds": 62.4,
    "dry": 0
   }
  },
@@ -4750,6 +4750,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.031,
    "seconds": 7.9
+  },
+  "4fbc5d9711620c23826c5c71": {
+   "key": "4fbc5d9711620c23826c5c71",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "short frame2",
+     "detail": "The headline sits in a solid off-white boxed plate with the photo visible on both its left and right sides, which is the rejected boxed-plate look."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame5",
+     "detail": "The text sits in the same solid off-white boxed plate with the photo showing on both sides, instead of white type on a dark fade."
+    }
+   ],
+   "at": "2026-12-31T23:08:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0262,
+   "seconds": 5.2
   }
  }
 }
