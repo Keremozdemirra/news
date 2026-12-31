@@ -11268,6 +11268,65 @@
 "File:1920 - H Leh & Company Second Floor Coat Department - Trade Card.jpg",
 "File:1919 - White House Restaurant First Floor Dining Room- Trade Card.jpg"
 ]
+],
+"50 intitle:\"Cornwall Insight\" filetype:bitmap": [
+"2026-12-31",
+[]
+],
+"50 electricity meter filetype:bitmap": [
+"2026-12-31",
+[
+"File:India - Kolkata electricity meters - 3832.jpg",
+"File:Electricity meter in India.jpg",
+"File:Kos-Kos city-Electricity meter-02ASD.jpg",
+"File:Electricians fixing electricity meter 3.jpg",
+"File:Electricians fixing electricity meter 5.jpg",
+"File:Electricians fixing electricity meter 4.jpg",
+"File:Electricity meter display - BEST Museum, Mumbai.jpg",
+"File:West Bengal State Electricity Distribution Company Limited electricity meter – Purulia, West Bengal, India.jpg",
+"File:Logarex smart household electricity meter build year 2023.jpg",
+"File:Electricity meters in Havana, Cuba.jpg",
+"File:Siemens household electricity meter electromechanical induction type.jpg",
+"File:Kos-Kos city-Electricity meter-01ASD.jpg",
+"File:The South Eastern Electricity Board electricity meter.jpg",
+"File:Electricians fixing electricity meter.jpg",
+"File:London electricity key meter.jpg",
+"File:Aclara I-210+ single phase smart electricity meter.jpg",
+"File:Electronic elecricity meter IMG 6895.JPG",
+"File:Aclara kV2c FITZALL 3-phase smart electricity meter.jpg",
+"File:Electricians fixing electricity meter 2.jpg",
+"File:Digital Economy 7 electricity meter.jpg",
+"File:Pahrump, Nevada - Preferred RV Resort, electricity meter.jpg",
+"File:Vorarlberger Kraftwerke-Energy meter (electro)-09ASD crop.jpg",
+"File:House Meter - Flickr - Brian in Cleveland.jpg",
+"File:Stromzaehler-03 hg.jpg",
+"File:Stromzaehler-01 hg.jpg",
+"File:Stromzaehler-02 hg.jpg",
+"File:Logarex smart household electricity meter build year 2023 no background.jpg",
+"File:Logarex smart household electricity meter build year 2023 no display.jpg",
+"File:Stromzaehler-06 hg.jpg",
+"File:Stromzaehler-04 hg.jpg",
+"File:Stromzaehler-05 hg.jpg",
+"File:Transparent Electricity Meter found in Israel.JPG",
+"File:Vorarlberger Kraftwerke-Energy meter (electro)-01ASD.jpg",
+"File:Siemens household electricity meter electromechanical induction type no background.jpg",
+"File:Vorarlberger Kraftwerke-Energy meter (electro)-09ASD crop-3kWh.jpg",
+"File:Electrical meters LA.jpg",
+"File:Electricity Meter Closeup.jpg",
+"File:Strujomer Iskra T3CDV.jpg",
+"File:Mechanical electricity meter 1965 (1).jpg",
+"File:Hydro quebec meter.JPG",
+"File:Electricity meter 1970 (JOKAÖN3B A34-1).tif",
+"File:Electricity meter type L7C2.jpg",
+"File:Automatic electricity meter testing arrangement.jpg",
+"File:Electricity meter in Armenia.jpg",
+"File:BESCOM electricity meter (Mfd.2023), Bengaluru (03).jpg",
+"File:Czech electricity meter and fuse box.jpg",
+"File:Hexing HXE118-KP prepaid electricity meter in Indonesia (2025-09-30).jpg",
+"File:BESCOM electricity meter (Mfd.2023), Bengaluru (01).jpg",
+"File:BESCOM electricity meter (Mfd.2023), Bengaluru (02).jpg",
+"File:20250210 Electronic electricity meter.jpg"
+]
 ]
 },
 "found": {
@@ -11594,9 +11653,6 @@
 "New York Stock Exchange building, 20231002 171816.jpg",
 "New York Stock Exchange Entrance.jpg"
 ],
-"thing hard rock stadium venue": [
-"Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg"
-],
 "thing hill dickinson stadium venue": [
 "Building outside Hill Dickinson Stadium.jpg",
 "Hill Dickinson Stadium (south face).jpg",
@@ -11865,6 +11921,14 @@
 "Views around the Prime Minister's office in April of 2019 in Shingal 06.jpg",
 "Views around the Prime Minister's office in April of 2019 in Shingal 09.jpg",
 "Views of the Prime Minister's office in the old city of Shingal 19.jpg"
+],
+"thing electricity meter object": [
+"Electricians fixing electricity meter 5.jpg",
+"The South Eastern Electricity Board electricity meter.jpg",
+"Electricians fixing electricity meter 3.jpg"
+],
+"thing hard rock stadium venue": [
+"Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg"
 ]
 },
 "tries": {
@@ -12028,21 +12092,17 @@
 5,
 "2026-12-31T11:59:54+00:00"
 ],
-"2026-12-28-1244-1": [
-5,
-"2026-12-31T11:59:54+00:00"
-],
 "2026-12-29-2320-1": [
-4,
-"2026-12-30T12:51:50+00:00"
+5,
+"2026-12-31T13:09:52+00:00"
 ],
 "2026-12-29-2322-1": [
-4,
-"2026-12-30T12:51:50+00:00"
+5,
+"2026-12-31T13:09:52+00:00"
 ],
 "2026-12-29-2320-2": [
-4,
-"2026-12-30T12:51:50+00:00"
+5,
+"2026-12-31T13:09:52+00:00"
 ],
 "2026-12-29-2302-2": [
 4,
@@ -12357,8 +12417,8 @@
 "2026-12-31T12:35:48+00:00"
 ],
 "2026-12-31-1127-2": [
-1,
-"2026-12-31T11:59:54+00:00"
+2,
+"2026-12-31T13:09:52+00:00"
 ],
 "2026-12-31-1235-1": [
 1,

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T12:45:10+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T13:17:00+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,58 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T13:09:29+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "headline": "Record stock rally tests investor risk appetite in 2026",
-   "claim": "H",
-   "text": "Record stock rally tests investor risk appetite in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T13:53:18+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "headline": "US equity futures slip on geopolitical tension worries",
-   "claim": "H",
-   "text": "US equity futures slip on geopolitical tension worries",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T14:27:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "headline": "Record stock rally and oil disruptions shaped 2026 for investors",
-   "claim": "H",
-   "text": "Record stock rally and oil disruptions shaped 2026 for investors",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T14:27:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-   "headline": "Wolfe Research names Disney and GM",
-   "claim": "H",
-   "text": "Wolfe Research names Disney and GM",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T15:03:24+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
-   "headline": "Tata Trusts get January 15 deadline to end feud",
-   "claim": "H",
-   "text": "The deadline to end the trusts' feud leaves Tata Sons unsure about its AGM, Chandrasekaran's term and an IPO.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T15:03:24+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/",
-   "headline": "Oil futures steady after brief jump on Cuba strike",
-   "claim": "H",
-   "text": "Oil futures steady after brief jump on Cuba strike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T15:38:01+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
    "headline": "US stocks open lower",
@@ -3781,6 +3732,59 @@
    "text": "New Mexico inquiry alleges Epstein trafficked UK woman to ranch",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T12:33:59+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985376",
+   "headline": "South Korea weighs a national cybersecurity agency",
+   "claim": "C",
+   "text": "South Korea weighs a cybersecurity agency after hacks",
+   "why": "Adds 'after hacks', which H does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985376",
+   "headline": "South Korea weighs a national cybersecurity agency",
+   "claim": "S3",
+   "text": "Vice Science Minister Ryu Je-myung told lawmakers on Tuesday that the National Security Office was working on an organization for this role.",
+   "why": "Source truncates before the organization's purpose; 'for this role' unverified.",
+   "verdict": "line dropped",
+   "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+   "headline": "Cornwall Insight forecasts household energy bills fall just 1% in spring",
+   "claim": "C",
+   "text": "Cornwall Insight forecasts energy bills fall just 1%",
+   "why": "Drops 'in spring' and 'household' from H.",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+   "headline": "New Mexico inquiry alleges Epstein trafficked UK woman to his ranch",
+   "claim": "H",
+   "text": "New Mexico inquiry alleges Epstein trafficked UK woman to his ranch",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+   "headline": "US stock futures fall",
+   "claim": "H",
+   "text": "Futures fell Thursday as copper surged on new US tariffs and oil rose on a report Trump weighs more strikes on Iran.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+   "headline": "Cornwall Insight forecasts household energy bills fall just 1% in spring",
+   "claim": "H",
+   "text": "The small drop follows a sharp January rise, leaving bills high and adding pressure on Andy Burnham's cost-of-living pledge.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T13:09:29+00:00"
   }
  ]
 }

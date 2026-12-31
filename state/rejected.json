@@ -14,11 +14,6 @@
   "n": 6,
   "why": "repeats recent headline R56"
  },
- "https://www.koreaherald.com/article/10984366": {
-  "at": "2026-12-30T12:51:29+00:00",
-  "n": 1,
-  "why": "repeats recent headline R18"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
   "at": "2026-12-31T06:03:47+00:00",
   "n": 2,
@@ -283,5 +278,10 @@
   "at": "2026-12-31T12:35:40+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions": {
+  "at": "2026-12-31T13:09:50+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
