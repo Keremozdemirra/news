@@ -1,17 +1,5 @@
 {
  "cache": {
-  "a1ba182812943ca01ce5": {
-   "ok": true,
-   "why": "Single man in glasses and black leather jacket; file title names Jensen Huang, the story's subject.",
-   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
-   "at": "2026-12-16T06:10:04+00:00"
-  },
-  "7045c0341064ee684f20": {
-   "ok": true,
-   "why": "US Capitol building, the institution (House of Representatives) hosting the hearing in the story",
-   "file": "US Capitol Building, East Front-Senate Side.jpg",
-   "at": "2026-12-16T06:10:13+00:00"
-  },
   "0a9e42118db174eb53aa": {
    "ok": true,
    "why": "US Capitol dome in Washington, the House of Representatives' home, where the hearing took place.",
@@ -8999,6 +8987,18 @@
    "why": "Night shot of stadium stands with a glaring floodlight flare; dark, blurred, no match action or clear identifiers.",
    "file": "Holmesdale Stand, Selhurst Park.jpg",
    "at": "2026-12-31T00:43:46+00:00"
+  },
+  "db3ecee27af79e587539": {
+   "ok": false,
+   "why": "Woolworths Food store in Johannesburg, South Africa; the story's Woolworths is likely the unrelated Australian company, so the match is uncertain.",
+   "file": "Woolworths Johannesburg.jpg",
+   "at": "2026-12-31T01:14:54+00:00"
+  },
+  "d94573d463aaab930df1": {
+   "ok": false,
+   "why": "Sidewalk inlay reading Woolworth's in Exeter, New Hampshire, a defunct US chain, not the Australian Woolworths.",
+   "file": "Woolworths sign in sidewalk, Exeter NH.jpg",
+   "at": "2026-12-31T01:15:01+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 4,
-   "refused": 1,
+   "calls": 6,
+   "refused": 3,
    "error": 0
   }
  }

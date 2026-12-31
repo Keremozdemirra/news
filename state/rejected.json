@@ -24,11 +24,6 @@
   "n": 5,
   "why": "repeats recent headline R53"
  },
- "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-30T00:58:19+00:00",
-  "n": 1,
-  "why": "repeats recent headline R5"
- },
  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-30T01:37:39+00:00",
   "n": 7,
@@ -275,9 +270,9 @@
   "why": "repeats recent headline R9"
  },
  "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": {
-  "at": "2026-12-30T19:51:00+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
+  "at": "2026-12-31T01:14:41+00:00",
+  "n": 3,
+  "why": "repeats recent headline R30"
  },
  "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates": {
   "at": "2026-12-30T19:51:30+00:00",
@@ -338,5 +333,10 @@
   "at": "2026-12-31T00:40:53+00:00",
   "n": 2,
   "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/": {
+  "at": "2026-12-31T01:14:41+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
  }
 }

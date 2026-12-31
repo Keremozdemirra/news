@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-31-0115-1",
+ "batch": "2026-12-31-0115",
+ "n": 1,
+ "created": "2026-12-31T01:15:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cuban envoy says US strike hit army enterprise facility\n\nOne of Cuba's top diplomats says the communist government has no ability to strike back. The diplomat acknowledged that the targeted bombing raid on Havana this week hit a military installation.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0115-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/us-bombing-run-hit-cuban-army-enterprise-facility-envoy-says",
+  "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/"
+ ],
+ "headlines": [
+  "Cuban envoy says US strike hit army enterprise facility"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.137,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Havana Cuba skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "One of Cuba's top diplomats says the communist government has no ability to strike back.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The diplomat acknowledged that the targeted bombing raid on Havana this week hit a military installation.",
+ "supported": "d609c53c1de6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T17:59:29+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-31T01:00:00+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/",
+  "https://www.bloomberg.com/news/articles/2026-12-30/us-bombing-run-hit-cuban-army-enterprise-facility-envoy-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T01:15:07+00:00",
+ "story": ""
+}
