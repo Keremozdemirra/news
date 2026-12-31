@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T07:54:51+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T07:55:39+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,43 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T04:47:41+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/companies/article/ten-ngx-companies-face-shareholding-shake-up-over-free-float-rules/",
-   "headline": "Regulators press ten NGX companies to raise free float",
-   "claim": "H",
-   "text": "Regulators press ten NGX companies to raise free float",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T07:54:51+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/cabinet-paper-on-monthly-rts-link-pass-being-prepared-says-malaysian-transport-minister",
-   "headline": "Malaysia drafts Cabinet paper on monthly RTS Link pass",
-   "claim": "S1",
-   "text": "Malaysia's Transport Ministry is exploring passes for Malaysian daily commuters on the Johor Bahru-Singapore Rapid Transit System Link.",
-   "why": "source says monthly passes; copy drops 'monthly'",
-   "verdict": "line dropped",
-   "at": "2026-12-28T08:37:56+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
-   "headline": "Philippines prolongs pork import ban with limited exemptions",
-   "claim": "C",
-   "text": "Philippines prolongs pork ban, limited exemptions",
-   "why": "copy drops 'import' from 'pork import ban'",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T08:37:56+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
-   "headline": "Sheikh Hasina reaches Indian side of border to seek her return",
-   "claim": "H",
-   "text": "Sheikh Hasina reaches Indian side of border to seek her return",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T08:37:56+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/se-asia/cabinet-paper-on-monthly-rts-link-pass-being-prepared-says-malaysian-transport-minister",
    "headline": "Malaysia drafts Cabinet paper on monthly RTS Link pass",
@@ -3772,6 +3738,42 @@
    "text": "Xi tells Putin China will keep close exchanges with Russia in 2027",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T04:12:52+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
+   "headline": "Earthquake strikes off Indonesia's Java island, damaging government buildings",
+   "claim": "S1",
+   "text": "The US Geological Survey places the epicenter 146km south of Boyolangu in East Java.",
+   "why": "source says about 146km, copy drops 'about'",
+   "verdict": "line dropped",
+   "at": "2026-12-31T04:47:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
+   "headline": "Earthquake strikes off Indonesia's Java island, damaging government buildings",
+   "claim": "H",
+   "text": "A magnitude 6.0 quake damaged government buildings in East Java, and tremors reached Bali and Lombok.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T04:47:41+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
+   "headline": "Xi pledges close exchanges with Putin in 2027 New Year message",
+   "claim": "H",
+   "text": "In a greetings exchange, Xi told Putin that ties made progress, pointing to record trade and growing energy cooperation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T04:47:41+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612310011.html",
+   "headline": "Nigeria's oil regulator says crude output peaked in December",
+   "claim": "H",
+   "text": "The NUPRC says Nigeria's crude production hit its highest point of 2026 in December.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T04:47:41+00:00"
   }
  ]
 }

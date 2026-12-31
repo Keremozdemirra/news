@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-31-0448-2",
+ "batch": "2026-12-31-0448",
+ "n": 2,
+ "created": "2026-12-31T04:49:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vladimir Putin official photo 03.jpg",
+   "credit": "Photo: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Пресс-служба Президента России",
+    "licence": "CC BY 4.0",
+    "file": "Vladimir Putin official photo 03.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_03.jpg",
+    "title": "Vladimir Putin official photo 03",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xi pledges close exchanges with Putin in 2027 New Year message\n\nIn a greetings exchange, Xi told Putin that ties made progress, pointing to record trade and growing energy cooperation. State media reported that Xi said relations between China and Russia have made new and important progress.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-31-0448-2\n\nSend this on if you trade with China or Russia.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
+  "https://www.straitstimes.com/asia/east-asia/xi-tells-putin-will-maintain-close-exchanges-in-2027-state-media"
+ ],
+ "headlines": [
+  "Xi pledges close exchanges with Putin in 2027 New Year message"
+ ],
+ "cover": "Xi pledges close exchanges with Putin in 2027",
+ "share_for": "if you trade with China or Russia",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Vladimir Putin official photo 03.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Vladimir Putin official photo 03.jpg",
+ "score": 8.039,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Chinese President, Communist Party general secretary",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "In a greetings exchange, Xi told Putin that ties made progress, pointing to record trade and growing energy cooperation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "State media reported that Xi said relations between China and Russia have made new and important progress.",
+ "supported": "b1899d48eaa0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-31T03:28:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-31T03:58:14+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/xi-putin-maintain-close-exchanges-2027-6744166",
+  "https://www.straitstimes.com/asia/east-asia/xi-tells-putin-will-maintain-close-exchanges-in-2027-state-media"
+ ],
+ "credit": "Photo: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Vladimir Putin official photo 03.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Пресс-служба Президента России",
+  "licence": "CC BY 4.0",
+  "file": "Vladimir Putin official photo 03.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_03.jpg",
+  "title": "Vladimir Putin official photo 03",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T04:49:09+00:00",
+ "story": ""
+}

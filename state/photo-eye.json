@@ -1,23 +1,5 @@
 {
  "cache": {
-  "a13c6ef8629b77dd7666": {
-   "ok": true,
-   "why": "Woman in purple blouse interviewed by ABS-CBN mic; file title identifies her as Sara Duterte.",
-   "file": "Sara Duterte.jpg",
-   "at": "2026-12-16T06:24:55+00:00"
-  },
-  "97fc8bd235c06455ff49": {
-   "ok": true,
-   "why": "BBC's Broadcasting House in London, the institution's own building, clearly visible.",
-   "file": "BBC Broadcasting House (20211011 112943).jpg",
-   "at": "2026-12-16T06:25:04+00:00"
-  },
-  "e8c88967429a6a9ead30": {
-   "ok": true,
-   "why": "Etihad Stadium (Manchester City's ground) interior with players warming up on the pitch",
-   "file": "Etihad Stadium (16647531785).jpg",
-   "at": "2026-12-16T06:26:40+00:00"
-  },
   "7bebbb212b8c4842ffaa": {
    "ok": true,
    "why": "Smiling man in grey blazer and glasses; file title identifies him as Anthony Albanese, the story's subject.",
@@ -8999,6 +8981,24 @@
    "why": "Victorian brick mansion, Andrew Dickson White House at Cornell, not the U.S. White House",
    "file": "Cornell AD White House April09 stitched.jpg",
    "at": "2026-12-31T03:39:32+00:00"
+  },
+  "88f44cfda3dd7d851424": {
+   "ok": false,
+   "why": "Hot spring pool in Yellowstone, USA; not related to the Java, Indonesia earthquake.",
+   "file": "Seismograph Pool & Bluebell Pool.jpg",
+   "at": "2026-12-31T04:47:51+00:00"
+  },
+  "f199949cafef76f0d052": {
+   "ok": false,
+   "why": "Hot spring pool at Yellowstone, USA; unrelated to the Java, Indonesia earthquake story.",
+   "file": "Seismograph Pool.jpg",
+   "at": "2026-12-31T04:47:55+00:00"
+  },
+  "d7d723ca7b467db9ba98": {
+   "ok": true,
+   "why": "Close-up portrait of a man in a checked shirt; file title identifies Vladimir Putin, named in story.",
+   "file": "Vladimir Putin official photo 03.jpg",
+   "at": "2026-12-31T04:48:08+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 10,
-   "refused": 5,
+   "calls": 13,
+   "refused": 7,
    "error": 0
   }
  }
