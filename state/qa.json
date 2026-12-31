@@ -254,14 +254,14 @@
    "dry": 0
   },
   "2026-12-31": {
-   "calls": 3,
+   "calls": 4,
    "pass": 0,
-   "fail": 3,
+   "fail": 4,
    "error": 0,
    "cached": 3,
    "deterministic": 0,
-   "cost_usd": 0.0802,
-   "seconds": 25.1,
+   "cost_usd": 0.1138,
+   "seconds": 35.5,
    "dry": 0
   }
  },
@@ -4678,6 +4678,23 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0351,
    "seconds": 14.4
+  },
+  "d6099907a7e747b819976563": {
+   "key": "d6099907a7e747b819976563",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "video frame6",
+     "detail": "The line 'That extra revenue can go back to the public' is set in black type on a solid white rectangle over the photo. This is a boxed plate on a white field, not the approved white type on a dark fade, and the frame has no 'boardread.' ma"
+    }
+   ],
+   "at": "2026-12-31T11:09:22+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0336,
+   "seconds": 10.4
   }
  }
 }

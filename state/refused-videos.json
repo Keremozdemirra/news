@@ -1,8 +1,4 @@
 {
- "2026-12-29-1950-2": {
-  "at": "2026-12-30T11:08:03+00:00",
-  "why": "cut_text: The black 'boardread.' wordmark at the top left is clipped to 'boardrea' and sits on the dark jacket and hair, so it is not fully readable.; text_on_face: A white box holding the headline te"
- },
  "2026-12-30-0027-2": {
   "at": "2026-12-30T11:16:49+00:00",
   "why": "old_design: The headline sits in a solid off-white boxed plate with the photo visible on its right side, which is the rejected boxed-plate look.; old_design: The headline sits in a solid off-white box"
@@ -14,5 +10,9 @@
  "2026-12-31-0527-3": {
   "at": "2026-12-31T09:11:53+00:00",
   "why": "other: The line is set in black type on a solid white box over the photo instead of white type on a dark fade, and this frame has no 'boardread.' mark anywhere, so it does not match the approved look."
+ },
+ "2026-12-31-0527-5": {
+  "at": "2026-12-31T11:09:33+00:00",
+  "why": "old_design: The line 'That extra revenue can go back to the public' is set in black type on a solid white rectangle over the photo. This is a boxed plate on a white field, not the approved white type "
  }
 }
