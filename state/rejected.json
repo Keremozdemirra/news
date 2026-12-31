@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R70"
  },
- "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/": {
-  "at": "2026-12-30T06:06:41+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T06:38:39+00:00",
-  "n": 2,
-  "why": "headline: title case headline, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
   "at": "2026-12-30T14:36:54+00:00",
   "n": 5,
@@ -33,16 +23,6 @@
   "at": "2026-12-30T11:24:18+00:00",
   "n": 1,
   "why": "repeats recent headline R15"
- },
- "https://www.channelnewsasia.com/east-asia/hong-kong-kowloon-tong-train-station-mtr-suspicious-luggage-bomb-squad-6742521": {
-  "at": "2026-12-30T06:05:50+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/": {
-  "at": "2026-12-30T06:05:50+00:00",
-  "n": 1,
-  "why": "repeats recent headline R18"
  },
  "https://www.koreaherald.com/article/10984366": {
   "at": "2026-12-30T12:51:29+00:00",
@@ -318,5 +298,10 @@
   "at": "2026-12-31T06:03:47+00:00",
   "n": 1,
   "why": "headline too long, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/31/world/farage-burnham-year-uk/": {
+  "at": "2026-12-31T06:39:00+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

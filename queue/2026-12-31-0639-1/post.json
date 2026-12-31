@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-31-0639-1",
+ "batch": "2026-12-31-0639",
+ "n": 1,
+ "created": "2026-12-31T06:39:19+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic's undisclosed Claude Desktop test collected device data\n\nAnthropic (NASDAQ: ANT) · AI\n\nAn Anthropic test of Claude Desktop gathered device data without notice, and some users now ask what else the app can reach.\n\nEarlier on BoardRead: BoardRead's 4th report on Anthropic in seven days. On 29 Dec: Anthropic removes Umber Finch module from Claude Desktop app.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-31-0639-1\n\nSend this on if you use Claude Desktop or Anthropic's tools.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+  "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+  "https://www.hallattorneys.com/dockets/anthropic"
+ ],
+ "headlines": [
+  "Anthropic's undisclosed Claude Desktop test collected device data"
+ ],
+ "share_for": "if you use Claude Desktop or Anthropic's tools",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.097,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "laptop computer",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "An Anthropic test of Claude Desktop gathered device data without notice, and some users now ask what else the app can reach.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2a1749146414",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-29T22:24:58+00:00"
+  ],
+  [
+   "HN Front Page",
+   "2026-12-31T05:56:02+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-29-1327-2/",
+  "ref": "2026-12-29-1327-2",
+  "text": "BoardRead's 4th report on Anthropic in seven days. On 29 Dec: Anthropic removes Umber Finch module from Claude Desktop app."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+  "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+  "https://www.hallattorneys.com/dockets/anthropic"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-31"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-31T06:39:19+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
