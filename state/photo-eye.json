@@ -1,17 +1,5 @@
 {
  "cache": {
-  "da598ec887aefe8289c9": {
-   "ok": false,
-   "why": "Sheraton New York hotel street scene; unrelated to Huang, Nvidia, or the hearing.",
-   "file": "Sheraton New York Times Square Hotel alternate exterior view.jpg",
-   "at": "2026-12-16T06:09:25+00:00"
-  },
-  "97f2a94a37df05828a97": {
-   "ok": true,
-   "why": "The New York Times headquarters with its sign, and the NYT is named in the story.",
-   "file": "The New York Times building 2.jpg",
-   "at": "2026-12-16T06:09:32+00:00"
-  },
   "3ad57fe2409714bee1b3": {
    "ok": true,
    "why": "Close portrait of a man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
@@ -8999,6 +8987,18 @@
    "why": "Aerial of Sofia with the EC's Bulgaria office; a branch, not recognisable as the Commission at phone size.",
    "file": "The European Commission in Bulgaria (37850509161).jpg",
    "at": "2026-12-30T23:24:35+00:00"
+  },
+  "9ba635eddd0c3eb386b5": {
+   "ok": true,
+   "why": "Elevated view of Craven Cottage, Fulham's ground, with pitch and crowd; matches the story's venue.",
+   "file": "Craven Cottage (Fulham).jpg",
+   "at": "2026-12-31T00:08:46+00:00"
+  },
+  "d81ecd4349dd6b56d21e": {
+   "ok": true,
+   "why": "Empty Lambeau Field stadium, Packers' home ground, wide view of field and stands",
+   "file": "Empty Lambeau Field December 2026.jpg",
+   "at": "2026-12-31T00:09:04+00:00"
   }
  },
  "days": {
@@ -9105,6 +9105,11 @@
   "2026-12-30": {
    "calls": 99,
    "refused": 37,
+   "error": 0
+  },
+  "2026-12-31": {
+   "calls": 2,
+   "refused": 0,
    "error": 0
   }
  }

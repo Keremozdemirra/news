@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-31-0009-2",
+ "batch": "2026-12-31-0009",
+ "n": 2,
+ "created": "2026-12-31T00:09:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Craven Cottage (Fulham).jpg",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Quintin Soloviev",
+    "licence": "CC BY 4.0",
+    "file": "Craven Cottage (Fulham).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_%28Fulham%29.jpg",
+    "title": "Craven Cottage (Fulham)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal beat Fulham 2-1 at Craven Cottage to go six points clear\n\nArsenal · Sport\n\nArsenal came from behind to win 2-1 on Wednesday night, and Fulham lost for a fourth successive game. ESPN singled out a brilliant throw by Raya as a help to Arsenal in the win.\n\nEarlier on BoardRead: BoardRead's 4th report on Arsenal in seven days. On 27 Dec: Arsenal can restore a six-point lead over Manchester City against Palace.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-31-0009-2\n\nSend this on if you follow Arsenal or Fulham.\n\n#arsenal #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league"
+ ],
+ "headlines": [
+  "Arsenal beat Fulham 2-1 at Craven Cottage to go six points clear"
+ ],
+ "share_for": "if you follow Arsenal or Fulham",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Craven Cottage (Fulham).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Craven Cottage (Fulham).jpg",
+ "score": 8.101,
+ "figure": "2-1",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Craven Cottage",
+ "orgs": [],
+ "venue": "Craven Cottage",
+ "logo_names": [],
+ "dek": "Arsenal came from behind to win 2-1 on Wednesday night, and Fulham lost for a fourth successive game.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "ESPN singled out a brilliant throw by Raya as a help to Arsenal in the win.",
+ "supported": "884a2d29e85f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-30T22:28:49+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-30T23:37:03+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-27-1849-1/",
+  "ref": "2026-12-27-1849-1",
+  "text": "BoardRead's 4th report on Arsenal in seven days. On 27 Dec: Arsenal can restore a six-point lead over Manchester City against Palace."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+  "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Craven Cottage (Fulham).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Craven Cottage (Fulham).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_%28Fulham%29.jpg",
+  "title": "Craven Cottage (Fulham)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T00:09:33+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -14,11 +14,6 @@
   "n": 1,
   "why": "not relevant to the audience"
  },
- "https://www.bloomberg.com/news/articles/2026-12-29/white-house-hails-cuba-strike-as-trump-hosts-regional-leaders": {
-  "at": "2026-12-29T23:47:47+00:00",
-  "n": 1,
-  "why": "repeats recent headline R8"
- },
  "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-30T06:38:39+00:00",
   "n": 2,
@@ -323,5 +318,20 @@
   "at": "2026-12-30T21:39:52+00:00",
   "n": 2,
   "why": "repeats recent headline R2"
+ },
+ "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/": {
+  "at": "2026-12-31T00:05:44+00:00",
+  "n": 2,
+  "why": "repeats recent headline R65"
+ },
+ "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/": {
+  "at": "2026-12-31T00:05:44+00:00",
+  "n": 1,
+  "why": "repeats recent headline R18"
+ },
+ "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made": {
+  "at": "2026-12-31T00:08:48+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

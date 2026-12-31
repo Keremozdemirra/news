@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-31-0009-1",
+ "batch": "2026-12-31-0009",
+ "n": 1,
+ "created": "2026-12-31T00:09:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Empty Lambeau Field December 2026.jpg",
+   "credit": "Photo: Gonzo fan2007, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gonzo fan2007",
+    "licence": "CC BY 4.0",
+    "file": "Empty Lambeau Field December 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Empty_Lambeau_Field_December_2026.jpg",
+    "title": "Empty Lambeau Field December 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NFL fines Packers linebacker Zaire Franklin $17,911, no suspension\n\nGreen Bay Packers, Zaire Franklin · Sport\n\nPackers linebacker Zaire Franklin avoids a suspension for pulling the leg of Bears running back Kyle Monangai on Christmas Day. Agent Drew Rosenhaus confirmed the fine Wednesday and said Franklin plans to appeal.\n\nReported by ESPN; The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-0009-1\n\nSend this on if you follow the Packers or the Bears.\n\n#greenbaypackers #franklin #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+  "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull"
+ ],
+ "headlines": [
+  "NFL fines Packers linebacker Zaire Franklin $17,911, no suspension"
+ ],
+ "share_for": "if you follow the Packers or the Bears",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Empty Lambeau Field December 2026.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Empty Lambeau Field December 2026.jpg",
+ "score": 9.553,
+ "figure": "$17,911",
+ "company": "Green Bay Packers",
+ "ticker": null,
+ "person": "Zaire Franklin",
+ "person_role": "American NFL linebacker, Green Bay Packers",
+ "image_query": "Lambeau Field",
+ "orgs": [],
+ "venue": "Lambeau Field",
+ "logo_names": [],
+ "dek": "Packers linebacker Zaire Franklin avoids a suspension for pulling the leg of Bears running back Kyle Monangai on Christmas Day.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NFL set the fine at $17,911 for a play in the fourth quarter. Agent Drew Rosenhaus confirmed the fine Wednesday and said Franklin plans to appeal. Monangai was injured on the play, and Franklin has denied twisting the running back's leg.",
+ "supported": "186346fe2cbb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T21:58:12+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-30T23:19:20+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "$17,911",
+    "quote": "Green Bay linebacker plans to appeal $17,911 penalty Franklin had denied twisting …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "$17,911",
+    "quote": "Green Bay linebacker plans to appeal $17,911 penalty Franklin had denied twisting …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+  "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull"
+ ],
+ "credit": "Photo: Gonzo fan2007, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Empty Lambeau Field December 2026.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gonzo fan2007",
+  "licence": "CC BY 4.0",
+  "file": "Empty Lambeau Field December 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Empty_Lambeau_Field_December_2026.jpg",
+  "title": "Empty Lambeau Field December 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T00:09:22+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

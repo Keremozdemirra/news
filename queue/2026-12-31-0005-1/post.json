@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-31-0005-1",
+ "batch": "2026-12-31-0005",
+ "n": 1,
+ "created": "2026-12-31T00:05:48+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russia hits Ukraine with missile and drone attack before ceasefire\n\nThe strikes came shortly before the second of three short Christmas and new year ceasefires began on Wednesday. Trump announced on Wednesday that he had talked with Putin earlier in the day, while deadly Russian strikes were still going on.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-0005-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+ ],
+ "links": [
+  "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+ ],
+ "headlines": [
+  "Russia hits Ukraine with missile and drone attack before ceasefire"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.181,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "missile launcher",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The strikes came shortly before the second of three short Christmas and new year ceasefires began on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump announced on Wednesday that he had talked with Putin earlier in the day, while deadly Russian strikes were still going on. Trump said the call left him with a \"strong feeling\" that Putin would like peace.",
+ "supported": "1d23829ae3a2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-30T23:18:16+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T00:05:48+00:00",
+ "story": ""
+}

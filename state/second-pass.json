@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T04:12:41+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T04:47:43+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T04:48:59+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T00:03:56+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T00:06:48+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
-   "claim": "C",
-   "text": "Hong Kong IPO proceeds rise 57% year on year",
-   "why": "drops 'in first 11 months of 2026' period",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T03:37:52+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
    "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
@@ -3778,6 +3769,15 @@
    "text": "Cowboys' George Pickens reportedly fined $100,000",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-30T23:27:13+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "headline": "Russia hits Ukraine with missile and drone attack before ceasefire",
+   "claim": "C",
+   "text": "Russia hits Ukraine with huge attack before ceasefire",
+   "why": "adds 'huge', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T00:03:56+00:00"
   }
  ]
 }
