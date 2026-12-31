@@ -29,11 +29,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win": {
-  "at": "2026-12-30T11:43:20+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade/": {
   "at": "2026-12-30T12:16:44+00:00",
   "n": 1,
@@ -278,5 +273,10 @@
   "at": "2026-12-31T11:27:31+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.straitstimes.com/asia/from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties": {
+  "at": "2026-12-31T11:59:53+00:00",
+  "n": 1,
+  "why": "repeats recent headline R23"
  }
 }

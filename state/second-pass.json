@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T12:08:05+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T12:44:04+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T11:59:15+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/politics/article/csos-sue-inec-over-proposed-eec8a-form-warn-of-threat-to-2027-election-credibility/",
-   "headline": "Civil society groups sue Nigeria's electoral commission over EEC8A form",
-   "claim": "H",
-   "text": "A coalition of civil society groups took INEC to court over the proposed form, warning it threatens the credibility of the 2027 vote.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T12:44:04+00:00"
-  },
-  {
-   "url": "https://businessday.ng/politics/article/atiku-demands-probe-as-gunfire-hits-amaechis-convoy-in-rivers/",
-   "headline": "Atiku demands probe after gunfire hits Amaechi's convoy in Rivers",
-   "claim": "H",
-   "text": "Atiku demands probe after gunfire hits Amaechi's convoy in Rivers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T12:44:04+00:00"
-  },
   {
    "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
    "headline": "Dollar gains as U.S. strike on Cuba rattles investors",
@@ -3781,6 +3764,23 @@
    "text": "South Korea weighs national cybersecurity agency under Prime Minister's Office",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T11:25:01+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985376",
+   "headline": "South Korea weighs national cybersecurity agency under prime minister",
+   "claim": "C",
+   "text": "South Korea weighs national cybersecurity agency",
+   "why": "drops 'under prime minister' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T11:59:15+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+   "headline": "New Mexico inquiry says Epstein trafficked a UK woman to his ranch",
+   "claim": "H",
+   "text": "New Mexico inquiry says Epstein trafficked a UK woman to his ranch",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T11:59:15+00:00"
   }
  ]
 }
