@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-31-1942-1",
+ "batch": "2026-12-31-1942",
+ "n": 1,
+ "created": "2026-12-31T19:42:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hedge funds head for worst year since 2022\n\nThe Financial Times links the slump to an unwinding of the AI trade that began in the second half of 2026. Managers are tracking their weakest annual performance since the 2022 tech stock sell-off, the Financial Times says.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-1942-1\n\nSend this on if you invest in hedge funds.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261231/p4#a261231p4"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+  "https://www.techmeme.com/261231/p4#a261231p4"
+ ],
+ "headlines": [
+  "Hedge funds head for worst year since 2022"
+ ],
+ "cover": "Hedge funds head for worst year since 2022",
+ "share_for": "if you invest in hedge funds",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.37,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Financial Times links the slump to an unwinding of the AI trade that began in the second half of 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Managers are tracking their weakest annual performance since the 2022 tech stock sell-off, the Financial Times says.",
+ "supported": "d8b00a7c8bb7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Financial Times",
+   "2026-12-31T06:30:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-31T19:02:27+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T19:42:31+00:00",
+ "story": ""
+}

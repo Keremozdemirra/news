@@ -218,5 +218,25 @@
   "at": "2026-12-31T19:04:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": {
+  "at": "2026-12-31T19:42:23+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140": {
+  "at": "2026-12-31T19:42:23+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream": {
+  "at": "2026-12-31T19:42:59+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-football/news/marcel-reed-transfer-portal-texas-a-m/": {
+  "at": "2026-12-31T19:42:59+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

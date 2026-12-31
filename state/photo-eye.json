@@ -1,17 +1,5 @@
 {
  "cache": {
-  "e73d413948898aae6924": {
-   "ok": true,
-   "why": "Supreme Court building exterior with crowd of protesters, the institution named in the story",
-   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
-   "at": "2026-12-16T14:53:22+00:00"
-  },
-  "bc1e9d503472741ec7a7": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters in Brussels, shown from the front.",
-   "file": "Berlaymont building 2015.jpg",
-   "at": "2026-12-16T14:54:13+00:00"
-  },
   "9e76dbcd5edffcf4ad5d": {
    "ok": false,
    "why": "Dim meeting room with people watching a projector; no Meta or teen-safety link, generic.",
@@ -8999,6 +8987,18 @@
    "why": "New York State Capitol in Albany, the seat of the legislature that passed the law.",
    "file": "New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg",
    "at": "2026-12-31T19:03:52+00:00"
+  },
+  "3ef3eb0946c536fe9465": {
+   "ok": false,
+   "why": "Stone building corner with a crowd and cyclists in the street; no visible Stock Exchange identifiers, looks generic.",
+   "file": "Corner of the London Stock Exchange (28061584473).jpg",
+   "at": "2026-12-31T19:41:35+00:00"
+  },
+  "bcf9a33e35eb014b04e3": {
+   "ok": false,
+   "why": "Four people holding small boxes at a display of trophies; no visible link to the stock market story.",
+   "file": "London Stock Exchange (13056133013).jpg",
+   "at": "2026-12-31T19:41:48+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 66,
-   "refused": 40,
+   "calls": 68,
+   "refused": 42,
    "error": 0
   }
  }
