@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-31-1533-1",
+ "batch": "2026-12-31-1533",
+ "n": 1,
+ "created": "2026-12-31T15:33:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Daniel Farke extends his stay as Leeds manager to 2029\n\nLeeds United, Daniel Farke · Sport\n\nFarke's new contract with the club runs until the summer of 2029. Sky Sports and BBC Sport both report that Farke has signed the new deal with Leeds United.\n\nReported by Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-31-1533-1\n\nSend this on if you follow Leeds United.\n\n#leedsunited #danielfarke #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
+ ],
+ "headlines": [
+  "Daniel Farke extends his stay as Leeds manager to 2029"
+ ],
+ "share_for": "if you follow Leeds United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.425,
+ "figure": "",
+ "company": "Leeds United",
+ "ticker": null,
+ "person": "Daniel Farke",
+ "person_role": "German football manager, Leeds United head coach",
+ "image_query": "Elland Road",
+ "orgs": [],
+ "venue": "Elland Road",
+ "logo_names": [],
+ "dek": "Farke's new contract with the club runs until the summer of 2029.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sky Sports and BBC Sport both report that Farke has signed the new deal with Leeds United.",
+ "supported": "ebff0bb8f032",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-31T13:59:50+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-31T14:00:00+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+  "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T15:33:29+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
