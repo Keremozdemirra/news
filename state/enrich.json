@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T13:22:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-29T14:07:23+00:00",
    "url": "https://www.techmeme.com/261229/p5#a261229p5",
    "urls": [

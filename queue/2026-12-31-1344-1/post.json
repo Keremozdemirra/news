@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-31-1344-1",
+ "batch": "2026-12-31-1344",
+ "n": 1,
+ "created": "2026-12-31T13:45:03+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New Mexico commission says UK woman was trafficked to Epstein ranch\n\nThe first such inquiry by a state legislature heard ranch workers say they saw young women come and go but saw no sign of trouble.\n\nReported by BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-1344-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+ ],
+ "headlines": [
+  "New Mexico commission says UK woman was trafficked to Epstein ranch"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.141,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ranch New Mexico",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The first such inquiry by a state legislature heard ranch workers say they saw young women come and go but saw no sign of trouble.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "91943c3bea63",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T01:09:30+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-31T10:11:44+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T13:45:03+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

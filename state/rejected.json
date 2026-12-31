@@ -24,30 +24,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html": {
-  "at": "2026-12-30T13:26:32+00:00",
-  "n": 2,
-  "why": "repeats recent headline R40"
- },
  "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-30T14:02:26+00:00",
   "n": 4,
   "why": "repeats recent headline R3"
- },
- "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire": {
-  "at": "2026-12-30T13:26:32+00:00",
-  "n": 1,
-  "why": "same event as story 5"
- },
- "https://www.cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists/": {
-  "at": "2026-12-30T13:27:32+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe": {
-  "at": "2026-12-30T13:27:32+00:00",
-  "n": 1,
-  "why": "headline: drops the source's hedge ('with Everton thought to be willing to pay Fernández’s £29m release clause.'): \"Ever"
  },
  "https://businessday.ng/energy/article/inside-10-executives-behind-nigerias-oil-gas-shift-in-2026/": {
   "at": "2026-12-30T14:02:26+00:00",
@@ -283,5 +263,25 @@
   "at": "2026-12-31T13:09:50+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html": {
+  "at": "2026-12-31T13:44:43+00:00",
+  "n": 6,
+  "why": "repeats recent headline R15"
+ },
+ "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss": {
+  "at": "2026-12-31T13:44:43+00:00",
+  "n": 2,
+  "why": "repeats recent headline R44"
+ },
+ "https://www.businessinsider.com/single-women-homebuyers-outpace-single-men-2026-12": {
+  "at": "2026-12-31T13:44:43+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://fortune.com/article/congress-budget-rules-enron-problem-paygo-scorecard/": {
+  "at": "2026-12-31T13:44:43+00:00",
+  "n": 1,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
  }
 }

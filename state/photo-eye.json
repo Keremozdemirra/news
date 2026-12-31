@@ -1,11 +1,5 @@
 {
  "cache": {
-  "be9d71ae4e0ebfd50eb2": {
-   "ok": false,
-   "why": "Idle drilling rigs in Scotland's Cromarty Firth, not Angola's Block 28 or the companies named.",
-   "file": "Offshore drilling rigs and a platform supply vessel lay idle in Scotland (9287).jpg",
-   "at": "2026-12-16T12:55:38+00:00"
-  },
   "60843bb827b031d889c2": {
    "ok": false,
    "why": "Generic drive-in theater screens at sunset; not Disney, Marvel, or the film's Infinity Vision screening.",
@@ -8999,6 +8993,12 @@
    "why": "Workers in orange vests fixing a meter in Indonesia; wrong country, generic stand-in for UK energy bills story.",
    "file": "Electricians fixing electricity meter 3.jpg",
    "at": "2026-12-31T13:09:49+00:00"
+  },
+  "2d74d3aa8020966ee6e5": {
+   "ok": false,
+   "why": "Unmarked tower in Seoul government complex; reads as generic office block, not clearly the named offices.",
+   "file": "Government Complex Seoul Main Building.jpg",
+   "at": "2026-12-31T13:44:41+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 51,
-   "refused": 30,
+   "calls": 52,
+   "refused": 31,
    "error": 0
   }
  }

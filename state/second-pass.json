@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T13:17:00+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T13:17:54+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,35 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T13:44:19+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens",
-   "headline": "US stocks open lower",
-   "claim": "H",
-   "text": "Investors moved money into safer assets after the Cuba strikes, while cryptocurrencies and high-growth sectors fell sharply.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T15:38:01+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-   "headline": "Raya says Arsenal must adapt after fifth draw in seven league games",
-   "claim": "C",
-   "text": "Raya says Arsenal must adapt after fifth league draw",
-   "why": "drops 'in seven league matches' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T16:15:00+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "headline": "Stocks post a record rally in a turbulent 2026",
-   "claim": "H",
-   "text": "Stocks post a record rally in a turbulent 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T16:47:50+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
    "headline": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
@@ -3785,6 +3759,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T13:09:29+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "headline": "New Mexico commission says UK woman was trafficked to Epstein ranch",
+   "claim": "C",
+   "text": "Commission says UK woman trafficked to Epstein ranch",
+   "why": "drops 'New Mexico' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T13:44:19+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "headline": "New Mexico commission says UK woman was trafficked to Epstein ranch",
+   "claim": "H",
+   "text": "The first such inquiry by a state legislature heard ranch workers say they saw young women come and go but saw no sign of trouble.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T13:44:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+   "headline": "US stock futures fall",
+   "claim": "H",
+   "text": "US stock futures fall",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T13:44:19+00:00"
   }
  ]
 }
