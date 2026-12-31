@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-31-2253-1",
+ "batch": "2026-12-31-2253",
+ "n": 1,
+ "created": "2026-12-31T22:53:40+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpaceXSI opens Grok 5 beta for coding and engineering\n\nSpaceXSI · AI\n\nSpaceXSI released a beta of its Grok 5 model and says no public rival beats it on engineering tests drawn from Tesla and SpaceX work. The company says engineering is where it makes its strongest claims for the model.\n\nReported by SiliconANGLE; SpaceX Super Intelligence.\nFull article and sources: boardread.news/s/2026-12-31-2253-1\n\nSend this on if you use AI coding tools or follow Tesla.\n\n#spacexsi #spacex #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5",
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+  "https://www.techmeme.com/261231/p20#a261231p20"
+ ],
+ "headlines": [
+  "SpaceXSI opens Grok 5 beta for coding and engineering"
+ ],
+ "share_for": "if you use AI coding tools or follow Tesla",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.423,
+ "figure": "",
+ "company": "SpaceXSI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "SpaceXSI",
+  "SpaceX",
+  "Tesla"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "SpaceXSI released a beta of its Grok 5 model and says no public rival beats it on engineering tests drawn from Tesla and SpaceX work.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company calls Grok 5 a new frontier model aimed at coding, engineering and knowledge work. The company says engineering is where it makes its strongest claims for the model.",
+ "supported": "1853333ffbd4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "SpaceX Super Intelligence"
+ ],
+ "coverage": [
+  [
+   "SpaceX Super Intelligence",
+   "2026-12-31T21:02:43+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-31T22:35:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T22:53:40+00:00",
+ "story": ""
+}

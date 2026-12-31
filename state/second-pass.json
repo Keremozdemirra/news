@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T21:37:33+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T22:11:37+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T23:06:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T22:53:15+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T22:53:55+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-   "headline": "Bank of Japan lists November average loan and discount rates",
-   "claim": "H",
-   "text": "Bank of Japan lists November average loan and discount rates",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T00:23:24+00:00"
-  },
-  {
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-   "headline": "Bank of Japan lists November average contract rates on loans and discounts",
-   "claim": "C",
-   "text": "Bank of Japan lists November loan and discount rates",
-   "why": "drops 'average contract' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
    "headline": "More Retail puts IPO plans on hold to focus on quick commerce",
@@ -3787,6 +3770,24 @@
    "text": "Mexico set to miss 2026 tax goal",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T22:21:12+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+   "headline": "SpaceXSI opens Grok 5 beta for coding and engineering",
+   "claim": "S3",
+   "text": "The benchmarks it points to are drawn from real-world engineering tasks at Tesla and SpaceX.",
+   "why": "Source cuts off before saying the work came from Tesla and SpaceX.",
+   "verdict": "line dropped",
+   "at": "2026-12-31T22:53:15+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+   "headline": "SpaceXSI opens Grok 5 beta for coding and engineering",
+   "claim": "H",
+   "text": "SpaceXSI released a beta of its Grok 5 model and says no public rival beats it on engineering tests drawn from Tesla and SpaceX work.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T22:53:15+00:00"
   }
  ]
 }
