@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T08:37:56+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T08:38:08+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 6,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T06:03:10+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
-   "headline": "Sumitomo Mitsui set to buy controlling stake in India's Yes Bank",
-   "claim": "H",
-   "text": "The Japanese bank would make the biggest purchase of a foreign lender by any Japanese financial firm, and it may invest more, Yes Bank said Monday.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T09:12:59+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
    "headline": "Prysmian buys TKH Group's optical fibre business for $240 million",
@@ -3776,6 +3767,15 @@
    "text": "UK financial regulator's fines fall to the lowest level since 2007",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T05:24:05+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+   "headline": "Tens of thousands of Mahamid Arabs flee Niger before Dec. 31 expulsion deadline",
+   "claim": "H",
+   "text": "Families fleeing the order, issued over alleged jihadist ties, are camping in makeshift sites as rights groups warn of statelessness.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T06:03:10+00:00"
   }
  ]
 }

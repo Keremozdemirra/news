@@ -1,23 +1,5 @@
 {
  "cache": {
-  "9bc829dccb951befbd86": {
-   "ok": false,
-   "why": "Container terminal at Reykjavík, Iceland; generic port stand-in unrelated to G20 trade talks of Canada, Brazil, Mexico.",
-   "file": "Eimskip container terminal at Port of Reykjavík.jpg",
-   "at": "2026-12-16T08:01:30+00:00"
-  },
-  "8723a2334668de35ec1d": {
-   "ok": true,
-   "why": "Official portrait of Volodymyr Zelenskyy (per file title), arms crossed, in suit, Ukrainian flag beside him.",
-   "file": "Volodymyr Zelensky Official portrait.jpg",
-   "at": "2026-12-16T08:29:45+00:00"
-  },
-  "76d3fa55e92d9621ae0e": {
-   "ok": true,
-   "why": "Smiling man in blue gingham shirt and dark jacket; file title identifies Andy Burnham, the story's subject.",
-   "file": "Andy Burnham.jpg",
-   "at": "2026-12-16T08:30:00+00:00"
-  },
   "03580f0c5b9bd677532a": {
    "ok": true,
    "why": "Google's own office building with visible Google sign, matching the story's company",
@@ -8999,6 +8981,24 @@
    "why": "Official portrait of Sanae Takaichi, the Prime Minister named in the story, smiling before a Japanese flag.",
    "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
    "at": "2026-12-31T05:26:40+00:00"
+  },
+  "5009f50e9f74130b2848": {
+   "ok": false,
+   "why": "Hole in dirt floor (pit latrine) in Chad camp; wrong country, unclear subject, not the story's subject.",
+   "file": "Pit latrine at Farchana refugee camp - Latrine à fosse au camp des refugiés de Farchana (5390023366).jpg",
+   "at": "2026-12-31T06:03:25+00:00"
+  },
+  "293bfdc4b92a916cf77e": {
+   "ok": false,
+   "why": "Road, hills and small buildings; Arbat camp is in Iraq, not Niger, and no camp is clearly visible.",
+   "file": "Arbat Refugee Camp.jpg",
+   "at": "2026-12-31T06:03:30+00:00"
+  },
+  "94ef53dee4bb117049e1": {
+   "ok": false,
+   "why": "Generic London skyline with Gherkin and Tower 42 from the Thames; not the FCA's building.",
+   "file": "London financial district.jpg",
+   "at": "2026-12-31T06:03:45+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 19,
-   "refused": 12,
+   "calls": 22,
+   "refused": 15,
    "error": 0
   }
  }
