@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -32,10 +32,10 @@
   "news"
  ],
  "topic": "Economy",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
  "score": 9.022,
  "figure": "15%",
  "company": "",
@@ -143,10 +143,19 @@
   "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
   "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2026-12-31T05:27:58+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2026-12-31T20:14:21+00:00"
 }
