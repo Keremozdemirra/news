@@ -24,21 +24,6 @@
   "n": 5,
   "why": "repeats recent headline R53"
  },
- "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-30T01:37:39+00:00",
-  "n": 7,
-  "why": "same event as story 0"
- },
- "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1": {
-  "at": "2026-12-30T01:37:39+00:00",
-  "n": 2,
-  "why": "repeats recent headline R8"
- },
- "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/": {
-  "at": "2026-12-30T01:37:39+00:00",
-  "n": 2,
-  "why": "repeats recent headline R10"
- },
  "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html": {
   "at": "2026-12-30T15:11:20+00:00",
   "n": 6,
@@ -265,9 +250,9 @@
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  },
  "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
-  "at": "2026-12-30T19:16:30+00:00",
-  "n": 3,
-  "why": "repeats recent headline R9"
+  "at": "2026-12-31T01:49:34+00:00",
+  "n": 2,
+  "why": "repeats recent headline R28"
  },
  "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": {
   "at": "2026-12-31T01:14:41+00:00",
@@ -338,5 +323,15 @@
   "at": "2026-12-31T01:14:41+00:00",
   "n": 2,
   "why": "repeats recent headline R14"
+ },
+ "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-31T01:49:34+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/": {
+  "at": "2026-12-31T01:49:34+00:00",
+  "n": 2,
+  "why": "repeats recent headline R22"
  }
 }

@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-31-0149-1",
+ "batch": "2026-12-31-0149",
+ "n": 1,
+ "created": "2026-12-31T01:49:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 21% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Firms that upgrade cryptography get swamped with calls after AI warnings\n\nRecent warnings about threats to widely used digital security systems put a once-niche field of math and technology in focus. Organizations are calling startups, cybersecurity firms and consultants for help replacing their cryptography.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0149-1\n\nSend this on if you manage cybersecurity or data protection.\n\n#tech #technology #innovation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
+  "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/"
+ ],
+ "headlines": [
+  "Firms that upgrade cryptography get swamped with calls after AI warnings"
+ ],
+ "cover": "Cryptography upgrade firms swamped after AI warnings",
+ "share_for": "if you manage cybersecurity or data protection",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.133,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "computer circuit board",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Recent warnings about threats to widely used digital security systems put a once-niche field of math and technology in focus.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Organizations are calling startups, cybersecurity firms and consultants for help replacing their cryptography.",
+ "supported": "de4dd6c8f207",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-30T11:00:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-31T01:33:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/",
+  "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T01:49:42+00:00",
+ "story": ""
+}

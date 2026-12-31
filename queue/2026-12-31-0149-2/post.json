@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-31-0149-2",
+ "batch": "2026-12-31-0149",
+ "n": 2,
+ "created": "2026-12-31T01:49:45+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese factory activity shrinks for a third month\n\nManufacturing ended 2026 on a weak footing after three consecutive months of contraction. The non-manufacturing PMI reached 50, up from 49.7 in November, which ended two straight months of contraction in that gauge.\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0149-2\n\nSend this on if you sell into China or track its economy.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+  "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+ ],
+ "headlines": [
+  "Chinese factory activity shrinks for a third month"
+ ],
+ "share_for": "if you sell into China or track its economy",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.148,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "factory assembly line",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Manufacturing ended 2026 on a weak footing after three consecutive months of contraction.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The non-manufacturing PMI reached 50, up from 49.7 in November, which ended two straight months of contraction in that gauge.",
+ "supported": "4bb6befee7d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-31T01:35:50+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-31T01:38:29+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 34,
+    "s": "50",
+    "quote": "The non-manufacturing PMI came in at 50 …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 46,
+    "s": "49.7",
+    "quote": "… compared with 49.7 in November …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+  "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T01:49:45+00:00",
+ "story": ""
+}

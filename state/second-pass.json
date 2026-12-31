@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T06:34:14+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T07:07:19+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,53 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T01:49:04+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
-   "headline": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
-   "claim": "H",
-   "text": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T04:12:41+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/africa/article/3379502/sudan-declares-neighbouring-ethiopia-aggressor-state",
-   "headline": "Sudan calls Ethiopia an aggressor state",
-   "claim": "C",
-   "text": "Sudan calls Ethiopia aggressor over alleged attacks",
-   "why": "adds 'over alleged attacks', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T04:47:43+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/africa/article/3379502/sudan-declares-neighbouring-ethiopia-aggressor-state",
-   "headline": "Sudan calls Ethiopia an aggressor state",
-   "claim": "H",
-   "text": "Sudan's army says RSF fighters crossed from Ethiopia and hit its positions near Gallabat, and thousands have fled the clashes.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T04:47:43+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
-   "headline": "Axis Bank reports a cybersecurity incident",
-   "claim": "S1",
-   "text": "Other Indian lenders have disclosed similar incidents over the past few weeks, and Axis is the latest to join them.",
-   "why": "source says 'joining a growing list'; 'latest' not stated",
-   "verdict": "line dropped",
-   "at": "2026-12-28T05:22:35+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
-   "headline": "Elizabeth Holmes switches lawyers before August halfway house move",
-   "claim": "H",
-   "text": "Her longtime lawyers withdrew days before a hearing on her claim that the government hid evidence, and a new attorney who once represented Trump takes over.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T05:57:14+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
    "headline": "Yes Bank says Sumitomo Mitsui is weighing more investment",
@@ -3776,6 +3732,48 @@
    "text": "Australian shares head for smallest annual gain since 2014",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T01:14:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
+   "headline": "Hong Kong leader says law enforcement ties with Myanmar could grow",
+   "claim": "C",
+   "text": "Hong Kong says Myanmar scam cooperation could grow",
+   "why": "Narrows H's law-enforcement ties to scam cooperation, not stated in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T01:49:04+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
+   "headline": "Hong Kong leader says law enforcement ties with Myanmar could grow",
+   "claim": "H",
+   "text": "Hong Kong leader says law enforcement ties with Myanmar could grow",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T01:49:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/japans-lawson-plans-to-increase-stores-offering-avatar-based-customer-guidance-amid-labour-crunch",
+   "headline": "Lawson plans to expand stores with avatar customer guidance",
+   "claim": "H",
+   "text": "Lawson plans to expand stores with avatar customer guidance",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T01:49:04+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961",
+   "headline": "Laser X seeks $307 million in Shanghai IPO",
+   "claim": "H",
+   "text": "Laser X seeks $307 million in Shanghai IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T01:49:04+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+   "headline": "Australian shares are set for their weakest yearly gain since 2014",
+   "claim": "H",
+   "text": "Australian shares are heading for the smallest annual gain since 2014, with inflation and interest rate hikes weighing on the market.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T01:49:04+00:00"
   }
  ]
 }
