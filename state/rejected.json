@@ -19,11 +19,6 @@
   "n": 3,
   "why": "repeats recent headline R30"
  },
- "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1": {
-  "at": "2026-12-30T21:39:52+00:00",
-  "n": 2,
-  "why": "repeats recent headline R2"
- },
  "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/": {
   "at": "2026-12-31T00:05:44+00:00",
   "n": 2,
@@ -213,5 +208,15 @@
   "at": "2026-12-31T21:24:34+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video": {
+  "at": "2026-12-31T22:22:03+00:00",
+  "n": 2,
+  "why": "repeats recent headline R30"
+ },
+ "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move": {
+  "at": "2026-12-31T22:22:03+00:00",
+  "n": 1,
+  "why": "repeats recent headline R31"
  }
 }

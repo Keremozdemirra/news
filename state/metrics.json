@@ -4129,17 +4129,17 @@
    "alarms": []
   },
   "2026-12-31": {
-   "attempted": 210,
-   "rejected": 125,
+   "attempted": 216,
+   "rejected": 128,
    "voice_rejected": 16,
-   "copied_cut": 103,
+   "copied_cut": 108,
    "rejected_by": {
-    "other": 105,
+    "other": 108,
     "voice_tells": 16,
     "fact_mismatch": 4
    },
    "models": {
-    "claude-sonnet-5-5": 210
+    "claude-sonnet-5-5": 216
    }
   }
  },

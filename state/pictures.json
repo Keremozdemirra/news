@@ -6626,10 +6626,6 @@
 "File:US Federal Reserve Assets.png"
 ]
 ],
-"50 intitle:\"Ministry of Data and Statistics\" filetype:bitmap": [
-"2026-12-30",
-[]
-],
 "50 stock exchange trading floor filetype:bitmap": [
 "2026-12-30",
 [
@@ -12242,6 +12238,65 @@
 "File:Ajax v Real Madrid 2019 Real training 1.jpg",
 "File:Liverpool Legends v. Real Madrid Legends 14 June 2015 (1).jpg"
 ]
+],
+"50 server room filetype:bitmap": [
+"2026-12-31",
+[
+"File:139 Server Room 01.jpg",
+"File:PDC server room.jpg",
+"File:Server Room (22397102849).jpg",
+"File:Centaur server room (2293424530).jpg",
+"File:Server room - Flickr - sylvar.jpg",
+"File:Server room backup power generator - IMG 0451.jpg",
+"File:Server room backup power generator (2) - IMG 0449.jpg",
+"File:A view of the server room at The National Archives.jpg",
+"File:Server room rolar is located.png",
+"File:312 Adelaide Street - 6th floor server room (5278379952).jpg",
+"File:CGRB server room.jpg",
+"File:NOIRLab HQ Server Racks (6V6A0375-CC).tiff",
+"File:NOIRLab HQ Server Racks (6V6A0375-CC).jpg",
+"File:Rajshahi College server room.jpg",
+"File:DHL Netherlands local site computer room server racks - IMG 3297.jpg",
+"File:DHL Netherlands local site computer room server racks (2) - IMG 3299.jpg",
+"File:RCoE - computer - Server Room.jpg",
+"File:Server Room Terminals (183804054).jpg",
+"File:First polish Wikipedia server room.jpg",
+"File:3PAR SAN in the server room.jpg",
+"File:UPS units in the main server room - IMG 0148.jpg",
+"File:Server room with HP NetServers - IMG 0149.jpg",
+"File:Matematička gimnazija - Mathematical Gymnasium Belgrade - MGB - Server Room.jpg",
+"File:Argonite automatic fire suppression system server room.jpg",
+"File:CERN Server 03.jpg",
+"File:CERN Server 02.jpg",
+"File:Server Room - DPLA - 0a62d5947facc70bd04e6d169556a60c.jpg",
+"File:NOIRLab HQ Server Racks (6V6A0402-CC).jpg",
+"File:NOIRLab HQ Server Racks (6V6A0402-CC).tiff",
+"File:NOIRLab HQ Server Racks (6V6A0395-CC).jpg",
+"File:NOIRLab HQ Server Racks (6V6A0404-CC).jpg",
+"File:CFBX Server Room (15861480167).jpg",
+"File:Server Room - DPLA - 98c158d56428076ae66e79c88648d48e.jpg",
+"File:NOIRLab HQ Server Racks (6V6A0395-CC).tiff",
+"File:Server Room - DPLA - c8677f0d285b30976d93489799641dc7.jpg",
+"File:Server Room - DPLA - bcc07e65dc17d8acad1f6f5f1ae9e4a8.jpg",
+"File:Server Room - DPLA - 6b7cb978c2dc156ec05247cf8b3601d7.jpg",
+"File:388 King - server room (5278375500).jpg",
+"File:Cabinet Network Rear Close.jpg",
+"File:マイクロデータセンター(DX edge ZellaPro25).jpg",
+"File:IDF Enclosure for LAN and Switches.png",
+"File:Showing off the Server Room (37866519365).jpg",
+"File:SpinVFX Server Room.jpg",
+"File:Server room of liberation war museum, agargaon.jpg",
+"File:Computer, server room, engineer Fortepan 76098.jpg",
+"File:EFTA00000441 - Server room filled with networking equipment cables and rack-mounted servers.jpg",
+"File:Computer room - IMG 0151.jpg",
+"File:Server and Data Communications Room - DPLA - ccaa91c98db8518d66d63b7944ee96ac.jpg",
+"File:Duga-1 radar data center interior server room 2018.jpg",
+"File:GIP Servers.jpg"
+]
+],
+"50 intitle:\"Ministry of Data and Statistics\" filetype:bitmap": [
+"2026-12-31",
+[]
 ]
 },
 "found": {
@@ -12401,11 +12456,6 @@
 "23 Wall Street panoramic.jpg",
 "Wall Street IRT Lex-Ave Old Ticket Booth.jpg",
 "Wall Street w- Broadway (4854838565).jpg"
-],
-"thing havana airport object": [
-"Air Canada, Havana Jose Marti Airport.jpg",
-"Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
-"Havana Airport departure Lounge (3214814919).jpg"
 ],
 "thing havana airport query": [
 "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
@@ -12849,10 +12899,6 @@
 "thing new york state capitol object": [
 "New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg"
 ],
-"thing old trafford venue": [
-"2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
-"2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
-],
 "thing commerce department": [
 "SZ 深圳 Shenzhen 福田 Futian 深南中路 Shennan Middle Road IN City Park mall shop 永輝超市 YongHui Supermarket n e-commerce department May 2026 N13P.jpg"
 ],
@@ -12870,11 +12916,6 @@
 "Stock Exchange Building Manchester February 2025.jpg",
 "The Entrance of Tokyo Stock Exchange Main Building 20240329.jpg"
 ],
-"thing stock exchange object": [
-"New York Stock Exchange building, 20231002 171816.jpg",
-"Brussels Stock Exchange (3).jpg",
-"Brussels Stock Exchange (4).jpg"
-],
 "thing united nations headquarters object": [
 "United Nations headquarters 3.jpg"
 ],
@@ -12884,6 +12925,25 @@
 ],
 "thing crypto com arena venue": [
 "Crypto.com Arena July 2022.JPG"
+],
+"thing havana airport object": [
+"Havana Airport departure Lounge (3214814919).jpg",
+"Air Canada, Havana Jose Marti Airport.jpg",
+"Aero Caribbean ATR 42, Havana Airport, Cuba.jpg"
+],
+"thing server room object": [
+"Centaur server room (2293424530).jpg",
+"Server Room (22397102849).jpg",
+"DHL Netherlands local site computer room server racks - IMG 3297.jpg"
+],
+"thing stock exchange object": [
+"New York Stock Exchange building, 20231002 171816.jpg",
+"Brussels Stock Exchange (3).jpg",
+"Brussels Stock Exchange (4).jpg"
+],
+"thing old trafford venue": [
+"2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+"2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
 ]
 },
 "tries": {
@@ -13068,16 +13128,16 @@
 "2026-12-31T21:24:36+00:00"
 ],
 "2026-12-29-1210-2": [
-4,
-"2026-12-30T22:13:47+00:00"
+5,
+"2026-12-31T22:22:40+00:00"
 ],
 "2026-12-29-0519-3": [
-4,
-"2026-12-30T22:13:47+00:00"
+5,
+"2026-12-31T22:22:40+00:00"
 ],
 "2026-12-29-0747-2": [
-4,
-"2026-12-30T22:13:47+00:00"
+5,
+"2026-12-31T22:22:40+00:00"
 ],
 "2026-12-30-0320-2": [
 5,
@@ -13320,8 +13380,8 @@
 "2026-12-31T20:49:16+00:00"
 ],
 "2026-12-31-0603-1": [
-3,
-"2026-12-31T12:35:48+00:00"
+4,
+"2026-12-31T22:22:40+00:00"
 ],
 "2026-12-30-1702-1": [
 3,
@@ -13364,8 +13424,8 @@
 "2026-12-31T21:24:36+00:00"
 ],
 "2026-12-31-1800-1": [
-2,
-"2026-12-31T19:04:46+00:00"
+3,
+"2026-12-31T22:22:40+00:00"
 ],
 "2026-12-31-1834-1": [
 2,
@@ -13394,6 +13454,10 @@
 "2026-12-31-2155-1": [
 1,
 "2026-12-31T21:55:47+00:00"
+],
+"2026-12-31-2222-2": [
+1,
+"2026-12-31T22:22:40+00:00"
 ]
 }
 }

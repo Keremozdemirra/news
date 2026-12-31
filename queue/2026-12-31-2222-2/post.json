@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-31-2222-2",
+ "batch": "2026-12-31-2222",
+ "n": 2,
+ "created": "2026-12-31T22:22:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Virginia declares a cyber emergency, the fifth state this month\n\nState and federal agencies sit on the front lines of a December wave of attacks. Experts warn the surge could foreshadow an even more disruptive 2027.\n\nReported by Bloomberg; Axios.\nFull article and sources: boardread.news/s/2026-12-31-2222-2\n\nSend this on if you work with state governments or sell them software.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+  "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks"
+ ],
+ "headlines": [
+  "Virginia declares a cyber emergency, the fifth state this month"
+ ],
+ "cover": "Virginia declares cyber emergency, fifth this month",
+ "share_for": "if you work with state governments or sell them software",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.077,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American politician, Governor of Virginia",
+ "image_query": "server room",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "AI is supercharging hacking around the world, Axios says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Governor Abigail Spanberger acted after attacks hit the state's social services and wildlife agencies, and four other states made similar declarations earlier this month. State and federal agencies sit on the front lines of a December wave of attacks. Experts warn the surge could foreshadow an even more disruptive 2027. The surge has left government offices scrambling.",
+ "supported": "9284b0aa6739",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-31T20:41:50+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-31T21:43:25+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+  "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T22:22:22+00:00",
+ "story": ""
+}

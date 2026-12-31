@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T21:05:23+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T21:36:51+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T21:37:33+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,44 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T22:21:12+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T22:22:39+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/",
-   "headline": "RJ Luis Jr. signs with a French pro team",
-   "claim": "H",
-   "text": "RJ Luis Jr. signs with a French pro team",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T21:05:23+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
-   "headline": "South Africa lead England by 385 after Bedingham scores 182",
-   "claim": "S4",
-   "text": "The target can still grow, as South Africa have not been bowled out.",
-   "why": "Sources give 405-9; 'not bowled out' is inferred, not stated",
-   "verdict": "line dropped",
-   "at": "2026-12-28T21:37:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
-   "headline": "Defense experts question Trump's claim that Cuba's drones endanger the US",
-   "claim": "S2",
-   "text": "The experts describe Cuba's drone program as fledgling.",
-   "why": "source attributes no 'fledgling' description to experts",
-   "verdict": "line dropped",
-   "at": "2026-12-28T23:06:47+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
-   "headline": "Defense experts question Trump's claim that Cuba's drones endanger the US",
-   "claim": "H",
-   "text": "Trump ordered predawn airstrikes on a Cuban naval shipyard and warned of more if talks with Havana stall, while experts doubt the drone threat.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T23:06:47+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
    "headline": "Bank of Japan lists November average loan and discount rates",
@@ -3787,6 +3752,41 @@
    "text": "AI suppliers and oil and gas groups lead UK stocks in 2026",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T21:49:04+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Trump says US is working to help stranded Americans leave Cuba",
+   "claim": "C",
+   "text": "Trump says US works to help Americans leave Cuba",
+   "why": "drops 'stranded', so it covers all Americans in Cuba",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T22:21:12+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Trump says US is working to help stranded Americans leave Cuba",
+   "claim": "H",
+   "text": "Trump says Washington is working to get Americans out of Cuba and cites Israeli intelligence on a possible threat to his Florida estate.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T22:21:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+   "headline": "Gary Gensler says a handful of IPOs took about 80% of dollar volume",
+   "claim": "H",
+   "text": "Gensler says a few big listings took most IPO money, and over 10,000 firms backed by private equity or venture capital await an exit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T22:21:12+00:00"
+  },
+  {
+   "url": "https://mexiconewsdaily.com/business/mexico-tax-revenue-2026-grows-but-misses-target/",
+   "headline": "Mexico set to miss 2026 tax goal",
+   "claim": "H",
+   "text": "Mexico set to miss 2026 tax goal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T22:21:12+00:00"
   }
  ]
 }

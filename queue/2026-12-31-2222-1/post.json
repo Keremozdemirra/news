@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-31-2222-1",
+ "batch": "2026-12-31-2222",
+ "n": 1,
+ "created": "2026-12-31T22:22:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+   "credit": "Photo: Piviso.com, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Piviso.com",
+    "licence": "CC0",
+    "file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aero_Caribbean_ATR_42%2C_Havana_Airport%2C_Cuba.jpg",
+    "title": "Aero Caribbean ATR 42, Havana Airport, Cuba",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says US is working to help stranded Americans leave Cuba\n\nDonald Trump · World\n\nThe State Department says there is \"no higher priority\" than the safety of Americans. Washington had not taken direct military action against Cuba since 1961, when the Bay of Pigs invasion failed, until the shipyard strike.\n\nEarlier on BoardRead: BoardRead's 23rd report on Donald Trump in seven days. On 23 Dec: Trump says Israel no longer expects or needs money from the US.\n\nReported by BBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-31-2222-1\n\nSend this on if you have staff or travelers in Cuba.\n\n#donaldtrump #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+ ],
+ "headlines": [
+  "Trump says US is working to help stranded Americans leave Cuba"
+ ],
+ "share_for": "if you have staff or travelers in Cuba",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+ "score": 8.086,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, 47th US president",
+ "image_query": "Havana airport",
+ "orgs": [
+  "State Department",
+  "NBC News"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump says Washington is working to get Americans out of Cuba and cites Israeli intelligence on a possible threat to his Florida estate.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The State Department says there is \"no higher priority\" than the safety of Americans. Washington had not taken direct military action against Cuba since 1961, when the Bay of Pigs invasion failed, until the shipyard strike. Israel's former prime minister has denied any knowledge of the claim.",
+ "supported": "2b62a28872f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T20:27:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-31T21:46:27+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-23-0500-2/",
+  "ref": "2026-12-23-0500-2",
+  "text": "BoardRead's 23rd report on Donald Trump in seven days. On 23 Dec: Trump says Israel no longer expects or needs money from the US."
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+ ],
+ "credit": "Photo: Piviso.com, CC0, via Wikimedia Commons",
+ "credit_file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Piviso.com",
+  "licence": "CC0",
+  "file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aero_Caribbean_ATR_42%2C_Havana_Airport%2C_Cuba.jpg",
+  "title": "Aero Caribbean ATR 42, Havana Airport, Cuba",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T22:22:19+00:00",
+ "story": ""
+}

@@ -1,23 +1,5 @@
 {
  "cache": {
-  "502ea220e93a0c22ff58": {
-   "ok": true,
-   "why": "The Apex Building, FTC headquarters in Washington, D.C., the institution named in the story.",
-   "file": "The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg",
-   "at": "2026-12-16T18:45:03+00:00"
-  },
-  "047486e1e8aa2ea04b24": {
-   "ok": false,
-   "why": "Wooden shingled building behind tall grass; a Cambridge brain sciences unit, unrelated to Cognition or Zellic.",
-   "file": "MRC Cognition and Brain Sciences Unit MRI Building and garden.jpg",
-   "at": "2026-12-16T18:51:15+00:00"
-  },
-  "0b2c3783056c64963168": {
-   "ok": false,
-   "why": "Brick building with garden and gravel; MRC Cognition Unit, unrelated to Cognition the AI company.",
-   "file": "Rear of main building at the MRC Cognition and Brain Sciences Unit.jpg",
-   "at": "2026-12-16T18:51:19+00:00"
-  },
   "b02c6a32d50ab980694f": {
    "ok": true,
    "why": "Google's own office building with visible Google logo, matching the story about the company.",
@@ -8999,6 +8981,24 @@
    "why": "Per file title, Donald Trump in the Oval Office; he is the president named in the story.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2026-12-31T22:06:30+00:00"
+  },
+  "57585bc90a159b86c5d2": {
+   "ok": true,
+   "why": "Aero Caribbean ATR 42 turboprop on the apron at Havana airport, Cuba, clearly visible.",
+   "file": "Aero Caribbean ATR 42, Havana Airport, Cuba.jpg",
+   "at": "2026-12-31T22:21:28+00:00"
+  },
+  "dfd1b51e250b6ad50b46": {
+   "ok": false,
+   "why": "Generic server room with racks of computers; a stand-in, not specific to Virginia's cyber emergency.",
+   "file": "Centaur server room (2293424530).jpg",
+   "at": "2026-12-31T22:21:37+00:00"
+  },
+  "cad9d25461fb8fc6a1e6": {
+   "ok": false,
+   "why": "Generic server racks in a DHL Netherlands server room; not Virginia, a stand-in image.",
+   "file": "DHL Netherlands local site computer room server racks - IMG 3297.jpg",
+   "at": "2026-12-31T22:21:44+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 85,
-   "refused": 46,
+   "calls": 88,
+   "refused": 48,
    "error": 0
   }
  }
