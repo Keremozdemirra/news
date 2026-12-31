@@ -10481,10 +10481,6 @@
 "Lambeau Field - Green Bay Packers Football Stadium - Wisconsin.jpg",
 "Empty Lambeau Field December 2026.jpg"
 ],
-"thing woolworths": [
-"Woolworths Johannesburg.jpg",
-"Woolworths sign in sidewalk, Exeter NH.jpg"
-],
 "thing factory assembly line object": [
 "001 Car factory assembly line - Opel factory in Gliwice, Poland.jpg",
 "Gfp-factory-assembly-line.jpg"
@@ -10498,6 +10494,10 @@
 ],
 "person miguel diaz canel cuban president head of state of cuba": [
 "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
+],
+"thing woolworths": [
+"Woolworths Johannesburg.jpg",
+"Woolworths sign in sidewalk, Exeter NH.jpg"
 ]
 },
 "tries": {
@@ -10842,8 +10842,8 @@
 "2026-12-31T00:48:38+00:00"
 ],
 "2026-12-30-1214-1": [
-3,
-"2026-12-30T17:02:30+00:00"
+4,
+"2026-12-31T02:28:25+00:00"
 ],
 "2026-12-30-0943-2": [
 1,
@@ -10950,20 +10950,28 @@
 "2026-12-31T01:49:46+00:00"
 ],
 "2026-12-30-2325-1": [
-1,
-"2026-12-31T00:48:38+00:00"
+2,
+"2026-12-31T02:28:25+00:00"
 ],
 "2026-12-31-0115-1": [
-1,
-"2026-12-31T01:15:15+00:00"
+2,
+"2026-12-31T02:28:25+00:00"
 ],
 "2026-12-31-0115-2": [
-1,
-"2026-12-31T01:15:15+00:00"
+2,
+"2026-12-31T02:28:25+00:00"
 ],
 "2026-12-31-0149-2": [
 1,
 "2026-12-31T01:49:46+00:00"
+],
+"2026-12-31-0149-1": [
+1,
+"2026-12-31T02:28:25+00:00"
+],
+"2026-12-31-0045-2": [
+1,
+"2026-12-31T02:28:25+00:00"
 ]
 }
 }

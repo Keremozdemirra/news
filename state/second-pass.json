@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T07:07:19+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T07:07:39+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 6,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T02:28:24+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
-   "headline": "Yes Bank says Sumitomo Mitsui is weighing more investment",
-   "claim": "S1",
-   "text": "The Japan Times reports Sumitomo Mitsui is set to acquire a controlling stake in Yes Bank.",
-   "why": "body says only considering additional investment, no controlling stake",
-   "verdict": "line dropped",
-   "at": "2026-12-28T06:33:31+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
-   "headline": "Trump says US launched precision strike on military sites in Cuba",
-   "claim": "C",
-   "text": "Trump says US launched precision strike on Cuba",
-   "why": "drops 'military sites'; now says strike hit all of Cuba",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T07:43:14+00:00"
-  },
   {
    "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
    "headline": "Microsoft's Nadella says AI might not leave humanity better off",
@@ -3774,6 +3756,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T01:49:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/japans-lawson-plans-to-increase-stores-offering-avatar-based-customer-guidance-amid-labour-crunch",
+   "headline": "Lawson plans more stores with avatar customer guidance",
+   "claim": "H",
+   "text": "Lawson plans more stores with avatar customer guidance",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T02:28:24+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961",
+   "headline": "Laser X seeks $307 million in Shanghai listing",
+   "claim": "H",
+   "text": "Laser X seeks $307 million in Shanghai listing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T02:28:24+00:00"
   }
  ]
 }
