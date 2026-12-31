@@ -129,5 +129,17 @@
     "id": "18184036873431999"
    }
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "own_replies": 1,
+   "at": "2026-12-31T23:02:00+00:00"
+  }
  }
 }
