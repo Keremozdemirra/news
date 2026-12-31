@@ -1,29 +1,5 @@
 {
  "cache": {
-  "3c18a56dcab38d3692c5": {
-   "ok": true,
-   "why": "Berlaymont building, the European Commission's headquarters in Brussels, with an EU banner.",
-   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
-   "at": "2026-12-16T16:30:40+00:00"
-  },
-  "a2edc3935e95ecd20e8e": {
-   "ok": true,
-   "why": "SpiceJet Boeing 737 on the tarmac with company livery visible, matching the story's company.",
-   "file": "SpiceJet Boeing 737-8GJ VT-SPJ (21751944195).jpg",
-   "at": "2026-12-16T17:01:20+00:00"
-  },
-  "7c1d963a44820547186c": {
-   "ok": false,
-   "why": "Oil tanker among North Sea offshore wind turbines; wrong place, not Strait of Hormuz.",
-   "file": "Oil Tanker in North Sea 3928.jpg",
-   "at": "2026-12-16T18:12:55+00:00"
-  },
-  "2f7eb5cd4ea3c5466605": {
-   "ok": false,
-   "why": "Wooden shingled building in overgrown grass; a Cambridge research unit, not Cognition or Zellic.",
-   "file": "MRC Cognition and Brain Sciences Unit MRI Building and garden.jpg",
-   "at": "2026-12-16T18:13:01+00:00"
-  },
   "502ea220e93a0c22ff58": {
    "ok": true,
    "why": "The Apex Building, FTC headquarters in Washington, D.C., the institution named in the story.",
@@ -8999,6 +8975,30 @@
    "why": "Mercedes-Benz Stadium, Falcons' home ground, lit at night with sign visible and fans outside.",
    "file": "Mercedes-Benz Stadium exterior 2026.jpg",
    "at": "2026-12-31T21:55:33+00:00"
+  },
+  "d8256635cc51c3430aec": {
+   "ok": true,
+   "why": "Recent 2026 portrait of President Trump, named in the story, per file title; clear at phone size.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2026-12-31T22:05:56+00:00"
+  },
+  "353ae871d60dde5ba2c1": {
+   "ok": true,
+   "why": "Portrait of Donald Trump per file title, the president named in the story; clear at phone size.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2026-12-31T22:06:08+00:00"
+  },
+  "fdcea8257139422c2b24": {
+   "ok": true,
+   "why": "Per the file title, Donald Trump in the Oval Office; he is the president named in the story.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-31T22:06:19+00:00"
+  },
+  "c891493d5c30c8a8797c": {
+   "ok": true,
+   "why": "Per file title, Donald Trump in the Oval Office; he is the president named in the story.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2026-12-31T22:06:30+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 81,
+   "calls": 85,
    "refused": 46,
    "error": 0
   }

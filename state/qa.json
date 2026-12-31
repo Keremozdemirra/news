@@ -254,14 +254,14 @@
    "dry": 0
   },
   "2026-12-31": {
-   "calls": 5,
+   "calls": 6,
    "pass": 1,
-   "fail": 4,
+   "fail": 5,
    "error": 0,
    "cached": 5,
    "deterministic": 0,
-   "cost_usd": 0.1341,
-   "seconds": 39.5,
+   "cost_usd": 0.1664,
+   "seconds": 49.3,
    "dry": 0
   }
  },
@@ -4706,6 +4706,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0203,
    "seconds": 4.0
+  },
+  "284772591e7e936ebcb31c44": {
+   "key": "284772591e7e936ebcb31c44",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "video frame6",
+     "detail": "The headline sits in a solid white box with black type over the photo, not white type on a soft black fade, which is a rejected boxed-plate look."
+    },
+    {
+     "code": "other",
+     "frame": "video frame3",
+     "detail": "\"boardread.\" sits at the bottom left, directly under \"said Thursday.\", instead of the top left. Frames 4 and 5 place it the same way, and no \"boardread.news\" appears at the bottom right on any frame."
+    }
+   ],
+   "at": "2026-12-31T22:10:02+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0323,
+   "seconds": 9.8
   }
  }
 }
