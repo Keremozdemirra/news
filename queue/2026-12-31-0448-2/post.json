@@ -110,6 +110,15 @@
    "url": "https://www.facebook.com/1508957942295455_122118361233564316",
    "at": "2026-12-31T12:04:29+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18119948177337151",
+   "url": "https://www.threads.com/@boardread/post/DhngJz2G7Uj",
+   "at": "2026-12-31T15:03:14+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18117705404300564"
+   }
   }
  }
 }
