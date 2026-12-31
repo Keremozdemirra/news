@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-31-0041-3",
+ "batch": "2026-12-31-0041",
+ "n": 3,
+ "created": "2026-12-31T00:42:40+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Singapore fines CIMB S$2.2 million for AML lapses\n\nCIMB · Business\n\nThe Monetary Authority of Singapore issued the penalty against the Singapore branch of CIMB Bank Bhd. The rules at issue cover both money laundering and the financing of terrorism.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0041-3\n\nSend this on if you bank with CIMB in Singapore.\n\n#cimb #cimbbankbhd #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses"
+ ],
+ "headlines": [
+  "Singapore fines CIMB S$2.2 million for AML lapses"
+ ],
+ "share_for": "if you bank with CIMB in Singapore",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.403,
+ "figure": "S$2.2M",
+ "company": "CIMB",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "CIMB Bank building",
+ "orgs": [
+  "CIMB Bank Bhd",
+  "Monetary Authority of Singapore"
+ ],
+ "venue": "Monetary Authority of Singapore",
+ "logo_names": [
+  "CIMB"
+ ],
+ "dek": "The Monetary Authority of Singapore issued the penalty against the Singapore branch of CIMB Bank Bhd.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rules at issue cover both money laundering and the financing of terrorism.",
+ "supported": "821cdded677b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-31T00:01:17+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "2.2 million",
+    "quote": "… fined CIMB Bank Bhd’s Singapore branch S$2.2 million ($1.7 million) for breaching …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "CIMB",
+   "file": "CIMB Group Logo.svg",
+   "licence": "Public domain",
+   "creator": "cimb.com",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CIMB_Group_Logo.svg",
+   "retrieved": "2026-12-31"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-31T00:42:40+00:00",
+ "story": ""
+}

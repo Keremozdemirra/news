@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-31-0041-1",
+ "batch": "2026-12-31-0041",
+ "n": 1,
+ "created": "2026-12-31T00:41:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge denies Google, Meta, TikTok bid to block California law\n\nGoogle · Politics\n\nThe federal judge called the arguments unpersuasive, clearing a law that limits addictive features for under-16s to start Friday. The judge ruled on Wednesday on requests from Google, Meta Platforms and TikTok to block the law.\n\nReported by The New York Times; CNA; Reuters.\nFull article and sources: boardread.news/s/2026-12-31-0041-1\n\nSend this on if you build apps used by California teens.\n\n#google #metaplatforms #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-6743866",
+  "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+  "https://www.techmeme.com/261230/p34#a261230p34"
+ ],
+ "headlines": [
+  "Judge denies Google, Meta, TikTok bid to block California law"
+ ],
+ "share_for": "if you build apps used by California teens",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.957,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone apps",
+ "orgs": [
+  "Google",
+  "Meta Platforms",
+  "TikTok"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The federal judge called the arguments unpersuasive, clearing a law that limits addictive features for under-16s to start Friday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The judge ruled on Wednesday on requests from Google, Meta Platforms and TikTok to block the law.",
+ "supported": "1f9c2b4a7e43",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNA",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-30T22:53:13+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-30T23:50:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-31T00:21:07+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+  "https://www.channelnewsasia.com/business/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-6743866"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T00:41:58+00:00",
+ "story": ""
+}

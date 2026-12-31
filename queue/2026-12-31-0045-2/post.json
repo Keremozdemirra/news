@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-31-0045-2",
+ "batch": "2026-12-31-0045",
+ "n": 2,
+ "created": "2026-12-31T00:45:37+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lorenzo Musetti wins Six Kings Slam in Riyadh, beating Novak Djokovic\n\nSix Kings Slam, Lorenzo Musetti · Sport\n\nItalian Lorenzo Musetti collects £5.65m in prize money after beating Novak Djokovic in the exhibition tournament. Djokovic, the veteran, mounted a comeback that Musetti held off, Sky Sports reported.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-31-0045-2\n\nSend this on if you follow Musetti or Djokovic.\n\n#sixkingsslam #musetti #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13628653/six-kings-slam-lorenzo-musetti-beats-novak-djokovic-in-three-set-final-to-win-lucrative-exhibition-event-in-saudi-arabia"
+ ],
+ "headlines": [
+  "Lorenzo Musetti wins Six Kings Slam in Riyadh, beating Novak Djokovic"
+ ],
+ "share_for": "if you follow Musetti or Djokovic",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.886,
+ "figure": "£5.65m",
+ "company": "Six Kings Slam",
+ "ticker": null,
+ "person": "Lorenzo Musetti",
+ "person_role": "Italian tennis player",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Italian Lorenzo Musetti collects £5.65m in prize money after beating Novak Djokovic in the exhibition tournament.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Djokovic, the veteran, mounted a comeback that Musetti held off, Sky Sports reported. The win was another over a big-name opponent for the Italian.",
+ "supported": "8dc0e384a9ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-30T22:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-30T22:49:42+00:00"
+  ]
+ ],
+ "weight": 1,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 33,
+    "s": "£5.65m",
+    "quote": "Musetti beats Djokovic for £5.65m Six Kings win.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13628653/six-kings-slam-lorenzo-musetti-beats-novak-djokovic-in-three-set-final-to-win-lucrative-exhibition-event-in-saudi-arabia"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T00:45:37+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

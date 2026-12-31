@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-31-0041-2",
+ "batch": "2026-12-31-0041",
+ "n": 2,
+ "created": "2026-12-31T00:42:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Brazil's Supreme Court justice keeps Bolsonaro's 27-year coup sentence\n\nJair Bolsonaro · Politics\n\nJustice Alexandre de Moraes rejected the request from former president Jair Bolsonaro despite a law designed to reduce such punishments. Bolsonaro, a far-right former leader, served as president from 2019 to 2022.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-31-0041-2\n\n#bolsonaro #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot"
+ ],
+ "headlines": [
+  "Brazil's Supreme Court justice keeps Bolsonaro's 27-year coup sentence"
+ ],
+ "cover": "Brazil justice keeps Bolsonaro's 27-year coup sentence",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "31 01 2022 Jair Bolsonaro (51853892252).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "31 01 2022 Jair Bolsonaro (51853892252).jpg",
+ "score": 8.32,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jair Bolsonaro",
+ "person_role": "Brazilian former president, convicted of coup plot",
+ "image_query": "Supremo Tribunal Federal building",
+ "orgs": [],
+ "venue": "Supreme Federal Court",
+ "logo_names": [],
+ "dek": "Justice Alexandre de Moraes rejected the request from former president Jair Bolsonaro despite a law designed to reduce such punishments.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Moraes wrote that the legal requirements were not met and upheld the 27-year sentence in full, according to a ruling seen by Agence France-Presse. Bolsonaro, a far-right former leader, served as president from 2019 to 2022.",
+ "supported": "53e4e03fc82e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-30T23:30:00+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "27",
+    "quote": "… to reduce former president Jair Bolsonaro’s 27-year sentence for plotting a coup, …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot"
+ ],
+ "credit": "Photo: Palácio do Planalto from Brasilia, Brasil, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "31 01 2022 Jair Bolsonaro (51853892252).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Palácio do Planalto from Brasilia, Brasil",
+  "licence": "CC BY 2.0",
+  "file": "31 01 2022 Jair Bolsonaro (51853892252).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:31_01_2022_Jair_Bolsonaro_%2851853892252%29.jpg",
+  "title": "31 01 2022 Jair Bolsonaro (51853892252)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T00:42:29+00:00",
+ "story": ""
+}

@@ -24,11 +24,6 @@
   "n": 5,
   "why": "repeats recent headline R53"
  },
- "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html": {
-  "at": "2026-12-30T00:26:47+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-30T00:58:19+00:00",
   "n": 1,
@@ -333,5 +328,15 @@
   "at": "2026-12-31T00:08:48+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm": {
+  "at": "2026-12-31T00:40:53+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/europe/article/3379870/wallace-gromit-creator-nick-park-knighted-king-charles-new-year-honours": {
+  "at": "2026-12-31T00:40:53+00:00",
+  "n": 2,
+  "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
  }
 }

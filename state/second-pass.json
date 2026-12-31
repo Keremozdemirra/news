@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T04:48:59+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T05:22:35+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T05:57:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T00:39:21+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T00:43:30+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
-   "headline": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
-   "claim": "H",
-   "text": "Hong Kong IPO proceeds rise 57% year on year in first 11 months of 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T03:37:52+00:00"
-  },
   {
    "url": "https://businessday.ng/business-economy/article/weak-project-readiness-investor-concerns-undermine-states-bid-to-attract-fdi/",
    "headline": "Weak project readiness hinders states' bid for foreign investment",
@@ -3778,6 +3770,14 @@
    "why": "adds 'huge', which H does not say",
    "verdict": "cover dropped",
    "at": "2026-12-31T00:03:56+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+   "headline": "Australian shares head for smallest annual gain since 2014",
+   "claim": "H",
+   "text": "Australian shares head for smallest annual gain since 2014",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T00:39:21+00:00"
   }
  ]
 }
