@@ -1,23 +1,5 @@
 {
  "cache": {
-  "496f5017405f4b3399b5": {
-   "ok": false,
-   "why": "Two women at European Parliament; story is about Serafin, who isn't shown; second person unnamed.",
-   "file": "Bilateral meetings of Ursula von der Leyen, on the sidelines of the plenary session of the European Parliament (P-070745-00-01).jpg",
-   "at": "2026-12-16T11:09:59+00:00"
-  },
-  "fe25a0bed426dbeb89c4": {
-   "ok": false,
-   "why": "Aerial view of Sofia street with a glass-faceted building; story is about Brussels, and the subject is not evident.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-16T11:45:38+00:00"
-  },
-  "2ba5798a4e0b7003e8c1": {
-   "ok": true,
-   "why": "The Berlaymont building in Brussels, the European Commission's own headquarters, with EU flags.",
-   "file": "Berlaymont building Brussels.jpg",
-   "at": "2026-12-16T11:46:02+00:00"
-  },
   "29e4ceecd9ee58770fac": {
    "ok": false,
    "why": "Two officials in European Parliament setting; von der Leyen, unnamed in the story, is as prominent as Metsola.",
@@ -8999,6 +8981,24 @@
    "why": "Bronze statue labeled 'Commerce' in a hall; a generic artefact, not Takaichi or the exchange's recognisable building.",
    "file": "Artefacts at Tokyo Stock Exchange (21300).jpg",
    "at": "2026-12-31T11:06:27+00:00"
+  },
+  "4fa5783c8d4d50d73a56": {
+   "ok": true,
+   "why": "Close portrait of Putin (per file title), named in the story, with a Russian flag behind.",
+   "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+   "at": "2026-12-31T11:14:43+00:00"
+  },
+  "d48cee0ce7ce1b15f3fe": {
+   "ok": true,
+   "why": "Close-up portrait of a man in a blue checked shirt, titled as Putin, who is named in the story.",
+   "file": "Vladimir Putin official photo 02.jpg",
+   "at": "2026-12-31T11:15:05+00:00"
+  },
+  "1a935cdc560747d323a7": {
+   "ok": true,
+   "why": "Close portrait of Vladimir Putin per file title, named in the headline, clear at phone size.",
+   "file": "Vladimir Putin 2 September 2026.jpg",
+   "at": "2026-12-31T11:15:36+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 41,
+   "calls": 44,
    "refused": 23,
    "error": 0
   }
