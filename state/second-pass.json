@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T12:44:04+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T12:45:10+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T12:33:59+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
-   "headline": "Dollar gains as U.S. strike on Cuba rattles investors",
-   "claim": "H",
-   "text": "The dollar rose while stocks weakened after a U.S. strike on Cuba unsettled investors.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T12:44:04+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "headline": "US equity futures slip on worries about geopolitical tensions",
-   "claim": "H",
-   "text": "US equity futures slip on worries about geopolitical tensions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T13:53:18+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
    "headline": "Record stock rally tests investor risk appetite in 2026",
@@ -3781,6 +3764,23 @@
    "text": "New Mexico inquiry says Epstein trafficked a UK woman to his ranch",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T11:59:15+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+   "headline": "New Mexico inquiry alleges Epstein trafficked UK woman to ranch",
+   "claim": "S1",
+   "text": "A former housekeeper's account in the report has Andrew Mountbatten-Windsor staying roughly three days at the Zorro ranch in 2000 or 2001.",
+   "why": "'Zorro ranch' appears nowhere in sources; they say 'estate'.",
+   "verdict": "line dropped",
+   "at": "2026-12-31T12:33:59+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+   "headline": "New Mexico inquiry alleges Epstein trafficked UK woman to ranch",
+   "claim": "H",
+   "text": "New Mexico inquiry alleges Epstein trafficked UK woman to ranch",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T12:33:59+00:00"
   }
  ]
 }

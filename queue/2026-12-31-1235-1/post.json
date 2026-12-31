@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-31-1235-1",
+ "batch": "2026-12-31-1235",
+ "n": 1,
+ "created": "2026-12-31T12:35:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tour bus crash in eastern Turkey kills 23 on icy road\n\nInterior Minister Mustafa Ciftci said 23 people died and 25 were injured when a coach skidded off an icy road. The coach carried tourists bound for Georgia, where they planned to celebrate New Year.\n\nReported by BBC; The Guardian; Al Jazeera; South China Morning Post and 1 more.\nFull article and sources: boardread.news/s/2026-12-31-1235-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+  "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+  "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+ ],
+ "headlines": [
+  "Tour bus crash in eastern Turkey kills 23 on icy road"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.948,
+ "figure": "23",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Turkish Interior Minister",
+ "image_query": "tour bus",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Interior Minister Mustafa Ciftci said 23 people died and 25 were injured when a coach skidded off an icy road.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The coach carried tourists bound for Georgia, where they planned to celebrate New Year.",
+ "supported": "9f89be3ddaf5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Guardian",
+  "Al Jazeera",
+  "South China Morning Post",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T06:57:46+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-31T07:17:31+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-31T07:21:10+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-31T09:13:16+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-31T11:08:35+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "23",
+    "quote": "Tour bus crashes in Turkey, killing 23 and injuring 25.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 5
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 38,
+    "s": "23",
+    "quote": "… killing 23 people and injuring 25 others …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 57,
+    "s": "25",
+    "quote": "… killing 23 people and injuring 25 others …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+  "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+  "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T12:35:48+00:00",
+ "story": ""
+}
