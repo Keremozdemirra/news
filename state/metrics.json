@@ -4209,18 +4209,18 @@
    "alarms": []
   },
   "2026-12-31": {
-   "attempted": 220,
-   "rejected": 131,
+   "attempted": 223,
+   "rejected": 133,
    "voice_rejected": 16,
-   "copied_cut": 111,
+   "copied_cut": 113,
    "rejected_by": {
-    "other": 110,
+    "other": 112,
     "voice_tells": 16,
     "fact_mismatch": 4,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 220
+    "claude-sonnet-5-5": 223
    }
   }
  },

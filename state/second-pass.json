@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T23:06:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T23:41:53+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T00:23:24+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T23:27:34+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T23:28:28+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
-   "headline": "More Retail puts IPO plans on hold to focus on quick commerce",
-   "claim": "W",
-   "text": "Prospective investors in More Retail cannot buy shares while the listing stays on hold.",
-   "why": "Sources never mention investors or buying shares; consequence is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-   "headline": "Ex-OpenAI, Anthropic researchers detail push to lower AI safety standards",
-   "claim": "C",
-   "text": "Researchers detail push to lower AI safety standards",
-   "why": "drops 'Ex-OpenAI, Anthropic' former-status qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
   {
    "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
    "headline": "Bank of Japan lists November average contract rates on loans and discounts",
@@ -3788,6 +3770,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T22:53:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "headline": "Roberts warns of inappropriate political influence",
+   "claim": "S1",
+   "text": "Chief Justice Roberts framed the concern as political influence over the Supreme Court.",
+   "why": "source says inappropriate political influence; copy drops 'inappropriate'",
+   "verdict": "line dropped",
+   "at": "2026-12-31T23:27:34+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-hackers-ios-vulnerabilities-iphone-security/",
+   "headline": "Hackers work to exploit iPhone flaws, researchers say",
+   "claim": "H",
+   "text": "Hackers work to exploit iPhone flaws, researchers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T23:27:34+00:00"
   }
  ]
 }

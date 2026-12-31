@@ -12297,6 +12297,61 @@
 "50 intitle:\"Ministry of Data and Statistics\" filetype:bitmap": [
 "2026-12-31",
 []
+],
+"50 Supreme Court building filetype:bitmap": [
+"2026-12-31",
+[
+"File:Supreme Court of the United Kingdom, Court 1 Interior, London, UK - Diliff.jpg",
+"File:US Supreme Court.JPG",
+"File:Supreme Federal Court - Statue.jpg",
+"File:Supreme Court of the United Kingdom Stairwell 3, London, UK - Diliff.jpg",
+"File:Panorama of United States Supreme Court Building at Dusk.jpg",
+"File:Singapore Old-Supreme-Court-Building-01.jpg",
+"File:Darwin (AU), Supreme Court -- 2019 -- 4347.jpg",
+"File:Singapore Old-Supreme-Court-Building-02.jpg",
+"File:Ottawa - ON - Oberster Gerichtshof von Kanada.jpg",
+"File:Exterior of Supreme Court Building 20240601.jpg",
+"File:Supreme Court of Canada, Wellington Street, Ottawa.jpg",
+"File:Interior of the Supreme Court Building during a session, June 7, 1937.jpg",
+"File:Supreme Court of the United Kingdom - Library - 3.jpg",
+"File:Supreme Court of the United Kingdom - Library - 1.jpg",
+"File:Building of the United States Supreme Court.jpg",
+"File:Supreme Court Stair Case.jpg",
+"File:Supreme Court building under construction, Ottawa - MIKAN 3369391.jpg",
+"File:Wyoming Supreme Court Building, Cheyenne, Southwest view 20110823 1.jpg",
+"File:Supreme court of Canada in summer.jpg",
+"File:Supreme Court of Canada in Ottawa.jpg",
+"File:Courtroom in U.S. Supreme Court from rear.jpg",
+"File:Supreme Court of Canada Building - Winter2012.JPG",
+"File:Courtroom of U.S. Supreme Court from justices' chairs.jpg",
+"File:Supreme Court of Canada 2.jpg",
+"File:Supreme Court from Library of Congress.jpg",
+"File:Looking over justices' desks and court in U.S. Supreme Court.jpg",
+"File:Amy Coney Barrett being sworn in to the Supreme Court.png",
+"File:The U.S. Supreme Court.jpg",
+"File:Supreme Court Building Outside.jpg",
+"File:Supreme Court Building.jpg",
+"File:Supreme Court of Canada.jpg",
+"File:Supreme Court of Canada from Ottawa River.jpg",
+"File:Supreme Court of Canada (8348861936).jpg",
+"File:Supreme Court of Canada, Wellington St, Ottawa (480408) (13573428515).jpg",
+"File:Supreme Court of Canada (8347802365).jpg",
+"File:Supreme Court of Canada, Ottawa (20752049675).jpg",
+"File:Supreme Court Building Washington DC.jpg",
+"File:Supreme Court Of Canada Ottawa (27033686858).jpg",
+"File:Former Supreme Court Singapore.jpg",
+"File:Supreme Court of Canada, Ottawa.jpg",
+"File:Former Supreme Court Singapore2.jpg",
+"File:Supreme Court of Canada (15536921619).jpg",
+"File:Early Evening - Supreme Court of Canada.jpg",
+"File:Supreme Court Of Canada Ottawa (27249870808).jpg",
+"File:US Supreme Court Building, Northeast corner detail.jpg",
+"File:Supreme Court of Canada by night.jpg",
+"File:DSC02758 - Supreme Court of Canada (44891560021).jpg",
+"File:Supreme Court Feb 2017.jpg",
+"File:Supreme Court 133 HDR.jpg",
+"File:Supreme Court of Estonia.JPG"
+]
 ]
 },
 "found": {
@@ -12787,10 +12842,6 @@
 "person sanae takaichi japanese prime minister liberal democratic party leader": [
 "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg"
 ],
-"thing supreme court of the united states venue": [
-"Flickr - USCapitol - Old Senate Chamber.jpg",
-"Flickr - USCapitol - Old Senate Chamber (1).jpg"
-],
 "thing supreme court building venue-exact": [
 "Flickr - USCapitol - Supreme Court Building.jpg",
 "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
@@ -12919,10 +12970,6 @@
 "thing united nations headquarters object": [
 "United Nations headquarters 3.jpg"
 ],
-"thing mercedes benz stadium venue": [
-"Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
-"Mercedes-Benz Stadium exterior 2026.jpg"
-],
 "thing crypto com arena venue": [
 "Crypto.com Arena July 2022.JPG"
 ],
@@ -12944,6 +12991,14 @@
 "thing old trafford venue": [
 "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
 "2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
+],
+"thing supreme court of the united states venue": [
+"Flickr - USCapitol - Old Senate Chamber.jpg",
+"Flickr - USCapitol - Old Senate Chamber (1).jpg"
+],
+"thing mercedes benz stadium venue": [
+"Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
+"Mercedes-Benz Stadium exterior 2026.jpg"
 ]
 },
 "tries": {
@@ -13172,16 +13227,16 @@
 "2026-12-31T22:53:57+00:00"
 ],
 "2026-12-30-0943-1": [
-4,
-"2026-12-30T23:27:15+00:00"
+5,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-30-0941-2": [
-4,
-"2026-12-30T23:27:15+00:00"
+5,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-30-0941-3": [
-4,
-"2026-12-30T23:27:15+00:00"
+5,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-30-0905-1": [
 4,
@@ -13440,16 +13495,16 @@
 "2026-12-31T20:49:16+00:00"
 ],
 "2026-12-31-2150-2": [
-1,
-"2026-12-31T21:55:47+00:00"
+2,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-31-2155-2": [
-1,
-"2026-12-31T21:55:47+00:00"
+2,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-31-2155-3": [
-1,
-"2026-12-31T21:55:47+00:00"
+2,
+"2026-12-31T23:28:30+00:00"
 ],
 "2026-12-31-2155-1": [
 1,
