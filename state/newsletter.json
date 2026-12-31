@@ -1,34 +1,22 @@
 {
- "date": "2026-12-30",
- "attempted": "2026-12-30T17:30:29+00:00",
- "subject": "Wed 30 Dec: Bangladesh opens operation after Hasina's failed return",
+ "date": "2026-12-31",
+ "attempted": "2026-12-31T17:30:20+00:00",
+ "subject": "Thu 31 Dec: Tour bus crash in eastern Turkey kills 23 on icy road",
  "posts": [
-  "2026-12-30-1621-1",
-  "2026-12-30-1621-3",
-  "2026-12-30-0320-1",
-  "2026-12-30-0344-1",
-  "2026-12-30-1700-1",
-  "2026-12-30-1437-1",
-  "2026-12-30-1511-2",
-  "2026-12-30-0138-1"
+  "2026-12-31-1235-1",
+  "2026-12-31-1044-1",
+  "2026-12-31-0527-3",
+  "2026-12-31-0527-1",
+  "2026-12-31-1344-2",
+  "2026-12-31-1647-1",
+  "2026-12-31-0527-2",
+  "2026-12-31-0340-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
   "actor": "github-actions[bot]"
  },
  "history": [
-  {
-   "date": "2026-12-04",
-   "id": "em_3cyabr8n5r8fqs2nwjsrwryx0s",
-   "status": "sent",
-   "confirmed": "2026-12-04T17:30:47+00:00",
-   "at": "2026-12-04T17:30:27+00:00",
-   "attempted": "2026-12-04T17:30:27+00:00",
-   "trigger": {
-    "event": "workflow_dispatch",
-    "actor": "github-actions[bot]"
-   }
-  },
   {
    "date": "2026-12-07",
    "id": "em_5xe5w9gqsc8a2vfzr24rnchwx6",
@@ -184,6 +172,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "id": "em_4x4swcv6898hbrhhwasvskpm4x",
+   "status": "sent",
+   "confirmed": "2026-12-30T17:30:49+00:00",
+   "at": "2026-12-30T17:30:29+00:00",
+   "attempted": "2026-12-30T17:30:29+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -278,10 +278,14 @@
   "2026-12-30": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-31": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_4x4swcv6898hbrhhwasvskpm4x",
+ "id": "em_05pthdmbee91grkznvr1hg9ykf",
  "status": "sent",
- "at": "2026-12-30T17:30:29+00:00",
- "confirmed": "2026-12-30T17:30:49+00:00"
+ "at": "2026-12-31T17:30:21+00:00",
+ "confirmed": "2026-12-31T17:30:41+00:00"
 }
