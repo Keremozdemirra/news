@@ -11706,6 +11706,61 @@
 [
 "File:Datadog Logo.png"
 ]
+],
+"50 New York State Capitol filetype:bitmap": [
+"2026-12-31",
+[
+"File:Northeast tower of New York State Capitol framed by trees.jpg",
+"File:NYSCapitolPanorama.jpg",
+"File:New York State Capitol (28337961392).jpg",
+"File:New York State Capitol 1.jpg",
+"File:New York State Capitol 2.jpg",
+"File:New York State Capitol building, full.jpg",
+"File:2019 New York State Capitol southeast facade, Albany, New York.jpg",
+"File:2019 New York State Capitol northwest facade, Albany, New York.jpg",
+"File:New York State Capitol building, close-up.jpg",
+"File:Old New York State Capitol.tif",
+"File:New York State Capitol, Albany New York.jpg",
+"File:New York State Capitol Building.jpg",
+"File:New York State Capital Building.jpg",
+"File:State Capitol of New York in Albany.jpg",
+"File:Albany State House, seat of New York State Government.jpg",
+"File:New York State Capitol southern facade, March 2019.jpg",
+"File:Million Dollar Staircase of Albany State Capitol, New York.jpg",
+"File:The New York State Capitol.jpg",
+"File:Little blue sign on capitol lawn.JPG",
+"File:New York State Capitol, August 2021.jpg",
+"File:New York State Capitol in 1900.jpg",
+"File:New York State Capitol, October 2019.jpg",
+"File:New York State Capitol LCCN2001696913.jpg",
+"File:Flags over New York State Capitol buiding.jpg",
+"File:New York State Capitol Albany, NY.JPG",
+"File:New York State Capitol assembly elevator one.jpg",
+"File:New York State Capitol building bus stop.jpg",
+"File:New York State Capitol from Corning Tower.jpg",
+"File:New York State Capitol (2787704474).jpg",
+"File:20220507 - 23 - Albany, New York - State Capitol south façade.jpg",
+"File:Capital from the New York State Capitol (3678135131).jpg",
+"File:Capital from the New York State Capitol (3678129119).jpg",
+"File:State Capitol, Albany, New York LCCN2005694681.jpg",
+"File:New York State Capitol. Carved Capitals (3678963626).jpg",
+"File:New York State's Capitol, Albany, New York 15.jpg",
+"File:Architectural Detail from the New York State Capitol (3678115785).jpg",
+"File:New York State Capitol (1909) (14596096197).jpg",
+"File:New York State Capitol.jpg",
+"File:Albany - New York State Capitol - 20160531050237.jpg",
+"File:New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg",
+"File:Model of new state capitol, Albany, New York LCCN96505295.jpg",
+"File:New York state capitol front view with flower bed.jpg",
+"File:Flowers at the Capitol.JPG",
+"File:New York State Capitol 1866.jpeg",
+"File:New York State Capitol \"demon\".jpg",
+"File:CapitolMorningByDanBorden20151027.jpg",
+"File:New York State Capitol Assembly Chamber (3678942758).jpg",
+"File:Looming capitol.JPG",
+"File:New York State Library, New York State Capitol, Albany, N.Y. LCCN2007684763.tif",
+"File:New York State Capitol Executive Chamber.jpg"
+]
 ]
 },
 "found": {
@@ -12301,10 +12356,6 @@
 "thing stock exchange of hong kong venue": [
 "HK International Finance Centre 200809.jpg"
 ],
-"thing old trafford venue": [
-"2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
-"2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
-],
 "thing selhurst park venue": [
 "Holmesdale Stand, Selhurst Park.jpg"
 ],
@@ -12324,6 +12375,13 @@
 ],
 "thing lumen field venue": [
 "Lumen Field @ Seattle (6258750489).jpg"
+],
+"thing new york state capitol object": [
+"New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg"
+],
+"thing old trafford venue": [
+"2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
+"2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
 ]
 },
 "tries": {
@@ -12816,8 +12874,8 @@
 "2026-12-31T18:00:16+00:00"
 ],
 "2026-12-31-1800-1": [
-1,
-"2026-12-31T18:00:16+00:00"
+2,
+"2026-12-31T19:04:46+00:00"
 ],
 "2026-12-31-1834-1": [
 1,

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T17:28:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T18:34:16+00:00",
-   "checked": 7,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T18:36:09+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T19:03:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T19:04:43+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-   "headline": "Amazon launches preview of Bedrock Managed Agents for OpenAI",
-   "claim": "H",
-   "text": "Amazon launches preview of Bedrock Managed Agents for OpenAI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10982145",
-   "headline": "South Korea expects limited impact on its firms from US Cuba strike",
-   "claim": "H",
-   "text": "South Korea expects limited impact on its firms from US Cuba strike",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-   "headline": "Andrew Gilding beats teenager Archie Self 4-2 at PDC World Championship",
-   "claim": "S1",
-   "text": "Gary Anderson beat Justin Hood in the third round and goes through.",
-   "why": "Anderson-Hood is a different match from the headline's Gilding-Self match",
-   "verdict": "line dropped",
-   "at": "2026-12-28T18:36:09+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
    "headline": "Andrew Gilding beats teenager Archie Self 4-2 at PDC World Championship",
@@ -3786,6 +3761,32 @@
    "why": "Drops that the notice went only to a partner; implies public statement.",
    "verdict": "cover dropped",
    "at": "2026-12-31T18:33:08+00:00"
+  },
+  {
+   "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+   "headline": "New York's AI safety law takes effect Jan. 1 with $3M repeat fines",
+   "claim": "H",
+   "text": "The RAISE Act, close to California's SB 53, shortens incident report windows and sets $3M fines for repeat violators.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T19:03:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "claim": "C",
+   "text": "Max Dowman signs first Arsenal contract to 2029",
+   "why": "drops 'professional'; 'first contract' is broader than sources' 'first professional contract'",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T19:04:43+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "claim": "H",
+   "text": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T19:04:43+00:00"
   }
  ]
 }

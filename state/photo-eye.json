@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5fc5e6187843842ca45d": {
-   "ok": false,
-   "why": "Covered wooden walkway beside glass wall with plants; no visible Apple branding, generic architecture.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-16T14:52:53+00:00"
-  },
   "e73d413948898aae6924": {
    "ok": true,
    "why": "Supreme Court building exterior with crowd of protesters, the institution named in the story",
@@ -8999,6 +8993,12 @@
    "why": "Times Square in Hong Kong, not New York's Times Square; wrong city.",
    "file": "HK Times Square Overview 201312.jpg",
    "at": "2026-12-31T18:58:24+00:00"
+  },
+  "9e2532c19fe892d68bd3": {
+   "ok": true,
+   "why": "New York State Capitol in Albany, the seat of the legislature that passed the law.",
+   "file": "New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg",
+   "at": "2026-12-31T19:03:52+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 65,
+   "calls": 66,
    "refused": 40,
    "error": 0
   }

@@ -14,21 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R20"
  },
- "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor": {
-  "at": "2026-12-30T18:43:02+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html": {
-  "at": "2026-12-30T18:43:02+00:00",
-  "n": 2,
-  "why": "repeats recent headline R72"
- },
- "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live": {
-  "at": "2026-12-30T18:44:18+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
   "at": "2026-12-31T01:49:34+00:00",
   "n": 2,
@@ -221,6 +206,16 @@
  },
  "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": {
   "at": "2026-12-31T18:36:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes/": {
+  "at": "2026-12-31T19:04:43+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-nfl-ravens-vs-bengals-nfl-thursday-night-football/": {
+  "at": "2026-12-31T19:04:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
