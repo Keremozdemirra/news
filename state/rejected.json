@@ -14,11 +14,6 @@
   "n": 6,
   "why": "repeats recent headline R56"
  },
- "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/": {
-  "at": "2026-12-30T08:28:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.koreaherald.com/article/10984177": {
   "at": "2026-12-30T11:24:18+00:00",
   "n": 1,
@@ -28,16 +23,6 @@
   "at": "2026-12-30T12:51:29+00:00",
   "n": 1,
   "why": "repeats recent headline R18"
- },
- "https://www.channelnewsasia.com/east-asia/japan-cafes-animals-otters-owls-scrutiny-6742706": {
-  "at": "2026-12-30T08:28:05+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.techmeme.com/261230/p10#a261230p10": {
-  "at": "2026-12-30T08:28:05+00:00",
-  "n": 3,
-  "why": "repeats recent headline R38"
  },
  "https://businessday.ng/news/legal-business/article/2027-appeal-court-ruling-deals-fresh-blow-to-adebutus-ogun-governorship-bid/": {
   "at": "2026-12-30T09:41:11+00:00",
@@ -280,7 +265,7 @@
   "why": "repeats recent headline R14"
  },
  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-31T01:49:34+00:00",
+  "at": "2026-12-31T08:59:00+00:00",
   "n": 3,
   "why": "not relevant to the audience"
  },
@@ -308,5 +293,10 @@
   "at": "2026-12-31T08:22:53+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years": {
+  "at": "2026-12-31T08:59:00+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
  }
 }

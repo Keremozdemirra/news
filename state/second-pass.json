@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T10:23:35+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T10:24:59+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T08:58:47+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamic-group",
-   "headline": "Indonesia officially recognizes successor to banned hardline Islamic group",
-   "claim": "H",
-   "text": "Indonesia officially recognizes successor to banned hardline Islamic group",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T10:23:35+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
-   "headline": "Thai court suspends 25 senators accused of vote rigging, media say",
-   "claim": "H",
-   "text": "Thailand's senate reviews bills passed by the lower house and picks the heads of key government bodies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T10:23:35+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
    "headline": "Prysmian to buy TKH Group's optical fibre business for $240 million",
@@ -3777,6 +3760,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-31T07:13:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "headline": "Russia-Ukraine New Year ceasefire appears to hold",
+   "claim": "H",
+   "text": "The truce began at 2101 GMT Wednesday after deadly strikes by both sides and is set to last until the same hour on Friday.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T08:58:47+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news-2/article/police-cid-team-arrives-rivers-begins-probe-into-attempt-on-amaechis-life/",
+   "headline": "Nigeria police team begins probe into alleged attempt on Amaechi's life",
+   "claim": "H",
+   "text": "The Force Criminal Investigation Department team has arrived in Rivers, where Amaechi, a vice presidential candidate, was allegedly targeted.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T08:58:47+00:00"
   }
  ]
 }
