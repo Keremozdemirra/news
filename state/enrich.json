@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T07:41:54+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb29hT0tKYkxmNW9ybndaV2sxclROTUdmSlNXSFdDdWQ3SC05elQzX25lNDJBeW1MOHF3SVZzOXh5QVZVQ1k0dGRjXzEtdXo1LVRvX3BnZHZ5ZzlsejA4V1RzeUpNX19uczBtNWdvejJMVzNybnF6dkZwcnRXY3g2RXpRZlNqZGZnQTZreENCVkc4Tk83V2g3VFRla3dVd2VneTZ3bUJSNnlDblQ2N0VUNUUzRm9mc2t2Z2xPc2VnQ21IYVBtWkY0NkVlakVhdXV3N3BRV2ZCdzlUU1ZWS2lJ?oc=5",
-    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-    "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-29T07:41:54+00:00",
-   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-   "urls": [
-    "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
-    "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-29T12:06:57+00:00",
    "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
    "urls": [

@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-31-0748-1",
+ "batch": "2026-12-31-0748",
+ "n": 1,
+ "created": "2026-12-31T07:48:41+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump removes South Africa and Rwanda from duty-free AGOA trade pact\n\nDonald Trump · Economy\n\nTrump signed an order to make the change. South Africa and Rwanda had enjoyed duty-free benefits under the act, and both lose that access to the US market once the order starts to apply.\n\nEarlier on BoardRead: BoardRead's 23rd report on Donald Trump in seven days. On 24 Dec: Trump signs farm bill with Republican-led SNAP cuts delayed.\n\nReported by AllAfrica; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-31-0748-1\n\nSend this on if you export from South Africa or Rwanda.\n\n#donaldtrump #trade #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612310203.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612310203.html",
+  "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact"
+ ],
+ "headlines": [
+  "Trump removes South Africa and Rwanda from duty-free AGOA trade pact"
+ ],
+ "cover": "Trump removes South Africa and Rwanda from AGOA",
+ "share_for": "if you export from South Africa or Rwanda",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.07,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, Republican politician",
+ "image_query": "shipping containers",
+ "orgs": [
+  "African Growth and Opportunity Act"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump signed an order to make the change.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "South Africa and Rwanda had enjoyed duty-free benefits under the act, and both lose that access to the US market once the order starts to apply.",
+ "supported": "32f866f8004f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-31T04:32:03+00:00"
+  ],
+  [
+   "AllAfrica",
+   "2026-12-31T07:10:11+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-24-0147-1/",
+  "ref": "2026-12-24-0147-1",
+  "text": "BoardRead's 23rd report on Donald Trump in seven days. On 24 Dec: Trump signs farm bill with Republican-led SNAP cuts delayed."
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612310203.html",
+  "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T07:48:41+00:00",
+ "story": ""
+}
