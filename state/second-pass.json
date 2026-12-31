@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T14:27:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T15:03:24+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T15:05:30+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T16:12:35+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T16:12:53+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10982145",
-   "headline": "South Korea says Cuba strike will have limited impact on its companies",
-   "claim": "H",
-   "text": "South Korea says Cuba strike will have limited impact on its companies",
-   "why": "source says 'expected to have'; headline states it as certain",
-   "at": "2026-12-28T17:27:41+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-defends-cuba-attack-warns-against-retaliation-video",
-   "headline": "Trump warns Cuba against retaliation after US strike on Havana sites",
-   "claim": "H",
-   "text": "Trump warns Cuba against retaliation after US strike on Havana sites",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T17:27:41+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
    "headline": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
@@ -3784,6 +3768,23 @@
    "text": "Daniel Farke extends Leeds contract to the summer of 2029",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T14:57:47+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061",
+   "headline": "France's Interior Ministry suspends ID agency website after cyberattack",
+   "claim": "S1",
+   "text": "The ministry acted after what it describes as the latest in a wave of AI-enabled cyberattacks.",
+   "why": "source states wave as fact; copy adds ministry attribution",
+   "verdict": "line dropped",
+   "at": "2026-12-31T16:12:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061",
+   "headline": "France's Interior Ministry suspends ID agency website after cyberattack",
+   "claim": "H",
+   "text": "France's Interior Ministry suspends ID agency website after cyberattack",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T16:12:35+00:00"
   }
  ]
 }
