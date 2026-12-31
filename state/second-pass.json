@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T19:52:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T20:27:26+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T20:27:44+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T21:23:25+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T21:24:34+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-   "headline": "Andrew Gilding beats teenager Archie Self 4-2 at PDC World Championship",
-   "claim": "H",
-   "text": "Andrew Gilding beats teenager Archie Self 4-2 at PDC World Championship",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:54:51+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ravens' Ja'Kobi Lane makes one-handed catch on NFL Sunday",
-   "claim": "H",
-   "text": "Ravens' Ja'Kobi Lane makes one-handed catch on NFL Sunday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:54:51+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "headline": "Manchester United open to selling Amad Diallo next month",
-   "claim": "H",
-   "text": "Manchester United open to selling Amad Diallo next month",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:54:51+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
    "headline": "Google adds guardrails to stop Gemini weakening cryptography",
@@ -3787,6 +3763,30 @@
    "text": "FAA completes agreement that could give it a stake in Air Space Intelligence",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T20:47:26+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "headline": "FAA agrees deal that could give it a stake in Air Space Intelligence",
+   "claim": "H",
+   "text": "FAA agrees deal that could give it a stake in Air Space Intelligence",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T21:23:25+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
+   "headline": "AI suppliers and oil and gas firms lead UK stock gains in 2026",
+   "claim": "H",
+   "text": "AI suppliers and oil and gas firms lead UK stock gains in 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T21:23:25+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Arsenal's Max Dowman signs first professional contract to 2029",
+   "claim": "H",
+   "text": "Arsenal's Max Dowman signs first professional contract to 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T21:24:34+00:00"
   }
  ]
 }
