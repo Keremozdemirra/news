@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T17:58:43+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "https://www.theglobeandmail.com/business/article-nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-29T19:12:01+00:00",
    "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
    "urls": [
@@ -120,8 +111,7 @@
    "urls": [
     "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-30T19:46:44+00:00",
@@ -292,6 +282,16 @@
      "period": "2026-11"
     }
    ]
+  },
+  {
+   "at": "2026-12-31T18:31:40+00:00",
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171",
+   "urls": [
+    "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171",
+    "https://www.techmeme.com/261231/p13#a261231p13"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

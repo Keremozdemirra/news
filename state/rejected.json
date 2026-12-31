@@ -14,21 +14,6 @@
   "n": 4,
   "why": "repeats recent headline R20"
  },
- "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video": {
-  "at": "2026-12-30T18:08:40+00:00",
-  "n": 3,
-  "why": "repeats recent headline R20"
- },
- "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html": {
-  "at": "2026-12-30T18:08:40+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://allafrica.com/stories/202612300332.html": {
-  "at": "2026-12-30T18:08:40+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor": {
   "at": "2026-12-30T18:43:02+00:00",
   "n": 2,
@@ -223,5 +208,20 @@
   "at": "2026-12-31T17:58:31+00:00",
   "n": 1,
   "why": "does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html": {
+  "at": "2026-12-31T18:34:13+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/us-news/video/2026/dec/31/a-look-back-on-trumps-year-in-2026-video-explainer": {
+  "at": "2026-12-31T18:34:13+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": {
+  "at": "2026-12-31T18:36:05+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

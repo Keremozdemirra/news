@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T16:48:30+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-28T17:27:41+00:00",
-   "checked": 4,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T17:28:52+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T18:33:08+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T18:36:05+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-   "headline": "Court papers show push to lower AI safety standards",
-   "claim": "H",
-   "text": "Court papers show push to lower AI safety standards",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
-   "headline": "Trump asks Supreme Court to allow homelessness program changes",
-   "claim": "H",
-   "text": "Trump asks Supreme Court to allow homelessness program changes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T18:34:16+00:00"
-  },
   {
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
    "headline": "Amazon launches preview of Bedrock Managed Agents for OpenAI",
@@ -3784,6 +3768,24 @@
    "why": "drops 'under heightened security' from headline",
    "verdict": "cover dropped",
    "at": "2026-12-31T17:57:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+   "headline": "Energy price cap rise on Jan. 1 wipes out £100 payments in Britain",
+   "claim": "W",
+   "text": "Households in Great Britain keep paying high bills through spring, since the forecast shows only a 1% fall.",
+   "why": "States forecast outcome as certain fact; drops the forecast hedge.",
+   "verdict": "line dropped",
+   "at": "2026-12-31T18:33:08+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171",
+   "headline": "Datadog tells a partner hackers accessed API keys in a breach",
+   "claim": "C",
+   "text": "Datadog says hackers accessed API keys in breach",
+   "why": "Drops that the notice went only to a partner; implies public statement.",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T18:33:08+00:00"
   }
  ]
 }

@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-31-1834-1",
+ "batch": "2026-12-31-1834",
+ "n": 1,
+ "created": "2026-12-31T18:35:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Datadog tells a partner hackers accessed API keys in a breach\n\nDatadog · Tech\n\nDatadog's notice says an unauthorized party got into one of its systems earlier this week. The party took sensitive information from that system.\n\nReported by CNA; The Information.\nFull article and sources: boardread.news/s/2026-12-31-1834-1\n\nSend this on if you are a Datadog partner or customer.\n\n#datadog #cybersecurity #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171",
+  "https://www.techmeme.com/261231/p13#a261231p13"
+ ],
+ "headlines": [
+  "Datadog tells a partner hackers accessed API keys in a breach"
+ ],
+ "share_for": "if you are a Datadog partner or customer",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.076,
+ "figure": "",
+ "company": "Datadog",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Datadog",
+  "The Information"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Datadog's notice says an unauthorized party got into one of its systems earlier this week.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The party took sensitive information from that system.",
+ "supported": "6e85f33486b8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Information"
+ ],
+ "coverage": [
+  [
+   "The Information",
+   "2026-12-31T17:55:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-31T17:57:13+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T18:35:04+00:00",
+ "story": ""
+}

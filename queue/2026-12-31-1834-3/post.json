@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-31-1834-3",
+ "batch": "2026-12-31-1834",
+ "n": 3,
+ "created": "2026-12-31T18:35:37+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Energy price cap rise on Jan. 1 wipes out £100 payments in Britain\n\nThe typical gas and electricity bill rises by £440 a year, and Energy Secretary Miatta Fahnbulleh says the government will go further. Costs will stay high after the sharp rise in January, the consultancy says.\n\nReported by The Guardian; BBC; Financial Times.\nFull article and sources: boardread.news/s/2026-12-31-1834-3\n\nSend this on if you pay household energy bills in Britain.\n\n#energy #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+ ],
+ "headlines": [
+  "Energy price cap rise on Jan. 1 wipes out £100 payments in Britain"
+ ],
+ "cover": "Price cap rise wipes out £100 energy payments",
+ "share_for": "if you pay household energy bills in Britain",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.574,
+ "figure": "£100",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electricity meter",
+ "orgs": [
+  "Cornwall Insight"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The typical gas and electricity bill rises by £440 a year, and Energy Secretary Miatta Fahnbulleh says the government will go further.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New Year's Day rise in the price cap cancels out the government's £100 energy support payments for millions of households. Energy consultancy Cornwall Insight forecasts that bills will fall by just 1% in spring. Costs will stay high after the sharp rise in January, the consultancy says.",
+ "supported": "f8d7a3b528aa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-31T09:21:59+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-31T12:09:40+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-31T15:46:13+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "£100",
+    "quote": "Price cap hike will wipe out £100 energy support payments as the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 46,
+    "s": "£440",
+    "quote": "… gas and electricity bill climbs by £440 a year How to switch …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "£100",
+    "quote": "Price cap hike will wipe out £100 energy support payments as the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 202,
+    "s": "1%",
+    "quote": "… but by just 1%.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+  "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T18:35:37+00:00",
+ "story": ""
+}

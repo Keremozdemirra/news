@@ -11645,6 +11645,67 @@
 "50 intitle:\"CVA Innovation\" filetype:bitmap": [
 "2026-12-31",
 []
+],
+"50 Sydney Harbour Bridge filetype:bitmap": [
+"2026-12-31",
+[
+"File:Sydney Harbour Bridge from Circular Quay.jpg",
+"File:Sydney Harbour Bridge night.jpg",
+"File:Sydney Opera House and Harbour Bridge Dusk (3) 2019-06-21.jpg",
+"File:SHB-Red-Dust.jpg",
+"File:Sydney Opera House and Harbour Bridge Dusk (2) 2019-06-21.jpg",
+"File:Sydney (AU), Darling Harbour -- 2019 -- 3193-5.jpg",
+"File:Sydney harbour bridge new south wales.jpg",
+"File:Sydney Harbour Bridge hinge.jpg",
+"File:Sydney Harbour Bridge 01.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2114.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2881.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2179.jpg",
+"File:Sydney harbour bridge night.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2121.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2190.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2176.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2100.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2975.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2154.jpg",
+"File:Sydney (AU), Harbour Bridge -- 2019 -- 2113.jpg",
+"File:Sydney (AU), View from Opera House, Harbour Bridge -- 2019 -- 3070.jpg",
+"File:SydneyHarbourBridge1 gobeirne.jpg",
+"File:Sydney harbour bridge duststorm.jpg",
+"File:Sydney (AU), View from Yurong -- 2019 -- 3096-101.jpg",
+"File:Sydney (AU), View from Opera House -- 2019 -- 3073-8.jpg",
+"File:Sydney (AU), Coastal Cliff Walk -- 2019 -- 2334.jpg",
+"File:Sydney (AU), Darling Harbour, Pyrmont Bridge -- 2019 -- 2087.jpg",
+"File:Sydney (AU), Darling Harbour, Pyrmont Bridge -- 2019 -- 2088.jpg",
+"File:Sydney Harbour Bridge during day.jpg",
+"File:Sydney Harbour Bridge replica at Peter Warren Automobiles 02.jpg",
+"File:Sydney Harbour Bridge (Ank Kumar Infosys) 01.jpg",
+"File:Photo of the Sydney Harbour Bridge from Circular Quay.jpg",
+"File:Sydney Harbour Bridge from ferry.jpg",
+"File:09 Sydney Harbour Bridge, Australia.jpg",
+"File:Sydney Harbour Bridge from Sydney Ferry Friendship Sydney Harbour P1350206.jpg",
+"File:Sydney Harbour bridge - February - 2026.jpg",
+"File:Sydney Harbour Bridge in the evening.jpg",
+"File:Sydney Harbour Bridge seen from the observatory.jpg",
+"File:Sydney Harbour Bridge seen from the boat in Sydney Cove.jpg",
+"File:Sydney Opera House and Sydney Harbour Bridge seen from Fleet Steps.jpg",
+"File:Sydney Harbour Bridge, 9 January 2025.jpg",
+"File:Sydney Harbour Bridge and Sydney Opera House.jpg",
+"File:Sydney Harbour Bridge, 2017 (02).jpg",
+"File:2024-12-08 Sydney Harbour Bridge.jpg",
+"File:Sydney Harbour Bridge, 2017 (03).jpg",
+"File:Sydney VIVID Harbour Bridge-6= (48035370481).jpg",
+"File:ESEAP 2022 dinner cruise - Sydney Harbour Bridge and Sydney Opera House - view from the waters.jpg",
+"File:Sydney Harbour Bridge, 2013 (01).jpg",
+"File:Sydney Harbour Bridge from Shipwright Walk.jpg",
+"File:Sydney Harbour Bridge and MV Elizabeth Cook from Sydney Ferry Supply Sydney Harbour P1350156.jpg"
+]
+],
+"50 intitle:\"Datadog\" filetype:bitmap": [
+"2026-12-31",
+[
+"File:Datadog Logo.png"
+]
 ]
 },
 "found": {
@@ -12192,30 +12253,17 @@
 "Blue and grey shipping containers.jpg",
 "Shipping Containers Quebec (17218106720).jpg"
 ],
-"thing lumen field venue": [
-"Lumen Field @ Seattle (6258750489).jpg"
-],
 "thing emirates stadium venue": [
 "Arsenal dressing room Emirates Stadium 2024-04-26.jpg"
 ],
 "thing commerce department": [
 "SZ 深圳 Shenzhen 福田 Futian 深南中路 Shennan Middle Road IN City Park mall shop 永輝超市 YongHui Supermarket n e-commerce department May 2026 N13P.jpg"
 ],
-"thing data center object": [
-"Former data center in Lelystad, 2026-12-21, 3.jpeg",
-"Former data center in Lelystad, 2026-12-21, 2.jpeg",
-"Former data center in Lelystad, 2026-12-21, 4.jpeg"
-],
 "thing prime minister s office search": [
 "Views around the Prime Minister's office in April of 2019 in Shingal 05.jpg",
 "Views around the Prime Minister's office in April of 2019 in Shingal 06.jpg",
 "Views around the Prime Minister's office in April of 2019 in Shingal 09.jpg",
 "Views of the Prime Minister's office in the old city of Shingal 19.jpg"
-],
-"thing electricity meter object": [
-"Electricians fixing electricity meter 5.jpg",
-"The South Eastern Electricity Board electricity meter.jpg",
-"Electricians fixing electricity meter 3.jpg"
 ],
 "thing hard rock stadium venue": [
 "Hard Rock Stadium-depuis l'autoroute en février 2022 (2).jpg"
@@ -12259,6 +12307,23 @@
 ],
 "thing selhurst park venue": [
 "Holmesdale Stand, Selhurst Park.jpg"
+],
+"thing sydney harbour bridge object": [
+"Sydney Harbour Bridge during day.jpg",
+"Sydney harbour bridge new south wales.jpg"
+],
+"thing electricity meter object": [
+"Electricians fixing electricity meter 5.jpg",
+"The South Eastern Electricity Board electricity meter.jpg",
+"Electricians fixing electricity meter 3.jpg"
+],
+"thing data center object": [
+"Former data center in Lelystad, 2026-12-21, 3.jpeg",
+"Former data center in Lelystad, 2026-12-21, 2.jpeg",
+"Former data center in Lelystad, 2026-12-21, 4.jpeg"
+],
+"thing lumen field venue": [
+"Lumen Field @ Seattle (6258750489).jpg"
 ]
 },
 "tries": {
@@ -12463,16 +12528,16 @@
 "2026-12-31T18:00:16+00:00"
 ],
 "2026-12-30-0418-1": [
-4,
-"2026-12-30T18:09:35+00:00"
+5,
+"2026-12-31T18:36:07+00:00"
 ],
 "2026-12-29-0216-1": [
 4,
 "2026-12-31T09:32:51+00:00"
 ],
 "2026-12-30-0455-1": [
-4,
-"2026-12-30T18:09:35+00:00"
+5,
+"2026-12-31T18:36:07+00:00"
 ],
 "2026-12-30-0529-1": [
 4,
@@ -12535,8 +12600,8 @@
 "2026-12-31T02:28:25+00:00"
 ],
 "2026-12-30-0943-2": [
-3,
-"2026-12-31T08:59:02+00:00"
+4,
+"2026-12-31T18:36:07+00:00"
 ],
 "2026-12-30-1251-1": [
 4,
@@ -12671,8 +12736,8 @@
 "2026-12-31T11:59:54+00:00"
 ],
 "2026-12-31-0448-1": [
-3,
-"2026-12-31T09:32:51+00:00"
+4,
+"2026-12-31T18:36:07+00:00"
 ],
 "2026-12-31-0527-3": [
 3,
@@ -12753,6 +12818,14 @@
 "2026-12-31-1800-1": [
 1,
 "2026-12-31T18:00:16+00:00"
+],
+"2026-12-31-1834-1": [
+1,
+"2026-12-31T18:36:07+00:00"
+],
+"2026-12-31-1834-3": [
+1,
+"2026-12-31T18:36:07+00:00"
 ]
 }
 }

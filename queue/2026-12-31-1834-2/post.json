@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-31-1834-2",
+ "batch": "2026-12-31-1834",
+ "n": 2,
+ "created": "2026-12-31T18:35:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Sydney harbour bridge new south wales.jpg",
+   "credit": "Photo: Adam.J.W.C., CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Adam.J.W.C.",
+    "licence": "CC BY 3.0",
+    "file": "Sydney harbour bridge new south wales.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sydney_harbour_bridge_new_south_wales.jpg",
+    "title": "Sydney harbour bridge new south wales",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "World welcomes 2027 with fireworks, led by Kiribati\n\nSydney held its biggest-ever harbour fireworks display on Thursday, with heightened security after Australia's worst mass shooting in decades last year. Revelers around the globe said goodbye to 2026, hoping for a peaceful and prosperous year.\n\nReported by Al Jazeera; The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-31-1834-2\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+  "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+  "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace"
+ ],
+ "headlines": [
+  "World welcomes 2027 with fireworks, led by Kiribati"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Sydney harbour bridge new south wales.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Sydney harbour bridge new south wales.jpg",
+ "score": 8.918,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Sydney Harbour Bridge",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Celebrations moved across time zones from Kiribati to Sydney Harbour and New York's Times Square, with hopes for a peaceful year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Auckland rang in 2027 with fireworks around its Sky Tower. Sydney held its biggest-ever harbour fireworks display on Thursday, with heightened security after Australia's worst mass shooting in decades last year. Revelers around the globe said goodbye to 2026, hoping for a peaceful and prosperous year.",
+ "supported": "6552e1c22255",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-31T11:09:46+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-31T17:29:24+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-31T18:01:29+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+  "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+  "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace"
+ ],
+ "credit": "Photo: Adam.J.W.C., CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Sydney harbour bridge new south wales.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Adam.J.W.C.",
+  "licence": "CC BY 3.0",
+  "file": "Sydney harbour bridge new south wales.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sydney_harbour_bridge_new_south_wales.jpg",
+  "title": "Sydney harbour bridge new south wales",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T18:35:28+00:00",
+ "story": "",
+ "qa": {
+  "key": "d037db7a7fe83ccedbafe40c",
+  "verdict": "pass",
+  "reasons": [],
+  "at": "2026-12-31T18:36:36+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0203,
+  "attempts": 1,
+  "dry": false
+ }
+}
