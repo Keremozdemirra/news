@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-31-2150-3",
+ "batch": "2026-12-31-2150",
+ "n": 3,
+ "created": "2026-12-31T21:51:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United Nations headquarters 3.jpg",
+   "credit": "Photo: Horizon206, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Horizon206",
+    "licence": "CC0",
+    "file": "United Nations headquarters 3.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_Nations_headquarters_3.jpg",
+    "title": "United Nations headquarters 3",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump names EPA chief Lee Zeldin acting UN ambassador\n\nLee Zeldin · Politics\n\nEnvironmental Protection Agency administrator Lee Zeldin takes the UN role immediately, President Donald Trump said Thursday. Waltz moves to the White House on Friday, where he becomes the third person to hold the press secretary job in Trump's second term.\n\nReported by Bloomberg; Axios.\nFull article and sources: boardread.news/s/2026-12-31-2150-3\n\nSend this on if you follow US diplomacy or climate policy.\n\n#leezeldin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+  "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un"
+ ],
+ "headlines": [
+  "Trump names EPA chief Lee Zeldin acting UN ambassador"
+ ],
+ "share_for": "if you follow US diplomacy or climate policy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "United Nations headquarters 3.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "United Nations headquarters 3.jpg",
+ "score": 8.099,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Lee Zeldin",
+ "person_role": "American EPA administrator, former congressman",
+ "image_query": "United Nations headquarters",
+ "orgs": [
+  "Environmental Protection Agency",
+  "United Nations",
+  "White House"
+ ],
+ "venue": "United Nations",
+ "logo_names": [],
+ "dek": "Environmental Protection Agency administrator Lee Zeldin takes the UN role immediately, President Donald Trump said Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Zeldin succeeds Mike Waltz at the UN. Waltz moves to the White House on Friday, where he becomes the third person to hold the press secretary job in Trump's second term. Other countries are increasingly opposed to Trump's wider use of military force abroad.",
+ "supported": "9e935867b039",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-31T21:17:34+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-31T21:20:39+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un",
+  "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador"
+ ],
+ "credit": "Photo: Horizon206, CC0, via Wikimedia Commons",
+ "credit_file": "United Nations headquarters 3.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Horizon206",
+  "licence": "CC0",
+  "file": "United Nations headquarters 3.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_Nations_headquarters_3.jpg",
+  "title": "United Nations headquarters 3",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T21:51:40+00:00",
+ "story": ""
+}

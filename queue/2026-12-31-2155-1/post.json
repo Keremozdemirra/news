@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-31-2155-1",
+ "batch": "2026-12-31-2155",
+ "n": 1,
+ "created": "2026-12-31T21:55:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Crypto.com Arena July 2022.JPG",
+   "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Benoît Prieur",
+    "licence": "CC0",
+    "file": "Crypto.com Arena July 2022.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_July_2022.JPG",
+    "title": "Crypto.com Arena July 2022",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Josh Kushner and Bob Iger sign $12.5 billion deal to buy the Lakers\n\nJosh Kushner · Sport\n\nBusinessmen Josh Kushner and Bob Iger agreed to buy from outgoing owner Mark Walter, and an NBA vote is slated for early 2027. The NBA has not yet voted on formally approving it.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-31-2155-1\n\nSend this on if you follow the Lakers or the NBA.\n\n#joshkushner #dealmaking #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/",
+  "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+ ],
+ "headlines": [
+  "Josh Kushner and Bob Iger sign $12.5 billion deal to buy the Lakers"
+ ],
+ "cover": "Kushner, Iger sign $12.5 billion deal for Lakers",
+ "share_for": "if you follow the Lakers or the NBA",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Crypto.com Arena July 2022.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Crypto.com Arena July 2022.JPG",
+ "score": 8.141,
+ "figure": "$12.5 billion",
+ "company": "",
+ "ticker": null,
+ "person": "Josh Kushner",
+ "person_role": "American businessman, Thrive Capital founder",
+ "image_query": "Crypto.com Arena",
+ "orgs": [],
+ "venue": "Crypto.com Arena",
+ "logo_names": [],
+ "dek": "Businessmen Josh Kushner and Bob Iger agreed to buy from outgoing owner Mark Walter, and an NBA vote is slated for early 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sources told ESPN the definitive agreement covers the full $12.5 billion price. The signing moves the sale closer to completion. The NBA has not yet voted on formally approving it.",
+ "supported": "d20a379717b7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-31T20:11:54+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-31T20:46:56+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "$12.5 billion",
+    "quote": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 59,
+    "s": "$12.5 billion",
+    "quote": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Josh Kushner and Bob Iger sign $12.5 billion deal to buy the Lakers",
+  "figure": "$12.5 billion",
+  "rows": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+    "span": "Iger sign Lakers purchase agreement for full $12.5 billion.",
+    "figure": "$12.5 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/",
+    "span": "Lakers' $12.5 billion sale moves closer to completion with signing of definitive",
+    "figure": "$12.5 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+  "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/"
+ ],
+ "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+ "credit_file": "Crypto.com Arena July 2022.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Benoît Prieur",
+  "licence": "CC0",
+  "file": "Crypto.com Arena July 2022.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_July_2022.JPG",
+  "title": "Crypto.com Arena July 2022",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T21:55:12+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

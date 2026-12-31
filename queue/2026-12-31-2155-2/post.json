@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-31-2155-2",
+ "batch": "2026-12-31-2155",
+ "n": 2,
+ "created": "2026-12-31T21:55:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Falcons release James Pearce Jr. after two fights with Za'Darius Smith\n\nAtlanta Falcons, James Pearce Jr. · Sport\n\nPearce carried an eight-game ban for the start of the 2026 season. Pearce, 23, has a pending case over a domestic violence charge tied to a February arrest.\n\nReported by ESPN; The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-31-2155-2\n\nSend this on if you follow the Falcons.\n\n#atlantafalcons #jamespearcejr #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+  "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+  "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith"
+ ],
+ "headlines": [
+  "Falcons release James Pearce Jr. after two fights with Za'Darius Smith"
+ ],
+ "cover": "Falcons release Pearce after two fights with Smith",
+ "share_for": "if you follow the Falcons",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.971,
+ "figure": "",
+ "company": "Atlanta Falcons",
+ "ticker": null,
+ "person": "James Pearce Jr.",
+ "person_role": "American football defensive end, Atlanta Falcons",
+ "image_query": "Mercedes-Benz Stadium",
+ "orgs": [],
+ "venue": "Mercedes-Benz Stadium",
+ "logo_names": [],
+ "dek": "The Falcons released defensive end James Pearce Jr., a former first-round pick, on Thursday without giving a reason.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "NFL Network said the move followed a practice fight between Pearce and Smith. A second scuffle in the locker room left Smith with an undisclosed injury. Smith could miss Sunday's game. Pearce carried an eight-game ban for the start of the 2026 season. Pearce, 23, has a pending case over a domestic violence charge tied to a February arrest.",
+ "supported": "39d92e789b1b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-31T18:38:36+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-31T19:00:13+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-31T21:19:25+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 260,
+    "s": "23",
+    "quote": "… pending criminal case after February arrest 23-year-old was charged in domestic violence …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+  "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+  "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T21:55:22+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Mercedes, a team the article does not name"
+  ],
+  "at": "2026-12-31T21:55:39+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

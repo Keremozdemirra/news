@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-31-2155-3",
+ "batch": "2026-12-31-2155",
+ "n": 3,
+ "created": "2026-12-31T21:55:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Real Madrid agree deal with Man United for 16-year-old JJ Gabriel\n\nReal Madrid, JJ Gabriel · Sport\n\nGabriel is set to sign a three-year contract with the Spanish club. Gabriel, a forward, is highly rated at United.\n\nReported by ESPN; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-31-2155-3\n\nSend this on if you follow Real Madrid or Manchester United.\n\n#realmadrid #jjgabriel #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+  "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+ ],
+ "headlines": [
+  "Real Madrid agree deal with Man United for 16-year-old JJ Gabriel"
+ ],
+ "share_for": "if you follow Real Madrid or Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.652,
+ "figure": "",
+ "company": "Real Madrid",
+ "ticker": null,
+ "person": "JJ Gabriel",
+ "person_role": "Forward, Manchester United youth player",
+ "image_query": "Santiago Bernabéu Stadium",
+ "orgs": [],
+ "venue": "Santiago Bernabéu Stadium",
+ "logo_names": [],
+ "dek": "Gabriel is set to sign a three-year contract with the Spanish club.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gabriel, a forward, is highly rated at United.",
+ "supported": "1fad61ba51bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-31T16:14:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-31T16:28:02+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-31T19:33:20+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "16",
+    "quote": "Real Madrid agree to sign Gabriel, 16, on three-year deal.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+  "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T21:55:47+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-31-2150-2",
+ "batch": "2026-12-31-2150",
+ "n": 2,
+ "created": "2026-12-31T21:51:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US gets warrant for up to 10% of Air Space Intelligence\n\nAir Space Intelligence · Business\n\nThe FAA announced the deal Thursday; the warrant lets the government buy up to a tenth of the air traffic AI startup. Air Space Intelligence was valued at $3 billion in September.\n\nReported by CNBC; The Wall Street Journal.\nFull article and sources: boardread.news/s/2026-12-31-2150-2\n\nSend this on if you work in aviation or sell to the FAA.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+  "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+  "https://www.techmeme.com/261231/p17#a261231p17"
+ ],
+ "headlines": [
+  "US gets warrant for up to 10% of Air Space Intelligence"
+ ],
+ "share_for": "if you work in aviation or sell to the FAA",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.971,
+ "figure": "",
+ "company": "Air Space Intelligence",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "air traffic control tower",
+ "orgs": [
+  "FAA",
+  "Air Space Intelligence"
+ ],
+ "venue": "Federal Aviation Administration",
+ "logo_names": [],
+ "dek": "The FAA announced the deal Thursday; the warrant lets the government buy up to a tenth of the air traffic AI startup.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Air Space Intelligence was valued at $3 billion in September. Air Space Intelligence provides an air-traffic management tool.",
+ "supported": "6a7a886b03d9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "Wall Street Journal",
+   "2026-12-31T19:35:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-31T21:14:28+00:00"
+  ],
+  [
+   "Politico",
+   "2026-12-31T21:36:00+00:00"
+  ]
+ ],
+ "consequence": "The US government gains a possible ownership stake in a company it pays to build air traffic tools.",
+ "so_what_pass": "yes",
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "10%",
+    "quote": "The US gets a warrant to acquire up to 10% of ASI …",
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261231/p17#a261231p17",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-31T21:51:20+00:00",
+ "story": "",
+ "web_reason": "copy check: two sentences in a row open alike ('Air Space Intelligence provides an air-t')"
+}

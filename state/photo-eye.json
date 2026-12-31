@@ -1,35 +1,5 @@
 {
  "cache": {
-  "a5adeb58dc4ac734a97c": {
-   "ok": true,
-   "why": "Chase Tower building with Chase signage, the company's own branded building.",
-   "file": "Chase Tower in Mansfield, Ohio.jpg",
-   "at": "2026-12-16T15:51:19+00:00"
-  },
-  "582709e892cd50bd5ad4": {
-   "ok": true,
-   "why": "JPMorgan Chase Tower in Houston, the company's named building, dominating the frame",
-   "file": "JPMorgan Chase Tower, Houston Texas.jpg",
-   "at": "2026-12-16T15:51:44+00:00"
-  },
-  "5cde2bf7df14886455f0": {
-   "ok": true,
-   "why": "Aerial view of the European Commission's own building (representation in Sofia), the institution named in the story.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-16T16:28:04+00:00"
-  },
-  "0dafd4dd25598a51f2e5": {
-   "ok": true,
-   "why": "The Federal Trade Commission's Apex Building headquarters on Constitution Avenue, Washington, D.C.",
-   "file": "The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg",
-   "at": "2026-12-16T16:28:19+00:00"
-  },
-  "069fc49e7b8605d81dee": {
-   "ok": true,
-   "why": "Chevron's own sign with logo and headquarters address, clear and legible.",
-   "file": "Chevron Headquarters.jpg",
-   "at": "2026-12-16T16:28:40+00:00"
-  },
   "3c18a56dcab38d3692c5": {
    "ok": true,
    "why": "Berlaymont building, the European Commission's headquarters in Brussels, with an EU banner.",
@@ -8999,6 +8969,36 @@
    "why": "Smiling man in navy suit and blue striped tie, file title names Donald Trump, the story's subject.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-31T21:24:41+00:00"
+  },
+  "c4ab95f49872d906e800": {
+   "ok": true,
+   "why": "UN Secretariat Building in New York, the institution's own headquarters, clearly recognisable.",
+   "file": "United Nations headquarters 3.jpg",
+   "at": "2026-12-31T21:50:27+00:00"
+  },
+  "991383c3f360ed7ba4f5": {
+   "ok": true,
+   "why": "Smiling man in navy suit and blue striped tie; file title names Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2026-12-31T21:50:46+00:00"
+  },
+  "470b8953022c89e26556": {
+   "ok": true,
+   "why": "Mercedes-Benz Stadium, the Falcons' home ground, with logo visible, though under construction in 2017.",
+   "file": "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
+   "at": "2026-12-31T21:53:01+00:00"
+  },
+  "0c5bf318633915a1a7d3": {
+   "ok": true,
+   "why": "Exterior entrance of Crypto.com Arena, the Lakers' home, named in the story",
+   "file": "Crypto.com Arena July 2022.JPG",
+   "at": "2026-12-31T21:54:40+00:00"
+  },
+  "c3a4f0182c65ee3aaa73": {
+   "ok": true,
+   "why": "Mercedes-Benz Stadium, Falcons' home ground, lit at night with sign visible and fans outside.",
+   "file": "Mercedes-Benz Stadium exterior 2026.jpg",
+   "at": "2026-12-31T21:55:33+00:00"
   }
  },
  "days": {
@@ -9108,7 +9108,7 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 76,
+   "calls": 81,
    "refused": 46,
    "error": 0
   }

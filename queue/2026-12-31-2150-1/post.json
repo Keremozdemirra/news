@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-31-2150-1",
+ "batch": "2026-12-31-2150",
+ "n": 1,
+ "created": "2026-12-31T21:51:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidency of Ukraine",
+    "licence": "CC BY 4.0",
+    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+    "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says he will double tariffs on Canadian-made cars and parts\n\nDonald Trump · Economy\n\nIf President Donald Trump follows through on doubling them, some warn, it may stall the auto industry on both sides of the border.\n\nEarlier on BoardRead: BoardRead's 21st report on Donald Trump in seven days. On 30 Dec: Trump reportedly warns lawmakers a Chinese attack on Taiwan is inevitable.\n\nReported by The New York Times; Financial Times.\nFull article and sources: boardread.news/s/2026-12-31-2150-1\n\nSend this on if you build or sell cars in Canada.\n\n#donaldtrump #tariffs #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+ ],
+ "links": [
+  "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+ ],
+ "headlines": [
+  "Trump says he will double tariffs on Canadian-made cars and parts"
+ ],
+ "share_for": "if you build or sell cars in Canada",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "score": 9.142,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president",
+ "image_query": "automobile assembly plant",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "If President Donald Trump follows through on doubling them, some warn, it may stall the auto industry on both sides of the border.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "4cf9a1cf99bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-31T18:05:18+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-31T21:36:18+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-30-2140-1/",
+  "ref": "2026-12-30-2140-1",
+  "text": "BoardRead's 21st report on Donald Trump in seven days. On 30 Dec: Trump reportedly warns lawmakers a Chinese attack on Taiwan is inevitable."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+  "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Presidency of Ukraine, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidency of Ukraine",
+  "licence": "CC BY 4.0",
+  "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_in_the_Oval_Office%2C_June_2017_%28cropped%29_%28b%29.jpg",
+  "title": "Donald Trump in the Oval Office, June 2017 (cropped) (b)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T21:51:12+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

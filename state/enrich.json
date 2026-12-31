@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T21:37:19+00:00",
-   "url": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
-   "urls": [
-    "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-30T06:36:21+00:00",
    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
    "urls": [
