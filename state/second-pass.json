@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T05:57:14+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T06:33:31+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T00:48:36+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/business-economy/article/weak-project-readiness-investor-concerns-undermine-states-bid-to-attract-fdi/",
-   "headline": "Weak project readiness hinders states' bid for foreign investment",
-   "claim": "H",
-   "text": "Regulatory uncertainty and worries about legal protection for investors weigh on state governments' efforts to draw foreign direct investment.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-28T03:37:52+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker",
-   "headline": "South Korean lawmaker says hackers breached Samsung through a vendor",
-   "claim": "C",
-   "text": "Lawmaker says hackers breached Samsung through vendor",
-   "why": "drops 'South Korean' qualifier from lawmaker",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T04:12:41+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
    "headline": "Chip suppliers Alkaidsemi and XTX lead Hong Kong's year-end IPO rush",
@@ -3778,6 +3760,23 @@
    "text": "Australian shares head for smallest annual gain since 2014",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T00:39:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+   "headline": "Australian shares head for smallest annual gain since 2014",
+   "claim": "C",
+   "text": "Australian shares near smallest annual gain since 2014",
+   "why": "'near' replaces 'head for': implies closeness, not a trajectory toward it",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T00:48:36+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+   "headline": "Australian shares head for smallest annual gain since 2014",
+   "claim": "H",
+   "text": "Australian shares head for smallest annual gain since 2014",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-31T00:48:36+00:00"
   }
  ]
 }
