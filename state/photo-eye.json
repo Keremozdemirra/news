@@ -1,23 +1,5 @@
 {
  "cache": {
-  "14a46047a23abdca8de8": {
-   "ok": false,
-   "why": "Woolworths food store in Johannesburg, South Africa, a different company from the ASX-listed Australian Woolworths.",
-   "file": "Woolworths Johannesburg.jpg",
-   "at": "2026-12-16T09:28:34+00:00"
-  },
-  "86517af56e7e41b3fefb": {
-   "ok": true,
-   "why": "Woolworths Scan&Go smart trolley in a store: the company's own product and store.",
-   "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
-   "at": "2026-12-16T09:28:39+00:00"
-  },
-  "085409951b7450382046": {
-   "ok": true,
-   "why": "Bank of Korea's own building with its name sign visible (Changwon branch).",
-   "file": "Bank of Korea Changwon.jpg",
-   "at": "2026-12-16T09:57:05+00:00"
-  },
   "904d30547d1e24464983": {
    "ok": true,
    "why": "Von der Leyen (Commission head) and Metsola (Parliament president) meeting at Strasbourg plenary, both institutions in the story",
@@ -8999,6 +8981,24 @@
    "why": "Phone with Bitcoin Cash wallet QR code, whitepaper and coins; generic crypto stand-in, not Hong Kong.",
    "file": "Bitcoin Cash wallet and whitepaper 2.jpg",
    "at": "2026-12-31T07:14:14+00:00"
+  },
+  "3829af7f7713888f4b9a": {
+   "ok": false,
+   "why": "Generic panoramic view of Cotonou rooftops and buildings; nothing tied to the coup arrests.",
+   "file": "Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 01.jpg",
+   "at": "2026-12-31T07:18:41+00:00"
+  },
+  "0dbf75b6f9f4f5b203d5": {
+   "ok": false,
+   "why": "Generic panoramic cityscape of Cotonou rooftops; no connection to coup arrests or recognisable subject.",
+   "file": "Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 02.jpg",
+   "at": "2026-12-31T07:18:46+00:00"
+  },
+  "625433a022397ed900f9": {
+   "ok": false,
+   "why": "Crowd in white shirts stretching at an outdoor fitness event in Cotonou; unrelated to the coup arrests.",
+   "file": "La nocturne de Cotonou 10.jpg",
+   "at": "2026-12-31T07:18:51+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 24,
-   "refused": 17,
+   "calls": 27,
+   "refused": 20,
    "error": 0
   }
  }

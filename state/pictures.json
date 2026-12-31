@@ -10762,6 +10762,61 @@
 "File:Bitcoins.jpg",
 "File:Bitcoin-0.3.23 screenshot.png"
 ]
+],
+"50 Cotonou filetype:bitmap": [
+"2026-12-31",
+[
+"File:Vue panoramique quartier cadjéhoun-Cotonou au Bénin 1.jpg",
+"File:Cotonou in the rain.jpg",
+"File:Vue panoramique du quartier Zongo à Cotonou au Bénin.jpg",
+"File:4ème Arrondissement de Cotonou(vue du Bâtiment).jpg",
+"File:Vue sur xwlacodji, Cotonou depuis un immeuble 2.jpg",
+"File:3ème Arrondissement de Cotonou (Siège d'Agbodjèdo).jpg",
+"File:5ème Arrondissement de la ville de Cotonou(Entrée principale).jpg",
+"File:Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 01.jpg",
+"File:Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 02.jpg",
+"File:Jeunes sur la plage de Fidjrossè à Cotonou au Bénin.jpg",
+"File:Devanture du Super U de Cotonou au Bénin 01.jpg",
+"File:BCEAO tower Cotonou, Benin.jpg",
+"File:Devanture du Super U de Cotonou au Bénin 02.jpg",
+"File:Devanture du Super U de Cotonou au Bénin 03.jpg",
+"File:Devanture du Super U de Cotonou au Bénin 05.jpg",
+"File:Devanture du Super U de Cotonou au Bénin 04.jpg",
+"File:Panneau indiquant le quartier Gondouana dans la ville de Cotonou au Bénin.jpg",
+"File:Carte de cotonou et le chenal (2).png",
+"File:Carte de cotonou et le chenal.png",
+"File:Établissement Français d'Enseignement Montaigne de Cotonou- vue de face.jpg",
+"File:Xwlacodji, Cotonou depuis un immeuble avec en vue la lagune de Cotonou.jpg",
+"File:Vue sur xwlacodji, Cotonou depuis un immeuble.jpg",
+"File:Place de l'Amazone à Cotonou.jpg",
+"File:Taxi moto et clients sur le boulevard Saint-Michel à Cotonou au Bénin.jpg",
+"File:20251005 - Cotonou - Rue 651A.jpg",
+"File:Roller entrainement Cotonou 00004.jpg",
+"File:Gagnant du Grand Prix de Cotonou au Tour du Bénin 2022.jpg",
+"File:Quatier de Cotonou Houéyiho.jpg",
+"File:4ème Arrondissement de Cotonou.jpg",
+"File:Michel Bohiri au FIFF 2024 de Cotonou au Bénin.jpg",
+"File:Double voies traversant le quartier Agontikon à Cotonou.jpg",
+"File:Installations de lutte contre l'érosion côtière à Cotonou au Bénin 02.jpg",
+"File:Installations de lutte contre l'érosion côtière à Cotonou au Bénin 01.jpg",
+"File:Vendeur de draps et rideaux le long du boulevard Saint-Michel à Cotonou au Bénin.jpg",
+"File:La nocturne de Cotonou 10.jpg",
+"File:Réseau routier de Cotonou.png",
+"File:Palais de la Marina ou Présidence de la République du Bénin 01.jpg",
+"File:Installations de lutte contre l'érosion côtière à Cotonou au Bénin 03.jpg",
+"File:Bienvenue au CHU-MEL.jpg",
+"File:Sable et vague à Cotonou.jpg",
+"File:Flooding in Cotonou.jpg",
+"File:Vu de face du palais des sport du stade Général Mathieu KéréKou à Cotonou au Bénin.jpg",
+"File:Direction de l'eau au Bénin.jpg",
+"File:6ème Arrondissement de cotonou.jpg",
+"File:Plat de Man Tindjan au Bénin.jpg",
+"File:Doriane Zannou au Festival international films de femmes 2024 de Cotonou - Bénin.png",
+"File:Corniche Est de Cotonou 01.jpg",
+"File:ENTRÉE PRINCIPALE CIMETIÈRE AKPKA COTONOU-BÉNIN.jpg",
+"File:Corniche Est de Cotonou 02.jpg",
+"File:Festival international films de femmes 2024 de Cotonou - Bénin 01.jpg"
+]
 ]
 },
 "found": {
@@ -11237,10 +11292,6 @@
 "person miguel diaz canel cuban president head of state of cuba": [
 "24.01.2023 - Encontro com o Presidente da República de Cuba, Miguel Díaz-Canel - 52647526820 (cropped).jpg"
 ],
-"thing woolworths": [
-"Woolworths Johannesburg.jpg",
-"Woolworths sign in sidewalk, Exeter NH.jpg"
-],
 "thing lumen field venue": [
 "Lumen Field @ Seattle (6258750489).jpg"
 ],
@@ -11343,6 +11394,15 @@
 "Bitcoin Cash wallet and whitepaper.jpg",
 "Bitcoin Cash wallet and whitepaper 3.jpg",
 "Bitcoin Cash wallet and whitepaper 2.jpg"
+],
+"thing cotonou object": [
+"Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 01.jpg",
+"Vue panoramique du quartier à Cadjéhoun à Cotonou au Bénin 02.jpg",
+"La nocturne de Cotonou 10.jpg"
+],
+"thing woolworths": [
+"Woolworths Johannesburg.jpg",
+"Woolworths sign in sidewalk, Exeter NH.jpg"
 ]
 },
 "tries": {
@@ -11483,12 +11543,12 @@
 "2026-12-31T07:14:58+00:00"
 ],
 "2026-12-29-1533-2": [
-4,
-"2026-12-30T06:38:40+00:00"
+5,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-29-1534-2": [
-4,
-"2026-12-30T06:38:40+00:00"
+5,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-29-1743-1": [
 4,
@@ -11699,8 +11759,8 @@
 "2026-12-31T06:04:08+00:00"
 ],
 "2026-12-30-1511-2": [
-3,
-"2026-12-30T20:24:08+00:00"
+4,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-30-1545-1": [
 4,
@@ -11775,16 +11835,16 @@
 "2026-12-31T06:04:08+00:00"
 ],
 "2026-12-31-0115-2": [
-2,
-"2026-12-31T02:28:25+00:00"
+3,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-31-0149-2": [
-2,
-"2026-12-31T03:02:48+00:00"
+3,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-31-0149-1": [
-2,
-"2026-12-31T03:41:00+00:00"
+3,
+"2026-12-31T07:19:08+00:00"
 ],
 "2026-12-31-0045-2": [
 2,
