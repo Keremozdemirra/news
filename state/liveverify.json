@@ -1,75 +1,5 @@
 {
  "checked": {
-  "2026-12-27-1737-1|instagram|18133309120907860": {
-   "post": "2026-12-27-1737-1",
-   "platform": "instagram",
-   "at": "2026-12-27T18:05:42+00:00",
-   "sent": "2026-12-27T17:42:50+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "640x800",
-     "bytes": 74148,
-     "signals": {
-      "white": 0.022,
-      "bottom": 38.9,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    },
-    {
-     "label": "instagram slide 2",
-     "size": "1080x1350",
-     "bytes": 381682,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.009,
-      "bottom": 5.0,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-27-1737-1|og|2026-12-27-1737-1": {
-   "post": "2026-12-27-1737-1",
-   "platform": "og",
-   "at": "2026-12-27T18:05:42+00:00",
-   "sent": "2026-12-27T17:42:50+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 145619,
-     "signals": {
-      "white": 0.036,
-      "bottom": 38.6,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-27-1737-1|telegram|344": {
-   "post": "2026-12-27-1737-1",
-   "platform": "telegram",
-   "at": "2026-12-27T19:35:43+00:00",
-   "sent": "2026-12-27T18:01:06+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "telegram video thumbnail: only 256 px wide: a thumbnail, not the media"
-  },
   "2026-12-27-1737-1|threads|18085518572753862": {
    "post": "2026-12-27-1737-1",
    "platform": "threads",
@@ -2039,12 +1969,12 @@
   "2026-12-31-data|og|2026-12-31-data": {
    "post": "2026-12-31-data",
    "platform": "og",
-   "at": "2026-12-31T17:35:48+00:00",
+   "at": "2026-12-31T18:05:59+00:00",
    "sent": "2026-12-31T16:51:11+00:00",
    "findings": [],
    "assets": [],
    "status": "retry",
-   "tries": 2,
+   "tries": 3,
    "detail": "the article page is not on the site yet"
   },
   "2026-12-31-0527-5|facebook|1508957942295455_122118424719564316": {
@@ -2075,15 +2005,6 @@
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2026-12-31T08:35:50+00:00",
-   "looked": 3,
-   "ok": 1,
-   "flaw": 0,
-   "unreadable": 2,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2026-12-31T09:05:51+00:00",
    "looked": 3,
@@ -2254,8 +2175,17 @@
    "unreadable": 1,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2026-12-31T18:05:59+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2026-12-31T17:35:48+00:00"
+ "last_run": "2026-12-31T18:05:59+00:00"
 }
