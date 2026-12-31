@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-28T07:43:14+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-28T07:44:07+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-31T03:39:02+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/companies/article/ten-ngx-companies-face-shareholding-shake-up-over-free-float-rules/",
-   "headline": "Ten NGX companies face pressure to raise free float",
-   "claim": "H",
-   "text": "Ten NGX companies face pressure to raise free float",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-28T07:43:14+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
-   "headline": "Microsoft's Nadella says AI may not leave humanity better off",
-   "claim": "C",
-   "text": "Microsoft's Nadella says AI may not improve humanity",
-   "why": "'Improve humanity' is not the headline's 'better off' claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-28T07:54:51+00:00"
-  },
   {
    "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
    "headline": "Microsoft's Nadella says AI may not leave humanity better off",
@@ -3772,6 +3755,24 @@
    "text": "Lawson plans more stores with avatar customer guidance",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T03:02:46+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10985280",
+   "headline": "Hanwha says upgraded K9A2 howitzer passes South Korean military tests",
+   "claim": "C",
+   "text": "Hanwha says K9A2 howitzer passes military tests",
+   "why": "Drops 'upgraded' and 'South Korean' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-31T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "headline": "Trump weighs resuming major strikes on Iran",
+   "claim": "H",
+   "text": "Trump has made no final call on timing or scale, while Israel's military is on high alert and U.S. and Israeli teams drafted a joint war strategy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-31T03:39:02+00:00"
   }
  ]
 }

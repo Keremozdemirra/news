@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-31-0340-1",
+ "batch": "2026-12-31-0340",
+ "n": 1,
+ "created": "2026-12-31T03:40:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel Torok",
+    "licence": "Public domain",
+    "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29_%28cropped%29.jpg",
+    "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump weighs resuming major strikes on Iran\n\nDonald Trump · World\n\nTrump has made no final call on timing or scale, while Israel's military is on high alert and U.S. and Israeli teams drafted a joint war strategy. A U.S. team led by Vice President Vance sat down Tuesday with Israeli officials headed by Nitzan Alon, national security adviser to Prime Minister Gadi Eisenkot.\n\nEarlier on BoardRead: BoardRead's 19th report on Donald Trump in seven days. On 30 Dec: Trump says Rubio is in talks with Cuban officials after US strikes.\n\nReported by The New York Times; Axios.\nFull article and sources: boardread.news/s/2026-12-31-0340-1\n\n#donaldtrump #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+  "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+ ],
+ "headlines": [
+  "Trump weighs resuming major strikes on Iran"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "score": 9.104,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, US head of state",
+ "image_query": "",
+ "orgs": [
+  "Israeli military"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Trump has made no final call on timing or scale, while Israel's military is on high alert and U.S. and Israeli teams drafted a joint war strategy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A U.S. team led by Vice President Vance sat down Tuesday with Israeli officials headed by Nitzan Alon, national security adviser to Prime Minister Gadi Eisenkot. Talks ran three hours and went partly to drafting a fresh joint strategy for the war in Iran.",
+ "supported": "990d1a5db2c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-31T03:11:43+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-31T03:12:59+00:00"
+  ]
+ ],
+ "weight": 8,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-30-0344-1/",
+  "ref": "2026-12-30-0344-1",
+  "text": "BoardRead's 19th report on Donald Trump in seven days. On 30 Dec: Trump says Rubio is in talks with Cuban officials after US strikes."
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+  "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+ ],
+ "credit": "Photo: Daniel Torok, Public domain, via Wikimedia Commons",
+ "credit_file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel Torok",
+  "licence": "Public domain",
+  "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29_%28cropped%29.jpg",
+  "title": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-31T03:40:50+00:00",
+ "story": "",
+ "qa": {
+  "key": "5aa879ef78fcac2f79dfbabe",
+  "verdict": "fail",
+  "reasons": [
+   {
+    "code": "other",
+    "frame": "card",
+    "detail": "On the cover, \"boardread.\" sits at mid-right above the headline instead of top left, and there is no small \"boardread.news\" at the bottom right, so it departs from the approved feed cover layout."
+   }
+  ],
+  "at": "2026-12-31T03:41:35+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0224,
+  "attempts": 2,
+  "dry": false,
+  "redrawn": "drawn again in the current look",
+  "final": true
+ },
+ "restyled": "2026-12-31T03:41:35+00:00"
+}
