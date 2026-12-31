@@ -133,17 +133,7 @@
     "https://www.channelnewsasia.com/business/snap-pay-up-500-million-overhaul-platform-settle-us-teen-addiction-claims-6743306",
     "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Snap filed an 8-K on Dec 30, 2026 under items 1.01, 7.01: an entry into a material agreement, a Regulation FD disclosure.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
-     "evidence": "SEC EDGAR submissions CIK0001564408: form 8-K filed 2026-12-30 items 1.01,7.01,9.01",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/submissions/CIK0001564408.json"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-30T21:01:56+00:00",

@@ -1,29 +1,5 @@
 {
  "cache": {
-  "7a50c0a6f90c277df46d": {
-   "ok": true,
-   "why": "Infosys's own Mysore campus building, a neoclassical facade with palms, per file title.",
-   "file": "Infosys Mysore Campus.jpg",
-   "at": "2026-12-16T14:54:39+00:00"
-  },
-  "034c95a3a91528369648": {
-   "ok": true,
-   "why": "Official portrait of the story's named subject, smiling woman in pink blazer with pearl necklace, per file title",
-   "file": "Ursula von der Leyen 2024.jpg",
-   "at": "2026-12-16T15:15:16+00:00"
-  },
-  "654aabb5c58bc267d32a": {
-   "ok": true,
-   "why": "Adobe's own office building with its logo clearly visible at dusk",
-   "file": "Adobe, Lehi (53560419845).jpg",
-   "at": "2026-12-16T15:15:32+00:00"
-  },
-  "afc671eff4c89cf02f7d": {
-   "ok": true,
-   "why": "Formal portrait of a man in a suit; file title identifies Scott Bessent, the named subject.",
-   "file": "Scott Bessent 2025 Official Portrait.jpg",
-   "at": "2026-12-16T15:16:00+00:00"
-  },
   "3d6db4295cfa945e6e35": {
    "ok": true,
    "why": "Aerial of the European Commission's own representation building in Sofia, glass facade central in frame.",
@@ -8999,6 +8975,30 @@
    "why": "Close portrait of Donald Trump per file title, the named person in the headline, clear at phone size.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
    "at": "2026-12-31T20:14:21+00:00"
+  },
+  "21a88532735713f50bde": {
+   "ok": false,
+   "why": "Stone building corner with small crowd and bicycles; no visible signage, unrecognisable as the Stock Exchange at phone size.",
+   "file": "Corner of the London Stock Exchange (28061584473).jpg",
+   "at": "2026-12-31T20:47:44+00:00"
+  },
+  "258d5d18506ba57ade3c": {
+   "ok": false,
+   "why": "Four people at a 2014 event with trophies; a generic group shot, not the story's subject.",
+   "file": "London Stock Exchange (13056133013).jpg",
+   "at": "2026-12-31T20:47:57+00:00"
+  },
+  "2fe492d0c0fbd7e7e2ad": {
+   "ok": true,
+   "why": "FCC headquarters building in Washington, D.C., the regulator named in the story.",
+   "file": "FCC HQ.jpg",
+   "at": "2026-12-31T20:48:19+00:00"
+  },
+  "76c1423c7092c5678a2a": {
+   "ok": true,
+   "why": "Exterior entrance of Crypto.com Arena, the Lakers' home arena, clearly signed.",
+   "file": "Crypto.com Arena July 2022.JPG",
+   "at": "2026-12-31T20:49:12+00:00"
   }
  },
  "days": {
@@ -9108,8 +9108,8 @@
    "error": 0
   },
   "2026-12-31": {
-   "calls": 71,
-   "refused": 44,
+   "calls": 75,
+   "refused": 46,
    "error": 0
   }
  }
