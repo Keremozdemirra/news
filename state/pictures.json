@@ -12534,6 +12534,61 @@
 "File:Phil Parkinson 30082025 (1).jpg",
 "File:Phil Parkinson 30082025 (4).jpg"
 ]
+],
+"50 car carrier truck filetype:bitmap": [
+"2027-01-01",
+[
+"File:Car carrier loading Maybach in Tokyo 4.jpg",
+"File:Car carrier loading Maybach in Tokyo.jpg",
+"File:Car carrier loading Maybach in Tokyo 2.jpg",
+"File:Car carrier trailer 2.webp",
+"File:Car carrier trailer 1.webp",
+"File:Scania S-series car carrier in Tokyo.jpg",
+"File:Loaded car carrier.jpg",
+"File:Car carrier loading Maybach in Tokyo 3.jpg",
+"File:Lohr car carrier (1).jpg",
+"File:Truck.car.transporter.arp.750pix.jpg",
+"File:Pickup Truck-Car Carrier @ Canoe Creek Service Plaza.jpg",
+"File:Lohr car carrier (2).jpg",
+"File:NB I-95 Sumter Co SC Truck Rest Area; Car Carrier and Flatbed.jpg",
+"File:Car carrier Topeka rear view.jpg",
+"File:Scania P340 car carrier in Belarus 2.jpg",
+"File:Scania P340 car carrier in Belarus 1.jpg",
+"File:Nagai Un'yu car carrier 1968.jpg",
+"File:Car carrier Topeka.jpg",
+"File:Car carrier Courage 1.jpg",
+"File:Renault 380 car carrier (17688579282).jpg",
+"File:Car carrier Courage 1 (cropped).jpg",
+"File:Multifunctional truck carrier truck.jpg",
+"File:Car carrier Courage 1 (cropped) (cropped).jpg",
+"File:Chevrolet car carrier in Birch Run, Michigan (2008).jpg",
+"File:Multifunctional truck log carrier truck.jpg",
+"File:Isuzu Giga CYZ V275 Car Carrier Truck.jpg",
+"File:DAF CF Car Carrier (9178155646).jpg",
+"File:Hanamidai Auto Co Limited of Isuzu Elf (6th gen) Car carrier trailer,.jpg",
+"File:Sarajevo Car-Carrier-Trailer 2011-10-20.jpg",
+"File:Grindrod Logistics Mercedes Benz Actros car carrier (17169749115).jpg",
+"File:Car carrier vessel HOEGH SUNLIGHT underway.jpg",
+"File:Nagai Un'yu car carrier 1964.jpg",
+"File:Volvo F14 Car Carrier (9893087954).jpg",
+"File:2015 Peterbilt 388 car hauler in Black, Front Left, 09-26-2022.jpg",
+"File:Scania R450 Autotransporter (Westerstede, 2026).jpg",
+"File:Open-air auto hauler.jpg",
+"File:Mercedes-Benz Actros 1840 ASG (02).jpg",
+"File:Truck für den Transport von Supersportautos in Tauberbischofsheim 6.jpg",
+"File:Autotransporter in Tauberbischofsheim im Dezember 2022 3.jpg",
+"File:Truck für den Transport von Supersportautos in Tauberbischofsheim 3.jpg",
+"File:Truck für den Transport von Supersportautos in Tauberbischofsheim 5.jpg",
+"File:Autotransporter in Tauberbischofsheim im Dezember 2022.jpg",
+"File:Truck für den Transport von Supersportautos in Tauberbischofsheim 4.jpg",
+"File:Truck für den Transport von Supersportautos in Tauberbischofsheim.jpg",
+"File:Autotransporter in Tauberbischofsheim im Dezember 2022 4.jpg",
+"File:2022-10-10 Autotransporter beim Opelhändler in Tauberbischofsheim 01.jpg",
+"File:High-angle view of a car and a carrier truck on a gravel road (AM 88062-1).jpg",
+"File:High-angle view of a car and a carrier truck on a gravel road (AM 88058-2).jpg",
+"File:High-angle view of a car and a carrier truck on a gravel road (AM 88061-2).jpg",
+"File:High-angle view of a car and a carrier truck on a gravel road (AM 88058-1).jpg"
+]
 ]
 },
 "found": {
@@ -13025,11 +13080,6 @@
 "thing london financial district object": [
 "London financial district.jpg"
 ],
-"thing new york stock exchange venue": [
-"5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
-"Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
-"New York Stock Exchange (10197531115).jpg"
-],
 "thing berlaymont building object": [
 "Brussels-Berlaymont building (1).jpg",
 "Berlaymont EU Building-Brussels.jpg",
@@ -13207,13 +13257,19 @@
 ],
 "thing federal communications commission venue": [
 "FCC HQ.jpg"
+],
+"thing car carrier truck object": [
+"Pickup Truck-Car Carrier @ Canoe Creek Service Plaza.jpg",
+"High-angle view of a car and a carrier truck on a gravel road (AM 88058-2).jpg",
+"High-angle view of a car and a carrier truck on a gravel road (AM 88062-1).jpg"
+],
+"thing new york stock exchange venue": [
+"5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
+"Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
+"New York Stock Exchange (10197531115).jpg"
 ]
 },
 "tries": {
-"2026-12-29-0446-1": [
-5,
-"2026-12-30T20:24:08+00:00"
-],
 "2026-12-29-0519-1": [
 5,
 "2026-12-30T20:24:08+00:00"
@@ -13483,12 +13539,12 @@
 "2027-01-01T04:24:40+00:00"
 ],
 "2026-12-30-1402-1": [
-4,
-"2026-12-31T04:49:10+00:00"
+5,
+"2027-01-01T04:56:21+00:00"
 ],
 "2026-12-30-1437-1": [
-4,
-"2026-12-31T04:49:10+00:00"
+5,
+"2027-01-01T04:56:21+00:00"
 ],
 "2026-12-30-1511-3": [
 4,
@@ -13712,10 +13768,6 @@
 ],
 "2027-01-01-0234-1": [
 2,
-"2027-01-01T03:44:09+00:00"
-],
-"2027-01-01-0310-2": [
-1,
 "2027-01-01T03:44:09+00:00"
 ],
 "2027-01-01-0423-2": [

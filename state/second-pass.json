@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T06:31:44+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T07:03:03+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T07:04:23+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T04:54:54+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T04:56:19+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-   "headline": "Satellite images show damage at Havana shipyard hit by US strikes",
-   "claim": "H",
-   "text": "Planet Labs imagery of the Monday strikes shows damage to buildings that look like warehouses, offices or maintenance sites.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T07:45:29+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
-   "headline": "Oil prices rise Tuesday",
-   "claim": "H",
-   "text": "Oil climbed as attacks on ships in the Strait of Hormuz and Gulf tensions kept traders worried about supply.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T07:45:29+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-   "headline": "Sony Pictures has a fan's 103-minute AI Demon Slayer movie taken down",
-   "claim": "H",
-   "text": "Sony Pictures has a fan's 103-minute AI Demon Slayer movie taken down",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T07:45:29+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
    "headline": "Sony Pictures has AI-made 103-minute Demon Slayer fan movie removed",
@@ -3782,6 +3756,30 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+   "headline": "Chinese court rules Evergrande's main mainland property unit bankrupt",
+   "claim": "H",
+   "text": "Chinese court rules Evergrande's main mainland property unit bankrupt",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T04:54:54+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+   "headline": "UK bans cigarette sales to anyone born in 2009 or later",
+   "claim": "H",
+   "text": "UK bans cigarette sales to anyone born in 2009 or later",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T04:54:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+   "headline": "Bengals clinch AFC North title in overtime against Ravens",
+   "claim": "H",
+   "text": "Bengals clinch AFC North title in overtime against Ravens",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T04:56:19+00:00"
   }
  ]
 }

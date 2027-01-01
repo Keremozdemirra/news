@@ -10,7 +10,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -33,10 +33,10 @@
   "statement"
  ],
  "topic": "Politics",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
  "score": 8.016,
  "figure": "",
  "company": "TSMC",
@@ -78,10 +78,19 @@
   "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
   "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2027-01-01T03:11:23+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2027-01-01T04:57:09+00:00"
 }

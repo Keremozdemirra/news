@@ -4259,17 +4259,17 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 68,
-   "rejected": 48,
+   "attempted": 74,
+   "rejected": 53,
    "voice_rejected": 1,
-   "copied_cut": 26,
+   "copied_cut": 28,
    "rejected_by": {
-    "other": 46,
+    "other": 51,
     "voice_tells": 1,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 68
+    "claude-sonnet-5-5": 74
    }
   }
  },
