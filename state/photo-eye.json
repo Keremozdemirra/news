@@ -1,11 +1,5 @@
 {
  "cache": {
-  "ff9db1ba9253591bf09e": {
-   "ok": true,
-   "why": "Bloomberg Tower in Manhattan, the HQ of Bloomberg, one of the two companies the story names.",
-   "file": "Bloomberg Tower 005.jpg",
-   "at": "2026-12-16T21:17:37+00:00"
-  },
   "8d9176cc302a799c8c69": {
    "ok": true,
    "why": "Coffered ceiling and atrium interior of Argentina's Congress Palace, the institution's own building.",
@@ -8999,6 +8993,12 @@
    "why": "Street scene with pedestrians and scooters before a glass tower; Evergrande name not legible at phone size.",
    "file": "GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 01.jpg",
    "at": "2027-01-01T06:03:30+00:00"
+  },
+  "af09fdd7bf960421b252": {
+   "ok": false,
+   "why": "Hong Kong skyline with IFC tower and harbour; a generic skyline, not the HKMA or Fed.",
+   "file": "HK International Finance Centre 200809.jpg",
+   "at": "2027-01-01T06:40:10+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 25,
-   "refused": 15,
+   "calls": 26,
+   "refused": 16,
    "error": 0
   }
  }

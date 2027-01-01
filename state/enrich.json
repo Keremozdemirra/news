@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T06:36:21+00:00",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
-    "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-    "https://www.techmeme.com/261230/p4#a261230p4"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-30T07:51:22+00:00",
    "url": "https://www.techmeme.com/261230/p10#a261230p10",
    "urls": [
@@ -258,6 +248,36 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2027-01-01T06:37:10+00:00",
+   "url": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+   "urls": [
+    "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 4.00% to 4.25%, in place since Dec 10, 2026, up from 3.75% to 4.00%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-31 4.00; DFEDTARU 2026-12-31 4.25; the upper limit changed on 2026-12-10 from 4.00; lower limit before 3.75",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-31"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
     }
    ]
   }
