@@ -268,5 +268,15 @@
   "at": "2027-01-01T23:17:54+00:00",
   "n": 2,
   "why": "repeats recent headline R20"
+ },
+ "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview": {
+  "at": "2027-01-01T23:31:08+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals": {
+  "at": "2027-01-01T23:31:08+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

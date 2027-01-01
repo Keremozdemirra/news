@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-01-2331-1",
+ "batch": "2027-01-01-2331",
+ "n": 1,
+ "created": "2027-01-01T23:31:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arteta calls Rice Arsenal's thermostat\n\nArsenal, Declan Rice · Sport\n\nArteta says the midfielder can raise the temperature of the team. Arsenal manager Mikel Arteta spoke about midfielder Declan Rice, whom BBC Sport calls a key man for the club.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2027-01-01-2331-1\n\nSend this on if you follow Arsenal.\n\n#arsenal #declanrice #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea"
+ ],
+ "headlines": [
+  "Arteta calls Rice Arsenal's thermostat"
+ ],
+ "share_for": "if you follow Arsenal",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.137,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Declan Rice",
+ "person_role": "English footballer, Arsenal midfielder",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Arteta says the midfielder can raise the temperature of the team.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Arsenal manager Mikel Arteta spoke about midfielder Declan Rice, whom BBC Sport calls a key man for the club.",
+ "supported": "807964887756",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T22:30:46+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2027-01-01T23:17:56+00:00"
+  ]
+ ],
+ "weight": 1,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T23:31:30+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
