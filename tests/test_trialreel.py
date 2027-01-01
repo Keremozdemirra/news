@@ -41,6 +41,7 @@ class Env(unittest.TestCase):
 
 
 class Limits(Env):
+    @mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8, "trial_reels_start": 8})  # the spacing rule, whatever the setting
     def test_the_first_slot_opens_at_the_start_of_the_window_and_the_next_one_two_hours_on(self):
         self.state()
         self.assertTrue(TR.due(at(6, 5))[0])
@@ -72,6 +73,7 @@ class Limits(Env):
         self.assertFalse(TR.due(at(3, 0))[0])
         self.assertFalse(TR.due(at(23, 30))[0])
 
+    @mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8, "trial_reels_start": 8})  # the spacing rule, whatever the setting
     def test_two_are_never_closer_than_ninety_minutes(self):
         self.state(reels=[reel(at(10, 0), post="a"), reel(at(12, 0), post="b")])
         self.assertFalse(TR.due(at(13, 0))[0])
@@ -115,6 +117,9 @@ class Ramp(Env):
         p = mock.patch.object(TR, "start_level", return_value=2)
         p.start()
         self.addCleanup(p.stop)
+        g = mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8})  # the ceiling the steps below climb to, whatever the setting
+        g.start()
+        self.addCleanup(g.stop)
 
     def test_a_stored_level_under_the_start_is_raised_to_it(self):
         """11 Dec 2026: the start went from 2 to 4 (one Reel for every Short); a lane stored at 2 must not wait days to reach it."""
@@ -424,6 +429,7 @@ class Sending(Env):
         r = TR._state()["reels"][0]
         self.assertEqual((r["media_id"], r["graduated"]), ("m1", None))
 
+    @mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8, "trial_reels_start": 8})  # the lane goes on after a refusal, whatever the setting
     def test_a_refusal_posts_the_same_video_as_a_normal_reel_and_switches_the_mode(self):
         self.state(pending=self.pending())
         calls = []

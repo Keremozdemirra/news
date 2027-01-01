@@ -52,12 +52,12 @@ class Base(Tmp):
 
 
 class Lanes(Base):
-    def test_ai_and_tech_are_in_both_lanes_and_politics_and_world_are_not(self):
+    def test_politics_world_and_business_are_in_both_lanes_and_culture_is_not(self):
         for name in ("telegram", "bluesky"):
-            self.assertEqual(REAL["platform_topics"][name], ["Business", "Markets", "Economy", "AI", "Tech"])
-            for topic in ("AI", "Tech", "Business", "Markets", "Economy"):
+            self.assertEqual(REAL["platform_topics"][name], ["Politics", "World", "Business", "Markets", "Economy", "AI", "Tech"])
+            for topic in ("Politics", "World", "AI", "Tech", "Business", "Markets", "Economy"):
                 self.assertTrue(desk.topic_allowed({"topic": topic}, name), (name, topic))
-            for topic in ("Politics", "World", "Culture"):
+            for topic in ("Culture",):
                 self.assertFalse(desk.topic_allowed({"topic": topic}, name), (name, topic))
         self.assertTrue(desk.topic_allowed({"topic": "World"}, "threads"))  # Threads has no lane
 
@@ -209,7 +209,7 @@ class NothingSentOnALiveClock(Base):
         """It compared _lead_slot() (never earlier than the call) with a `t` taken before it: always "between spacing" on
         a live clock, so no publish log ever carried the line. Tests and a local replay froze the clock."""
         base = at(21, 40)
-        self.write_post("w1", headlines=["Copper edges higher"], urls=["u1"], topic="World", status="web", tier="web",
+        self.write_post("w1", headlines=["Copper edges higher"], urls=["u1"], topic="Culture", status="web", tier="web",
                         score=9, published=(base - timedelta(hours=1)).isoformat(timespec="seconds"))
         ticks = iter(base + timedelta(milliseconds=i) for i in range(10_000))
         with mock.patch.object(desk, "now", side_effect=lambda: next(ticks)), mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}, "platform_topic_fallback": {}}), \
