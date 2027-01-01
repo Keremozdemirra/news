@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T23:47:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T23:48:32+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T20:57:42+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/news-2/article/revenue-shortfalls-heavy-debt-service-constrained-2026-budget-implementation-tinubu/",
-   "headline": "Tinubu says revenue shortfalls and debt service limited 2026 budget",
-   "claim": "H",
-   "text": "Tinubu says revenue shortfalls and debt service limited 2026 budget",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T18:25:01+00:00"
-  },
   {
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "headline": "US bank agencies publish annual Community Reinvestment Act asset thresholds",
@@ -3779,6 +3771,14 @@
    "text": "Italian utility A2A reports customer data theft in AI-assisted attack",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T20:22:04+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "headline": "UNIFIL starts withdrawing from Lebanon",
+   "claim": "H",
+   "text": "UNIFIL starts withdrawing from Lebanon",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T20:57:42+00:00"
   }
  ]
 }

@@ -238,5 +238,10 @@
   "at": "2027-01-01T20:22:04+00:00",
   "n": 1,
   "why": "repeats recent headline R18"
+ },
+ "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america": {
+  "at": "2027-01-01T20:57:42+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
