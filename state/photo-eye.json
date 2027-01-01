@@ -1,11 +1,5 @@
 {
  "cache": {
-  "16128a37af168c995764": {
-   "ok": true,
-   "why": "Adelaide Oval's roof beside the River Torrens and Riverbank footbridge, the story's venue.",
-   "file": "Adelaide Oval (20017702996).jpg",
-   "at": "2026-12-17T01:25:32+00:00"
-  },
   "3218888d1cd6fac079c9": {
    "ok": false,
    "why": "Fisheye view of a technician at server racks in an observatory data center; generic stand-in, not Hong Kong.",
@@ -8999,6 +8993,12 @@
    "why": "Low-angle view of an unmarked beige office tower and trees; generic building, no identifying signage.",
    "file": "New York Mercantile Exchange 034.jpg",
    "at": "2027-01-01T14:19:01+00:00"
+  },
+  "6e8aafa29a8a9593c0f0": {
+   "ok": true,
+   "why": "Fixed-wing drones on workshop tables, captioned as alleged Cuban military drones, matching the story's subject.",
+   "file": "Alleged Cuban military drone 2026.jpg",
+   "at": "2027-01-01T16:08:17+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 60,
+   "calls": 61,
    "refused": 40,
    "error": 0
   }
