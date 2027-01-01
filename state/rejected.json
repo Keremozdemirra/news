@@ -4,16 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html": {
-  "at": "2026-12-31T11:27:31+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.straitstimes.com/asia/from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties": {
-  "at": "2026-12-31T11:59:53+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html": {
   "at": "2026-12-31T12:35:40+00:00",
   "n": 3,
@@ -238,5 +228,20 @@
   "at": "2027-01-01T10:38:09+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/france/article/2027/01/01/storm-eric-disrupts-travel-in-france-with-wind-rain-and-snow_6816890_7.html": {
+  "at": "2027-01-01T12:34:13+00:00",
+  "n": 2,
+  "why": "the sources lead with a death the headline and dek never state, not relevant to the audience"
+ },
+ "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir": {
+  "at": "2027-01-01T12:34:13+00:00",
+  "n": 2,
+  "why": "repeats recent headline R39"
+ },
+ "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries": {
+  "at": "2027-01-01T12:34:31+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
