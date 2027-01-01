@@ -223,5 +223,15 @@
   "at": "2027-01-01T04:24:39+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect": {
+  "at": "2027-01-01T05:30:01+00:00",
+  "n": 1,
+  "why": "same event as story 1"
+ },
+ "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html": {
+  "at": "2027-01-01T05:30:01+00:00",
+  "n": 1,
+  "why": "same event as story 1"
  }
 }

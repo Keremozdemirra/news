@@ -12589,6 +12589,69 @@
 "File:High-angle view of a car and a carrier truck on a gravel road (AM 88061-2).jpg",
 "File:High-angle view of a car and a carrier truck on a gravel road (AM 88058-1).jpg"
 ]
+],
+"50 cigarette pack filetype:bitmap": [
+"2027-01-01",
+[
+"File:Bonus Cigarettes.jpg",
+"File:Condal Cigarette Pack, 1941.jpg",
+"File:Time cigarette pack.jpg",
+"File:Sultan cigarettes pack,.JPG",
+"File:Captain Black Blue Cigarette Pack 03.jpg",
+"File:Peace cigarettes pack, front.JPG",
+"File:Captain Black Blue Cigarette Pack 02.jpg",
+"File:Captain Black Blue Cigarette Pack 01.jpg",
+"File:Captain Black Blue Cigarette Pack 04.jpg",
+"File:Average-price-of-a-pack-of-cigarettes 2014.png",
+"File:Average-price-of-a-pack-of-cigarettes 2012.png",
+"File:Palette cigarettes pack, front.JPG",
+"File:Lismore cigarettes pack, pic1.JPG",
+"File:Shell, Egyptian cigarettes pack, pic1.JPG",
+"File:Radomskie cigarettes pack, back.JPG",
+"File:Peace cigarettes pack, back.JPG",
+"File:Plane cigarettes pack, front.JPG",
+"File:Nestors cigarettes pack, front.JPG",
+"File:Palette cigarettes pack, inside.JPG",
+"File:Panama cigarettes pack, front.JPG",
+"File:Flying Horse cigarettes pack, pic2.JPG",
+"File:Radomskie cigarettes pack, front.JPG",
+"File:Plane cigarettes pack, back.JPG",
+"File:Caballero cigarettes pack, pic1.JPG",
+"File:Gold Leaf cigarettes pack (02).jpg",
+"File:Richmond cigarettes pack, pic2.JPG",
+"File:Shell, Egyptian cigarettes pack, pic2.JPG",
+"File:520 cigarette packs.JPG",
+"File:Craven A cigarettes small pack, front.JPG",
+"File:Obak cigarette pack.jpg",
+"File:Lismore cigarettes pack, pic2.JPG",
+"File:Golden Gate cigarettes pack, back.JPG",
+"File:Caballero cigarettes pack, pic2.JPG",
+"File:Churchmans Tenner cigarettes pack, pic1.JPG",
+"File:Gold Coast cigarettes pack, front.JPG",
+"File:Richmond cigarettes pack, pic1.JPG",
+"File:Churchmans Tenner cigarettes pack, pic2.JPG",
+"File:Aristocratic cigarettes pack, front.JPG",
+"File:Good Fellow cigarettes pack, back.JPG",
+"File:Majorette Verginia cigarettes pack, foto2.JPG",
+"File:Zannis cigarettes pack, foto 2.JPG",
+"File:Dobies Four Square cigarettes pack, pic2.JPG",
+"File:Craven A cigarettes small pack, back.JPG",
+"File:Good Fellow cigarettes pack, front.JPG",
+"File:Flying Horse cigarettes pack, pic1.JPG",
+"File:Golden Gate cigarettes pack, front.JPG",
+"File:Unidentified cigarettes pack, pic3.JPG",
+"File:Zannis cigarettes pack, foto 1.JPG",
+"File:Majorette Verginia cigarettes pack, foto1.JPG",
+"File:Dobies Four Square cigarettes pack, pic1.JPG"
+]
+],
+"50 intitle:\"Zepto\" filetype:bitmap": [
+"2027-01-01",
+[
+"File:Zepto trojan paymentsite.png",
+"File:Zepto-Dreadful - MrSpecter.png",
+"File:Lite-Zepto-Dreadful - MrSpecter.png"
+]
 ]
 },
 "found": {
@@ -13067,11 +13130,6 @@
 "person sanae takaichi japanese prime minister liberal democratic party leader": [
 "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg"
 ],
-"thing supreme court building venue-exact": [
-"Flickr - USCapitol - Supreme Court Building.jpg",
-"Flickr - USCapitol - U.S. Supreme Court Building.jpg",
-"Repairing Mortar Joints of Supreme Court Building (8591735325).jpg"
-],
 "thing refugee camp object": [
 "Kutupalong Refugee Camp (John Owens-VOA).jpg",
 "Pit latrine at Farchana refugee camp - Latrine à fosse au camp des refugiés de Farchana (5390023366).jpg",
@@ -13206,10 +13264,6 @@
 "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
 "2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
 ],
-"thing supreme court of the united states venue": [
-"Flickr - USCapitol - Old Senate Chamber.jpg",
-"Flickr - USCapitol - Old Senate Chamber (1).jpg"
-],
 "thing maybank tower object": [
 "Maybank Tower 20241022 as seen from DBP Tower.jpg",
 "Maybank Tower 20250822.jpg",
@@ -13267,13 +13321,27 @@
 "5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
 "Medallion commemorating observance of CIA's 65 anniversary at the New York Stock Exchange - Flickr - The Central Intelligence Agency.jpg",
 "New York Stock Exchange (10197531115).jpg"
+],
+"thing cigarette pack object": [
+"Palette cigarettes pack, front.JPG",
+"Peace cigarettes pack, front.JPG",
+"Lismore cigarettes pack, pic1.JPG"
+],
+"thing supreme court of the united states venue": [
+"Flickr - USCapitol - Old Senate Chamber.jpg",
+"Flickr - USCapitol - Old Senate Chamber (1).jpg"
+],
+"thing supreme court building venue-exact": [
+"Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+"Repairing Mortar Joints of Supreme Court Building (8591735325).jpg",
+"Flickr - USCapitol - Supreme Court Building.jpg"
+],
+"thing parliament of the united kingdom venue": [
+"Houses of Parliament in 2022 (cropped).jpg",
+"Palace of Westminster 2012-09-01.jpg"
 ]
 },
 "tries": {
-"2026-12-29-0519-1": [
-5,
-"2026-12-30T20:24:08+00:00"
-],
 "2026-12-29-0631-2": [
 5,
 "2026-12-30T21:43:14+00:00"
@@ -13426,19 +13494,11 @@
 5,
 "2026-12-31T20:14:16+00:00"
 ],
-"2026-12-29-0519-2": [
-5,
-"2026-12-31T21:24:36+00:00"
-],
 "2026-12-29-2227-1": [
 5,
 "2026-12-31T21:24:36+00:00"
 ],
 "2026-12-29-1210-2": [
-5,
-"2026-12-31T22:22:40+00:00"
-],
-"2026-12-29-0519-3": [
 5,
 "2026-12-31T22:22:40+00:00"
 ],
@@ -13545,10 +13605,6 @@
 "2026-12-30-1437-1": [
 5,
 "2027-01-01T04:56:21+00:00"
-],
-"2026-12-30-1511-3": [
-4,
-"2026-12-31T05:28:16+00:00"
 ],
 "2026-12-30-1439-2": [
 4,
@@ -13719,8 +13775,8 @@
 "2027-01-01T03:11:42+00:00"
 ],
 "2026-12-31-1533-1": [
-3,
-"2026-12-31T20:14:16+00:00"
+4,
+"2027-01-01T05:31:22+00:00"
 ],
 "2026-12-31-1647-1": [
 3,
@@ -13771,8 +13827,12 @@
 "2027-01-01T03:44:09+00:00"
 ],
 "2027-01-01-0423-2": [
+2,
+"2027-01-01T05:31:22+00:00"
+],
+"2027-01-01-0530-1": [
 1,
-"2027-01-01T04:24:40+00:00"
+"2027-01-01T05:31:22+00:00"
 ]
 }
 }

@@ -1,35 +1,5 @@
 {
  "cache": {
-  "33dc15700c510df69643": {
-   "ok": true,
-   "why": "US Capitol East Front, the House of Representatives' own building, matching the story's institution.",
-   "file": "US Capitol Building, East Front towards the House of Representatives Chamber.jpg",
-   "at": "2026-12-16T19:41:40+00:00"
-  },
-  "446b19043c71e609019d": {
-   "ok": true,
-   "why": "US Capitol building at sunset, the Senate's own institution building where the senators work.",
-   "file": "West Front of Capitol Sunset (8365553030).jpg",
-   "at": "2026-12-16T20:01:26+00:00"
-  },
-  "b1c0b9147fce986b2ed4": {
-   "ok": true,
-   "why": "US Capitol east front, the Senate's own building, matching a story about senators.",
-   "file": "U.S. Capitol east front in 2020.jpg",
-   "at": "2026-12-16T20:02:24+00:00"
-  },
-  "08dd596a35933fd47ff4": {
-   "ok": true,
-   "why": "Nvidia's own wall plaque with logo, on its Toronto office building",
-   "file": "NVIDIATorontoOffice.jpg",
-   "at": "2026-12-16T20:36:56+00:00"
-  },
-  "b7594175268886cbd08e": {
-   "ok": true,
-   "why": "Arsenal dressing room at Emirates Stadium with 'We Are The Arsenal' sign and shirts",
-   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
-   "at": "2026-12-16T20:37:59+00:00"
-  },
   "8c716614e53f067ff4c9": {
    "ok": true,
    "why": "Aerial view of Meta's (Facebook's) Menlo Park campus buildings, the company's own headquarters.",
@@ -8999,6 +8969,36 @@
    "why": "Close-up portrait of Donald Trump per file title, who is named in the headline's story.",
    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
    "at": "2027-01-01T04:57:07+00:00"
+  },
+  "19a82a6c28a9a327a524": {
+   "ok": false,
+   "why": "Black French 'Palette' cigarette pack, a specific brand, not UK Parliament or the UK law.",
+   "file": "Palette cigarettes pack, front.JPG",
+   "at": "2027-01-01T05:29:23+00:00"
+  },
+  "3dd5fe76830aa3c64204": {
+   "ok": false,
+   "why": "Old-looking Peace cigarette pack, front; a generic product shot, not the UK Parliament.",
+   "file": "Peace cigarettes pack, front.JPG",
+   "at": "2027-01-01T05:29:28+00:00"
+  },
+  "6951db7a0da355f3cbe3": {
+   "ok": false,
+   "why": "Vintage Lismore cigarette pack, an old advert-style product; story is about UK Parliament, so it's a generic stand-in.",
+   "file": "Lismore cigarettes pack, pic1.JPG",
+   "at": "2027-01-01T05:29:33+00:00"
+  },
+  "7b662b83919b8222ed71": {
+   "ok": true,
+   "why": "Palace of Westminster, the UK Parliament's own building, clearly visible with Big Ben, by the Thames.",
+   "file": "Houses of Parliament in 2022 (cropped).jpg",
+   "at": "2027-01-01T05:30:15+00:00"
+  },
+  "5a264bff3c06c5ae8d74": {
+   "ok": true,
+   "why": "Palace of Westminster, home of UK Parliament, lit with Union flag at night, Big Ben visible",
+   "file": "Palace of Westminster 2012-09-01.jpg",
+   "at": "2027-01-01T05:30:36+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 17,
-   "refused": 9,
+   "calls": 22,
+   "refused": 12,
    "error": 0
   }
  }

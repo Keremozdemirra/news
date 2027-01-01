@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T07:04:23+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T07:45:29+00:00",
-   "checked": 7,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T08:16:58+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,54 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T05:28:31+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T05:31:20+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-   "headline": "Sony Pictures has AI-made 103-minute Demon Slayer fan movie removed",
-   "claim": "W",
-   "text": "Fan creators who use AI to extend Sony properties see a full-length video removed.",
-   "why": "generalizes one takedown to all fan creators; sources cite one case",
-   "verdict": "line dropped",
-   "at": "2026-12-29T08:53:15+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-   "headline": "Sony Pictures has AI-made 103-minute Demon Slayer fan movie removed",
-   "claim": "H",
-   "text": "Sony got the AI-made Demon Slayer film pulled; its creator built a sequel to the 2025 anime hit from the manga's finished arc.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T08:53:15+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
-   "headline": "Standard Chartered restores online and mobile banking after second outage",
-   "claim": "C",
-   "text": "Standard Chartered restores banking after second outage",
-   "why": "Broadens 'online and mobile banking' to all banking; sources don't say that.",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T09:28:32+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
-   "headline": "Standard Chartered restores online and mobile banking after second outage",
-   "claim": "H",
-   "text": "The bank said its investigation so far found the disruption had no link to a cyberattack, and the outage was the second this month.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T09:28:32+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/",
-   "headline": "Kingdom Holding sells $2 billion of stocks including Citi, Meta and Uber",
-   "claim": "C",
-   "text": "Kingdom Holding sells $2 billion of global stocks",
-   "why": "adds 'global', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T10:00:20+00:00"
-  },
   {
    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
    "headline": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
@@ -3780,6 +3735,49 @@
    "text": "Bengals clinch AFC North title in overtime against Ravens",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T04:56:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+   "headline": "Evergrande's main onshore property unit is bankrupt, Chinese court rules",
+   "claim": "C",
+   "text": "Chinese court rules Evergrande's main unit bankrupt",
+   "why": "drops 'onshore property' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T05:28:31+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+   "headline": "UK bans tobacco sales to anyone born in 2009 or later",
+   "claim": "S2",
+   "text": "Starting Friday, shops may not sell cigarettes, other tobacco, herbal smoking products or cigarette papers to people born from 1 January 2009 onward.",
+   "why": "source says anyone, sale or supply; copy says shops",
+   "verdict": "line dropped",
+   "at": "2027-01-01T05:28:31+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+   "headline": "Zepto raises ₹444 crore from existing investors in pre-IPO round",
+   "claim": "C",
+   "text": "Zepto raises ₹444 crore from existing investors",
+   "why": "drops 'pre-IPO round' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T05:28:31+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+   "headline": "Evergrande's main onshore property unit is bankrupt, Chinese court rules",
+   "claim": "H",
+   "text": "Evergrande's main onshore property unit is bankrupt, Chinese court rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T05:28:31+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Arsenal's Max Dowman signs first professional contract until June 2029",
+   "claim": "H",
+   "text": "Arsenal's Max Dowman signs first professional contract until June 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T05:31:20+00:00"
   }
  ]
 }

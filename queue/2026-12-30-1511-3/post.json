@@ -12,7 +12,7 @@
  "audit_version": 11,
  "render_version": 7,
  "tier": "web",
- "visual": "none",
+ "visual": "photo",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -33,10 +33,10 @@
   "policy"
  ],
  "topic": "Politics",
- "photo_file": "",
- "photo_kind": "",
+ "photo_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "photo_kind": "place",
  "photo_alt": "",
- "photo_alt_file": "",
+ "photo_alt_file": "Flickr - USCapitol - Supreme Court Building.jpg",
  "score": 8.446,
  "figure": "",
  "company": "",
@@ -72,10 +72,19 @@
  "source_urls": [
   "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
  ],
- "credit": "",
- "credit_file": "",
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Supreme Court Building.jpg",
  "logo_meta": [],
  "status": "web",
  "published": "2026-12-30T15:12:33+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "photo_late": "2027-01-01T05:31:40+00:00"
 }
