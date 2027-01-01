@@ -155,7 +155,7 @@
   "report opens leaning on a sentence that is not there: 'He made the first of his 119 Wrexham appearances in February 1966, in the English football league.'"
  ],
  "photo_truth": {
-  "at": "2027-01-01T11:24:49+00:00",
+  "at": "2027-01-01T11:41:34+00:00",
   "files": {
    "Racecourse Ground, Wrexham (49328755543).jpg": {
     "file": "Racecourse Ground, Wrexham (49328755543).jpg",
@@ -165,10 +165,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: John Lord, CC BY 2.0, via Wikimedia Commons",
     "sha1": "eaf381a3ced242fbd7b943844a7bef334563c3f6",
-    "checked_at": "2027-01-01T11:24:49+00:00"
+    "checked_at": "2027-01-01T11:41:34+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
