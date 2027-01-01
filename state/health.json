@@ -27,7 +27,7 @@
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 18 hours (last at 31 Dec 16:51 UTC).",
   "strong-story-held": "1 strong story is held and nothing on the story is out: 2026-12-30-2143-1 (9.7) 'Arsenal lead Fulham 2-1 in the Premier League live updates': not a news format: 'live updates'.",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 20:42 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 20:52 UTC).",
   "live-verify-unreadable": "23 platform copies could not be read back in 4 tries (e.g. 2026-12-28-markets|og|2026-12-28-markets); nothing was verified or deleted for them.",
   "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 12% (3 of 25 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 25}"
  }
