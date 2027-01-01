@@ -1,29 +1,5 @@
 {
  "cache": {
-  "1edb5903b144bc0f40aa": {
-   "ok": true,
-   "why": "West Front of the US Capitol, the Senate's home building, at sunset",
-   "file": "West Front of Capitol Sunset (8365553030).jpg",
-   "at": "2026-12-17T00:13:55+00:00"
-  },
-  "fab6c277ff561eb709bb": {
-   "ok": true,
-   "why": "Interior coffered ceiling and atrium of Argentina's Congress palace, the institution's own building.",
-   "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
-   "at": "2026-12-17T00:14:19+00:00"
-  },
-  "fb7dc34437c06f5821ee": {
-   "ok": true,
-   "why": "Bank of Japan branch building exterior, the institution's own premises, clearly visible",
-   "file": "Bank of Japan Shimonoseki branch 230730.jpg",
-   "at": "2026-12-17T00:14:34+00:00"
-  },
-  "f97a1d013a236e0d8e0b": {
-   "ok": false,
-   "why": "Generic aerial of a data center roof with cooling units; no link to Google or Quebec.",
-   "file": "Data center roof.jpg",
-   "at": "2026-12-17T00:14:53+00:00"
-  },
   "2f2aa78ab4355007eedf": {
    "ok": false,
    "why": "Distant Google campus is a small strip amid dry grass, hills and sky.",
@@ -8999,6 +8975,30 @@
    "why": "Old black-and-white archive photo of a Dutch Justice Department courtyard building, not the US Justice Department.",
    "file": "Departement van Justitie. Binnenplaats, Bestanddeelnr 589.jpg",
    "at": "2027-01-01T11:03:39+00:00"
+  },
+  "72593049aea176e957c7": {
+   "ok": true,
+   "why": "Middlesex Guildhall, the UK Supreme Court's own building in London, with tower and flag.",
+   "file": "Middlesex Guildhall 16 May 2011.jpg",
+   "at": "2027-01-01T11:19:23+00:00"
+  },
+  "74650f3c886c58544b6d": {
+   "ok": false,
+   "why": "Middlesex Guildhall building, a former court; the UK Supreme Court is the story's institution, not this.",
+   "file": "Middlesex Guildhall - 17 May 2026.jpg",
+   "at": "2027-01-01T11:19:47+00:00"
+  },
+  "4ac318615ffc20f06091": {
+   "ok": true,
+   "why": "Facade of Middlesex Guildhall, home of the UK Supreme Court, named in the story.",
+   "file": "Middlesex Guildhall by Kelsey Farish (2).jpg",
+   "at": "2027-01-01T11:19:55+00:00"
+  },
+  "cf18ca9fb98a19a4d6fd": {
+   "ok": true,
+   "why": "Wide view of a floodlit football stadium, the Racecourse Ground, Wrexham's home ground, per file title.",
+   "file": "Racecourse Ground, Wrexham (49328755543).jpg",
+   "at": "2027-01-01T11:22:05+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 47,
-   "refused": 31,
+   "calls": 51,
+   "refused": 32,
    "error": 0
   }
  }

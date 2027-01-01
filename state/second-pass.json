@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T15:30:05+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T15:34:13+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T16:18:39+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T11:17:50+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T11:21:26+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "headline": "UK and China criticize US strikes on Cuba",
-   "claim": "H",
-   "text": "Britain and China condemned Monday's US attack on a Havana naval shipyard, and Trump has threatened more strikes.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T14:10:09+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "headline": "Anthropic apologizes for Claude Desktop data collection and deletes it",
-   "claim": "H",
-   "text": "Anthropic apologized, promising stricter internal reviews, after a hidden test module reached under 10 percent of personal accounts.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T14:10:09+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "headline": "Treasury yields rise Tuesday, with the 10-year above 5%",
-   "claim": "H",
-   "text": "Treasury yields rise Tuesday, with the 10-year above 5%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T14:10:09+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
    "headline": "Pochettino says Balogun row had big impact on USA exit",
@@ -3778,6 +3752,32 @@
    "text": "Nigeria recalls UN ambassador Jimoh Ibrahim over Cuba remarks",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T10:38:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "claim": "C",
+   "text": "Max Dowman signs first Arsenal contract to 2029",
+   "why": "drops 'professional'; broader than sources' first professional contract",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T11:21:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+   "headline": "Former Wrexham defender Steve Stacey dies aged 82",
+   "claim": "H",
+   "text": "Stacey, who died at 82, was the first pro in England of African-American heritage and played 119 times for Wrexham.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T11:21:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "claim": "H",
+   "text": "Max Dowman signs first Arsenal professional contract, running to 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T11:21:26+00:00"
   }
  ]
 }

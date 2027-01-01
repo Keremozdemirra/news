@@ -1,0 +1,157 @@
+{
+ "id": "2027-01-01-1122-3",
+ "batch": "2027-01-01-1122",
+ "n": 3,
+ "created": "2027-01-01T11:23:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Racecourse Ground, Wrexham (49328755543).jpg",
+   "credit": "Photo: John Lord, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "John Lord",
+    "licence": "CC BY 2.0",
+    "file": "Racecourse Ground, Wrexham (49328755543).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Racecourse_Ground%2C_Wrexham_%2849328755543%29.jpg",
+    "title": "Racecourse Ground, Wrexham (49328755543)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Former Wrexham defender Steve Stacey dies aged 82\n\nWrexham, Steve Stacey · Sport\n\nStacey, who died at 82, was the first pro in England of African-American heritage and played 119 times for Wrexham. He made the first of his 119 Wrexham appearances in February 1966, in the English football league.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2027-01-01-1122-3\n\n#wrexham #stevestacey #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies"
+ ],
+ "headlines": [
+  "Former Wrexham defender Steve Stacey dies aged 82"
+ ],
+ "share_for": "if you follow Wrexham or Bristol City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Racecourse Ground, Wrexham (49328755543).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Racecourse Ground, Wrexham (49328755543).jpg",
+ "score": 8.097,
+ "figure": "82",
+ "company": "Wrexham",
+ "ticker": null,
+ "person": "Steve Stacey",
+ "person_role": "English footballer, former Wrexham defender",
+ "image_query": "Racecourse Ground",
+ "orgs": [],
+ "venue": "Racecourse Ground",
+ "logo_names": [],
+ "dek": "Stacey, who died at 82, was the first pro in England of African-American heritage and played 119 times for Wrexham.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "He made the first of his 119 Wrexham appearances in February 1966, in the English football league. Bristol was his birthplace, and his father was a black GI soldier. No earlier professional player in England had African-American heritage. His clubs included Bristol City, Wrexham and Ipswich.",
+ "supported": "11670909ffcb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-31T19:48:17+00:00"
+  ],
+  [
+   "The Guardian",
+   "2027-01-01T10:50:20+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "82",
+    "quote": "… dies aged 82.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 20,
+    "s": "82",
+    "quote": "… dies aged 82.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 93,
+    "s": "119",
+    "quote": "… was born in Bristol Defender played 119 times for Wrexham in the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 25,
+    "s": "119",
+    "quote": "… was born in Bristol Defender played 119 times for Wrexham in the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+  "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: John Lord, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Racecourse Ground, Wrexham (49328755543).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "John Lord",
+  "licence": "CC BY 2.0",
+  "file": "Racecourse Ground, Wrexham (49328755543).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Racecourse_Ground%2C_Wrexham_%2849328755543%29.jpg",
+  "title": "Racecourse Ground, Wrexham (49328755543)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'He made the first of his 119 Wrexham appearances in February 1966, in the English football league.'"
+ ]
+}

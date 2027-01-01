@@ -1,0 +1,101 @@
+{
+ "id": "2027-01-01-1122-2",
+ "batch": "2027-01-01-1122",
+ "n": 2,
+ "created": "2027-01-01T11:22:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cheltenham abandons sold-out New Year's Day meeting after rain and snow\n\nCheltenham · Sport\n\nWaterlogging forced off the sold-out meeting, with 46,000 expected, after 25mm of rain fell on Friday. Its October Open and November meetings both ran on drying ground.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2027-01-01-1122-2\n\nSend this on if you had tickets or follow National Hunt racing.\n\n#cheltenham #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment"
+ ],
+ "headlines": [
+  "Cheltenham abandons sold-out New Year's Day meeting after rain and snow"
+ ],
+ "cover": "Cheltenham abandons sold-out New Year's Day meeting",
+ "share_for": "if you had tickets or follow National Hunt racing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.127,
+ "figure": "",
+ "company": "Cheltenham",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Cheltenham Racecourse",
+ "orgs": [],
+ "venue": "Cheltenham Racecourse",
+ "logo_names": [],
+ "dek": "Waterlogging forced off the sold-out meeting, with 46,000 expected, after 25mm of rain fell on Friday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rain fell from 5am, and snow then settled on the track. Cheltenham lost three spring racedays earlier because of problems with its drainage system. Its October Open and November meetings both ran on drying ground.",
+ "supported": "1e8a83a0fb45",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T09:50:43+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2027-01-01T11:01:11+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 51,
+    "s": "46,000",
+    "quote": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because …",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T11:22:53+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

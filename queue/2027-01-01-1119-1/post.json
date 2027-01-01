@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-01-1119-1",
+ "batch": "2027-01-01-1119",
+ "n": 1,
+ "created": "2027-01-01T11:19:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge says Pimlico Plumbers contrived workaround of 2018 worker ruling\n\nPimlico Plumbers · Politics\n\nThe Supreme Court's 2018 decision legally defined one Pimlico Plumbers engineer as a worker. Engineers numbering in the hundreds may have spent years without paid holiday or sick pay that the Supreme Court confirmed they were owed.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2027-01-01-1119-1\n\nSend this on if you employ self-employed contractors.\n\n#pimlicoplumbers #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules"
+ ],
+ "links": [
+  "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules"
+ ],
+ "headlines": [
+  "Judge says Pimlico Plumbers contrived workaround of 2018 worker ruling"
+ ],
+ "cover": "Judge says Pimlico Plumbers contrived ruling workaround",
+ "share_for": "if you employ self-employed contractors",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.455,
+ "figure": "",
+ "company": "Pimlico Plumbers",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Pimlico Plumbers van",
+ "orgs": [
+  "Pimlico Plumbers"
+ ],
+ "venue": "Supreme Court of the United Kingdom",
+ "logo_names": [],
+ "dek": "The Supreme Court's 2018 decision legally defined one Pimlico Plumbers engineer as a worker.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An employment tribunal judge found the firm then contrived a legal workaround of that decision. The tribunal ruling has only now emerged. Engineers numbering in the hundreds may have spent years without paid holiday or sick pay that the Supreme Court confirmed they were owed.",
+ "supported": "4f774a84a8ae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T11:00:17+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T11:19:36+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Middlesex Guildhall 16 May 2011.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Middlesex Guildhall 16 May 2011.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2027-01-01T11:19:59+00:00"
+ }
+}
