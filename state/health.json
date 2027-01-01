@@ -24,7 +24,7 @@
   "videogate": "The video gate set aside 1 video(s) in 24 hours; latest short 2027-01-01-1119-1: one picture holds 5.2 s (beat 1, 0.0 to 5.2 s), more than 5 s; one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s; a bright shape stays in the top 250 px through the whole video (a wordmar",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 19 hours (last at 31 Dec 16:51 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 22:02 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 22:05 UTC).",
   "live-verify-unreadable": "24 platform copies could not be read back in 4 tries (e.g. 2026-12-28-markets|og|2026-12-28-markets); nothing was verified or deleted for them.",
   "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 12% (3 of 25 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 25}"
  }
