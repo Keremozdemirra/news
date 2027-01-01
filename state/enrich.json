@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T21:01:56+00:00",
-   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-31T10:06:45+00:00",
    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
    "urls": [
