@@ -336,10 +336,7 @@ def _post(client, name, post, video, text, label):
     if name == "instagram":
         media, link = trialreel._reel(client, video["url"], text, share_to_feed=True, trial="", cover_url=video["cover"],
                                       ai_generated=label)
-        got = {"id": media, "url": link}
-        if getattr(client, "ai_label_refused", ""):
-            got["ai_label_error"] = client.ai_label_refused
-        return got
+        return {"id": media, "url": link}
     if name == "threads":
         return client.post_video(post, video, text=text, made_with_ai=label)
     if name == "bluesky":

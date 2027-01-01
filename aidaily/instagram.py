@@ -35,6 +35,10 @@ class TrialRefused(IGError):
     reel(trial_only=True): the trial lane posts nothing then, and never a normal Reel in its place."""
 
 
+class LabelRefused(IGError):
+    """Meta refused the AI label of a Reel. Nothing was published: a voiced Reel never goes out unlabeled."""
+
+
 class VideoRejected(IGError):
     """A video container failed (ERROR, EXPIRED or never ready) before anything was published, so the post can
     still go out as stills in the same attempt."""
@@ -168,16 +172,17 @@ class Client:
         return rows[0] if rows else {}
 
     def _reel_container(self, params):
-        """A Reel container. A refused AI label is an extra, not a reason to lose the Reel: the container is made once
-        more without it, and why stays in self.ai_label_refused for the caller to record."""
+        """A Reel container. A Reel whose AI label Meta refuses is held: Meta restricts accounts that post realistic AI audio
+        unlabeled. The second container, without the label, is never published; it only tells a refused label from any
+        other refusal. Why stays in self.ai_label_refused for the caller to record."""
         try:
             return self.call("POST", f"{self.user_id}/media", params)["id"]
         except IGError as e:
             if "is_ai_generated" not in params or not AI_REJECTED.search(str(e)):
                 raise
-            got = self.call("POST", f"{self.user_id}/media", {k: v for k, v in params.items() if k != "is_ai_generated"})["id"]
+            self.call("POST", f"{self.user_id}/media", {k: v for k, v in params.items() if k != "is_ai_generated"})
             self.ai_label_refused = str(e)[:300]
-            return got
+            raise LabelRefused(f"AI label refused, Reel held: {self.ai_label_refused}") from None
 
     def reel(self, video_url, caption, share_to_feed=True, trial="", sleep=time.sleep, cover_url=None, trial_only=False, ai_generated=False):
         """A Reel from a public MP4. Returns (media_id, permalink). share_to_feed true shows it on the grid and
@@ -199,6 +204,8 @@ class Client:
             params["is_ai_generated"] = "true"
         try:
             c = self._reel_container({**params, **({"trial_params": json.dumps({"graduation_strategy": trial})} if trial else {})})
+        except LabelRefused:
+            raise
         except IGError as e:
             # Meta does not document the refusal an account gets when it cannot post trial Reels, so any refusal
             # of a trial container earns one try as a normal Reel
@@ -208,6 +215,8 @@ class Client:
                 raise TrialRefused(str(e)) from None
             try:
                 c = self._reel_container(params)
+            except LabelRefused:
+                raise
             except IGError as e2:
                 raise VideoRejected(str(e2)) from None
         self._video_ready(c, sleep)

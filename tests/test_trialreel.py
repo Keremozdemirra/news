@@ -579,7 +579,7 @@ class Sending(Env):
 class RecordingClient(IG.Client):
     """The real reel() with the network replaced: every container's params are kept; `refuse` is the error the first container gets."""
     def __init__(self, refuse=None):
-        self.user_id, self.containers, self.refuse = "1", [], refuse
+        self.user_id, self.containers, self.refuse, self.published = "1", [], refuse, []
 
     def call(self, method, path, params=None):
         self.containers.append(dict(params or {}))
@@ -591,6 +591,7 @@ class RecordingClient(IG.Client):
         return "FINISHED"
 
     def publish(self, c):
+        self.published.append(c)
         return "m1"
 
     def permalink(self, media):
@@ -626,18 +627,19 @@ class AILabel(Env):
             TR.send(c, at(8, 40))
         self.assertNotIn("is_ai_generated", c.containers[0])
 
-    def test_a_refused_label_retries_once_without_it_posts_and_flags_the_reel(self):
+    def test_a_refused_label_holds_the_reel_and_flags_it(self):
         self.state(pending=self.pending())
         c = RecordingClient(refuse="POST 1/media: HTTP 400: (#100) Invalid parameter is_ai_generated")
         with mock.patch("builtins.print"):
-            self.assertEqual(TR.send(c, at(8, 40)), "m1")
-        self.assertEqual(len(c.containers), 2)                        # one retry, no more
+            self.assertIsNone(TR.send(c, at(8, 40)))                  # nothing is published
+        self.assertEqual(c.published, [])
+        self.assertEqual(len(c.containers), 2)                        # the second only tells a refused label from any other refusal
         self.assertNotIn("is_ai_generated", c.containers[1])
-        self.assertIn("trial_params", c.containers[1])                # the retry drops the label only
+        self.assertIn("trial_params", c.containers[1])                # it drops the label only
         st = TR._state()
         self.assertEqual(st.get("mode", "trial"), "trial")            # a label refusal is not a trial refusal
         self.assertIn("is_ai_generated", st["reels"][0]["ai_label_error"])
-        self.assertIn("posted without it", dict(TR.health(at(9)))["ai-label-refused"])
+        self.assertIn("held, not posted", dict(TR.health(at(9)))["ai-label-refused"])
         self.assertNotIn("ai-label-refused", dict(TR.health(at(9) + timedelta(days=2))))
 
     def test_a_trial_refusal_is_not_taken_for_a_label_refusal(self):
