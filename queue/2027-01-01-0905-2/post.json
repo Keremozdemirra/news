@@ -1,0 +1,101 @@
+{
+ "id": "2027-01-01-0905-2",
+ "batch": "2027-01-01-0905",
+ "n": 2,
+ "created": "2027-01-01T09:05:38+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Analysts prepare for 2027 shocks after 2026 recession and $60 oil\n\nAnalysts are preparing for shocks in 2027, and the Fed's December meeting minutes showed policymakers leaning hawkish. Optimistic investors may hope for a calmer 2027.\n\nReported by Fortune; CNBC.\nFull article and sources: boardread.news/s/2027-01-01-0905-2\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/"
+ ],
+ "links": [
+  "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+  "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+ ],
+ "headlines": [
+  "Analysts prepare for 2027 shocks after 2026 recession and $60 oil"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.003,
+ "figure": "$60",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wall Street",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Analysts are preparing for shocks in 2027, and the Fed's December meeting minutes showed policymakers leaning hawkish.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Optimistic investors may hope for a calmer 2027.",
+ "supported": "9c14c6ba88eb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-31T11:22:00+00:00"
+  ],
+  [
+   "Fortune",
+   "2027-01-01T08:00:00+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 58,
+    "s": "$60",
+    "quote": "… From a recession to oil at $60 a barrel …",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+  "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T09:05:38+00:00",
+ "story": ""
+}

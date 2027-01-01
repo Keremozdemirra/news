@@ -1,0 +1,82 @@
+{
+ "id": "2027-01-01-0905-1",
+ "batch": "2027-01-01-0905",
+ "n": 1,
+ "created": "2027-01-01T09:05:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Taiwan's Lai wants peace with China, says island must defend itself\n\nTaiwanese President Lai Ching-te cited Hong Kong as a warning about relying on Beijing's promises, while Xi urged reunification. Lai reiterated his willingness to engage in dialogue with Beijing.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2027-01-01-0905-1\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong",
+  "https://www.straitstimes.com/asia/east-asia/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification"
+ ],
+ "headlines": [
+  "Taiwan's Lai wants peace with China, says island must defend itself"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.121,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Taiwanese president, Democratic Progressive Party",
+ "image_query": "Taipei skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Taiwanese President Lai Ching-te cited Hong Kong as a warning about relying on Beijing's promises, while Xi urged reunification.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lai called for stronger military deterrence against China. Lai reiterated his willingness to engage in dialogue with Beijing.",
+ "supported": "f666627cd521",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2027-01-01T01:33:04+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2027-01-01T08:44:00+00:00"
+  ]
+ ],
+ "weight": 6,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
+  "https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T09:05:32+00:00",
+ "story": ""
+}

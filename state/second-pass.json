@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T12:50:05+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T12:52:57+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T13:23:41+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T09:03:36+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T09:05:56+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/south-korea-chief-justice-seeks-dismissal-of-historic-impeachment-case",
-   "headline": "Suspended South Korean chief justice seeks dismissal of impeachment case",
-   "claim": "H",
-   "text": "Jo Hee-de made the request as the Constitutional Court held the first preparatory hearing in the impeachment trial on Tuesday.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-climate-lawsuit-cppib-ecojustice-oil-gas-sector/",
-   "headline": "Court ruling sets back climate groups' challenge to pension fund investments",
-   "claim": "H",
-   "text": "The ruling hurts advocates who use the law to discourage institutions from investing in fossil fuels.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
-   "headline": "Reed's graduate job ads fall nearly 80% in four years",
-   "claim": "S2",
-   "text": "The chief executive says the UK will see a adjustment as AI upends the labor market.",
-   "why": "source says 'massive adjustment'; copy drops 'massive' and says 'will'",
-   "verdict": "line dropped",
-   "at": "2026-12-29T12:08:20+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "headline": "Haote Energy Saving aims to raise up to HK$400 million in Hong Kong IPO",
-   "claim": "S1",
-   "text": "The Chinese energy management company could be Hong Kong's first stock debut of 2027.",
-   "why": "Source attributes 'could' to people familiar; copy drops attribution",
-   "verdict": "line dropped",
-   "at": "2026-12-29T12:50:05+00:00"
-  },
   {
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "headline": "Anthropic removes Claude Desktop module that scanned users' devices",
@@ -3776,6 +3740,41 @@
    "text": "Uganda sets January 22, 2027 for start of commercial oil production",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T08:28:38+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+   "headline": "Analysts prepare for 2027 shocks after 2026 recession and $60 oil",
+   "claim": "C",
+   "text": "Analysts plan for 2027 shocks after recession, $60 oil",
+   "why": "drops '2026'; recession and oil timing no longer dated",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T09:03:36+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202701010022.html",
+   "headline": "Uganda sets January 22, 2027 to start commercial oil production",
+   "claim": "C",
+   "text": "Uganda sets January 22 to start commercial oil",
+   "why": "drops '2027' from the start date",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T09:03:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "headline": "Hackers race to exploit new iOS flaws, researchers say",
+   "claim": "H",
+   "text": "Hackers race to exploit new iOS flaws, researchers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T09:03:36+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+   "headline": "Analysts prepare for 2027 shocks after 2026 recession and $60 oil",
+   "claim": "H",
+   "text": "Analysts are preparing for shocks in 2027, and the Fed's December meeting minutes showed policymakers leaning hawkish.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T09:03:36+00:00"
   }
  ]
 }

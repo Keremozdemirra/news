@@ -1,59 +1,5 @@
 {
  "cache": {
-  "f5df44d2b284c8e1ce77": {
-   "ok": true,
-   "why": "Apple Park, Apple's own headquarters building, curved glass facade with lawn and orchard.",
-   "file": "Apple Park Inner.jpg",
-   "at": "2026-12-16T21:27:18+00:00"
-  },
-  "2454e3c4e07c97da211f": {
-   "ok": false,
-   "why": "Wooden-roofed glass walkway with plants at Apple Park; generic architecture, not Vision Pro or the sales story.",
-   "file": "Apple Park Wellness Center.jpg",
-   "at": "2026-12-16T21:27:23+00:00"
-  },
-  "c895d5dfaab566bf62b2": {
-   "ok": false,
-   "why": "Bartiromo is in focus, but two unnamed men in the foreground are as large or larger.",
-   "file": "Maria Bartiromo (2015-02-25).jpg",
-   "at": "2026-12-16T21:47:46+00:00"
-  },
-  "4977ed4c55ab023dc24c": {
-   "ok": false,
-   "why": "Fisheye view of server racks with a technician at an observatory; generic stand-in, distorted, not Thailand.",
-   "file": "Data Center Fish Eye View (noirlab-racks-155).jpg",
-   "at": "2026-12-16T22:24:50+00:00"
-  },
-  "4b5c2ecead0cc2c9ca29": {
-   "ok": false,
-   "why": "Aerial view of a Sofia city block with a glass-faceted building; a regional delegation office, not EU institutions.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-16T22:24:58+00:00"
-  },
-  "dc737064236964a6925e": {
-   "ok": false,
-   "why": "Distant Google campus is a thin strip between dry grass and sky; hard to read.",
-   "file": "Google-headquarters.jpg",
-   "at": "2026-12-16T23:00:39+00:00"
-  },
-  "3e0532bed461e70e8403": {
-   "ok": true,
-   "why": "Korean Air's own storefront sign on a Paris office, matching the story's company.",
-   "file": "Boulevard de la Madeleine, 9.jpg",
-   "at": "2026-12-16T23:01:03+00:00"
-  },
-  "cd2f6d205f035fcbab64": {
-   "ok": true,
-   "why": "Portrait of Sara Duterte, the named subject, per file title, with official seal.",
-   "file": "Vice President Sara Duterte Crop.jpg",
-   "at": "2026-12-16T23:37:50+00:00"
-  },
-  "0cc44d82f444037596a8": {
-   "ok": true,
-   "why": "Federal Reserve Annex building in Washington D.C., an institution building matching the story.",
-   "file": "The Federal Reserve Building - Washington D.C..jpg",
-   "at": "2026-12-16T23:39:01+00:00"
-  },
   "f42362d2bc0286d0073e": {
    "ok": false,
    "why": "Crowd with Trump flags at the Capitol in 2021; unrelated to Cuellar's ethics censure story.",
@@ -8999,6 +8945,60 @@
    "why": "German farm field with polytunnels and distant steam plume; not UK, not clearly steel or imports subject.",
    "file": "20210925 Steel plant Dillingen Saar 02.jpg",
    "at": "2027-01-01T08:28:58+00:00"
+  },
+  "d3d6d410764a6ef6f7d7": {
+   "ok": false,
+   "why": "Generic upward view of a Wall Street office tower, not the Federal Reserve's building.",
+   "file": "60 Wall Street 002.jpg",
+   "at": "2027-01-01T09:04:06+00:00"
+  },
+  "9de0fe77b2c706d53861": {
+   "ok": false,
+   "why": "Generic skyscraper seen from below at 40 Wall Street; not the Federal Reserve's building.",
+   "file": "40 Wall Street 012.jpg",
+   "at": "2027-01-01T09:04:11+00:00"
+  },
+  "95e0b05cdd8cea062e35": {
+   "ok": false,
+   "why": "Generic skyscraper at 40 Wall Street, not the Federal Reserve's building; reader wouldn't see the link.",
+   "file": "40 Wall Street 006.jpg",
+   "at": "2027-01-01T09:04:18+00:00"
+  },
+  "3f6805e6cb112ec16940": {
+   "ok": false,
+   "why": "Taipei skyline with Taipei 101 at sunset; a generic skyline stand-in, not the president or the story's subject.",
+   "file": "Taipei skyline at dusk.jpg",
+   "at": "2027-01-01T09:04:27+00:00"
+  },
+  "b13d2591a58a70b8d21f": {
+   "ok": false,
+   "why": "Generic Taipei skyline with Taipei 101; no person or event from the story, a stand-in.",
+   "file": "Taipei Skyline 2016.jpg",
+   "at": "2027-01-01T09:04:31+00:00"
+  },
+  "8c982fa1dc526e4cb281": {
+   "ok": false,
+   "why": "Taipei skyline at dusk with Taipei 101; a generic city skyline stand-in, not Lai or the story.",
+   "file": "Taipei Skyline at dusk 20251223.jpg",
+   "at": "2027-01-01T09:04:37+00:00"
+  },
+  "dd31f6c82fc9ade785b4": {
+   "ok": false,
+   "why": "Oil drilling rig among trees, but it is in Cuba, not Uganda; rig is small in frame.",
+   "file": "Chinese oil rig in Cuba near Havana.jpg",
+   "at": "2027-01-01T09:04:47+00:00"
+  },
+  "92da4ceb5bbd7d65e78e": {
+   "ok": false,
+   "why": "Oil drilling rig in Williston, North Dakota, USA; story is about Uganda, so wrong country.",
+   "file": "Williston North Dakota Oil Field Oil Rig (5894043297).jpg",
+   "at": "2027-01-01T09:04:55+00:00"
+  },
+  "d6b2dcbbc40db18c2270": {
+   "ok": false,
+   "why": "North Sea offshore oil platform at sea; Uganda's oil is onshore, so wrong country and place.",
+   "file": "North Sea Oil Rig (7573694644).jpg",
+   "at": "2027-01-01T09:05:01+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 29,
-   "refused": 19,
+   "calls": 38,
+   "refused": 28,
    "error": 0
   }
  }
