@@ -238,5 +238,10 @@
   "at": "2027-01-01T14:18:51+00:00",
   "n": 2,
   "why": "headline: states a cause the sources do not state as fact: the source hedges it ('Rain expected to last through much of "
+ },
+ "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders/": {
+  "at": "2027-01-01T14:52:56+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T14:31:48+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-30T15:06:46+00:00",
    "url": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/",
    "urls": [
