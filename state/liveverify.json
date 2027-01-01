@@ -1,53 +1,5 @@
 {
  "checked": {
-  "2026-12-28-data|instagram|18139995634671827": {
-   "post": "2026-12-28-data",
-   "platform": "instagram",
-   "at": "2026-12-28T17:06:15+00:00",
-   "sent": "2026-12-28T16:51:07+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1350",
-     "bytes": 103642,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.016,
-      "bottom": 4.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    },
-    {
-     "label": "instagram slide 2",
-     "size": "1080x1350",
-     "bytes": 193551,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.011,
-      "bottom": 3.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-data|og|2026-12-28-data": {
-   "post": "2026-12-28-data",
-   "platform": "og",
-   "at": "2026-12-28T18:06:11+00:00",
-   "sent": "2026-12-28T16:51:07+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-28-0755-1|threads|18103953014414793": {
    "post": "2026-12-28-0755-1",
    "platform": "threads",
@@ -1947,20 +1899,52 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2027-01-01-1007-1|facebook|1508957942295455_122118758457564316": {
+   "post": "2027-01-01-1007-1",
+   "platform": "facebook",
+   "at": "2027-01-01T17:05:37+00:00",
+   "sent": "2027-01-01T17:02:27+00:00",
+   "findings": [
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the right edge: 11690 px at x 1010 to 1079, y 1023 to 1349 (the rendered file does not have it)",
+     "severity": "flaw",
+     "asset": "facebook image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "720x900",
+     "bytes": 56553,
+     "phash_distance": 1,
+     "signals": {
+      "white": 0.033,
+      "bottom": 39.8,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "facebook image 1: ink within 72 px of the right edge: 11690 px at x 1010 to 1079, y 1023 to 1349 (the rendered file does not have it)",
+   "action": "deleted: deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))"
   }
  },
  "open": {},
- "actions": [],
- "runs": [
+ "actions": [
   {
-   "at": "2027-01-01T07:49:01+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
+   "at": "2027-01-01T17:05:37+00:00",
+   "post": "2027-01-01-1007-1",
+   "platform": "facebook",
+   "delete": "deleted",
+   "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
+   "resend": "sent again: https://www.facebook.com/1508957942295455_122118759129564316"
+  }
+ ],
+ "runs": [
   {
    "at": "2027-01-01T08:05:52+00:00",
    "looked": 0,
@@ -2131,8 +2115,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-01T17:05:37+00:00",
+   "looked": 1,
+   "ok": 0,
+   "flaw": 1,
+   "unreadable": 0,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-01T16:35:56+00:00"
+ "last_run": "2027-01-01T17:05:37+00:00"
 }
