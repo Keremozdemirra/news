@@ -9,21 +9,6 @@
   "n": 2,
   "why": "repeats recent headline R24"
  },
- "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video": {
-  "at": "2026-12-31T17:58:31+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
- },
- "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html": {
-  "at": "2026-12-31T18:34:13+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.theguardian.com/us-news/video/2026/dec/31/a-look-back-on-trumps-year-in-2026-video-explainer": {
-  "at": "2026-12-31T18:34:13+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": {
   "at": "2027-01-01T00:38:13+00:00",
   "n": 1,
@@ -257,6 +242,11 @@
  "https://www.espn.com/college-football/story/_/id/50938711/clemson-wr-tj-moore-enter-transfer-portal": {
   "at": "2027-01-01T17:57:32+00:00",
   "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace": {
+  "at": "2027-01-01T18:37:22+00:00",
+  "n": 2,
   "why": "not relevant to the audience"
  }
 }
