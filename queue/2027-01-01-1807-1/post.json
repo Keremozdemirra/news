@@ -1,0 +1,107 @@
+{
+ "id": "2027-01-01-1807-1",
+ "batch": "2027-01-01-1807",
+ "n": 1,
+ "created": "2027-01-01T18:07:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Alleged Cuban military drone 2026.jpg",
+   "credit": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "file": "Alleged Cuban military drone 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_drone_2026.jpg",
+    "title": "Alleged Cuban military drone 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US intelligence says Cuba relies on China for military drone systems\n\nA declassified assessment says Havana is building defenses against possible US action, while Cuba and Nicaragua turn to Russia for parts and training. President Donald Trump ordered strikes on Cuba this week against what he called Havana's \"offensive drone and missile program.\"\n\nReported by South China Morning Post; CNBC.\nFull article and sources: boardread.news/s/2027-01-01-1807-1\n\nSend this on if you follow US policy on Cuba or China.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says"
+ ],
+ "links": [
+  "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+  "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says"
+ ],
+ "headlines": [
+  "US intelligence says Cuba relies on China for military drone systems"
+ ],
+ "share_for": "if you follow US policy on Cuba or China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Alleged Cuban military drone 2026.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Alleged Cuban military drone 2026.jpg",
+ "score": 8.144,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "military drone",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "A declassified assessment says Havana is building defenses against possible US action, while Cuba and Nicaragua turn to Russia for parts and training.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cuba and Nicaragua turn to partners such as Russia for specialized components, training and technical support, the assessment says. President Donald Trump ordered strikes on Cuba this week against what he called Havana's \"offensive drone and missile program.\" Democrats have questioned the threat Cuba poses, and the White House sought to counter that criticism.",
+ "supported": "e9862546daef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2027-01-01T17:29:19+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2027-01-01T17:57:19+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+  "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
+ ],
+ "credit": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+ "credit_file": "Alleged Cuban military drone 2026.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Unknown authorUnknown author",
+  "licence": "Public domain",
+  "file": "Alleged Cuban military drone 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_drone_2026.jpg",
+  "title": "Alleged Cuban military drone 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-01T18:07:56+00:00",
+ "story": ""
+}

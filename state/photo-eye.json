@@ -1,23 +1,5 @@
 {
  "cache": {
-  "b777245601886a429be4": {
-   "ok": true,
-   "why": "The UN Security Council chamber, the institution's own meeting room, shown empty.",
-   "file": "UN Security Council Nov 16 2023.jpg",
-   "at": "2026-12-17T02:38:50+00:00"
-  },
-  "55b514da16edeac3ea30": {
-   "ok": true,
-   "why": "Official portrait of Mike Johnson, the named subject, per file title; Capitol view behind.",
-   "file": "Speaker Mike Johnson Official Portrait (cropped)(b).jpg",
-   "at": "2026-12-17T02:39:07+00:00"
-  },
-  "5952a62cfe7c4ff79c4d": {
-   "ok": true,
-   "why": "SpaceX headquarters building with its sign, the company the story is about.",
-   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
-   "at": "2026-12-17T03:45:10+00:00"
-  },
   "5f8402fb39fdc56b8d89": {
    "ok": true,
    "why": "Peace Palace in The Hague, the International Court of Justice's seat, shown clearly",
@@ -8999,6 +8981,24 @@
    "why": "US Capitol dome seen across a fenced street; the House's own building, recognisable.",
    "file": "United States Capitol 11.jpg",
    "at": "2027-01-01T17:55:47+00:00"
+  },
+  "78975491a79083ddfb6f": {
+   "ok": false,
+   "why": "Architectural rendering of a columned building (ballroom concept); a rendering, not a photo, and story is about Cuba drones.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2027-01-01T18:07:24+00:00"
+  },
+  "b26af2e6cdd833bc3044": {
+   "ok": false,
+   "why": "Marine One helicopter on White House lawn; story is about Cuban drones, so it's a generic stand-in.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2027-01-01T18:07:35+00:00"
+  },
+  "a7f5eca106b03900b7a8": {
+   "ok": true,
+   "why": "Small flying-wing military drones on workshop tables, alleged Cuban drones, the story's subject.",
+   "file": "Alleged Cuban military drone 2026.jpg",
+   "at": "2027-01-01T18:07:47+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 70,
-   "refused": 47,
+   "calls": 73,
+   "refused": 49,
    "error": 0
   }
  }

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T21:40:07+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T22:26:42+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T18:07:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/news-2/article/nuprc-eyes-fid-on-zabazaba-etan-other-oil-gas-projects-in-2027/",
-   "headline": "Nigeria's NUPRC targets final investment decisions on Zabazaba/Etan in 2027",
-   "claim": "H",
-   "text": "The upstream regulator targets other oil and gas projects for 2027 decisions, and Eyesan unveiled a one-year scorecard.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T18:00:08+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261229/p14#a261229p14",
-   "headline": "SpaceX asks FCC to approve Lunarlink, a 605-satellite moon network",
-   "claim": "H",
-   "text": "SpaceX wants US approval for a lunar satellite network that would relay communications for missions on the moon and in nearby space.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T18:00:08+00:00"
-  },
   {
    "url": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
    "headline": "Argentina raises price of citizenship by investment to $500,000",
@@ -3779,6 +3761,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T16:46:42+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+   "headline": "US intelligence says Cuba relies on China for military drone systems",
+   "claim": "C",
+   "text": "US intelligence says Cuba relies on China for drones",
+   "why": "drops 'military' qualifier from 'military drone systems'",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T18:07:14+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+   "headline": "US intelligence says Cuba relies on China for military drone systems",
+   "claim": "H",
+   "text": "A declassified assessment says Havana is building defenses against possible US action, while Cuba and Nicaragua turn to Russia for parts and training.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T18:07:14+00:00"
   }
  ]
 }

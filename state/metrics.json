@@ -4259,7 +4259,7 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 179,
+   "attempted": 180,
    "rejected": 124,
    "voice_rejected": 8,
    "copied_cut": 63,
@@ -4270,7 +4270,7 @@
     "fact_mismatch": 4
    },
    "models": {
-    "claude-sonnet-5-5": 179
+    "claude-sonnet-5-5": 180
    }
   }
  },
