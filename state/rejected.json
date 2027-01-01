@@ -4,20 +4,10 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
-  "at": "2026-12-31T01:49:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R28"
- },
  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-31T08:59:00+00:00",
   "n": 3,
   "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/": {
-  "at": "2026-12-31T01:49:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R22"
  },
  "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows": {
   "at": "2026-12-31T02:28:24+00:00",
@@ -150,7 +140,7 @@
   "why": "not relevant to the audience"
  },
  "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream": {
-  "at": "2026-12-31T19:42:59+00:00",
+  "at": "2027-01-01T01:54:12+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -182,6 +172,11 @@
  "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/": {
   "at": "2027-01-01T01:20:59+00:00",
   "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/": {
+  "at": "2027-01-01T01:54:12+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

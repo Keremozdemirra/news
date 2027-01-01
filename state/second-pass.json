@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T02:07:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T02:15:48+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T02:16:39+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T01:53:17+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T01:54:12+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
-   "headline": "USC freshman Luke Wafle plans to enter the transfer portal",
-   "claim": "H",
-   "text": "Planning to enter the portal when it opens Jan. 4, edge rusher Wafle would rank among its most sought-after players.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T01:37:47+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
-   "headline": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
-   "claim": "S2",
-   "text": "The post offered to Zahid is a lesser role and that the balance of power in the ruling coalition has shifted as Sarawak gains clout.",
-   "why": "source says 'signaling' a shift; copy states it as settled",
-   "verdict": "line dropped",
-   "at": "2026-12-29T03:22:45+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
-   "headline": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
-   "claim": "H",
-   "text": "Malaysia's Anwar removes Ahmad Zahid as deputy prime minister",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T03:22:45+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
    "headline": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
@@ -3787,6 +3761,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T01:19:57+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
+   "headline": "Sovereign wealth funds cut US investments, send more capital to Asia and AI",
+   "claim": "H",
+   "text": "Sovereign wealth funds cut US investments, send more capital to Asia and AI",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T01:53:17+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+   "headline": "Bengals' Dalton Risner has emergency knee surgery, out against Ravens",
+   "claim": "C",
+   "text": "Bengals' Dalton Risner has knee surgery, out vs. Ravens",
+   "why": "drops 'emergency' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T01:54:12+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+   "headline": "Bengals' Dalton Risner has emergency knee surgery, out against Ravens",
+   "claim": "H",
+   "text": "Bengals' Dalton Risner has emergency knee surgery, out against Ravens",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T01:54:12+00:00"
   }
  ]
 }
