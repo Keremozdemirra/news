@@ -4259,18 +4259,18 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 172,
-   "rejected": 120,
+   "attempted": 175,
+   "rejected": 122,
    "voice_rejected": 8,
-   "copied_cut": 60,
+   "copied_cut": 61,
    "rejected_by": {
     "other": 109,
     "voice_tells": 8,
     "headline_copy": 1,
-    "fact_mismatch": 2
+    "fact_mismatch": 4
    },
    "models": {
-    "claude-sonnet-5-5": 172
+    "claude-sonnet-5-5": 175
    }
   }
  },

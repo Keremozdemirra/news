@@ -9,11 +9,6 @@
   "n": 2,
   "why": "repeats recent headline R24"
  },
- "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html": {
-  "at": "2026-12-31T16:47:37+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video": {
   "at": "2026-12-31T17:58:31+00:00",
   "n": 1,
@@ -248,5 +243,10 @@
   "at": "2027-01-01T15:33:15+00:00",
   "n": 1,
   "why": "dek: points back 'It', x_post: points back 'It', not relevant to the audience"
+ },
+ "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action": {
+  "at": "2027-01-01T17:20:04+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['12', '30'], x_post: numbers not in source ['12', '30'], does not fit its slot, not relevant"
  }
 }

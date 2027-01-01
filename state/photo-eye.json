@@ -1,23 +1,5 @@
 {
  "cache": {
-  "d280a3279786c59d7c94": {
-   "ok": true,
-   "why": "Centre Block of Parliament of Canada in Ottawa, the institution named in the story",
-   "file": "Parliament of Canada Building.jpg",
-   "at": "2026-12-17T02:36:50+00:00"
-  },
-  "e0f05495fca48b2860d5": {
-   "ok": true,
-   "why": "Amazon Robotics blue drive unit with Amazon branding, the company's own product",
-   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
-   "at": "2026-12-17T02:37:13+00:00"
-  },
-  "9deff9a35fd4fd3adcd2": {
-   "ok": true,
-   "why": "Tokyo Stock Exchange main building with JPX sign, clear daytime view of the institution's own building",
-   "file": "Tokyo Stock Exchange.JPG",
-   "at": "2026-12-17T02:37:24+00:00"
-  },
   "0f0c62fb777058af5047": {
    "ok": false,
    "why": "A local Amagasaki post office; story is about city's court ruling, so image is irrelevant.",
@@ -8999,6 +8981,24 @@
    "why": "Small red tanker on the distant horizon, a thin strip in open sea and sky; hard to read at phone size.",
    "file": "LNG tanker seen from Sellin Südstrand 2023-05-28 18.jpg",
    "at": "2027-01-01T16:44:50+00:00"
+  },
+  "562252ccc36b79c4b460": {
+   "ok": false,
+   "why": "Crowd at the Capitol on Jan 6, 2021; unrelated to Jeffries or AI pause story.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2027-01-01T17:18:59+00:00"
+  },
+  "23a1534ccfc37124dbc5": {
+   "ok": false,
+   "why": "Small Capitol dome behind security fencing, mostly road and sky; weak, hard to read at phone size.",
+   "file": "United States Capitol 11.jpg",
+   "at": "2027-01-01T17:19:18+00:00"
+  },
+  "1a08b71d198b85eec252": {
+   "ok": false,
+   "why": "Distant Capitol dome across a car park, lawn and sidewalk; small, cluttered, not Jeffries.",
+   "file": "United States Capitol 9.jpg",
+   "at": "2027-01-01T17:19:39+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 65,
-   "refused": 43,
+   "calls": 68,
+   "refused": 46,
    "error": 0
   }
  }
