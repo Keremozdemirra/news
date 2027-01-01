@@ -1,123 +1,5 @@
 {
  "checked": {
-  "2026-12-28-0413-2|threads|18087326840342336": {
-   "post": "2026-12-28-0413-2",
-   "platform": "threads",
-   "at": "2026-12-28T15:35:43+00:00",
-   "sent": "2026-12-28T15:13:14+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 314259,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.022,
-      "bottom": 147.1,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0413-2|og|2026-12-28-0413-2": {
-   "post": "2026-12-28-0413-2",
-   "platform": "og",
-   "at": "2026-12-28T15:35:43+00:00",
-   "sent": "2026-12-28T15:13:14+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 68097,
-     "signals": {
-      "white": 0.034,
-      "bottom": 29.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0413-2|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5qgimrsdo2f": {
-   "post": "2026-12-28-0413-2",
-   "platform": "bluesky",
-   "at": "2026-12-28T15:35:43+00:00",
-   "sent": "2026-12-28T15:13:20+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "bluesky link card",
-     "size": "1000x525",
-     "bytes": 19650,
-     "signals": {
-      "white": 0.034,
-      "bottom": 29.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0413-2|telegram|350": {
-   "post": "2026-12-28-0413-2",
-   "platform": "telegram",
-   "at": "2026-12-28T15:35:43+00:00",
-   "sent": "2026-12-28T15:13:24+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 92715,
-     "phash_distance": 7,
-     "signals": {
-      "white": 0.022,
-      "bottom": 147.4,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0413-2|facebook|1508957942295455_122117428749564316": {
-   "post": "2026-12-28-0413-2",
-   "platform": "facebook",
-   "at": "2026-12-28T15:35:43+00:00",
-   "sent": "2026-12-28T15:14:11+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "facebook image 1",
-     "size": "720x900",
-     "bytes": 73164,
-     "phash_distance": 2,
-     "signals": {
-      "white": 0.021,
-      "bottom": 147.1,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-28-data|instagram|18139995634671827": {
    "post": "2026-12-28-data",
    "platform": "instagram",
@@ -1994,20 +1876,82 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2027-01-01-0310-1|threads|18186546826431402": {
+   "post": "2027-01-01-0310-1",
+   "platform": "threads",
+   "at": "2027-01-01T15:35:44+00:00",
+   "sent": "2027-01-01T15:03:18+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 162470,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.026,
+      "bottom": 47.3,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-0310-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n62hsl52yk2o": {
+   "post": "2027-01-01-0310-1",
+   "platform": "bluesky",
+   "at": "2027-01-01T15:35:44+00:00",
+   "sent": "2027-01-01T15:03:25+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky link card",
+     "size": "1000x525",
+     "bytes": 34108,
+     "signals": {
+      "white": 0.037,
+      "bottom": 50.1,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-0310-1|telegram|380": {
+   "post": "2027-01-01-0310-1",
+   "platform": "telegram",
+   "at": "2027-01-01T15:35:44+00:00",
+   "sent": "2027-01-01T15:03:28+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 69053,
+     "phash_distance": 7,
+     "signals": {
+      "white": 0.025,
+      "bottom": 47.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
  "actions": [],
  "runs": [
-  {
-   "at": "2027-01-01T06:05:35+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2027-01-01T06:35:34+00:00",
    "looked": 0,
@@ -2178,8 +2122,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-01T15:35:44+00:00",
+   "looked": 3,
+   "ok": 3,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-01T15:06:07+00:00"
+ "last_run": "2027-01-01T15:35:44+00:00"
 }
