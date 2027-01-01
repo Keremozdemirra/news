@@ -661,7 +661,7 @@ class Engage(Tmp):
         ig = IG()
         n = desk.engage(client=ig, ask=lambda prompt: next(v for k, v in answers.items() if k in prompt))
         self.assertEqual(n, 1)
-        self.assertEqual(ig.sent, [("c1", "The lab says the model runs inference 40% faster.")])
+        self.assertEqual(ig.sent, [("c1", "The lab says the model runs inference 40% faster. (AI reply)")])
         self.assertEqual(desk.engage(client=ig, ask=lambda p: "x"), 0)  # already judged
 
 
@@ -892,6 +892,10 @@ class SourceDM(Tmp):
         # every SOURCE comment gets a public note, and consecutive ones differ
         self.assertEqual([c for c, _ in ig.replies], ["c1", "c2"])
         self.assertNotEqual(ig.replies[0][1], ig.replies[1][1])
+        # a person who writes to us is told a program answers, in the message itself
+        self.assertTrue(ig.dms[0][1].startswith("Automatic message."))
+        self.assertTrue(all(m.endswith("(automatic reply)") for _, m in ig.replies))
+
 
 
 class Media(Tmp):

@@ -7104,6 +7104,9 @@ KEYWORD = re.compile(rf"\b{CONFIG['source_keyword']}\b", re.I)
 LINK = re.compile(r"https?://|www\.|\.(com|io|ai|net|org)\b|@\w", re.I)
 
 
+AI_REPLY_MARK, AUTO_NOTE_MARK = " (AI reply)", " (automatic reply)"  # a person who comments is told a program answers, in the answer itself
+
+
 def check_reply(reply, caption):
     """Problems with a model reply; empty means it may be posted."""
     problems = []
@@ -7252,7 +7255,7 @@ def engage(client=None, ask=copy.ask_text, dry=False):
                                 halted = True
                             continue
                         try:
-                            client.reply(c["id"], note)
+                            client.reply(c["id"], note + AUTO_NOTE_MARK)
                         except Exception as e:  # noqa: BLE001  the DM went out; a failed public note is cosmetic
                             print(f"comment {tag}: public reply failed: {clean(e)[:160]}")
                             note_block(clean(e))
@@ -7265,9 +7268,9 @@ def engage(client=None, ask=copy.ask_text, dry=False):
                     print(f"comment {tag}: no reply ({', '.join(problems)})")
                     continue
                 if dry:
-                    print(f"comment {tag}: would reply: {reply}")
+                    print(f"comment {tag}: would reply: {reply}{AI_REPLY_MARK}")
                 else:
-                    client.reply(c["id"], reply)
+                    client.reply(c["id"], reply + AI_REPLY_MARK)
                 sent += 1
                 budget -= 1
                 log["days"][day] = log["days"].get(day, 0) + 1

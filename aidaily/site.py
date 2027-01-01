@@ -1829,6 +1829,10 @@ ADS_OTHERS = ("<p>Links in articles lead to the newsrooms' own sites, which have
 
 def privacy_page():
     o = OPERATOR
+    # only when such a link exists: until the bot may make them, every place uses the plain public channel address
+    named = any(tg_invite(p).startswith("https://t.me/+") for p in (desk._load(desk.STATE / "telegram-invites.json", {}).get("links") or {}))
+    telegram = ("<p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>" if named
+                else "<p>The Telegram links on this site open the public channel address. They carry no label that says which page you came from.</p>")
     ads = ads_on()
     imp = f'<a href="{BASE}{LEGAL["impressum"]}">Impressum</a>'
     return pagehead("Privacy", "What this site does with your data, and what the Google ads on it do." if ads else "What this site does with your data. Short version: almost nothing.") + f"""<div class="prose">
@@ -1851,7 +1855,7 @@ def privacy_page():
 <li><b>tickerflip:sound, topfloor:sound, ftf:sound, boardread:hc</b>: sound on or off, and high-contrast colours in the games, after you set them (an older <b>tickerflip:hc</b> is still read).</li>
 </ul>
 <p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links BoardRead posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
-<p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
+{telegram}
 <h2 id="email-signup">Email signup</h2>
 <p>If you sign up for the daily email, the form sends your address to Buttondown, which keeps the list and sends the email for me under its own <a href="{BUTTONDOWN_PRIVACY}" rel="noopener">privacy policy</a>. The legal basis is your consent (Art. 6 (1)(a) GDPR). Every email has an unsubscribe link; using it stops the emails. BoardRead keeps the address nowhere else.</p>
 <h2>Contact</h2>

@@ -399,11 +399,10 @@ def send(client=None, now=None):
         if media is None:
             media, link = _reel(client, url, rec["caption"], share_to_feed=True, trial="", **label)
             rec["mode"] = "normal"
+    except Exception as e:  # noqa: BLE001
         refused = getattr(client, "ai_label_refused", "")
         if refused and isinstance(refused, str):
             rec["ai_label_error"] = refused
-            print(f"trial: Meta refused the AI label, posted without it: {refused[:160]}")
-    except Exception as e:  # noqa: BLE001
         desk.note_block(e)
         rec["error"] = str(e)[:300]
         mark_error(st, now, rec["error"])
@@ -497,7 +496,7 @@ def health(now=None):
                     f"({(ref or {}).get('why', '')[:100]}). Trial Reels need roughly 200 followers. The lane tries trial again on {nxt} UTC and returns to it when accepted."))
     unlabeled = [r for r in st["reels"] if r.get("ai_label_error") and r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)]
     if unlabeled:
-        out.append(("ai-label-refused", f"Meta refused the AI label on {len(unlabeled)} voiced Reel(s) in 24 hours; they posted without it "
+        out.append(("ai-label-refused", f"Meta refused the AI label on {len(unlabeled)} voiced Reel(s) in 24 hours; they were held, not posted "
                     f"({unlabeled[-1]['ai_label_error'][:100]}). Unlabeled realistic AI audio is kept out of recommendations since 2026-12-02."))
     v = desk._load(desk.STATE / "voice.json", {})
     if v.get("exhausted_at") and now - _t(v["exhausted_at"]) < timedelta(hours=24):
