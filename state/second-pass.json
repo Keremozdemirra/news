@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T00:24:48+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T00:58:03+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T01:35:55+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T22:08:11+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T22:08:48+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "headline": "US bank agencies publish annual Community Reinvestment Act asset thresholds",
-   "claim": "H",
-   "text": "US bank agencies publish annual Community Reinvestment Act asset thresholds",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T19:14:03+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-   "headline": "US agency widens Tesla door handle probe to nearly 3.7 million vehicles",
-   "claim": "H",
-   "text": "The inquiry into electronic door handles now takes in about 3.7 million Teslas, which is almost every one in the US.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T19:14:03+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
-   "headline": "Warriors reportedly agree to acquire Anthony Davis from Wizards",
-   "claim": "H",
-   "text": "Golden State would get Davis for Green, Porziņģis, Moody and a 2032 first-round pick, ending Green's 14 years with the team.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T19:16:09+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
    "headline": "Packers and Rams remain mathematically alive for NFC wild card",
@@ -3779,6 +3753,31 @@
    "text": "UNIFIL starts withdrawing from Lebanon",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T20:57:42+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "headline": "A2A says an AI-assisted cyberattack took customer data",
+   "claim": "W",
+   "text": "A2A customers lose control of data held by the utility.",
+   "why": "source says data stolen; customer loss of control not stated",
+   "verdict": "line dropped",
+   "at": "2027-01-01T22:08:11+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "headline": "China publishes draft of its first comprehensive AI law",
+   "claim": "H",
+   "text": "China publishes draft of its first comprehensive AI law",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T22:08:11+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "headline": "A2A says an AI-assisted cyberattack took customer data",
+   "claim": "H",
+   "text": "A2A says an AI-assisted cyberattack took customer data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T22:08:11+00:00"
   }
  ]
 }

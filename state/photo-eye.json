@@ -1,11 +1,5 @@
 {
  "cache": {
-  "d73fca4916932d8411af": {
-   "ok": true,
-   "why": "The UN Security Council chamber, the institution's own meeting room, empty with horseshoe table and mural.",
-   "file": "UN Security Council Nov 16 2023.jpg",
-   "at": "2026-12-17T04:18:57+00:00"
-  },
   "2f47bd9df179ccc3511a": {
    "ok": false,
    "why": "Generic Seoul skyline across the Han River; no firm, ministry or statistics subject.",
@@ -8999,6 +8993,12 @@
    "why": "Official portrait of the president named in the headline, who signed the law; close-up, clear at phone size.",
    "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
    "at": "2027-01-01T19:48:24+00:00"
+  },
+  "067d02945d8dccf106ef": {
+   "ok": true,
+   "why": "Exterior of Alexandra Palace, the darts venue named in the story, with its transmitter mast.",
+   "file": "Alexandra Palace (2025).jpg",
+   "at": "2027-01-01T22:09:40+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 74,
+   "calls": 75,
    "refused": 49,
    "error": 0
   }
