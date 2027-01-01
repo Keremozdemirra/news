@@ -1,0 +1,96 @@
+{
+ "id": "2027-01-01-0234-1",
+ "batch": "2027-01-01-0234",
+ "n": 1,
+ "created": "2027-01-01T02:34:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mooth says ChatGPT Desktop bug sent user code to OpenAI\n\nOpenAI · AI\n\nOpenAI released a patch shortly after Mooth went public. On the Mac app, code that had not been committed and files Git did not track went to OpenAI, even when users had switched off model training and analytics.\n\nEarlier on BoardRead: BoardRead's 4th report on OpenAI in seven days. On 29 Dec: OpenAI adds live iPhone and iPad app previews to Codex Cloud.\n\nReported by SiliconANGLE; Mooth.\nFull article and sources: boardread.news/s/2027-01-01-0234-1\n\nSend this on if you use ChatGPT Desktop with private code.\n\n#openai #mooth #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+  "https://www.techmeme.com/261231/p15#a261231p15"
+ ],
+ "headlines": [
+  "Mooth says ChatGPT Desktop bug sent user code to OpenAI"
+ ],
+ "cover": "Mooth says ChatGPT Desktop bug sent code to OpenAI",
+ "share_for": "if you use ChatGPT Desktop with private code",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.076,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ChatGPT",
+ "orgs": [
+  "OpenAI",
+  "Mooth"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI released a patch shortly after Mooth went public.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "On the Mac app, code that had not been committed and files Git did not track went to OpenAI, even when users had switched off model training and analytics.",
+ "supported": "ae50ed8b33f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "Mooth"
+ ],
+ "coverage": [
+  [
+   "Mooth",
+   "2026-12-31T19:10:01+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2027-01-01T01:56:12+00:00"
+  ]
+ ],
+ "consequence": "Developers who kept proprietary repositories open while using the app had unreleased code reach OpenAI servers.",
+ "so_what_pass": "yes",
+ "weight": 5,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-29-1002-3/",
+  "ref": "2026-12-29-1002-3",
+  "text": "BoardRead's 4th report on OpenAI in seven days. On 29 Dec: OpenAI adds live iPhone and iPad app previews to Codex Cloud."
+ },
+ "short": true,
+ "source_urls": [
+  "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T02:34:18+00:00",
+ "story": ""
+}

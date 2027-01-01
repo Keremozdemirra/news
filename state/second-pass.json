@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T02:16:39+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T02:46:59+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T03:22:45+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T02:32:42+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T02:34:57+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
-   "headline": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
-   "claim": "H",
-   "text": "Alternatives and infrastructure look more attractive to the wealthy, bankers say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T04:14:11+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "headline": "Alkaidsemi opens at HK$52.80 in Hong Kong, double its offer price",
-   "claim": "S1",
-   "text": "Kunlun New Energy, a supplier of electrolyte for lithium-ion batteries, rose as high as HK$9.50 early on and then gave up its gains.",
-   "why": "source says 'briefly' climbed; 'early on' is added timing",
-   "verdict": "line dropped",
-   "at": "2026-12-29T04:44:45+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10982978",
-   "headline": "South Korea sets registration criteria for franchisee associations",
-   "claim": "H",
-   "text": "The Cabinet approved the criteria Tuesday because old rules left unclear which groups could represent franchisees in talks with brands.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T04:44:45+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
    "headline": "Alkaidsemi opens at HK$52.80 in Hong Kong, double its offer price",
@@ -3786,6 +3760,30 @@
    "text": "Bengals' Dalton Risner has emergency knee surgery, out against Ravens",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T01:54:12+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "headline": "Trump raises tariff on Canadian cars and parts to 35%",
+   "claim": "H",
+   "text": "Trump raises tariff on Canadian cars and parts to 35%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T02:32:42+00:00"
+  },
+  {
+   "url": "https://businessday.ng/life-arts/article/creative-sector-bets-on-digital-platforms-sponsorships-to-boost-2027-earnings/",
+   "headline": "Nigeria's creative sector looks to digital platforms to lift 2027 earnings",
+   "claim": "H",
+   "text": "Nigeria's creative sector looks to digital platforms to lift 2027 earnings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T02:32:42+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
+   "headline": "Sovereign wealth funds cut their US investments",
+   "claim": "H",
+   "text": "Sovereign wealth funds cut their US investments",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T02:32:42+00:00"
   }
  ]
 }
