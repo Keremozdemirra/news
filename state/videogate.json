@@ -212,6 +212,17 @@
    "reasons": [
     "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
    ]
+  },
+  {
+   "at": "2027-01-01T14:00:54+00:00",
+   "lane": "short",
+   "post": "2027-01-01-1119-1",
+   "outcome": "set_aside",
+   "reasons": [
+    "one picture holds 5.2 s (beat 1, 0.0 to 5.2 s), more than 5 s",
+    "one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s",
+    "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
+   ]
   }
  ]
 }

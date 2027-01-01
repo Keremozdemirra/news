@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2027-01-01-0530-1: old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: The headline is in a white rectangular plate with black type over the photo, which is a rejected old look.; ol",
+ "build_error": "2027-01-01-1119-1: video gate: one picture holds 5.2 s (beat 1, 0.0 to 5.2 s), more than 5 s; one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s; a bright shape stays in the top 250 px through the whole video (a wordmar",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1413,7 +1413,8 @@
    "2027-01-01-0905-2": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-31-1834-2": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-31-1834-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2027-01-01-0530-1": "qa gate: old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: T"
+   "2027-01-01-0530-1": "qa gate: old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: T",
+   "2027-01-01-1119-1": "video gate: one picture holds 5.2 s (beat 1, 0.0 to 5.2 s), more than 5 s; one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s; a bright shape stays in the top 250 px through the whole vide"
   }
  }
 }
