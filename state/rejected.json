@@ -24,11 +24,6 @@
   "n": 2,
   "why": "repeats recent headline R38"
  },
- "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move": {
-  "at": "2026-12-31T22:22:03+00:00",
-  "n": 1,
-  "why": "repeats recent headline R31"
- },
  "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/": {
   "at": "2027-01-01T07:53:10+00:00",
   "n": 1,
@@ -246,6 +241,21 @@
  },
  "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss": {
   "at": "2027-01-01T22:08:11+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/article-china-vows-retaliation-against-us-law-banning-chinese-cars/": {
+  "at": "2027-01-01T22:42:52+00:00",
+  "n": 4,
+  "why": "repeats recent headline R57"
+ },
+ "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-01T22:43:41+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk": {
+  "at": "2027-01-01T22:43:41+00:00",
   "n": 2,
   "why": "not relevant to the audience"
  }
