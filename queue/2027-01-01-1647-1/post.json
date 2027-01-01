@@ -1,0 +1,104 @@
+{
+ "id": "2027-01-01-1647-1",
+ "batch": "2027-01-01-1647",
+ "n": 1,
+ "created": "2027-01-01T16:47:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bears and Lions play Sunday for the NFC North title\n\nShould the Vikings and Packers win this week, the four division teams will finish with a combined 35-9 record against opponents from outside the division. That would beat the 31-9 mark set by the 1984 AFC West.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2027-01-01-1647-1\n\nSend this on if you follow the Bears or the Lions.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+ ],
+ "headlines": [
+  "Bears and Lions play Sunday for the NFC North title"
+ ],
+ "share_for": "if you follow the Bears or the Lions",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.457,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chicago can sweep Detroit in Sunday's division decider, and the winner clinches at least the NFC's No. 2 seed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Chicago can complete a season sweep of Detroit, which is looking for revenge. Should the Vikings and Packers win this week, the four division teams will finish with a combined 35-9 record against opponents from outside the division. That would beat the 31-9 mark set by the 1984 AFC West.",
+ "supported": "3efe9650969e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T09:00:17+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 176,
+    "s": "35",
+    "quote": "… NFC North will finish a combined 35-9 against non-division opponents beating the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 253,
+    "s": "31",
+    "quote": "… 31-9 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T16:47:22+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
