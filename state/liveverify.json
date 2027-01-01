@@ -1,99 +1,5 @@
 {
  "checked": {
-  "2026-12-28-0755-1|threads|18103953014414793": {
-   "post": "2026-12-28-0755-1",
-   "platform": "threads",
-   "at": "2026-12-28T18:36:14+00:00",
-   "sent": "2026-12-28T18:14:15+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "threads image 1",
-     "size": "1080x1350",
-     "bytes": 283599,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.035,
-      "bottom": 42.8,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0755-1|og|2026-12-28-0755-1": {
-   "post": "2026-12-28-0755-1",
-   "platform": "og",
-   "at": "2026-12-28T18:36:14+00:00",
-   "sent": "2026-12-28T18:14:15+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 103829,
-     "signals": {
-      "white": 0.027,
-      "bottom": 35.5,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0755-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n5qqn6doy22n": {
-   "post": "2026-12-28-0755-1",
-   "platform": "bluesky",
-   "at": "2026-12-28T18:36:14+00:00",
-   "sent": "2026-12-28T18:14:50+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "bluesky link card",
-     "size": "1000x525",
-     "bytes": 39770,
-     "signals": {
-      "white": 0.026,
-      "bottom": 35.6,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-0755-1|telegram|351": {
-   "post": "2026-12-28-0755-1",
-   "platform": "telegram",
-   "at": "2026-12-28T18:36:14+00:00",
-   "sent": "2026-12-28T18:14:56+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "telegram photo",
-     "size": "640x800",
-     "bytes": 97082,
-     "phash_distance": 6,
-     "signals": {
-      "white": 0.035,
-      "bottom": 43.0,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-28-top5|instagram|18025017473739252": {
    "post": "2026-12-28-top5",
    "platform": "instagram",
@@ -1963,6 +1869,132 @@
    "status": "flaw",
    "detail": "facebook image 1: ink within 72 px of the right edge: 11690 px at x 1010 to 1079, y 1023 to 1349 (the rendered file does not have it)",
    "action": "deleted: deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))"
+  },
+  "2027-01-01-1007-1|threads|18144183763650777": {
+   "post": "2027-01-01-1007-1",
+   "platform": "threads",
+   "at": "2027-01-01T18:35:43+00:00",
+   "sent": "2027-01-01T18:02:57+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "threads image 1",
+     "size": "1080x1350",
+     "bytes": 163493,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.033,
+      "bottom": 39.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-1007-1|bluesky|at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n62rtscvna2x": {
+   "post": "2027-01-01-1007-1",
+   "platform": "bluesky",
+   "at": "2027-01-01T18:35:43+00:00",
+   "sent": "2027-01-01T18:03:04+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "bluesky link card",
+     "size": "1000x525",
+     "bytes": 26686,
+     "signals": {
+      "white": 0.031,
+      "bottom": 29.4,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-1007-1|facebook|1508957942295455_122118770613564316": {
+   "post": "2027-01-01-1007-1",
+   "platform": "facebook",
+   "at": "2027-01-01T18:35:43+00:00",
+   "sent": "2027-01-01T18:03:56+00:00",
+   "findings": [
+    {
+     "code": "edge_ink",
+     "detail": "ink within 72 px of the right edge: 11690 px at x 1010 to 1079, y 1023 to 1349 (the rendered file does not have it)",
+     "severity": "flaw",
+     "asset": "facebook image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "720x900",
+     "bytes": 56553,
+     "phash_distance": 1,
+     "signals": {
+      "white": 0.033,
+      "bottom": 39.8,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "flaw",
+   "detail": "facebook image 1: ink within 72 px of the right edge: 11690 px at x 1010 to 1079, y 1023 to 1349 (the rendered file does not have it)",
+   "action": "deleted: deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))"
+  },
+  "2027-01-01-1807-1|telegram|381": {
+   "post": "2027-01-01-1807-1",
+   "platform": "telegram",
+   "at": "2027-01-01T18:35:43+00:00",
+   "sent": "2027-01-01T18:11:43+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "telegram photo",
+     "size": "640x800",
+     "bytes": 66947,
+     "phash_distance": 6,
+     "signals": {
+      "white": 0.025,
+      "bottom": 49.2,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-1807-1|og|2027-01-01-1807-1": {
+   "post": "2027-01-01-1807-1",
+   "platform": "og",
+   "at": "2027-01-01T18:35:43+00:00",
+   "sent": "2027-01-01T18:11:43+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "og:image",
+     "size": "1200x630",
+     "bytes": 81451,
+     "signals": {
+      "white": 0.029,
+      "bottom": 39.6,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
@@ -1982,18 +2014,17 @@
    "delete": "deleted",
    "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
    "resend": "already re-sent once: not again"
+  },
+  {
+   "at": "2027-01-01T18:35:43+00:00",
+   "post": "2027-01-01-1007-1",
+   "platform": "facebook",
+   "delete": "deleted",
+   "detail": "deleted (unconfirmed: permalink HTTP 200 (a login wall cannot tell live from deleted))",
+   "resend": "already re-sent once: not again"
   }
  ],
  "runs": [
-  {
-   "at": "2027-01-01T09:05:38+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2027-01-01T09:35:56+00:00",
    "looked": 0,
@@ -2164,8 +2195,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-01T18:35:43+00:00",
+   "looked": 5,
+   "ok": 4,
+   "flaw": 1,
+   "unreadable": 0,
+   "acted": 1,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-01T18:05:54+00:00"
+ "last_run": "2027-01-01T18:35:43+00:00"
 }
