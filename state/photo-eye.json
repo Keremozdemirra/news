@@ -1,11 +1,5 @@
 {
  "cache": {
-  "490fab28f70be7baa292": {
-   "ok": true,
-   "why": "Close-up portrait of a blonde woman in dark jacket; file title identifies her as Marine Le Pen, the named subject.",
-   "file": "Marine Le Pen (2017-03-24) 01 cropped.jpg",
-   "at": "2026-12-17T05:55:20+00:00"
-  },
   "db36bfd00e45d7f3c66e": {
    "ok": true,
    "why": "Close-up portrait of the story's named subject, per the file title; plain but correct.",
@@ -8999,6 +8993,12 @@
    "why": "Zoroastrian fire temple in Yazd, Iran; a generic building, not the strikes or Congress.",
    "file": "Templo zoroastrista, Yazd, Irán, 2016-09-21, DD 45.jpg",
    "at": "2027-01-01T23:18:36+00:00"
+  },
+  "a99fb6ea68f53ed35846": {
+   "ok": false,
+   "why": "Green locomotive at a railway station platform; unrelated to military strikes, a generic stand-in.",
+   "file": "Tehran Central Railway Station 56788 PhotoT.jpg",
+   "at": "2027-01-01T23:35:55+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 78,
-   "refused": 52,
+   "calls": 79,
+   "refused": 53,
    "error": 0
   }
  }
