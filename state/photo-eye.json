@@ -1,11 +1,5 @@
 {
  "cache": {
-  "720cf25d423493f4da73": {
-   "ok": true,
-   "why": "US Capitol east front, the House of Representatives' own building, clearly shown",
-   "file": "United States Capitol, east front (2014).jpg",
-   "at": "2026-12-16T19:41:13+00:00"
-  },
   "ace67721bcd5b08c1cbe": {
    "ok": true,
    "why": "The U.S. Capitol dome, the House of Representatives' own building, clearly shown.",
@@ -8999,6 +8993,12 @@
    "why": "Close portrait of a smiling man in suit and blue tie, titled as Donald Trump, the story's subject.",
    "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
    "at": "2027-01-01T03:10:00+00:00"
+  },
+  "d3b13569af0742b9bf36": {
+   "ok": true,
+   "why": "FCC headquarters building in Washington, D.C., the institution's own building, per file title",
+   "file": "FCC HQ.jpg",
+   "at": "2027-01-01T04:20:22+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 12,
+   "calls": 13,
    "refused": 6,
    "error": 0
   }

@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-01-0423-2",
+ "batch": "2027-01-01-0423",
+ "n": 2,
+ "created": "2027-01-01T04:24:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic's Rahul Patil apologizes for two privacy incidents\n\nAnthropic, Rahul Patil · AI\n\nPatil says he has spent the past few days working with the team on questions about user privacy and anti-fraud systems. Patil calls the process tough and says the team found mistakes.\n\nEarlier on BoardRead: BoardRead's 6th report on Anthropic in seven days. On 31 Dec: Anthropic's undisclosed Claude Desktop test collected device data.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2027-01-01-0423-2\n\nSend this on if you use Anthropic products.\n\n#anthropic #rahulpatil #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261231/p27#a261231p27"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566",
+  "https://www.techmeme.com/261231/p27#a261231p27"
+ ],
+ "headlines": [
+  "Anthropic's Rahul Patil apologizes for two privacy incidents"
+ ],
+ "cover": "Anthropic's Patil apologizes for two privacy incidents",
+ "share_for": "if you use Anthropic products",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.163,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "Rahul Patil",
+ "person_role": "American engineer, Anthropic engineering head, former Stripe CTO",
+ "image_query": "",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The engineering chief lists privacy steps, including audits of vendors and of Anthropic's own data collection practices.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Patil says he has spent the past few days working with the team on questions about user privacy and anti-fraud systems. Patil calls the process tough and says the team found mistakes.",
+ "supported": "38c6282c2be4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2027-01-01T03:14:23+00:00"
+  ],
+  [
+   "@anthropicai",
+   "2027-01-01T04:15:02+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-31-0639-1/",
+  "ref": "2026-12-31-0639-1",
+  "text": "BoardRead's 6th report on Anthropic in seven days. On 31 Dec: Anthropic's undisclosed Claude Desktop test collected device data."
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T04:24:19+00:00",
+ "story": ""
+}

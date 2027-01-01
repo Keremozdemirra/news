@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T05:54:37+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T06:29:40+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T06:31:44+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T04:20:04+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T04:24:39+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/shanghais-weekend-getaway-appeal-drives-record-tourism-6740816",
-   "headline": "Shanghai records more than 10 million inbound visits in a year",
-   "claim": "C",
-   "text": "Shanghai logs more than 10 million inbound visits",
-   "why": "drops 'in a year' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T06:29:40+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
-   "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
-   "claim": "H",
-   "text": "Bears, Broncos and Lions clinch NFL playoff berths",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T06:31:44+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
-   "headline": "Bangladesh voices concern over India's alleged role in Hasina's return bid",
-   "claim": "H",
-   "text": "Bangladesh warned India over a possible role in Hasina's return bid, and her stay in India is a major strain on ties.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T07:03:03+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
-   "headline": "Hong Kong main board IPOs raise $51.8 billion in 2026",
-   "claim": "H",
-   "text": "Hong Kong main board IPOs raise $51.8 billion in 2026",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T07:03:03+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
-   "headline": "Bears, Broncos, Lions clinch NFL playoff spots",
-   "claim": "H",
-   "text": "The Bears, Broncos and Lions have clinched postseason berths, and the updated standings show all seven seeds in each conference.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T07:04:23+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
-   "headline": "Oil prices rise Tuesday",
-   "claim": "C",
-   "text": "Oil prices rise after attacks on Hormuz shipping",
-   "why": "adds attacks as cause; source says only 'as' concurrent",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T07:45:29+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
    "headline": "Satellite images show damage at Havana shipyard hit by US strikes",
@@ -3782,6 +3730,58 @@
    "text": "Keppel CEO calls M1-StarHub merger a good trade",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T03:43:18+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "headline": "FCC lets Starcloud deploy up to 88,000 satellites for orbital data centers",
+   "claim": "W",
+   "text": "Other orbital data center developers now compete against two operators that hold FCC approval for satellite networks.",
+   "why": "Sources do not say other developers compete; that is a prediction",
+   "verdict": "line dropped",
+   "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "headline": "FCC lets Starcloud deploy up to 88,000 satellites for orbital data centers",
+   "claim": "H",
+   "text": "The FCC cleared Nvidia-backed Starcloud for 88,000 satellites, its second orbital data center approval after SpaceX's 1 million in November.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+   "headline": "UK bans tobacco sales to anyone born on or after January 1, 2009",
+   "claim": "H",
+   "text": "UK bans tobacco sales to anyone born on or after January 1, 2009",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261231/p27#a261231p27",
+   "headline": "Anthropic's Rahul Patil apologizes for two privacy incidents",
+   "claim": "H",
+   "text": "The engineering chief lists privacy steps, including audits of vendors and of Anthropic's own data collection practices.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+   "headline": "China court bankrupts Evergrande's main property unit",
+   "claim": "H",
+   "text": "China court bankrupts Evergrande's main property unit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T04:20:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "headline": "Keppel CEO says the M1-StarHub merger is a good trade",
+   "claim": "H",
+   "text": "The chief executive says the non-cash loss signals no weaker returns, and he expects limited impact from US chip export controls.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T04:20:04+00:00"
   }
  ]
 }

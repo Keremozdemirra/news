@@ -1,0 +1,144 @@
+{
+ "id": "2027-01-01-0423-1",
+ "batch": "2027-01-01-0423",
+ "n": 1,
+ "created": "2027-01-01T04:24:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "FCC HQ.jpg",
+   "credit": "Photo: The original uploader was Ser Amantio di Nicolao at English Wikipedia., CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+    "licence": "CC BY 3.0",
+    "file": "FCC HQ.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+    "title": "FCC HQ",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "FCC lets Starcloud deploy up to 88,000 satellites for orbital data centers\n\nStarcloud · Tech\n\nThe FCC cleared Nvidia-backed Starcloud for 88,000 satellites, its second orbital data center approval after SpaceX's 1 million in November.\n\nReported by Engadget; Bloomberg.\nFull article and sources: boardread.news/s/2027-01-01-0423-1\n\nSend this on if you invest in orbital computing or satellites.\n\n#starcloud #fcc #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5",
+  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+  "https://www.techmeme.com/261231/p19#a261231p19"
+ ],
+ "headlines": [
+  "FCC lets Starcloud deploy up to 88,000 satellites for orbital data centers"
+ ],
+ "cover": "FCC lets Starcloud deploy up to 88,000 satellites",
+ "share_for": "if you invest in orbital computing or satellites",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "FCC HQ.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "FCC HQ.jpg",
+ "score": 10.197,
+ "figure": "",
+ "company": "Starcloud",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite",
+ "orgs": [
+  "Starcloud",
+  "FCC",
+  "SpaceX"
+ ],
+ "venue": "Federal Communications Commission",
+ "logo_names": [],
+ "dek": "The FCC cleared Nvidia-backed Starcloud for 88,000 satellites, its second orbital data center approval after SpaceX's 1 million in November.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "aca22fdc98d7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-31T20:10:01+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2027-01-01T03:04:00+00:00"
+  ],
+  [
+   "Engadget",
+   "2027-01-01T03:39:33+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "88,000",
+    "quote": "… approval for an AI data center, got permission to launch 88,000 satellites.",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 44,
+    "s": "88,000",
+    "quote": "… approval for an AI data center, got permission to launch 88,000 satellites.",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+ ],
+ "credit": "Photo: The original uploader was Ser Amantio di Nicolao at English Wikipedia., CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "FCC HQ.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+  "licence": "CC BY 3.0",
+  "file": "FCC HQ.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+  "title": "FCC HQ",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-01T04:24:10+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}
