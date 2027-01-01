@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T09:30:23+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T10:00:20+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T07:17:47+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
-   "headline": "China investigates physicist Xu Hongxing of Henan Academy of Sciences",
-   "claim": "S3",
-   "text": "President Donald Trump has said he will allow it to become law.",
-   "why": "Trump chip-curb remark is from a different story",
-   "verdict": "line dropped",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
   {
    "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
    "headline": "Incoming Democratic leaders plan new limits on Supreme Court",
@@ -3780,6 +3771,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T06:38:14+00:00"
+  },
+  {
+   "url": "https://businessday.ng/markets/article/oil-industrial-stocks-lead-ngx-rally-with-over-100-gains-in-2026/",
+   "headline": "Oil and gas, industrial shares gain over 100% on Nigeria's NGX in 2026",
+   "claim": "C",
+   "text": "Oil, gas, industrial shares gain over 100% on NGX",
+   "why": "drops the 'in 2026' time qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T07:17:47+00:00"
   }
  ]
 }
