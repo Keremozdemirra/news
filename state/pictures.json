@@ -13037,6 +13037,69 @@
 "File:Underground Gas Pipeline Marker - geograph.org.uk - 75488.jpg",
 "File:A gas pipeline marker - geograph.org.uk - 1060439.jpg"
 ]
+],
+"50 intitle:\"Tesla Optimus\" filetype:bitmap": [
+"2027-01-01",
+[
+"File:Tesla Optimus в Central Chiangmai Airport (20260425171023).jpg",
+"File:Latest Tesla Optimus Humanoid Robot.jpg",
+"File:Tesla Optimus в Central Chiangmai Airport (20260425171017).jpg"
+]
+],
+"50 Tesla Optimus filetype:bitmap": [
+"2027-01-01",
+[
+"File:Optimus Tesla.jpg",
+"File:Optimus bot at Tesla showroom - 20251118 - 01.jpg",
+"File:Latest Tesla Optimus Humanoid Robot.jpg",
+"File:Optimus bot at Tesla showroom - 20251118 - 02.jpg",
+"File:Tesla Bot 2023.jpg",
+"File:Optimus HK.jpg",
+"File:StockholmOptimusRight01.jpg",
+"File:Robo-dancing dance dance revolution.jpg",
+"File:StockholmOptimusLeft01.jpg",
+"File:StockholmOptimus01.jpg",
+"File:Tesla Bot, Tesla Shop, Westfield Century City (Sept. 2024).JPG",
+"File:Cylon Centurian (2948824154).jpg",
+"File:اپتیموس.jpg",
+"File:Tesla Optimus в Central Chiangmai Airport (20260425171023).jpg",
+"File:Tesla Optimus в Central Chiangmai Airport (20260425171017).jpg",
+"File:Ambassador Burns speaks to a woman in front of a robot.jpg",
+"File:Domácí telefon Tesla 15.jpg",
+"File:Domácí telefon Tesla 04.jpg",
+"File:Domácí telefon Tesla 06.jpg",
+"File:Domácí telefon Tesla 08.jpg",
+"File:Domácí telefon Tesla 12.jpg",
+"File:Domácí telefon Tesla 13.jpg",
+"File:Domácí telefon Tesla 02.jpg",
+"File:Domácí telefon Tesla 05.jpg",
+"File:Domácí telefon Tesla 03.jpg",
+"File:Domácí telefon Tesla 10.jpg",
+"File:Domácí telefon Tesla 07.jpg",
+"File:Domácí telefon Tesla 11.jpg",
+"File:Domácí telefon Tesla 14.jpg",
+"File:Domácí telefon Tesla 01.jpg",
+"File:Domácí telefon Tesla 09.jpg",
+"File:Tesla Semi Factory, Nevada, United States (2024-12-22-05-38-26 UMBRA-08).tiff",
+"File:Tesla Cyber-bear (54910801160).jpg",
+"File:Tesla Semi Factory, Nevada, United States (2025-01-26-05-40-20 UMBRA-08).tiff",
+"File:Driving the First Model S out of Tesla HQ (7408425792).jpg",
+"File:Domácí telefon Tesla typ 4EP110 3611, zezadu.jpg",
+"File:Domácí telefon Tesla typ 4EP110 3611, zepředu.jpg",
+"File:TESLA logo, freshly unveiled at Fremont Factory (5123666466).jpg",
+"File:Domácí telefon Tesla typ 4EP110 3611, sundané sluchátko.jpg",
+"File:Domácí telefon Tesla typ 4EP110 3611, výrobní štítek.jpg",
+"File:Tesla Semi Factory, Nevada, United States (2025-11-07-06-50-37 UMBRA-10).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-06-29-17-57-31 UMBRA-05).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-10-24-19-23-55 UMBRA-08).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-05-22-06-01-35 UMBRA-10).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-02-02-18-46-38 UMBRA-10).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-10-08-06-33-38 UMBRA-08).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-08-03-18-55-53 UMBRA-10).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-05-26-17-57-01 UMBRA-05).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-05-06-18-01-04 UMBRA-07).tiff",
+"File:Tesla Semi Factory, Nevada, United States (2025-11-19-06-45-34 UMBRA-09).tiff"
+]
 ]
 },
 "found": {
@@ -13381,9 +13444,6 @@
 "thing tesla hq": [
 "HK SKD 西貢北 Sai Kung North 海映路 Hoi Ying Road 西沙 Go Park Sai Sha shop TESLA Showroom June 2025 R12S 02.jpg"
 ],
-"thing tesla": [
-"Tesla Visit 3 (9267529364).jpg"
-],
 "thing spacex": [
 "Entrance to SpaceX headquarters.jpg"
 ],
@@ -13720,10 +13780,6 @@
 "thing hong kong monetary authority venue": [
 "HK International Finance Centre 200809.jpg"
 ],
-"thing parliament of the united kingdom venue": [
-"Houses of Parliament in 2022 (cropped).jpg",
-"Palace of Westminster 2012-09-01.jpg"
-],
 "thing old trafford venue": [
 "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
 "2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
@@ -13755,17 +13811,22 @@
 "Gas pipeline bridge Dolne Zelenice.jpg",
 "Dolné Zelenice, Slovakia , gas pipeline bridge.jpg",
 "Gas pipeline in Neustrelitz 2021-09-04 01.jpg"
+],
+"thing tesla optimus query": [
+"Latest Tesla Optimus Humanoid Robot.jpg"
+],
+"thing tesla": [
+"Tesla Visit 3 (9267529364).jpg"
+],
+"thing tesla optimus object": [
+"Optimus Tesla.jpg"
+],
+"thing parliament of the united kingdom venue": [
+"Houses of Parliament in 2022 (cropped).jpg",
+"Palace of Westminster 2012-09-01.jpg"
 ]
 },
 "tries": {
-"2026-12-29-1002-1": [
-5,
-"2026-12-31T01:15:15+00:00"
-],
-"2026-12-29-1002-2": [
-5,
-"2026-12-31T01:15:15+00:00"
-],
 "2026-12-29-1135-3": [
 5,
 "2026-12-31T01:49:46+00:00"
@@ -13817,10 +13878,6 @@
 "2026-12-29-1827-1": [
 5,
 "2026-12-31T08:59:02+00:00"
-],
-"2026-12-29-1002-3": [
-5,
-"2026-12-31T11:28:02+00:00"
 ],
 "2026-12-29-1917-1": [
 5,
@@ -14199,8 +14256,8 @@
 "2027-01-01T09:05:57+00:00"
 ],
 "2027-01-01-0530-1": [
-2,
-"2027-01-01T06:40:34+00:00"
+3,
+"2027-01-01T10:08:27+00:00"
 ],
 "2027-01-01-0603-1": [
 2,
@@ -14215,12 +14272,12 @@
 "2027-01-01T09:40:21+00:00"
 ],
 "2027-01-01-0905-2": [
-1,
-"2027-01-01T09:05:57+00:00"
+2,
+"2027-01-01T10:08:27+00:00"
 ],
 "2027-01-01-0905-1": [
-1,
-"2027-01-01T09:05:57+00:00"
+2,
+"2027-01-01T10:08:27+00:00"
 ]
 }
 }

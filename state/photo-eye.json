@@ -1,17 +1,5 @@
 {
  "cache": {
-  "2246961720a93a901fc5": {
-   "ok": false,
-   "why": "US Capitol dome behind street fencing; Ethics Committee is not the Capitol itself, generic stand-in",
-   "file": "United States Capitol 11.jpg",
-   "at": "2026-12-16T23:39:48+00:00"
-  },
-  "4f97d1b060cf26c674bc": {
-   "ok": true,
-   "why": "U.S. Capitol building behind security fencing, the House's own institutional home.",
-   "file": "United States Capitol 12.jpg",
-   "at": "2026-12-16T23:39:53+00:00"
-  },
   "cd3c7849ef1bdaf21f07": {
    "ok": false,
    "why": "Meta sign is a tiny part of a frame of sky, road and blossoms.",
@@ -8999,6 +8987,18 @@
    "why": "Official portrait of JD Vance, the story's named subject, in suit before US flag.",
    "file": "March 2026 Official Vice Presidential Portrait of JD Vance.jpg",
    "at": "2027-01-01T09:38:20+00:00"
+  },
+  "e436820a7fb315a27f91": {
+   "ok": false,
+   "why": "Humanoid robot posing at an event, surrounded by attendees; a person is as prominent, and no soccer link.",
+   "file": "Latest Tesla Optimus Humanoid Robot.jpg",
+   "at": "2027-01-01T10:07:37+00:00"
+  },
+  "fcf1a6cfefebb8ac5ede": {
+   "ok": true,
+   "why": "Tesla Optimus humanoid robot standing full-length on display, clearly the story's subject product",
+   "file": "Optimus Tesla.jpg",
+   "at": "2027-01-01T10:07:47+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 39,
-   "refused": 28,
+   "calls": 41,
+   "refused": 29,
    "error": 0
   }
  }

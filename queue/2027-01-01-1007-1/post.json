@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-01-1007-1",
+ "batch": "2027-01-01-1007",
+ "n": 1,
+ "created": "2027-01-01T10:08:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Optimus Tesla.jpg",
+   "credit": "Photo: Benjamin Ceci, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Benjamin Ceci",
+    "licence": "Public domain",
+    "file": "Optimus Tesla.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Optimus_Tesla.jpg",
+    "title": "Optimus Tesla",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla shows Optimus Gen 3 robots playing soccer in new videos\n\nTesla (NASDAQ: TSLA) · Tech\n\nTesla posted both clips on X on Thursday, giving a first look at the Gen 3 humanoids. The other video, filmed at the Optimus Academy training facility, has the robots practicing simple tasks.\n\nReported by Business Insider; Forbes.\nFull article and sources: boardread.news/s/2027-01-01-1007-1\n\nSend this on if you follow Tesla or humanoid robots.\n\n#tesla #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12"
+ ],
+ "links": [
+  "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+  "https://www.techmeme.com/261231/p23#a261231p23"
+ ],
+ "headlines": [
+  "Tesla shows Optimus Gen 3 robots playing soccer in new videos"
+ ],
+ "cover": "Tesla shows Optimus Gen 3 robots playing soccer",
+ "share_for": "if you follow Tesla or humanoid robots",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Optimus Tesla.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "Optimus Tesla.jpg",
+ "score": 8.096,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "TSLA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Tesla Optimus",
+ "orgs": [
+  "Tesla"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tesla"
+ ],
+ "dek": "One video shows a three-minute soccer match between two Optimus robots.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Tesla posted both clips on X on Thursday, giving a first look at the Gen 3 humanoids. The other video, filmed at the Optimus Academy training facility, has the robots practicing simple tasks. Across the footage, the robots carry a couch, move items around, sort groceries and step inside a car.",
+ "supported": "be8d8034a07f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Forbes"
+ ],
+ "coverage": [
+  [
+   "Forbes",
+   "2026-12-31T23:00:45+00:00"
+  ],
+  [
+   "Business Insider",
+   "2027-01-01T09:39:01+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12"
+ ],
+ "credit": "Photo: Benjamin Ceci, Public domain, via Wikimedia Commons",
+ "credit_file": "Optimus Tesla.jpg",
+ "logo_meta": [
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2027-01-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Benjamin Ceci",
+  "licence": "Public domain",
+  "file": "Optimus Tesla.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Optimus_Tesla.jpg",
+  "title": "Optimus Tesla",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-01T10:08:05+00:00",
+ "story": ""
+}

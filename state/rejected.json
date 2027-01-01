@@ -233,5 +233,15 @@
   "at": "2027-01-01T09:40:19+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss": {
+  "at": "2027-01-01T10:07:51+00:00",
+  "n": 2,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-01T10:08:25+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

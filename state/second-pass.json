@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T14:10:09+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T14:12:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T14:48:29+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T10:07:15+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T10:08:25+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "headline": "Anthropic apologizes for Claude Desktop data collection and deletes it",
-   "claim": "S1",
-   "text": "Anthropic removed the component, which goes by the name Umber Finch, after a backlash.",
-   "why": "source says 'reportedly referred to as'; copy drops hedge",
-   "verdict": "line dropped",
-   "at": "2026-12-29T14:10:09+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261229/p5#a261229p5",
    "headline": "Liberty Global sells 56.8% of Belgian broadband venture Wyre to Ardian",
@@ -3779,6 +3770,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T09:40:13+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "headline": "Hackers race to weaponize newly found iPhone flaws, researchers say",
+   "claim": "H",
+   "text": "Hackers race to weaponize newly found iPhone flaws, researchers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T10:07:15+00:00"
   }
  ]
 }
