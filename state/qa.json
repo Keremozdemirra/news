@@ -265,14 +265,14 @@
    "dry": 0
   },
   "2027-01-01": {
-   "calls": 1,
+   "calls": 2,
    "pass": 0,
-   "fail": 1,
+   "fail": 2,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0269,
-   "seconds": 5.4,
+   "cost_usd": 0.0557,
+   "seconds": 11.8,
    "dry": 0
   }
  },
@@ -4810,6 +4810,28 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0269,
    "seconds": 5.4
+  },
+  "737a12f4e417e3922381f95d": {
+   "key": "737a12f4e417e3922381f95d",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "text_on_face",
+     "frame": "video frame5",
+     "detail": "The white headline box 'Al Jazeera reports the memo targets ties to Cuba' sits over the man's nose tip, mouth and chin."
+    },
+    {
+     "code": "text_on_face",
+     "frame": "video frame6",
+     "detail": "The white headline box 'Free speech concerns have followed' sits over the man's nose tip, mouth and chin."
+    }
+   ],
+   "at": "2027-01-01T11:07:11+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0288,
+   "seconds": 6.4
   }
  }
 }

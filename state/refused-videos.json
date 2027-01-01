@@ -18,5 +18,9 @@
  "2027-01-01-0530-1": {
   "at": "2027-01-01T10:47:31+00:00",
   "why": "old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: The headli"
+ },
+ "2027-01-01-0310-1": {
+  "at": "2027-01-01T11:07:18+00:00",
+  "why": "text_on_face: The white headline box 'Al Jazeera reports the memo targets ties to Cuba' sits over the man's nose tip, mouth and chin.; text_on_face: The white headline box 'Free speech concerns have f"
  }
 }

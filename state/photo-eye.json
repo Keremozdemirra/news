@@ -1,35 +1,5 @@
 {
  "cache": {
-  "782af19c78d31742d8b9": {
-   "ok": true,
-   "why": "Facebook/Meta's Menlo Park office campus beside a marsh, matching the company in the story",
-   "file": "Facebook Offices Menlo Park California (34183281176).jpg",
-   "at": "2026-12-16T23:40:24+00:00"
-  },
-  "87f63629e4678a026d57": {
-   "ok": false,
-   "why": "Old Senate Chamber in the Capitol, not the Supreme Court building; wrong institution.",
-   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
-   "at": "2026-12-16T23:40:42+00:00"
-  },
-  "d82950240649f3f9c171": {
-   "ok": false,
-   "why": "Old Senate Chamber interior in the US Capitol, not the Supreme Court building.",
-   "file": "Flickr - USCapitol - Old Senate Chamber (1).jpg",
-   "at": "2026-12-16T23:40:46+00:00"
-  },
-  "7cf4be14ad51684f75e8": {
-   "ok": true,
-   "why": "Aerial view of Facebook/Meta's Menlo Park headquarters campus by the bay, per file title.",
-   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
-   "at": "2026-12-16T23:41:08+00:00"
-  },
-  "79fa5e1cc1c3b6f18433": {
-   "ok": false,
-   "why": "Cherry blossoms and strolling people; Capitol dome is a tiny background detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-17T00:13:44+00:00"
-  },
   "1edb5903b144bc0f40aa": {
    "ok": true,
    "why": "West Front of the US Capitol, the Senate's home building, at sunset",
@@ -8999,6 +8969,36 @@
    "why": "Palace of Westminster, home of the UK Parliament, clearly visible Gothic facade beside the Thames.",
    "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
    "at": "2027-01-01T10:43:36+00:00"
+  },
+  "60d2476da5a1460c6825": {
+   "ok": true,
+   "why": "Black-and-white 2026 official portrait of President Trump, the story's named subject, leaning on a desk before flags.",
+   "file": "National Portrait Gallery Portrait of President Donald J Trump 2026 (HR) (cropped).jpg",
+   "at": "2027-01-01T11:02:49+00:00"
+  },
+  "39472bac15104a0f762f": {
+   "ok": true,
+   "why": "Close-up portrait of Donald Trump per the file title, in dark suit and blue tie, the story's named subject.",
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "at": "2027-01-01T11:02:53+00:00"
+  },
+  "d237fabadbdb9c0b766f": {
+   "ok": true,
+   "why": "Smiling man in suit and blue tie, file title names Donald Trump in the Oval Office, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped) (b).jpg",
+   "at": "2027-01-01T11:02:57+00:00"
+  },
+  "13c712ee89060cb692aa": {
+   "ok": false,
+   "why": "Marine One helicopter on White House lawn; generic stand-in, no person, not the memo's subject.",
+   "file": "Marine One on the South Lawn of the White House.jpg",
+   "at": "2027-01-01T11:03:07+00:00"
+  },
+  "3701aea3fcd3a7db642b": {
+   "ok": false,
+   "why": "Old black-and-white archive photo of a Dutch Justice Department courtyard building, not the US Justice Department.",
+   "file": "Departement van Justitie. Binnenplaats, Bestanddeelnr 589.jpg",
+   "at": "2027-01-01T11:03:39+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 42,
-   "refused": 29,
+   "calls": 47,
+   "refused": 31,
    "error": 0
   }
  }
