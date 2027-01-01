@@ -1,18 +1,8 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913": {
-  "at": "2026-12-31T06:03:47+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
   "at": "2027-01-01T03:10:23+00:00",
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
- },
- "https://allafrica.com/stories/202612310149.html": {
-  "at": "2026-12-31T06:03:47+00:00",
-  "n": 1,
-  "why": "headline too long, does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/31/world/farage-burnham-year-uk/": {
   "at": "2026-12-31T06:39:00+00:00",
@@ -233,5 +223,20 @@
   "at": "2027-01-01T05:30:01+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651": {
+  "at": "2027-01-01T06:03:42+00:00",
+  "n": 1,
+  "why": "repeats recent headline R40"
+ },
+ "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/": {
+  "at": "2027-01-01T06:04:51+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas": {
+  "at": "2027-01-01T06:04:51+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,0 +1,136 @@
+{
+ "id": "2027-01-01-0605-1",
+ "batch": "2027-01-01-0605",
+ "n": 1,
+ "created": "2027-01-01T06:05:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bengals clinch AFC North with 37-30 overtime win over Ravens\n\nCincinnati Bengals · Sport\n\nBurrow threw for 410 yards and four scores, and Cincinnati took the division from Baltimore in overtime. Ja'Marr Chase caught 12 passes for 185 yards and three touchdowns.\n\nReported by ESPN; The Guardian; CBS Sports.\nFull article and sources: boardread.news/s/2027-01-01-0605-1\n\nSend this on if you follow the Bengals or the Ravens.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
+ ],
+ "links": [
+  "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+  "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+  "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/"
+ ],
+ "headlines": [
+  "Bengals clinch AFC North with 37-30 overtime win over Ravens"
+ ],
+ "share_for": "if you follow the Bengals or the Ravens",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.021,
+ "figure": "37-30",
+ "company": "Cincinnati Bengals",
+ "ticker": null,
+ "person": "",
+ "person_role": "American football quarterback, Cincinnati Bengals",
+ "image_query": "Paycor Stadium",
+ "orgs": [],
+ "venue": "Paycor Stadium",
+ "logo_names": [],
+ "dek": "Burrow threw for 410 yards and four scores, and Cincinnati took the division from Baltimore in overtime.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ja'Marr Chase caught 12 passes for 185 yards and three touchdowns. Baltimore fumbled with less than a minute to go. Cincinnati has won the division seven times since the NFL realigned in 2002. ESPN says it is the team's first playoff berth since 2022.",
+ "supported": "c29b8e02c5ef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T04:57:47+00:00"
+  ],
+  [
+   "ESPN",
+   "2027-01-01T05:07:43+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "37",
+    "quote": "Baltimore Ravens 30-37 Cincinnati Bengals …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "410",
+    "quote": "… Bengals (OT) MVP contender throws for 410 yards and four TDs Baltimore …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 21,
+    "s": "12",
+    "quote": "Ja’Marr Chase had 12 catches for 185 yards and three touchdowns for …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 35,
+    "s": "185",
+    "quote": "Ja’Marr Chase had 12 catches for 185 yards and three touchdowns for …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+  "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+  "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T06:05:09+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

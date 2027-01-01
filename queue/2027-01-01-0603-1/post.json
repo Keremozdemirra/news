@@ -1,0 +1,84 @@
+{
+ "id": "2027-01-01-0603-1",
+ "batch": "2027-01-01-0603",
+ "n": 1,
+ "created": "2027-01-01T06:03:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese court bankrupts Evergrande's main onshore property arm\n\nChina Evergrande Group · Business\n\nThe ruling marks another step in dismantling a company that was once among China's biggest property developers. China Evergrande Group is the parent of the unit.\n\nReported by Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2027-01-01-0603-1\n\n#chinaevergrande #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+  "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt"
+ ],
+ "headlines": [
+  "Chinese court bankrupts Evergrande's main onshore property arm"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.437,
+ "figure": "",
+ "company": "China Evergrande Group",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Evergrande Center",
+ "orgs": [
+  "China Evergrande Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ruling marks another step in dismantling a company that was once among China's biggest property developers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China Evergrande Group is the parent of the unit. The bankruptcy ruling applies to the subsidiary that runs the group's property development on the mainland.",
+ "supported": "df726f719a1b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2027-01-01T03:26:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2027-01-01T04:35:14+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+  "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T06:03:55+00:00",
+ "story": ""
+}

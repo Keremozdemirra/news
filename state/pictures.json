@@ -12652,6 +12652,61 @@
 "File:Zepto-Dreadful - MrSpecter.png",
 "File:Lite-Zepto-Dreadful - MrSpecter.png"
 ]
+],
+"50 Evergrande Center filetype:bitmap": [
+"2027-01-01",
+[
+"File:Evergrande Center.jpg",
+"File:EVERGRANDE INTERNATIONAL CENTER IN GUANGZHOU.jpg",
+"File:Evergrande Center 20211105.jpg",
+"File:Evergrande Guangzhou headquarters fenced by police.jpg",
+"File:Evergrande Center, Shijiazhuang.jpg",
+"File:201908 Evergrande Center Chongqing.jpg",
+"File:GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 01.jpg",
+"File:GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road Evergrande Center October 2024 R12S.jpg",
+"File:GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 03.jpg",
+"File:GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 02.jpg",
+"File:Fortune Center Guangzhou.jpg",
+"File:Guangzhou CTF Finance Center by2016.jpg",
+"File:Canton CTF Finance Center (2015-01-03).jpg",
+"File:Canton CTF Finance Center (2017-08-30, Final).jpg",
+"File:Bank of Guangzhou Tower 2.jpg",
+"File:02540-Guangzhou CTF Center.jpg",
+"File:02540-Guangzhou CTF Finance Center.jpg",
+"File:Girdear Headquarters Building 20211029-02.jpg",
+"File:Girdear Headquarters Building 20210712-16.jpg",
+"File:Zhujiang New Town 20200812-02.jpg",
+"File:Hing Gwok Road.jpg",
+"File:Leatop Plaza (Guangzhou, China) indexxrus.JPG",
+"File:Leatop Plaza (Guangzhou, China) 2 indexxrus.JPG",
+"File:Grandview Mall 201606.jpg",
+"File:CITIC Plaza 2018 07.jpg",
+"File:PARC CENTRAL.jpg",
+"File:Guangzhou CTF Finance Centre.jpg",
+"File:Skyscrapers in Canton (14845765443).jpg",
+"File:Exit A, Tianhenan Station, Guangzhou Metro 20220606.jpg",
+"File:Teemall 3.jpg",
+"File:Sheraton Guangzhou Hotel 20170915-2.jpg",
+"File:Yuexiu Financial Tower2.jpg",
+"File:Canton twin tower in Zhujiang New Town.jpg",
+"File:Guangzhou CTF Finance Centre 02-10-2018.jpg",
+"File:02542-Guangzhou (32232695263).jpg",
+"File:Grandview Mall 20230520.jpg",
+"File:Huacheng Square from south side.jpg",
+"File:Grandview Mall 20220123.jpg",
+"File:Huacheng Square from south side 1.jpg",
+"File:Huacheng Square from south side 2.jpg",
+"File:Zhujiang New Town from Haixinsha Island 2.jpg",
+"File:Guangzhou Two Towers b 02-10-2018.jpg",
+"File:Zhujiang New Town at night, Guangzhou (5929153722).jpg",
+"File:Zhujiang New Town from Haixinsha Island 5.jpg",
+"File:从海心沙远眺中信广场 - panoramio.jpg",
+"File:02540-Guangzhou.jpg",
+"File:Guangzhou Banner.jpg",
+"File:从阅江西路看花城广场 - panoramio.jpg",
+"File:PanoramaofCanton.jpg",
+"File:恒大城市广场.jpg"
+]
 ]
 },
 "found": {
@@ -13339,6 +13394,11 @@
 "thing parliament of the united kingdom venue": [
 "Houses of Parliament in 2022 (cropped).jpg",
 "Palace of Westminster 2012-09-01.jpg"
+],
+"thing evergrande center object": [
+"GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road Evergrande Center October 2024 R12S.jpg",
+"GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 03.jpg",
+"GD 廣東 Guangdong 廣州 Guangzhou 天河區 Tianhe 冼村路 XianCun Road 黃埔大道 Huangpu Dadao Avenue Road 恆大中心 Evergrande International Center October 2024 R12S 01.jpg"
 ]
 },
 "tries": {
@@ -13349,10 +13409,6 @@
 "2026-12-29-0631-1": [
 5,
 "2026-12-30T22:48:51+00:00"
-],
-"2026-12-29-0553-1": [
-5,
-"2026-12-31T00:09:33+00:00"
 ],
 "2026-12-29-0703-1": [
 5,
@@ -13607,16 +13663,16 @@
 "2027-01-01T04:56:21+00:00"
 ],
 "2026-12-30-1439-2": [
-4,
-"2026-12-31T06:04:08+00:00"
+5,
+"2027-01-01T06:05:09+00:00"
 ],
 "2026-12-30-1511-2": [
 4,
 "2026-12-31T07:19:08+00:00"
 ],
 "2026-12-30-1545-1": [
-4,
-"2026-12-31T06:04:08+00:00"
+5,
+"2027-01-01T06:05:09+00:00"
 ],
 "2026-12-30-1621-4": [
 4,
@@ -13833,6 +13889,14 @@
 "2027-01-01-0530-1": [
 1,
 "2027-01-01T05:31:22+00:00"
+],
+"2027-01-01-0603-1": [
+1,
+"2027-01-01T06:05:09+00:00"
+],
+"2027-01-01-0605-1": [
+1,
+"2027-01-01T06:05:09+00:00"
 ]
 }
 }

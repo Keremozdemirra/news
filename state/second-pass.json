@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T08:16:58+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T08:53:15+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T08:54:39+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T06:03:06+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T06:04:49+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-   "headline": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-   "claim": "C",
-   "text": "OpenAI adds iPhone and iPad app previews to Codex",
-   "why": "drops 'live' and 'Cloud' from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T10:00:20+00:00"
-  },
   {
    "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
    "headline": "New Polymarket accounts bet on US Cuba attack hours before it",
@@ -3778,6 +3769,15 @@
    "text": "Arsenal's Max Dowman signs first professional contract until June 2029",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T05:31:20+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+   "headline": "Bengals clinch AFC North with 37-30 overtime win over Ravens",
+   "claim": "H",
+   "text": "Burrow threw for 410 yards and four scores, and Cincinnati took the division from Baltimore in overtime.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T06:04:49+00:00"
   }
  ]
 }
