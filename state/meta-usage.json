@@ -216,8 +216,8 @@
   ]
  ],
  "ig_publishing_limit": {
-  "at": "2027-01-01T22:51:40+00:00",
-  "quota_usage": 10,
+  "at": "2027-01-01T23:51:51+00:00",
+  "quota_usage": 11,
   "config": {
    "quota_total": 100,
    "quota_duration": 86400
