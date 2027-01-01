@@ -5,13 +5,11 @@
   "silent-telegram": "2026-12-31T16:33:58+00:00",
   "strong-story-held": "2026-12-30T18:53:51+00:00",
   "silent-ig-stories": "2027-01-01T09:05:51+00:00",
-  "silent-fb-stories": "2027-01-01T09:05:51+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
  },
  "issue": 65,
  "reported": [
   "live-verify-unreadable",
-  "silent-fb-stories",
   "silent-ig-stories",
   "silent-telegram",
   "strong-story-held",
@@ -25,7 +23,6 @@
   "silent-telegram": "Telegram has sent nothing for 15 hours (last at 31 Dec 09:02 UTC).",
   "strong-story-held": "2 strong stories are held and nothing on the story is out: 2026-12-30-2143-1 (9.7) 'Arsenal lead Fulham 2-1 in the Premier League live updates': not a news format: 'live updates'; 2026-12-30-1735-1 (8.9) 'Bristol City hire Aaron Ramsey': voice: title case headline.",
   "silent-ig-stories": "No story went out on Instagram for 10 hours (last 31 Dec 23:22 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 11 hours (last 31 Dec 22:42 UTC).",
   "live-verify-unreadable": "24 platform copies could not be read back in 4 tries (e.g. 2026-12-28-data|og|2026-12-28-data); nothing was verified or deleted for them."
  }
 }
