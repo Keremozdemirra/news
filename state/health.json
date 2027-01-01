@@ -11,6 +11,7 @@
  "issue": 65,
  "reported": [
   "live-verify-unreadable",
+  "quality-drift",
   "strong-story-held",
   "trial-unavailable",
   "wf-audit"
@@ -23,6 +24,6 @@
   "silent-ig-stories": "No story went out on Instagram for 1 hours (last 01 Jan 10:41 UTC).",
   "silent-fb-stories": "No story went out on the Page for 1 hours (last 01 Jan 10:41 UTC).",
   "live-verify-unreadable": "24 platform copies could not be read back in 4 tries (e.g. 2026-12-28-data|og|2026-12-28-data); nothing was verified or deleted for them.",
-  "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 16% (3 of 19 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 19}"
+  "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 15% (3 of 20 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 20}"
  }
 }
