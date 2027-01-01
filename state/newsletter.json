@@ -1,34 +1,22 @@
 {
- "date": "2026-12-31",
- "attempted": "2026-12-31T17:30:20+00:00",
- "subject": "Thu 31 Dec: Tour bus crash in eastern Turkey kills 23 on icy road",
+ "date": "2027-01-01",
+ "attempted": "2027-01-01T17:30:21+00:00",
+ "subject": "Fri 1 Jan: Seven more EU countries are due to vote in 2027; UK bans tobacco sales to anyone born in 2009 or later",
  "posts": [
-  "2026-12-31-1235-1",
-  "2026-12-31-1044-1",
-  "2026-12-31-0527-3",
-  "2026-12-31-0527-1",
-  "2026-12-31-1344-2",
-  "2026-12-31-1647-1",
-  "2026-12-31-0527-2",
-  "2026-12-31-0340-1"
+  "2027-01-01-1645-1",
+  "2027-01-01-0530-1",
+  "2027-01-01-0905-1",
+  "2027-01-01-1645-2",
+  "2027-01-01-1119-1",
+  "2027-01-01-1158-1",
+  "2027-01-01-0905-2",
+  "2027-01-01-0310-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
   "actor": "github-actions[bot]"
  },
  "history": [
-  {
-   "date": "2026-12-07",
-   "id": "em_5xe5w9gqsc8a2vfzr24rnchwx6",
-   "status": "sent",
-   "confirmed": "2026-12-07T17:31:26+00:00",
-   "at": "2026-12-07T17:30:25+00:00",
-   "attempted": "2026-12-07T17:30:25+00:00",
-   "trigger": {
-    "event": "workflow_dispatch",
-    "actor": "github-actions[bot]"
-   }
-  },
   {
    "date": "2026-12-08",
    "id": "em_658aken9yd8wybkt6h8dyp26f0",
@@ -184,6 +172,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "id": "em_05pthdmbee91grkznvr1hg9ykf",
+   "status": "sent",
+   "confirmed": "2026-12-31T17:30:41+00:00",
+   "at": "2026-12-31T17:30:21+00:00",
+   "attempted": "2026-12-31T17:30:20+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -282,10 +282,14 @@
   "2026-12-31": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2027-01-01": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_05pthdmbee91grkznvr1hg9ykf",
+ "id": "em_7c6h1k0sgg8xabq3j6x4gtyn5r",
  "status": "sent",
- "at": "2026-12-31T17:30:21+00:00",
- "confirmed": "2026-12-31T17:30:41+00:00"
+ "at": "2027-01-01T17:30:22+00:00",
+ "confirmed": "2027-01-01T17:31:02+00:00"
 }
