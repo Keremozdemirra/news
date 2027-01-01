@@ -258,5 +258,15 @@
   "at": "2027-01-01T22:43:41+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html": {
+  "at": "2027-01-01T23:17:54+00:00",
+  "n": 2,
+  "why": "same event as story 0"
+ },
+ "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/": {
+  "at": "2027-01-01T23:17:54+00:00",
+  "n": 2,
+  "why": "repeats recent headline R20"
  }
 }

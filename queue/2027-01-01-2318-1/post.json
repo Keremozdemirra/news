@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-01-2318-1",
+ "batch": "2027-01-01-2318",
+ "n": 1,
+ "created": "2027-01-01T23:18:44+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US and Israel launch strikes on multiple targets in Iran\n\nU.S. and Israeli officials said their militaries hit multiple targets in Iran on Friday. Iranian state media said the strikes landed in Tehran, Qom, Isfahan, Karaj and several other cities.\n\nReported by The Japan Times; Axios; The Guardian; CNBC.\nFull article and sources: boardread.news/s/2027-01-01-2318-1\n\nSend this on if you follow the Iran war.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+ ],
+ "links": [
+  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+  "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+  "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
+  "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+ ],
+ "headlines": [
+  "US and Israel launch strikes on multiple targets in Iran"
+ ],
+ "share_for": "if you follow the Iran war",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.435,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Isfahan nuclear site",
+ "orgs": [
+  "Congress"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "U.S. and Israeli officials said their militaries hit multiple targets in Iran on Friday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Iranian state media said the strikes landed in Tehran, Qom, Isfahan, Karaj and several other cities. President Trump met his national security team before the strikes. Months of economic pressure and diplomacy had failed to end the war.",
+ "supported": "54ff8dcb3eb0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Axios",
+  "The Guardian",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2027-01-01T22:43:22+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2027-01-01T23:04:00+00:00"
+  ]
+ ],
+ "weight": 9,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+  "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
+  "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T23:18:44+00:00",
+ "story": ""
+}

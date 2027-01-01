@@ -4339,18 +4339,18 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 203,
-   "rejected": 143,
-   "voice_rejected": 9,
-   "copied_cut": 71,
+   "attempted": 206,
+   "rejected": 145,
+   "voice_rejected": 11,
+   "copied_cut": 73,
    "rejected_by": {
     "other": 129,
-    "voice_tells": 9,
+    "voice_tells": 11,
     "headline_copy": 1,
     "fact_mismatch": 4
    },
    "models": {
-    "claude-sonnet-5-5": 203
+    "claude-sonnet-5-5": 206
    }
   }
  },
