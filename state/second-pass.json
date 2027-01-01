@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T16:59:15+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T17:40:13+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,17 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T13:14:22+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-   "headline": "Italy drops EU AI data center bid, people familiar say",
-   "claim": "H",
-   "text": "Italy drops EU AI data center bid, people familiar say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T16:18:39+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
    "headline": "Chile orders Anglo American to clean up spill at Los Bronces mine",
@@ -3778,6 +3770,14 @@
    "text": "Dubai certifies AI sellers to government while Washington debates oversight",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T12:34:13+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "headline": "Dubai certifies firms that sell AI to government",
+   "claim": "H",
+   "text": "Dubai certifies firms that sell AI to government",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T13:14:22+00:00"
   }
  ]
 }

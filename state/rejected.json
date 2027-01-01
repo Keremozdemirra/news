@@ -4,21 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html": {
-  "at": "2026-12-31T12:35:40+00:00",
-  "n": 3,
-  "why": "repeats recent headline R19"
- },
- "https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html": {
-  "at": "2026-12-31T12:35:40+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions": {
-  "at": "2026-12-31T13:09:50+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html": {
   "at": "2026-12-31T13:44:43+00:00",
   "n": 6,
@@ -243,5 +228,10 @@
   "at": "2027-01-01T12:34:31+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.404media.co/our-favorite-moments-of-2026/": {
+  "at": "2027-01-01T13:14:22+00:00",
+  "n": 2,
+  "why": "headline: numbers not in source ['404'], x_post: numbers not in source ['404'], does not fit its slot, not relevant to t"
  }
 }
