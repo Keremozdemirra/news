@@ -12762,6 +12762,61 @@
 "File:Photo de famille clôturant le Spectacle de restitution du BNC Forum des Danses Urbaines - 23 mai 2026 Goethe-Institut à Yaoundé.jpg",
 "File:Uchemadu Ukaukwu.jpg"
 ]
+],
+"50 steel plant filetype:bitmap": [
+"2027-01-01",
+[
+"File:Gary Plant Tubular Steel Corporation.jpg",
+"File:13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg",
+"File:-Steel Plant -Salem -My steel my pride -Internship -training.jpg",
+"File:20210925 Steel plant Dillingen Saar 02.jpg",
+"File:Nagarnar Steel Plant - নগরনার ইস্পাত কারখানা.jpg",
+"File:Nagarnar Steel Plant নগরনার ইস্পাত কারখানা ১.jpg",
+"File:Nagarnar Steel Plant - নগরনার ইস্পাত কারখানা ১.jpg",
+"File:ROURKELA STEEL PLANT.JPG",
+"File:Vizag Steel Plant entrance.jpg",
+"File:ECSC Financial report 1988 Ensidesa Steel mill.jpg",
+"File:Nagarnar Steel Plant - Night view নগরনার ইস্পাত কারখানা - রাতের দৃশ্য.jpg",
+"File:McKeesport plant of the National Tube Company where “Steel Preferred” was filmed. Walter Long and William Boyd in the foreground.jpg",
+"File:Vizag steel plant entrance.jpg",
+"File:দূর্গাপুর ইস্পাত কারখানা - Durgapur Steel Plant-1.jpg",
+"File:Temirtau - 190216 DSC 3108 41.jpg",
+"File:Cleveland-Cliffs HBI Plant Toledo, Ohio, January 2021.jpg",
+"File:Furnace of IISCO Steel Plant-2.jpg",
+"File:Furnace of IISCO Steel Plant-1.jpg",
+"File:Night Scene on the Monongahela River Near Pittsburgh, Pa., Showing a Portion of the Plants of the Pittsburgh Steel Co.jpg",
+"File:Nagarnar Steel Plant নগরনার ইস্পাত কারখানা.jpg",
+"File:IISCO, Steel Plant, Burnpur.jpg",
+"File:Steel Plant 0369.jpg",
+"File:Steel Plant 0367.jpg",
+"File:Steel Plant 0370.jpg",
+"File:Steel Plant 0368.jpg",
+"File:দুর্গাপুর ইস্পাত কারখানা হাসপাতাল - Durgapur Steel Plant Hospital.jpg",
+"File:Nagarnar Steel Plant নগরনার ইস্পাত কারখানা ৩.jpg",
+"File:The Union Minister for Steel, Shri Chaudhary Birender Singh dedicating the rebuilt Blast Furnace -1 ‘Parvati’ of Rourkela Steel Plant of SAIL to the Nation, in Rourkela, Odisha.JPG",
+"File:Nagarnar Steel Plant নগরনার ইস্পাত কারখানা ৪.jpg",
+"File:ECSC Financial report 1988 Ensidesa Continuous casting.jpg",
+"File:Ajaokuta steel plant.jpg",
+"File:Drawing of a 120t LD steel shop Top view 01.png",
+"File:ECSC Financial report 1988 Ensidesa Ladle on ladle car.jpg",
+"File:EB1911 Iron and Steel - Fig. 32.—Diagram of C. H. Morgan’s Continuous Heating Furnace.jpg",
+"File:ECSC Financial report 1976 Tarento Italsider steel mill n°2.jpg",
+"File:20210925 Steel plant Dillingen Saar 01.jpg",
+"File:ECSC Financial report 1988 Ensidesa Continuous casting erection.jpg",
+"File:Steel Plant, Bokaro Steel City.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 05.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 10.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 03.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 06.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 08.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 11.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 09.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 02.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 04.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 07.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 12.jpg",
+"File:Remote view of IISCO Steel Plant from Burnpur railway station 01.jpg"
+]
 ]
 },
 "found": {
@@ -13457,6 +13512,11 @@
 "thing old trafford venue": [
 "2012 Olympic Football - Old Trafford (2) (7677835548).jpg",
 "2012 Olympic Football - Old Trafford (3) (7677839366).jpg"
+],
+"thing steel plant object": [
+"Steel Plant, Bokaro Steel City.jpg",
+"20210925 Steel plant Dillingen Saar 01.jpg",
+"20210925 Steel plant Dillingen Saar 02.jpg"
 ]
 },
 "tries": {
@@ -13865,12 +13925,12 @@
 "2027-01-01T07:53:13+00:00"
 ],
 "2026-12-31-1834-1": [
-3,
-"2026-12-31T22:53:57+00:00"
+4,
+"2027-01-01T08:30:19+00:00"
 ],
 "2026-12-31-1834-3": [
-3,
-"2026-12-31T22:53:57+00:00"
+4,
+"2027-01-01T08:30:19+00:00"
 ],
 "2026-12-31-1942-1": [
 3,
@@ -13919,6 +13979,10 @@
 "2027-01-01-0605-1": [
 2,
 "2027-01-01T07:18:04+00:00"
+],
+"2027-01-01-0829-1": [
+1,
+"2027-01-01T08:30:19+00:00"
 ]
 }
 }

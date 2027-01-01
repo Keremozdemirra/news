@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T11:31:02+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T12:08:20+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T12:50:05+00:00",
    "checked": 8,
    "held": 4,
@@ -1199,27 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T08:28:38+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T08:30:16+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-   "headline": "OpenAI tells staff to put revenue ahead of user growth before IPO",
-   "claim": "H",
-   "text": "OpenAI wants staff to favor revenue over user growth, and Greg Brockman urges more efficient use of computing power.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
-   "headline": "Hong Kong home prices fall 0.72% on the month, a second straight drop",
-   "claim": "H",
-   "text": "The private home price index fell to 315.9 in November, still 5.76% above a year earlier, while rents hit a record high.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/south-korea-chief-justice-seeks-dismissal-of-historic-impeachment-case",
    "headline": "Suspended South Korean chief justice seeks dismissal of impeachment case",
@@ -3778,6 +3760,22 @@
    "text": "Uganda sets January 22 for start of commercial oil production",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T07:52:48+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "headline": "Hackers race to weaponize newly found iOS flaws, researchers say",
+   "claim": "H",
+   "text": "Hackers race to weaponize newly found iOS flaws, researchers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T08:28:38+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202701010022.html",
+   "headline": "Uganda sets January 22, 2027 for start of commercial oil production",
+   "claim": "H",
+   "text": "Uganda sets January 22, 2027 for start of commercial oil production",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T08:28:38+00:00"
   }
  ]
 }

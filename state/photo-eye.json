@@ -1,23 +1,5 @@
 {
  "cache": {
-  "8d9176cc302a799c8c69": {
-   "ok": true,
-   "why": "Coffered ceiling and atrium interior of Argentina's Congress Palace, the institution's own building.",
-   "file": "Atrio del Palacio del Congreso de la Nación Argentina.jpg",
-   "at": "2026-12-16T21:17:44+00:00"
-  },
-  "ed986fb3f2b9b20321f5": {
-   "ok": true,
-   "why": "Alaska State Capitol building, the state institution whose officials made the finding in the story",
-   "file": "Alaska State Capitol.jpg",
-   "at": "2026-12-16T21:17:58+00:00"
-  },
-  "f214f9ab484e63acd277": {
-   "ok": true,
-   "why": "Aerial view of Meta's (Facebook's) Menlo Park headquarters campus, the company's own building.",
-   "file": "Facebook Headquarters, Menlo Park (7254480922).jpg",
-   "at": "2026-12-16T21:19:34+00:00"
-  },
   "f5df44d2b284c8e1ce77": {
    "ok": true,
    "why": "Apple Park, Apple's own headquarters building, curved glass facade with lawn and orchard.",
@@ -8999,6 +8981,24 @@
    "why": "Hong Kong skyline with IFC tower and harbour; a generic skyline, not the HKMA or Fed.",
    "file": "HK International Finance Centre 200809.jpg",
    "at": "2027-01-01T06:40:10+00:00"
+  },
+  "8a28466a97518fe4a5f9": {
+   "ok": false,
+   "why": "Hazy industrial plant with smokestacks and freight wagons in India; wrong country, generic stand-in for UK import levies.",
+   "file": "Steel Plant, Bokaro Steel City.jpg",
+   "at": "2027-01-01T08:28:50+00:00"
+  },
+  "34091b6b0f44988d8abb": {
+   "ok": false,
+   "why": "Black-and-white photo of a steam plume over trees in Germany; not UK, small and generic.",
+   "file": "20210925 Steel plant Dillingen Saar 01.jpg",
+   "at": "2027-01-01T08:28:54+00:00"
+  },
+  "6383b61d73a2feaa78b2": {
+   "ok": false,
+   "why": "German farm field with polytunnels and distant steam plume; not UK, not clearly steel or imports subject.",
+   "file": "20210925 Steel plant Dillingen Saar 02.jpg",
+   "at": "2027-01-01T08:28:58+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 26,
-   "refused": 16,
+   "calls": 29,
+   "refused": 19,
    "error": 0
   }
  }

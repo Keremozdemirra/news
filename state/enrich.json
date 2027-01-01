@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T08:26:23+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-30T09:01:45+00:00",
    "url": "https://businessday.ng/bd-weekender/sme/article/global-restaurant-group-yum-brands-to-acquire-chicken-republic-parent-company/",
    "urls": [

@@ -1,0 +1,76 @@
+{
+ "id": "2027-01-01-0829-1",
+ "batch": "2027-01-01-0829",
+ "n": 1,
+ "created": "2027-01-01T08:29:51+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK starts charging green levies on high-carbon imports\n\nThe tariffs aim to level the playing field for domestic firms. Some experts warn that developing countries could be put at a disadvantage and say the system should be adjusted.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2027-01-01-0829-1\n\nSend this on if you import steel or cement into the UK.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
+ ],
+ "links": [
+  "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
+ ],
+ "headlines": [
+  "UK starts charging green levies on high-carbon imports"
+ ],
+ "share_for": "if you import steel or cement into the UK",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.227,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "steel plant",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The levies first cover aluminum, cement, fertilizer, hydrogen, iron and steel, with charges based on each good's climate impact.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "High-carbon goods imported into the UK face financial penalties for the first time. The tariffs aim to level the playing field for domestic firms. Some experts warn that developing countries could be put at a disadvantage and say the system should be adjusted.",
+ "supported": "568d18f85403",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-01T08:00:13+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T08:29:51+00:00",
+ "story": ""
+}
