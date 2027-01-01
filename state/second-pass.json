@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T10:00:20+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T10:28:41+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T11:31:02+00:00",
    "checked": 8,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T07:52:48+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T07:53:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
-   "headline": "Incoming Democratic leaders plan new limits on Supreme Court",
-   "claim": "C",
-   "text": "Democratic leaders plan new Supreme Court limits",
-   "why": "Drops 'Incoming' qualifier; implies sitting leaders",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
-   "headline": "Hong Kong home prices fall 0.72% on the month, a second straight drop",
-   "claim": "C",
-   "text": "Hong Kong home prices fall 0.72% on the month",
-   "why": "Drops 'second straight' qualifier of the drop",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "headline": "American Airlines pauses Cuba flights until at least Jan. 2",
-   "claim": "H",
-   "text": "American, which runs more U.S.-Cuba flights than any other U.S. airline, halted them after an FAA ban that followed the attack.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T11:31:02+00:00"
-  },
   {
    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "headline": "OpenAI tells staff to put revenue ahead of user growth before IPO",
@@ -3780,6 +3753,31 @@
    "why": "drops the 'in 2026' time qualifier from the headline",
    "verdict": "cover dropped",
    "at": "2027-01-01T07:17:47+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202701010022.html",
+   "headline": "Uganda sets January 22 for start of commercial oil production",
+   "claim": "W",
+   "text": "Investors and suppliers in Uganda's oil sector get a fixed date for the start of commercial production.",
+   "why": "Sources never mention investors or suppliers; audience is added.",
+   "verdict": "line dropped",
+   "at": "2027-01-01T07:52:48+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "headline": "Hackers race to exploit new iOS flaws, researchers say",
+   "claim": "H",
+   "text": "Hackers race to exploit new iOS flaws, researchers say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T07:52:48+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202701010022.html",
+   "headline": "Uganda sets January 22 for start of commercial oil production",
+   "claim": "H",
+   "text": "Uganda sets January 22 for start of commercial oil production",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T07:52:48+00:00"
   }
  ]
 }
