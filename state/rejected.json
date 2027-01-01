@@ -4,16 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years": {
-  "at": "2026-12-31T10:09:08+00:00",
-  "n": 4,
-  "why": "repeats recent headline R9"
- },
- "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf": {
-  "at": "2026-12-31T10:09:08+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html": {
   "at": "2026-12-31T11:27:31+00:00",
   "n": 2,
@@ -243,5 +233,10 @@
   "at": "2027-01-01T10:08:25+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/news-2/article/kwara-customs-generates-n12-32bn-revenue-seizes-contraband-worth-n2-52bn/": {
+  "at": "2027-01-01T10:38:09+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

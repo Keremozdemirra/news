@@ -1,0 +1,124 @@
+{
+ "id": "2027-01-01-1038-1",
+ "batch": "2027-01-01-1038",
+ "n": 1,
+ "created": "2027-01-01T10:38:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke\n\nLos Lobos, Louie Pérez · Culture\n\nSongwriter and multi-instrumentalist Louie Pérez died Thursday at 73 after a stroke, the band announced on its website. Pérez was the guitarist and original drummer of the East Los Angeles band, which reached international prominence over 53 years.\n\nReported by The Guardian; Variety.\nFull article and sources: boardread.news/s/2027-01-01-1038-1\n\n#loslobos #louieperez #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies"
+ ],
+ "links": [
+  "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
+  "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies"
+ ],
+ "headlines": [
+  "Los Lobos co-founder Louie Pérez dies at 73 after a stroke"
+ ],
+ "cover": "Los Lobos co-founder Louie Pérez dies at 73",
+ "share_for": "if you follow Los Lobos or Latin rock",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.369,
+ "figure": "73",
+ "company": "Los Lobos",
+ "ticker": null,
+ "person": "Louie Pérez",
+ "person_role": "American musician, Los Lobos co-founder, drummer and songwriter",
+ "image_query": "",
+ "orgs": [
+  "Los Lobos"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Songwriter and multi-instrumentalist Louie Pérez died Thursday at 73 after a stroke, the band announced on its website.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pérez was the guitarist and original drummer of the East Los Angeles band, which reached international prominence over 53 years. Los Lobos is the chart-topping act behind La Bamba. The band said its members shared \"a life of music, friendship, laughter and brotherhood\" for more than five decades.",
+ "supported": "633c394a06b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2027-01-01T00:45:33+00:00"
+  ],
+  [
+   "The Guardian",
+   "2027-01-01T09:59:43+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "73",
+    "quote": "… dies aged 73.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "73",
+    "quote": "… dies aged 73.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 119,
+    "s": "53",
+    "quote": "… international prominence over the course of 53 years, died Thursday after suffering …",
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+  "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T10:38:28+00:00",
+ "story": ""
+}
