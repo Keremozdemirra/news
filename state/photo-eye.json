@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5f8402fb39fdc56b8d89": {
-   "ok": true,
-   "why": "Peace Palace in The Hague, the International Court of Justice's seat, shown clearly",
-   "file": "Den Haag Peace Palace (1).jpg",
-   "at": "2026-12-17T03:45:21+00:00"
-  },
   "d73fca4916932d8411af": {
    "ok": true,
    "why": "The UN Security Council chamber, the institution's own meeting room, empty with horseshoe table and mural.",
@@ -8999,6 +8993,12 @@
    "why": "Small flying-wing military drones on workshop tables, alleged Cuban drones, the story's subject.",
    "file": "Alleged Cuban military drone 2026.jpg",
    "at": "2027-01-01T18:07:47+00:00"
+  },
+  "4dd9b412dfbeaeb94ce3": {
+   "ok": true,
+   "why": "Official portrait of the president named in the headline, who signed the law; close-up, clear at phone size.",
+   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+   "at": "2027-01-01T19:48:24+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 73,
+   "calls": 74,
    "refused": 49,
    "error": 0
   }
