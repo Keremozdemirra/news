@@ -28,7 +28,7 @@
   "silent-instagram": "Instagram has sent nothing for 19 hours (last at 31 Dec 16:51 UTC).",
   "silent-ig-stories": "No story went out on Instagram for 3 hours (last 01 Jan 19:51 UTC).",
   "silent-fb-stories": "No story went out on the Page for 3 hours (last 01 Jan 19:52 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 23:05 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 23:12 UTC).",
   "live-verify-unreadable": "23 platform copies could not be read back in 4 tries (e.g. 2026-12-28-markets-b|og|2026-12-28-markets-b); nothing was verified or deleted for them.",
   "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 11% (3 of 27 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 27}"
  }
