@@ -352,7 +352,10 @@
      "at": "2027-01-01T23:08:53+00:00"
     },
     "bluesky": {
-     "attempted": "2027-01-01T23:08:55+00:00"
+     "attempted": "2027-01-01T23:08:55+00:00",
+     "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n63cxboolx2h",
+     "url": "https://bsky.app/profile/boardread.news/post/3n63cxboolx2h",
+     "at": "2027-01-01T23:09:14+00:00"
     }
    }
   }
