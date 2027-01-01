@@ -9660,10 +9660,6 @@
 "File:Lorenzo Musetti 2022 Milano 2.jpg"
 ]
 ],
-"50 intitle:\"Six Kings Slam\" filetype:bitmap": [
-"2026-12-31",
-[]
-],
 "50 Havana Cuba skyline filetype:bitmap": [
 "2026-12-31",
 [
@@ -13452,6 +13448,19 @@
 "File:Hakeem Jeffries (54104825542).jpg",
 "File:Hakeem Jeffries (54106030329).jpg"
 ]
+],
+"50 intitle:\"vangelis pavlidis\" filetype:bitmap": [
+"2027-01-01",
+[
+"File:Vangelis Pavlidis 2026 2.jpg",
+"File:Vangelis Pavlidis 2026.jpg",
+"File:Vangelis Pavlidis (cropped).jpg",
+"File:Vangelis Pavlidis.jpg"
+]
+],
+"50 intitle:\"Six Kings Slam\" filetype:bitmap": [
+"2027-01-01",
+[]
 ]
 },
 "found": {
@@ -14195,6 +14204,10 @@
 "thing alexandra palace venue": [
 "Alexandra Palace (2025).jpg"
 ],
+"thing woolworths": [
+"Woolworths Johannesburg.jpg",
+"Woolworths sign in sidewalk, Exeter NH.jpg"
+],
 "thing united states house of representatives venue": [
 "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
 "Flickr - USCapitol - Capitol Dome (1).jpg",
@@ -14202,20 +14215,18 @@
 "Capitol Dome on Blue Sky day in April (8614606690).jpg"
 ],
 "thing united states capitol object": [
+"United States Capitol 9.jpg",
 "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
-"United States Capitol 11.jpg",
-"United States Capitol 9.jpg"
+"United States Capitol 11.jpg"
 ],
-"thing woolworths": [
-"Woolworths Johannesburg.jpg",
-"Woolworths sign in sidewalk, Exeter NH.jpg"
+"thing estadio da luz venue": [
+"Estadio da Luz - panoramio (3).jpg",
+"Estadio da Luz - panoramio (6).jpg",
+"Estadio da Luz - panoramio (7).jpg",
+"Estadio da Luz - panoramio (1).jpg"
 ]
 },
 "tries": {
-"2026-12-29-1743-1": [
-5,
-"2026-12-31T08:59:02+00:00"
-],
 "2026-12-29-1801-1": [
 5,
 "2026-12-31T08:22:54+00:00"
@@ -14441,8 +14452,8 @@
 "2027-01-01T15:34:05+00:00"
 ],
 "2026-12-30-2325-1": [
-4,
-"2026-12-31T17:24:44+00:00"
+5,
+"2027-01-01T17:57:34+00:00"
 ],
 "2026-12-31-0115-1": [
 5,
@@ -14461,8 +14472,8 @@
 "2027-01-01T17:20:06+00:00"
 ],
 "2026-12-31-0045-2": [
-4,
-"2026-12-31T17:24:44+00:00"
+5,
+"2027-01-01T17:57:34+00:00"
 ],
 "2026-12-31-0045-1": [
 4,
@@ -14637,16 +14648,16 @@
 "2027-01-01T16:47:22+00:00"
 ],
 "2027-01-01-1645-1": [
-1,
-"2027-01-01T16:47:22+00:00"
+2,
+"2027-01-01T17:57:34+00:00"
 ],
 "2027-01-01-1645-2": [
-1,
-"2027-01-01T16:47:22+00:00"
+2,
+"2027-01-01T17:57:34+00:00"
 ],
 "2027-01-01-1647-1": [
-1,
-"2027-01-01T16:47:22+00:00"
+2,
+"2027-01-01T17:57:34+00:00"
 ]
 }
 }

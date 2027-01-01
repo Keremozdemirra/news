@@ -1,17 +1,5 @@
 {
  "cache": {
-  "0f0c62fb777058af5047": {
-   "ok": false,
-   "why": "A local Amagasaki post office; story is about city's court ruling, so image is irrelevant.",
-   "file": "Amagasaki Nanamatsu Post office.jpg",
-   "at": "2026-12-17T02:38:38+00:00"
-  },
-  "5ca12a2143eb521d1f5a": {
-   "ok": true,
-   "why": "Amagasaki City Hall building, the institution appealing the ruling, with bicycles parked in front.",
-   "file": "Amagasaki City Hall.JPG",
-   "at": "2026-12-17T02:38:42+00:00"
-  },
   "b777245601886a429be4": {
    "ok": true,
    "why": "The UN Security Council chamber, the institution's own meeting room, shown empty.",
@@ -8999,6 +8987,18 @@
    "why": "Distant Capitol dome across a car park, lawn and sidewalk; small, cluttered, not Jeffries.",
    "file": "United States Capitol 9.jpg",
    "at": "2027-01-01T17:19:39+00:00"
+  },
+  "193004bad5900d0c21c5": {
+   "ok": false,
+   "why": "Crowd at the Capitol during the January 2021 riot; wrong event, not about Jeffries or AI.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2027-01-01T17:55:22+00:00"
+  },
+  "a11b9b3574d647a5ad87": {
+   "ok": true,
+   "why": "US Capitol dome seen across a fenced street; the House's own building, recognisable.",
+   "file": "United States Capitol 11.jpg",
+   "at": "2027-01-01T17:55:47+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 68,
-   "refused": 46,
+   "calls": 70,
+   "refused": 47,
    "error": 0
   }
  }

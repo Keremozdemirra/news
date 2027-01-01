@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-01-1756-1",
+ "batch": "2027-01-01-1756",
+ "n": 1,
+ "created": "2027-01-01T17:56:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "United States Capitol 11.jpg",
+   "credit": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kurt Kaiser",
+    "licence": "CC0",
+    "file": "United States Capitol 11.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_11.jpg",
+    "title": "United States Capitol 11",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jeffries calls on AI companies to pause advanced model development\n\nHakeem Jeffries · Politics\n\nJeffries said the pause should last \"until we can center the safety of the American people and humanity,\" the Financial Times reported. Jeffries is a House Democrat and the incoming speaker of the chamber.\n\nReported by Bloomberg; Financial Times.\nFull article and sources: boardread.news/s/2027-01-01-1756-1\n\nSend this on if you work at or invest in AI companies.\n\n#jeffries #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+  "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+  "https://www.techmeme.com/270101/p9#a270101p9"
+ ],
+ "headlines": [
+  "Jeffries calls on AI companies to pause advanced model development"
+ ],
+ "cover": "Jeffries calls on AI firms to pause advanced models",
+ "share_for": "if you work at or invest in AI companies",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Capitol 11.jpg",
+ "photo_kind": "object",
+ "photo_alt": "",
+ "photo_alt_file": "United States Capitol 11.jpg",
+ "score": 8.961,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Hakeem Jeffries",
+ "person_role": "American politician, Democratic leader, US House of Representatives",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Financial Times",
+  "US House"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "Jeffries said the pause should last \"until we can center the safety of the American people and humanity,\" the Financial Times reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jeffries is a House Democrat and the incoming speaker of the chamber.",
+ "supported": "2dfbe5609fa5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2027-01-01T15:45:08+00:00"
+  ],
+  [
+   "Financial Times",
+   "2027-01-01T16:45:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2027-01-01T17:38:20+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+  "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+ "credit_file": "United States Capitol 11.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kurt Kaiser",
+  "licence": "CC0",
+  "file": "United States Capitol 11.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_11.jpg",
+  "title": "United States Capitol 11",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2027-01-01T17:56:12+00:00",
+ "story": ""
+}
