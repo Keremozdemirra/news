@@ -237,6 +237,12 @@
    "release": "long-upload-uk-iran-staff",
    "notify": false,
    "video_id": "PSpXd1SwMGg"
+  },
+  "31320d1dcc9b92a7ab0e342d1e29bdf12bc52b66d8f92793ddc5da829dacfa3e": {
+   "at": "2027-01-01T22:59:56+00:00",
+   "title": "U.S. Prepares for Possible Second Strike on Cuba, WSJ Reports",
+   "release": "long-upload-second-round",
+   "notify": true
   }
  }
 }
