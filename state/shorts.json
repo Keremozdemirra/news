@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-31-1834-3: no picture of the story's subject under CC0, CC BY or public domain",
+ "build_error": "2027-01-01-0530-1: old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: The headline is in a white rectangular plate with black type over the photo, which is a rejected old look.; ol",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1412,7 +1412,8 @@
    "2026-12-31-1647-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2027-01-01-0905-2": "no picture of the story's subject under CC0, CC BY or public domain",
    "2026-12-31-1834-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1834-3": "no picture of the story's subject under CC0, CC BY or public domain"
+   "2026-12-31-1834-3": "no picture of the story's subject under CC0, CC BY or public domain",
+   "2027-01-01-0530-1": "qa gate: old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: T"
   }
  }
 }

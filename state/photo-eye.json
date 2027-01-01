@@ -1,11 +1,5 @@
 {
  "cache": {
-  "cd3c7849ef1bdaf21f07": {
-   "ok": false,
-   "why": "Meta sign is a tiny part of a frame of sky, road and blossoms.",
-   "file": "Meta Platforms Headquarters Menlo Park California.jpg",
-   "at": "2026-12-16T23:40:22+00:00"
-  },
   "782af19c78d31742d8b9": {
    "ok": true,
    "why": "Facebook/Meta's Menlo Park office campus beside a marsh, matching the company in the story",
@@ -8999,6 +8993,12 @@
    "why": "Tesla Optimus humanoid robot standing full-length on display, clearly the story's subject product",
    "file": "Optimus Tesla.jpg",
    "at": "2027-01-01T10:07:47+00:00"
+  },
+  "47b904899baf0b1cb096": {
+   "ok": true,
+   "why": "Palace of Westminster, home of the UK Parliament, clearly visible Gothic facade beside the Thames.",
+   "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+   "at": "2027-01-01T10:43:36+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 41,
+   "calls": 42,
    "refused": 29,
    "error": 0
   }

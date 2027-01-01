@@ -1,8 +1,4 @@
 {
- "2026-12-31-0527-3": {
-  "at": "2026-12-31T09:11:53+00:00",
-  "why": "other: The line is set in black type on a solid white box over the photo instead of white type on a dark fade, and this frame has no 'boardread.' mark anywhere, so it does not match the approved look."
- },
  "2026-12-31-0527-5": {
   "at": "2026-12-31T11:09:33+00:00",
   "why": "old_design: The line 'That extra revenue can go back to the public' is set in black type on a solid white rectangle over the photo. This is a boxed plate on a white field, not the approved white type "
@@ -18,5 +14,9 @@
  "2026-12-31-2253-1": {
   "at": "2026-12-31T23:08:17+00:00",
   "why": "old_design: The headline sits in a solid off-white boxed plate with the photo visible on both its left and right sides, which is the rejected boxed-plate look.; old_design: The text sits in the same s"
+ },
+ "2027-01-01-0530-1": {
+  "at": "2027-01-01T10:47:31+00:00",
+  "why": "old_design: The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade.; old_design: The headli"
  }
 }

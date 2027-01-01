@@ -265,14 +265,14 @@
    "dry": 0
   },
   "2027-01-01": {
-   "calls": 0,
+   "calls": 1,
    "pass": 0,
-   "fail": 0,
+   "fail": 1,
    "error": 0,
    "cached": 2,
    "deterministic": 0,
-   "cost_usd": 0.0,
-   "seconds": 0.0,
+   "cost_usd": 0.0269,
+   "seconds": 5.4,
    "dry": 0
   }
  },
@@ -4783,6 +4783,33 @@
    "model": "claude-sonnet-5-5",
    "cost_usd": 0.0262,
    "seconds": 5.2
+  },
+  "c8bd3e52e0ee4f4ad58c4f4b": {
+   "key": "c8bd3e52e0ee4f4ad58c4f4b",
+   "verdict": "fail",
+   "reasons": [
+    {
+     "code": "old_design",
+     "frame": "short frame2",
+     "detail": "The headline sits in a solid white box with black type, with the photo visible on both sides. This is a boxed plate on a light field, not white type on a dark fade."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame4",
+     "detail": "The headline is in a white rectangular plate with black type over the photo, which is a rejected old look."
+    },
+    {
+     "code": "old_design",
+     "frame": "short frame6",
+     "detail": "The headline is in a white rectangular plate with black type over the photo, which is a rejected old look."
+    }
+   ],
+   "at": "2027-01-01T10:47:25+00:00",
+   "version": "2",
+   "source": "model",
+   "model": "claude-sonnet-5-5",
+   "cost_usd": 0.0269,
+   "seconds": 5.4
   }
  }
 }
