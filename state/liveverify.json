@@ -1,40 +1,5 @@
 {
  "checked": {
-  "2026-12-28-top5|instagram|18025017473739252": {
-   "post": "2026-12-28-top5",
-   "platform": "instagram",
-   "at": "2026-12-28T20:05:41+00:00",
-   "sent": "2026-12-28T20:02:05+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 261617,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.01,
-      "bottom": 12.6,
-      "plate": 0.003,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-28-top5|og|2026-12-28-top5": {
-   "post": "2026-12-28-top5",
-   "platform": "og",
-   "at": "2026-12-28T21:36:13+00:00",
-   "sent": "2026-12-28T20:02:05+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
   "2026-12-28-markets|instagram|18088516244391069": {
    "post": "2026-12-28-markets",
    "platform": "instagram",
@@ -2019,6 +1984,41 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2027-01-01-top5|instagram|17954181273364856": {
+   "post": "2027-01-01-top5",
+   "platform": "instagram",
+   "at": "2027-01-01T20:05:58+00:00",
+   "sent": "2027-01-01T19:51:52+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "instagram slide 1",
+     "size": "1080x1920",
+     "bytes": 242676,
+     "phash_distance": 0,
+     "signals": {
+      "white": 0.019,
+      "bottom": 11.7,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
+  },
+  "2027-01-01-top5|og|2027-01-01-top5": {
+   "post": "2027-01-01-top5",
+   "platform": "og",
+   "at": "2027-01-01T20:05:58+00:00",
+   "sent": "2027-01-01T19:51:52+00:00",
+   "findings": [],
+   "assets": [],
+   "status": "retry",
+   "tries": 1,
+   "detail": "the article page is not on the site yet"
   }
  },
  "open": {},
@@ -2049,15 +2049,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2027-01-01T10:35:40+00:00",
-   "looked": 2,
-   "ok": 2,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2027-01-01T11:05:34+00:00",
    "looked": 2,
@@ -2228,8 +2219,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-01T20:05:58+00:00",
+   "looked": 2,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 1,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-01T19:35:40+00:00"
+ "last_run": "2027-01-01T20:05:58+00:00"
 }
