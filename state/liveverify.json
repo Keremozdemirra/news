@@ -1995,6 +1995,30 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2027-01-01-1807-1|facebook|1508957942295455_122118783369564316": {
+   "post": "2027-01-01-1807-1",
+   "platform": "facebook",
+   "at": "2027-01-01T19:06:00+00:00",
+   "sent": "2027-01-01T18:53:10+00:00",
+   "findings": [],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "720x900",
+     "bytes": 52406,
+     "phash_distance": 3,
+     "signals": {
+      "white": 0.025,
+      "bottom": 48.9,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": true
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
@@ -2025,15 +2049,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2027-01-01T09:35:56+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2027-01-01T10:05:54+00:00",
    "looked": 0,
@@ -2204,8 +2219,17 @@
    "unreadable": 0,
    "acted": 1,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-01T19:06:00+00:00",
+   "looked": 1,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-01T18:35:43+00:00"
+ "last_run": "2027-01-01T19:06:00+00:00"
 }
