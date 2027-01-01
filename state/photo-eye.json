@@ -1,17 +1,5 @@
 {
  "cache": {
-  "a1f53c6286e0bad55570": {
-   "ok": true,
-   "why": "US Capitol building, the House of Representatives' institutional home, shown clearly in daylight.",
-   "file": "US Capitol Building, East Front-Senate Side.jpg",
-   "at": "2026-12-16T19:41:03+00:00"
-  },
-  "e560efdf508f85f70278": {
-   "ok": true,
-   "why": "Dome of the U.S. Capitol, the House of Representatives' own building, with flag.",
-   "file": "Capitol Hill, Washington, United States (Unsplash).jpg",
-   "at": "2026-12-16T19:41:09+00:00"
-  },
   "720cf25d423493f4da73": {
    "ok": true,
    "why": "US Capitol east front, the House of Representatives' own building, clearly shown",
@@ -8999,6 +8987,18 @@
    "why": "Floodlit Racecourse Ground football stadium, Wrexham's home ground, pitch and stands visible",
    "file": "Racecourse Ground, Wrexham (49328755543).jpg",
    "at": "2027-01-01T02:41:09+00:00"
+  },
+  "6c28c2de065cfdfd8960": {
+   "ok": false,
+   "why": "Architectural rendering of a neoclassical building (White House ballroom concept), not a photograph of the story's subject.",
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "at": "2027-01-01T03:09:29+00:00"
+  },
+  "f2c4f4de3f68e11141eb": {
+   "ok": true,
+   "why": "Close portrait of a smiling man in suit and blue tie, titled as Donald Trump, the story's subject.",
+   "file": "Donald Trump in the Oval Office, June 2017 (cropped).jpg",
+   "at": "2027-01-01T03:10:00+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 10,
-   "refused": 5,
+   "calls": 12,
+   "refused": 6,
    "error": 0
   }
  }

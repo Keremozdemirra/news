@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-01-0310-2",
+ "batch": "2027-01-01-0310",
+ "n": 2,
+ "created": "2027-01-01T03:11:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Taiwan's president says Taiwan is Taiwan, China is China after Trump remark\n\nTSMC · Politics\n\nLai pointed to TSMC's investments in the US as proof that Taiwan stands apart from China. Trump's remarks have stirred concern, The Japan Times says.\n\nReported by The Straits Times; The Japan Times.\nFull article and sources: boardread.news/s/2027-01-01-0310-2\n\nSend this on if you follow Taiwan policy or TSMC.\n\n#tsmc #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+  "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+  "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
+ ],
+ "headlines": [
+  "Taiwan's president says Taiwan is Taiwan, China is China after Trump remark"
+ ],
+ "share_for": "if you follow Taiwan policy or TSMC",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.016,
+ "figure": "",
+ "company": "TSMC",
+ "ticker": null,
+ "person": "",
+ "person_role": "Taiwanese politician, President of Taiwan",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "TSMC"
+ ],
+ "venue": "Presidential Office Building",
+ "logo_names": [],
+ "dek": "China's Xi called for peaceful ties with Taiwan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lai pointed to TSMC's investments in the US as proof that Taiwan stands apart from China. Trump's remarks have stirred concern, The Japan Times says.",
+ "supported": "a48d82cc5a4f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-31T05:41:13+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2027-01-01T00:00:00+00:00"
+  ]
+ ],
+ "weight": 6,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+  "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+  "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T03:11:23+00:00",
+ "story": ""
+}

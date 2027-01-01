@@ -1,0 +1,136 @@
+{
+ "id": "2027-01-01-0310-3",
+ "batch": "2027-01-01-0310",
+ "n": 3,
+ "created": "2027-01-01T03:11:27+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's December exports hit record $141.3 billion on chip sales\n\nExports rose 103.3% year on year to the record $141.3 billion, the 19th straight monthly gain since June 2025. That left a trade surplus of $61.58 billion.\n\nReported by The Korea Herald; Bloomberg.\nFull article and sources: boardread.news/s/2027-01-01-0310-3\n\nSend this on if you sell chips or trade with South Korea.\n\n#semiconductors #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10985947"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+  "https://www.koreaherald.com/article/10985947"
+ ],
+ "headlines": [
+  "South Korea's December exports hit record $141.3 billion on chip sales"
+ ],
+ "share_for": "if you sell chips or trade with South Korea",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.17,
+ "figure": "$141.3B",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Ministry of Trade, Industry and Resources"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Exports rose 103.3% year on year to the record $141.3 billion, the 19th straight monthly gain since June 2025.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "That left a trade surplus of $61.58 billion. Momentum from the artificial intelligence investment boom shows little sign of abating, Bloomberg says.",
+ "supported": "75f72f5cb59a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2027-01-01T00:30:40+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2027-01-01T11:46:17+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "$141.3 billion",
+    "quote": "… a new record monthly high of $141.3 billion in December, driven by …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10985947",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 13,
+    "s": "103.3%",
+    "quote": "Monthly exports jumped 103.3 percent from a year earlier …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10985947",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 47,
+    "s": "$141.3 billion",
+    "quote": "… a new record monthly high of $141.3 billion in December, driven by …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10985947",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 29,
+    "s": "$61.58 billion",
+    "quote": "… resulting in a trade surplus of $61.58 billion.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10985947",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10985947",
+  "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'That left a trade surplus of $61.58 billion.'"
+ ]
+}

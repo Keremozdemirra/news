@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T04:44:45+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T05:18:22+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T05:20:13+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,44 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T03:09:13+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T03:11:40+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
-   "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
-   "claim": "H",
-   "text": "Bears, Broncos and Lions clinch NFL playoff berths",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T05:20:13+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612290117.html",
-   "headline": "Nigeria's Discos collect N216.60 billion in October, down 2.81%",
-   "claim": "C",
-   "text": "Nigeria's Discos collect N216.60 billion, down 2.81%",
-   "why": "drops 'in October' period qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T05:53:02+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
-   "headline": "UK Parliament will not invite China's Li Qiang to address MPs and peers",
-   "claim": "H",
-   "text": "Parliament is shutting Li out of an address during next month's visit, a response to Beijing's sanctions on several British legislators.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T05:53:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
-   "headline": "Private bankers say wealthy investors find alternatives more attractive",
-   "claim": "H",
-   "text": "Infrastructure and Singapore-dollar assets with currency hedges appeal more as AI-driven swings and bond yields change how they invest.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T05:53:02+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
    "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
@@ -3783,6 +3748,40 @@
    "why": "sources say the manager joins the Hall of Fame, not the club",
    "verdict": "line dropped",
    "at": "2027-01-01T02:40:50+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+   "headline": "Trump memo urges federal probes under Communist Control Act",
+   "claim": "C",
+   "text": "Trump memo urges probes under Communist Control Act",
+   "why": "drops 'federal' qualifier from probes",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T03:09:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "headline": "Keppel CEO says non-cash loss on M1-StarHub merger does not mean weaker returns",
+   "claim": "C",
+   "text": "Keppel CEO says M1-StarHub merger is a good trade",
+   "why": "says merger is a good trade; headline doesn't",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T03:09:13+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "headline": "Trump raises tariffs on Canadian autos and parts to 35%",
+   "claim": "H",
+   "text": "Trump raises tariffs on Canadian autos and parts to 35%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T03:09:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "headline": "Keppel CEO says non-cash loss on M1-StarHub merger does not mean weaker returns",
+   "claim": "H",
+   "text": "Keppel CEO says non-cash loss on M1-StarHub merger does not mean weaker returns",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T03:09:13+00:00"
   }
  ]
 }

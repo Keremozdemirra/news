@@ -5,9 +5,9 @@
   "why": "not relevant to the audience"
  },
  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-31T08:59:00+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
+  "at": "2027-01-01T03:10:23+00:00",
+  "n": 2,
+  "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
  "https://allafrica.com/stories/202612310149.html": {
   "at": "2026-12-31T06:03:47+00:00",
@@ -203,5 +203,10 @@
   "at": "2027-01-01T02:41:11+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/": {
+  "at": "2027-01-01T03:10:23+00:00",
+  "n": 2,
+  "why": "repeats recent headline R43"
  }
 }

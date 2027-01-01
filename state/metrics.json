@@ -4259,16 +4259,16 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 44,
-   "rejected": 32,
+   "attempted": 52,
+   "rejected": 37,
    "voice_rejected": 1,
-   "copied_cut": 15,
+   "copied_cut": 18,
    "rejected_by": {
-    "other": 31,
+    "other": 36,
     "voice_tells": 1
    },
    "models": {
-    "claude-sonnet-5-5": 44
+    "claude-sonnet-5-5": 52
    }
   }
  },
