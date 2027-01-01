@@ -263,6 +263,17 @@
    "cost_usd": 0.2236,
    "seconds": 62.4,
    "dry": 0
+  },
+  "2027-01-01": {
+   "calls": 0,
+   "pass": 0,
+   "fail": 0,
+   "error": 0,
+   "cached": 1,
+   "deterministic": 0,
+   "cost_usd": 0.0,
+   "seconds": 0.0,
+   "dry": 0
   }
  },
  "cache": {

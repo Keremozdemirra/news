@@ -1,11 +1,5 @@
 {
  "cache": {
-  "f42362d2bc0286d0073e": {
-   "ok": false,
-   "why": "Crowd with Trump flags at the Capitol in 2021; unrelated to Cuellar's ethics censure story.",
-   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
-   "at": "2026-12-16T23:39:42+00:00"
-  },
   "2246961720a93a901fc5": {
    "ok": false,
    "why": "US Capitol dome behind street fencing; Ethics Committee is not the Capitol itself, generic stand-in",
@@ -8999,6 +8993,12 @@
    "why": "North Sea offshore oil platform at sea; Uganda's oil is onshore, so wrong country and place.",
    "file": "North Sea Oil Rig (7573694644).jpg",
    "at": "2027-01-01T09:05:01+00:00"
+  },
+  "8fc0147fc106ec9ab0cf": {
+   "ok": true,
+   "why": "Official portrait of JD Vance, the story's named subject, in suit before US flag.",
+   "file": "March 2026 Official Vice Presidential Portrait of JD Vance.jpg",
+   "at": "2027-01-01T09:38:20+00:00"
   }
  },
  "days": {
@@ -9113,7 +9113,7 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 38,
+   "calls": 39,
    "refused": 28,
    "error": 0
   }
