@@ -1,41 +1,5 @@
 {
  "cache": {
-  "10459010a90d985fcecc": {
-   "ok": true,
-   "why": "Official portrait of Donald Trump, the named subject, in suit with flag pin.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-17T00:45:39+00:00"
-  },
-  "bbb780f7abcc17fe2a7d": {
-   "ok": false,
-   "why": "Kimmel shares the frame with Kamala Harris, who is unnamed in the story and as large as him.",
-   "file": "Vice President Kamala Harris with Jimmy Kimmel June 4 2024-01.jpg",
-   "at": "2026-12-17T00:45:52+00:00"
-  },
-  "c815dbd51aae4a8b6aa2": {
-   "ok": false,
-   "why": "Kyoto Tower at dusk from a bus terminal; no Nidec building, sign or product visible.",
-   "file": "Nidec Kyoto Tower 2024-08.jpg",
-   "at": "2026-12-17T00:52:58+00:00"
-  },
-  "709e4242cc91b7a384d9": {
-   "ok": false,
-   "why": "Aerial Kyoto skyline with Kyoto Tower; generic city view, not Nidec's own building or sign.",
-   "file": "Nidec-Kyoto-Tower.jpg",
-   "at": "2026-12-17T00:53:03+00:00"
-  },
-  "ec8f10a74134fd3ba640": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers with a small distant Capitol dome; the dome is a small strip, not the subject.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-17T00:53:37+00:00"
-  },
-  "0d4b35bbc6bdf962ae46": {
-   "ok": true,
-   "why": "US Capitol dome at dusk, the Senate's own building, clearly visible and relevant.",
-   "file": "The dome of the United States Capitol building.jpg",
-   "at": "2026-12-17T00:54:00+00:00"
-  },
   "7661dc6ce68ef777f84f": {
    "ok": true,
    "why": "Crude oil pipeline running past snowy mountains in Alaska; it is the infrastructure the story concerns.",
@@ -8999,6 +8963,42 @@
    "why": "Building exterior with red TESLA sign on entrance, the company's own premises, legible at phone size.",
    "file": "Tesla Visit 3 (9267529364).jpg",
    "at": "2027-01-01T12:04:08+00:00"
+  },
+  "15f40fa0d3900048221f": {
+   "ok": false,
+   "why": "Generic Dubai skyline at sunset, a stand-in; no AI vendors, regulators, or relevant subject.",
+   "file": "Dubai Skyline at sunset from road.jpg",
+   "at": "2027-01-01T13:43:03+00:00"
+  },
+  "a1b7f9efd554782bf9af": {
+   "ok": false,
+   "why": "Generic Dubai skyline with Burj Khalifa and road; a stand-in, not about AI vendors or regulators.",
+   "file": "Dubai Skyline from Business Bay - Dubai, UAE.jpg",
+   "at": "2027-01-01T13:43:11+00:00"
+  },
+  "720c62fa471d26cca404": {
+   "ok": false,
+   "why": "Generic Dubai skyline with Burj Khalifa; a stand-in, not AI certification or vendors.",
+   "file": "Dubai Skyline mit Burj Khalifa (18241030269).jpg",
+   "at": "2027-01-01T13:43:28+00:00"
+  },
+  "8bf956b6809c30c645a1": {
+   "ok": false,
+   "why": "Generic Dubai Marina skyline with towers and yachts; not the AI regulation subject.",
+   "file": "Dubai skyline marina.jpg",
+   "at": "2027-01-01T13:43:33+00:00"
+  },
+  "03c01f32c3c597b7eba6": {
+   "ok": false,
+   "why": "Blurred, hazy Dubai skyline from a moving car; generic stand-in, not about AI or regulators.",
+   "file": "Dubai skyline - Dubai, UAE.jpg",
+   "at": "2027-01-01T13:43:48+00:00"
+  },
+  "83f77ee95fae57c2d95d": {
+   "ok": false,
+   "why": "Generic night skyline of Dubai with Burj Khalifa; a stand-in, not the story's subject.",
+   "file": "Dubai skyline unsplash.jpg",
+   "at": "2027-01-01T13:43:54+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 53,
-   "refused": 33,
+   "calls": 59,
+   "refused": 39,
    "error": 0
   }
  }

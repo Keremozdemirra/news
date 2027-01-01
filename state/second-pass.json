@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T17:40:13+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T17:43:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T18:00:08+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T13:42:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T13:44:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-   "headline": "Chile orders Anglo American to clean up spill at Los Bronces mine",
-   "claim": "H",
-   "text": "The environment regulator confirmed that operations at the site stay halted until January 15 while Anglo American handles the spill residue.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T16:58:38+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-   "headline": "Trump administration asks Supreme Court to allow homelessness program overhaul",
-   "claim": "W",
-   "text": "Grant recipients such as nonprofits and local governments wait on the court to learn whether housing subsidy money shifts to treatment.",
-   "why": "Recipients waiting on court is inferred; sources don't state it.",
-   "verdict": "line dropped",
-   "at": "2026-12-29T17:40:13+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
    "headline": "Regulator lets Tata Trust appoint three trustees by Jan. 15, sources say",
@@ -3778,6 +3760,24 @@
    "text": "Dubai certifies firms that sell AI to government",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T13:14:22+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "headline": "Dubai certifies government AI vendors while the US debates AI oversight",
+   "claim": "C",
+   "text": "Dubai certifies AI vendors while US debates oversight",
+   "why": "drops the 'government' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T13:42:56+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "headline": "Dubai certifies government AI vendors while the US debates AI oversight",
+   "claim": "H",
+   "text": "Dubai lets other firms try out AI products while regulators watch, and the gap with Washington may sway where companies invest.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T13:42:56+00:00"
   }
  ]
 }
