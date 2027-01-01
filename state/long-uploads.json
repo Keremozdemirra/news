@@ -202,6 +202,12 @@
    "release": "long-upload-iran-blasts-short",
    "notify": true,
    "video_id": "KllFsTqnLYI"
+  },
+  "72e93170e113b8d9d66e81d4460b9cda2ab71b280993ef91372b95ab2d6187fc": {
+   "at": "2027-01-01T10:53:16+00:00",
+   "title": "Trump Expects Castros to Leave Cuba. Raúl Castro Issues Message",
+   "release": "long-upload-castros-leave",
+   "notify": false
   }
  }
 }
