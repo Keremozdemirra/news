@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T03:22:45+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T04:14:11+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T04:44:45+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T02:39:46+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T02:40:50+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-   "headline": "Alkaidsemi opens at HK$52.80 in Hong Kong, double its offer price",
-   "claim": "H",
-   "text": "Alkaidsemi doubled its offer price on debut, while battery electrolyte supplier Kunlun New Energy hit HK$9.50 before giving back gains.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T04:44:45+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "headline": "FCA warns UK consumers off giving AI agents bank logins",
-   "claim": "H",
-   "text": "The FCA urged consumers to keep bank logins from AI agents and warned tech firms of action if the agents offer financial services.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T04:44:45+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended",
-   "headline": "Iran ties any talks with the US to lifting sanctions and the blockade",
-   "claim": "H",
-   "text": "Spokesperson Esmaeil Baghaei said Monday Tehran won't negotiate until both end, after Washington offered direct talks covering neither.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T04:44:45+00:00"
-  },
   {
    "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
    "headline": "Bears, Broncos and Lions clinch NFL playoff berths",
@@ -3784,6 +3757,32 @@
    "text": "Sovereign wealth funds cut their US investments",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T02:32:42+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
+   "headline": "Sovereign wealth funds cut US investments",
+   "claim": "C",
+   "text": "Sovereign funds cut US investments for Asia and AI",
+   "why": "adds 'for Asia and AI'; source only says 'as'",
+   "verdict": "cover dropped",
+   "at": "2027-01-01T02:39:46+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
+   "headline": "Sovereign wealth funds cut US investments",
+   "claim": "H",
+   "text": "Sovereign wealth funds cut US investments",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T02:39:46+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club",
+   "headline": "Wrexham's Phil Parkinson to be inducted into LMA 1,000 Club",
+   "claim": "S1",
+   "text": "The club sits within the League Managers Association Hall of Fame.",
+   "why": "sources say the manager joins the Hall of Fame, not the club",
+   "verdict": "line dropped",
+   "at": "2027-01-01T02:40:50+00:00"
   }
  ]
 }
