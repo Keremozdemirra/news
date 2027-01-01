@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2026-12-31-2253-1: old_design: The headline sits in a solid off-white boxed plate with the photo visible on both its left and right sides, which is the rejected boxed-plate look.; old_design: The text sits in the same solid off-white boxed plate with the photo showing on both sides, instead of white type on a dark fad",
+ "build_error": "2026-12-31-1834-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1406,24 +1406,8 @@
   "2026-11-30-1830-1": "text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'"
  },
  "refused": {
-  "2026-12-31": {
-   "2026-12-31-0527-3": "qa gate: other: The line is set in black type on a solid white box over the photo instead of white type on a dark fade, and this frame has no 'boardread.' mark anywhere, so it does not match the appro",
-   "2026-12-30-1621-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-1734-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-0714-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-1951-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-2325-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-30-1808-1": "already on the channel: Britain: We Can't Support Trump's Cuba Strike",
-   "2026-12-31-0041-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-0714-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-0041-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1127-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1235-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1647-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1834-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1834-2": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-1834-3": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2026-12-31-2253-1": "qa gate: old_design: The headline sits in a solid off-white boxed plate with the photo visible on both its left and right sides, which is the rejected boxed-plate look.; old_design: The text sits in t"
+  "2027-01-01": {
+   "2026-12-31-1834-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
