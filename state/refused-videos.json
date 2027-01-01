@@ -1,8 +1,4 @@
 {
- "2026-12-31-0527-5": {
-  "at": "2026-12-31T11:09:33+00:00",
-  "why": "old_design: The line 'That extra revenue can go back to the public' is set in black type on a solid white rectangle over the photo. This is a boxed plate on a white field, not the approved white type "
- },
  "2026-12-31-2150-3": {
   "at": "2026-12-31T22:10:12+00:00",
   "why": "old_design: The headline sits in a solid white box with black type over the photo, not white type on a soft black fade, which is a rejected boxed-plate look.; other: \"boardread.\" sits at the bottom le"
@@ -22,5 +18,9 @@
  "2027-01-01-0310-1": {
   "at": "2027-01-01T11:07:18+00:00",
   "why": "text_on_face: The white headline box 'Al Jazeera reports the memo targets ties to Cuba' sits over the man's nose tip, mouth and chin.; text_on_face: The white headline box 'Free speech concerns have f"
+ },
+ "2027-01-01-1007-1": {
+  "at": "2027-01-01T12:07:33+00:00",
+  "why": "old_design: The headline text sits in a solid white box with black type over the photo, which is not the approved full-bleed photo with a dark fade and white type.; old_design: The same white box with"
  }
 }
