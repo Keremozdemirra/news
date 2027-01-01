@@ -222,13 +222,13 @@ class Pacing(Tmp):
             path.write_text(json.dumps(sent(post, "bluesky", at=base.replace(minute=2))))
             self.assertEqual(desk.platform_room("bluesky"), 0)  # and once it is used, nothing until 21:00
 
-    def test_bluesky_and_telegram_keep_to_business_economy_and_markets(self):
-        world, _ = self.p("w1", "Election called in Ruritania", topic="Politics")
+    def test_bluesky_and_telegram_keep_culture_out(self):
+        film, _ = self.p("w1", "Festival opens in Ruritania", topic="Culture")
         biz, _ = self.p("m1", "Morgan Stanley profit rises 20%", topic="Business")
-        self.assertIn("lane", desk.platform_skip(world, "bluesky"))
-        self.assertIn("lane", desk.platform_skip(world, "telegram"))
-        self.assertNotIn("lane", desk.platform_skip(world, "threads"))
-        self.assertFalse(desk.topic_allowed(world, "bluesky"))
+        self.assertIn("lane", desk.platform_skip(film, "bluesky"))
+        self.assertIn("lane", desk.platform_skip(film, "telegram"))
+        self.assertNotIn("lane", desk.platform_skip(film, "threads"))
+        self.assertFalse(desk.topic_allowed(film, "bluesky"))
         self.assertTrue(desk.topic_allowed(biz, "telegram"))
 
     def test_bluesky_takes_two_link_cards_a_day_then_images(self):
@@ -274,7 +274,7 @@ class Pacing(Tmp):
         for i in range(2):
             self.write_post(f"d{i}", status="published", score=9, topic="Markets", published=pub,
                             headlines=[f"Distinct market story {i} on topic {i}"], urls=[f"https://x/d{i}"])
-        self.write_post("pol", status="published", score=20, topic="Politics", published=pub, headlines=["Vote called"], urls=["https://x/p"])
+        self.write_post("pol", status="published", score=20, topic="Culture", published=pub, headlines=["Festival opens"], urls=["https://x/p"])
         carried, path = self.p("d9", "Copper hits a record high", topic="Markets", status="published", score=15, published=pub)
         path.write_text(json.dumps(sent(carried, "telegram", at=at - timedelta(hours=3))))
         web, path = self.p("w1", "Euro zone factory orders rise", topic="Economy", status="web", tier="web", score=8.5, published=pub)
@@ -312,7 +312,7 @@ class NothingSent(Pacing):
         at = (base - timedelta(hours=1)).isoformat(timespec="seconds")
         old = (base - timedelta(hours=20)).isoformat(timespec="seconds")
         with mock.patch.object(desk, "now", return_value=base), mock.patch.dict(desk.CONFIG, {"platform_topic_fallback": {}}):
-            for i, topic in enumerate(["Politics", "World"]):
+            for i, topic in enumerate(["Culture", "Culture"]):
                 self.p(f"o{i}", f"Off lane story {i} about place {i}", topic=topic, status="web", tier="web", score=9, published=at)
             self.p("low", "Copper edges higher", topic="Markets", status="web", tier="web", score=7.5, published=at)
             self.p("stale", "Bond yields fall", topic="Markets", status="web", tier="web", score=9, published=old)

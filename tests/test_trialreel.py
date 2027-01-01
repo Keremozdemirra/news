@@ -41,6 +41,7 @@ class Env(unittest.TestCase):
 
 
 class Limits(Env):
+    @mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8, "trial_reels_start": 8})  # the spacing rule, whatever the setting
     def test_the_first_slot_opens_at_the_start_of_the_window_and_the_next_one_two_hours_on(self):
         self.state()
         self.assertTrue(TR.due(at(6, 5))[0])
@@ -72,6 +73,7 @@ class Limits(Env):
         self.assertFalse(TR.due(at(3, 0))[0])
         self.assertFalse(TR.due(at(23, 30))[0])
 
+    @mock.patch.dict(desk.CONFIG["growth"], {"trial_reels_per_day": 8, "trial_reels_start": 8})  # the spacing rule, whatever the setting
     def test_two_are_never_closer_than_ninety_minutes(self):
         self.state(reels=[reel(at(10, 0), post="a"), reel(at(12, 0), post="b")])
         self.assertFalse(TR.due(at(13, 0))[0])

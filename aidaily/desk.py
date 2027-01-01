@@ -4995,7 +4995,7 @@ SLOT_FAIL_TRIES = 2  # failed sends inside one slot before it stays closed until
 
 def topic_allowed(post, name):
     """Whether the post's topic is in the platform's lane (desk.json platform_topics; E082 Bluesky and E091 Telegram:
-    business, economy, markets, AI and tech; since 1 Dec 2026 AI and tech are in, world and politics stay on the site). No list means every topic."""
+    business, economy, markets, AI and tech; since 1 Dec 2026 AI and tech are in; since 1 Jan 2027 politics and world too, the subjects the channel is watched for). No list means every topic."""
     lane = (CONFIG.get("platform_topics") or {}).get(name)
     if name == "telegram" and post.get("region") == "europe":  # E098: the Europe pick is carried whatever its section
         return True

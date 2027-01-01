@@ -173,8 +173,8 @@
     "threads": [15, 18]
   },
   "platform_topics": {
-    "bluesky": ["Business", "Markets", "Economy", "AI", "Tech"],
-    "telegram": ["Business", "Markets", "Economy", "AI", "Tech"]
+    "bluesky": ["Politics", "World", "Business", "Markets", "Economy", "AI", "Tech"],
+    "telegram": ["Politics", "World", "Business", "Markets", "Economy", "AI", "Tech"]
   },
   "platform_topic_fallback": {"topics": ["Politics", "World"], "platforms": ["bluesky", "telegram"], "min_score": 9.0},
   "bluesky_link_cards_daily_max": 2,
@@ -260,7 +260,7 @@
     "fulltext": false,
     "adsense": false,
     "second_pass": true,
-    "games_post": true,
+    "games_post": false,
     "release_cards": true,
     "europe_lane": false,
     "revisions": true,
@@ -313,7 +313,7 @@
     "shorts_voice_id": "",
     "shorts_voice_per_day": 12, "shorts_voice_spend": true,
     "trial_reels": true,
-    "trial_reels_per_day": 8, "trial_reels_start": 4,
+    "trial_reels_per_day": 1, "trial_reels_start": 1,
     "meta_ai_label": true,
     "yt_feed_stats": true,
     "shorts_voice_model": "eleven_v4",
