@@ -4,26 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html": {
-  "at": "2026-12-31T13:44:43+00:00",
-  "n": 6,
-  "why": "repeats recent headline R15"
- },
- "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss": {
-  "at": "2026-12-31T13:44:43+00:00",
-  "n": 2,
-  "why": "repeats recent headline R44"
- },
- "https://www.businessinsider.com/single-women-homebuyers-outpace-single-men-2026-12": {
-  "at": "2026-12-31T13:44:43+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://fortune.com/article/congress-budget-rules-enron-problem-paygo-scorecard/": {
-  "at": "2026-12-31T13:44:43+00:00",
-  "n": 1,
-  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
- },
  "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend": {
   "at": "2026-12-31T21:23:46+00:00",
   "n": 2,
@@ -125,7 +105,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino": {
-  "at": "2027-01-01T02:34:57+00:00",
+  "at": "2027-01-01T14:20:06+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -248,5 +228,15 @@
   "at": "2027-01-01T13:44:11+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html": {
+  "at": "2027-01-01T14:18:51+00:00",
+  "n": 2,
+  "why": "dek: drops the source's hedge ('The precious metal could recover in the back half of next year if some of the current pr"
+ },
+ "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain": {
+  "at": "2027-01-01T14:18:51+00:00",
+  "n": 2,
+  "why": "headline: states a cause the sources do not state as fact: the source hedges it ('Rain expected to last through much of "
  }
 }

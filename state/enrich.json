@@ -223,6 +223,27 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2027-01-01T14:17:26+00:00",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2027-01-01T14:17:26+00:00",
+   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "urls": [
+    "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

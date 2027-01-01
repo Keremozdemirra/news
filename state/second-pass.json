@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T18:00:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T18:02:16+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T18:25:01+00:00",
    "checked": 4,
    "held": 2,
@@ -1199,18 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T14:18:51+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T14:20:06+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
-   "headline": "Regulator lets Tata Trust appoint three trustees by Jan. 15, sources say",
-   "claim": "C",
-   "text": "Tata Trust can appoint three trustees, sources say",
-   "why": "Drops 'by Jan. 15' deadline from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T17:40:13+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
    "headline": "Shares of small Cuba-linked commodity firms jump after US strikes",
@@ -3778,6 +3769,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T13:42:56+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+   "headline": "Pope Leo warns against worship of power at New Year's Day Mass",
+   "claim": "H",
+   "text": "Pope Leo warns against worship of power at New Year's Day Mass",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T14:18:51+00:00"
   }
  ]
 }

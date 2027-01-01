@@ -1,11 +1,5 @@
 {
  "cache": {
-  "7661dc6ce68ef777f84f": {
-   "ok": true,
-   "why": "Crude oil pipeline running past snowy mountains in Alaska; it is the infrastructure the story concerns.",
-   "file": "Pipeline and Mountains Alaska Oil Pipeline (4597397875).jpg",
-   "at": "2026-12-17T01:24:25+00:00"
-  },
   "16128a37af168c995764": {
    "ok": true,
    "why": "Adelaide Oval's roof beside the River Torrens and Riverbank footbridge, the story's venue.",
@@ -8999,6 +8993,12 @@
    "why": "Generic night skyline of Dubai with Burj Khalifa; a stand-in, not the story's subject.",
    "file": "Dubai skyline unsplash.jpg",
    "at": "2027-01-01T13:43:54+00:00"
+  },
+  "efcfdfeb952c3ff062cd": {
+   "ok": false,
+   "why": "Low-angle view of an unmarked beige office tower and trees; generic building, no identifying signage.",
+   "file": "New York Mercantile Exchange 034.jpg",
+   "at": "2027-01-01T14:19:01+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 59,
-   "refused": 39,
+   "calls": 60,
+   "refused": 40,
    "error": 0
   }
  }
