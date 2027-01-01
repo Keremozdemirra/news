@@ -14,16 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes/": {
-  "at": "2026-12-31T19:04:43+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-nfl-ravens-vs-bengals-nfl-thursday-night-football/": {
-  "at": "2026-12-31T19:04:43+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": {
   "at": "2026-12-31T19:42:23+00:00",
   "n": 2,
@@ -180,12 +170,12 @@
   "why": "the sources lead with a death the headline and dek never state, not relevant to the audience"
  },
  "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir": {
-  "at": "2027-01-01T12:34:13+00:00",
+  "at": "2027-01-01T19:11:57+00:00",
   "n": 2,
-  "why": "repeats recent headline R39"
+  "why": "repeats recent headline R44"
  },
  "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries": {
-  "at": "2027-01-01T12:34:31+00:00",
+  "at": "2027-01-01T19:12:11+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -248,5 +238,10 @@
   "at": "2027-01-01T18:37:22+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061": {
+  "at": "2027-01-01T19:11:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R2"
  }
 }
