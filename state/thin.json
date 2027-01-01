@@ -1,8 +1,4 @@
 {
- "https://www.straitstimes.com/business/mas-fines-cimb-cgsi-raffles-family-office-for-regulatory-breaches-penalties-total-5-5-million": {
-  "at": "2026-12-31T00:05:44+00:00",
-  "n": 1
- },
  "https://www.bloomberg.com/news/articles/2026-12-31/uk-urged-to-ease-fiscal-rules-and-back-ai-with-15-billion-build": {
   "at": "2026-12-31T00:40:54+00:00",
   "n": 1
@@ -97,6 +93,22 @@
  },
  "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html": {
   "at": "2026-12-31T23:28:13+00:00",
+  "n": 1
+ },
+ "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks": {
+  "at": "2027-01-01T00:06:12+00:00",
+  "n": 1
+ },
+ "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html": {
+  "at": "2027-01-01T00:06:12+00:00",
+  "n": 1
+ },
+ "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/": {
+  "at": "2027-01-01T00:06:12+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act": {
+  "at": "2027-01-01T00:06:12+00:00",
   "n": 1
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T00:23:24+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T00:57:58+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T00:58:55+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T00:04:02+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T00:06:28+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
-   "headline": "Bank of Japan lists November average contract rates on loans and discounts",
-   "claim": "H",
-   "text": "Bank of Japan lists November average contract rates on loans and discounts",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
    "headline": "More Retail puts IPO plans on hold to focus on quick commerce",
@@ -3787,6 +3779,15 @@
    "text": "Hackers work to exploit iPhone flaws, researchers say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-31T23:27:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "headline": "Board run by Trump allies approves his D.C. golf course",
+   "claim": "H",
+   "text": "The panel approved the golf course on New Year's Eve, one of four Trump projects it pushed ahead before Democrats take over Congress.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T00:04:02+00:00"
   }
  ]
 }
