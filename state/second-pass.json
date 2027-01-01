@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T00:58:55+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T01:35:05+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T01:37:47+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T00:37:19+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T00:38:13+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
-   "headline": "More Retail puts IPO plans on hold to focus on quick commerce",
-   "claim": "H",
-   "text": "The Amazon-backed supermarket chain is using its existing stores to expand fast delivery, which is changing its store network and how it enters new markets.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
-   "headline": "Ex-OpenAI, Anthropic researchers detail push to lower AI safety standards",
-   "claim": "H",
-   "text": "Ex-OpenAI, Anthropic researchers detail push to lower AI safety standards",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T00:57:58+00:00"
-  },
   {
    "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
    "headline": "USC freshman Luke Wafle plans to enter transfer portal",
@@ -3788,6 +3771,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T00:04:02+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "headline": "US raises tariffs on Canadian cars and parts to 35% from 25%",
+   "claim": "H",
+   "text": "US raises tariffs on Canadian cars and parts to 35% from 25%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T00:37:19+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+   "headline": "Arsenal's Max Dowman signs first professional deal to 2029",
+   "claim": "H",
+   "text": "Arsenal's Max Dowman signs first professional deal to 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T00:38:13+00:00"
   }
  ]
 }

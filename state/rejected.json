@@ -4,11 +4,6 @@
   "n": 2,
   "why": "not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html": {
-  "at": "2026-12-30T23:25:29+00:00",
-  "n": 4,
-  "why": "repeats recent headline R20"
- },
  "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
   "at": "2026-12-31T01:49:34+00:00",
   "n": 2,
@@ -18,21 +13,6 @@
   "at": "2026-12-31T01:14:41+00:00",
   "n": 3,
   "why": "repeats recent headline R30"
- },
- "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/": {
-  "at": "2026-12-31T00:05:44+00:00",
-  "n": 2,
-  "why": "repeats recent headline R65"
- },
- "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/": {
-  "at": "2026-12-31T00:05:44+00:00",
-  "n": 1,
-  "why": "repeats recent headline R18"
- },
- "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made": {
-  "at": "2026-12-31T00:08:48+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
  },
  "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm": {
   "at": "2026-12-31T00:40:53+00:00",
@@ -165,7 +145,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": {
-  "at": "2026-12-31T18:36:05+00:00",
+  "at": "2027-01-01T00:38:13+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -218,5 +198,10 @@
   "at": "2026-12-31T22:22:03+00:00",
   "n": 1,
   "why": "repeats recent headline R31"
+ },
+ "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/": {
+  "at": "2027-01-01T00:38:13+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
