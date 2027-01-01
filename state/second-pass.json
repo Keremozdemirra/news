@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T16:18:39+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T16:19:56+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T11:57:55+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-   "headline": "Pochettino says Balogun row had big impact on USA exit",
-   "claim": "H",
-   "text": "The former USA coach ties the team's World Cup elimination to the dispute that ended with Folarin Balogun's ban being overturned.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T14:12:47+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "headline": "Treasury yields rise with 10-year above 5% ahead of Fed minutes",
-   "claim": "H",
-   "text": "Treasury yields rise with 10-year above 5% ahead of Fed minutes",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T14:48:29+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
-   "headline": "South Korea approves one overseas adoption this year",
-   "claim": "H",
-   "text": "South Korea approves one overseas adoption this year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T15:30:05+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
    "headline": "Italy drops bid for EU funds for major AI data center, sources say",
@@ -3778,6 +3753,31 @@
    "text": "Max Dowman signs first Arsenal professional contract, running to 2029",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T11:21:26+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "headline": "Hackers race to build attacks on new iOS flaws, researchers say",
+   "claim": "H",
+   "text": "One exploit could take web traffic data that lets attackers sign in to a target's accounts without a password.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T11:57:55+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "headline": "China publishes draft of its first comprehensive AI law",
+   "claim": "H",
+   "text": "China publishes draft of its first comprehensive AI law",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T11:57:55+00:00"
+  },
+  {
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "headline": "Dubai certifies companies that sell AI to government",
+   "claim": "H",
+   "text": "Dubai certifies companies that sell AI to government",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T11:57:55+00:00"
   }
  ]
 }

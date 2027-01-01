@@ -1,11 +1,5 @@
 {
  "cache": {
-  "2f2aa78ab4355007eedf": {
-   "ok": false,
-   "why": "Distant Google campus is a small strip amid dry grass, hills and sky.",
-   "file": "Google-headquarters.jpg",
-   "at": "2026-12-17T00:14:57+00:00"
-  },
   "8c0350c51760832f2af6": {
    "ok": false,
    "why": "Fisheye view of server racks with a technician through hex mesh; generic stand-in, unrelated to Google.",
@@ -8999,6 +8993,12 @@
    "why": "Wide view of a floodlit football stadium, the Racecourse Ground, Wrexham's home ground, per file title.",
    "file": "Racecourse Ground, Wrexham (49328755543).jpg",
    "at": "2027-01-01T11:22:05+00:00"
+  },
+  "d61a4ea0f4b1a4b9fcb3": {
+   "ok": false,
+   "why": "Blurred backs of three iPhones on a table; generic stand-in, doesn't depict the iOS flaws or attacks.",
+   "file": "IPhone 6s, iPhone 8 plus and iPhone X.jpg",
+   "at": "2027-01-01T11:58:06+00:00"
   }
  },
  "days": {
@@ -9113,8 +9113,8 @@
    "error": 0
   },
   "2027-01-01": {
-   "calls": 51,
-   "refused": 32,
+   "calls": 52,
+   "refused": 33,
    "error": 0
   }
  }

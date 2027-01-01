@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-01-1158-1",
+ "batch": "2027-01-01-1158",
+ "n": 1,
+ "created": "2027-01-01T11:58:18+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hackers race to build attacks on new iOS flaws, researchers say\n\nOne exploit could take web traffic data that lets attackers sign in to a target's accounts without a password. Researchers say the flaws could compromise the security of iPhones.\n\nReported by The Japan Times; CNA; The Globe and Mail.\nFull article and sources: boardread.news/s/2027-01-01-1158-1\n\nSend this on if you manage iPhones or secure accounts.\n\n#cybersecurity #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+  "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+  "https://www.theglobeandmail.com/world/article-hackers-ios-vulnerabilities-iphone-security/"
+ ],
+ "headlines": [
+  "Hackers race to build attacks on new iOS flaws, researchers say"
+ ],
+ "share_for": "if you manage iPhones or secure accounts",
+ "categories": [
+  "research"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.218,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "One exploit could take web traffic data that lets attackers sign in to a target's accounts without a password.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Researchers say the flaws could compromise the security of iPhones.",
+ "supported": "fa3313fe6e2f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-31T15:03:44+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-31T15:56:32+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2027-01-01T06:30:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+  "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+  "https://www.theglobeandmail.com/world/article-hackers-ios-vulnerabilities-iphone-security/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-01T11:58:18+00:00",
+ "story": ""
+}
