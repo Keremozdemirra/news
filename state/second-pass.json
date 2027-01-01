@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-29T01:37:47+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-29T02:06:58+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-29T02:07:52+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T01:18:27+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-01T01:19:57+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
-   "headline": "USC freshman Luke Wafle plans to enter transfer portal",
-   "claim": "H",
-   "text": "USC freshman Luke Wafle plans to enter transfer portal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T00:58:55+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3379577/association-mulls-insurance-debt-buyout",
-   "headline": "Thai General Insurance Association proposes 20-25 billion baht debt purchase",
-   "claim": "H",
-   "text": "Life and non-life insurers would fund the plan to repay General Insurance Fund creditors, some of whom have waited over two decades.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T01:35:05+00:00"
-  },
   {
    "url": "https://www.cbssports.com/college-football/news/usc-luke-wafle-transfer/",
    "headline": "USC freshman Luke Wafle plans to enter the transfer portal",
@@ -3787,6 +3770,23 @@
    "text": "Arsenal's Max Dowman signs first professional deal to 2029",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-01T00:38:13+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "headline": "Trump raises tariff on Canadian cars and parts to 35%",
+   "claim": "H",
+   "text": "Trump raises tariff on Canadian cars and parts to 35%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-01T01:18:27+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+   "headline": "49ers' Christian McCaffrey expected to miss Eagles game with kidney issue",
+   "claim": "H",
+   "text": "McCaffrey sat out Thursday's practice with the kidney problem, and the Week 17 game in Philadelphia is this Sunday, per NFL Network.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-01T01:19:57+00:00"
   }
  ]
 }

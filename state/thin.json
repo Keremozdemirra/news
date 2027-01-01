@@ -1,8 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-31/uk-urged-to-ease-fiscal-rules-and-back-ai-with-15-billion-build": {
-  "at": "2026-12-31T00:40:54+00:00",
-  "n": 1
- },
  "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941": {
   "at": "2026-12-31T01:49:35+00:00",
   "n": 1
@@ -110,5 +106,17 @@
  "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act": {
   "at": "2027-01-01T00:06:12+00:00",
   "n": 1
+ },
+ "https://www.smh.com.au/business/markets/investors-hold-out-hopes-that-rate-cuts-can-boost-shares-in-2027-20270101-p61jfb.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2027-01-01T01:18:58+00:00",
+  "n": 1
+ },
+ "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles": {
+  "at": "2027-01-01T01:21:00+00:00",
+  "n": 2
+ },
+ "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-01T01:21:00+00:00",
+  "n": 2
  }
 }

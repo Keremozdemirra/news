@@ -9,26 +9,6 @@
   "n": 2,
   "why": "repeats recent headline R28"
  },
- "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss": {
-  "at": "2026-12-31T01:14:41+00:00",
-  "n": 3,
-  "why": "repeats recent headline R30"
- },
- "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm": {
-  "at": "2026-12-31T00:40:53+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.scmp.com/news/world/europe/article/3379870/wallace-gromit-creator-nick-park-knighted-king-charles-new-year-honours": {
-  "at": "2026-12-31T00:40:53+00:00",
-  "n": 2,
-  "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/": {
-  "at": "2026-12-31T01:14:41+00:00",
-  "n": 2,
-  "why": "repeats recent headline R14"
- },
  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-31T08:59:00+00:00",
   "n": 3,
@@ -200,8 +180,8 @@
   "why": "repeats recent headline R31"
  },
  "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/": {
-  "at": "2027-01-01T00:38:13+00:00",
-  "n": 1,
+  "at": "2027-01-01T01:20:59+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

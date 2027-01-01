@@ -4259,15 +4259,15 @@
    "alarms": []
   },
   "2027-01-01": {
-   "attempted": 11,
-   "rejected": 7,
+   "attempted": 18,
+   "rejected": 11,
    "voice_rejected": 0,
-   "copied_cut": 5,
+   "copied_cut": 8,
    "rejected_by": {
-    "other": 7
+    "other": 11
    },
    "models": {
-    "claude-sonnet-5-5": 11
+    "claude-sonnet-5-5": 18
    }
   }
  },
