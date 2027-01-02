@@ -1,11 +1,5 @@
 {
  "cache": {
-  "c5b257456b508f13194f": {
-   "ok": true,
-   "why": "Curved glass facade of the Berlaymont building, the European Commission's headquarters in Brussels.",
-   "file": "Berlaymont EU Building-Brussels.jpg",
-   "at": "2026-12-17T10:58:43+00:00"
-  },
   "13970f00bbdc02c59d5e": {
    "ok": true,
    "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
@@ -8999,6 +8993,12 @@
    "why": "Statue of Kevin Beattie outside Portman Road; a different person than Leif Davis, the story's subject.",
    "file": "Kevin Beattie; Portman Road Stadium; Ipswich - 54744514583.jpg",
    "at": "2027-01-02T11:19:43+00:00"
+  },
+  "f7b3e6f9d0bd77493160": {
+   "ok": true,
+   "why": "ECB's euro sign sculpture with gold star in front of Frankfurt towers; institution's own landmark.",
+   "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
+   "at": "2027-01-02T12:23:32+00:00"
   }
  },
  "days": {
@@ -9118,7 +9118,7 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 39,
+   "calls": 40,
    "refused": 23,
    "error": 0
   }

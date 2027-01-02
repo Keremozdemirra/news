@@ -253,5 +253,20 @@
   "at": "2027-01-02T11:55:54+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan": {
+  "at": "2027-01-02T12:23:13+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.espn.com/nfl/story/_/id/50938666/incentives-bonuses-contract-sam-darnold-travis-kelce": {
+  "at": "2027-01-02T12:24:06+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg": {
+  "at": "2027-01-02T12:24:06+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

@@ -105,6 +105,15 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2027-01-02T12:22:14+00:00",
+   "url": "https://fortune.com/2027/01/02/xerox-stock-ai-cyberattacks-paper-backup-analog-comeback/",
+   "urls": [
+    "https://fortune.com/2027/01/02/xerox-stock-ai-cyberattacks-paper-backup-analog-comeback/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
