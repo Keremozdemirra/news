@@ -4,11 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": {
-  "at": "2027-01-01T00:38:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream": {
   "at": "2027-01-01T01:54:12+00:00",
   "n": 1,
@@ -60,7 +55,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players": {
-  "at": "2027-01-01T02:41:11+00:00",
+  "at": "2027-01-02T01:14:49+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -278,5 +273,10 @@
   "at": "2027-01-01T23:31:08+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live": {
+  "at": "2027-01-02T01:14:49+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

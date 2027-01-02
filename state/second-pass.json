@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T04:54:29+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T04:56:04+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T05:28:59+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,17 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T01:12:41+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T01:14:25+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-   "headline": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
-   "claim": "H",
-   "text": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T21:04:34+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
    "headline": "MSF halts work at two South Sudan clinics after armed threats",
@@ -3779,6 +3771,15 @@
    "text": "JetBlue A320 slides partly off Fort Lauderdale runway after nose gear failure",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T00:37:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "headline": "JetBlue A320 slides partly off Fort Lauderdale runway",
+   "claim": "C",
+   "text": "JetBlue jet slides partly off runway, gear fails",
+   "why": "copy adds gear failure, which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T01:12:41+00:00"
   }
  ]
 }

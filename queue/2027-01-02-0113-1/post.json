@@ -1,0 +1,121 @@
+{
+ "id": "2027-01-02-0113-1",
+ "batch": "2027-01-02-0113",
+ "n": 1,
+ "created": "2027-01-02T01:13:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+   "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "4300streetcar",
+    "licence": "CC BY 4.0",
+    "file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A320_N534JB_on_final_approach_to_Boston_April_2025.jpg",
+    "title": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JetBlue A320 slides partly off Fort Lauderdale runway\n\nJetBlue · Business\n\nThe jet touched down on Friday with a failed nose gear, and authorities said it then slid partly off the runway. The Federal Aviation Administration gave the account of passengers getting out by slide.\n\nReported by The Guardian; CNBC.\nFull article and sources: boardread.news/s/2027-01-02-0113-1\n\nSend this on if you fly JetBlue or through Fort Lauderdale.\n\n#jetblue #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure"
+ ],
+ "links": [
+  "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+  "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure"
+ ],
+ "headlines": [
+  "JetBlue A320 slides partly off Fort Lauderdale runway"
+ ],
+ "share_for": "if you fly JetBlue or through Fort Lauderdale",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+ "score": 8.023,
+ "figure": "",
+ "company": "JetBlue",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "JetBlue Airbus A320",
+ "orgs": [
+  "JetBlue",
+  "Federal Aviation Administration",
+  "Fort Lauderdale-Hollywood International Airport"
+ ],
+ "venue": "Fort Lauderdale-Hollywood International Airport",
+ "logo_names": [
+  "JetBlue"
+ ],
+ "dek": "Passengers left the Airbus through emergency slides at Fort Lauderdale-Hollywood International Airport, the FAA said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The jet touched down on Friday with a failed nose gear, and authorities said it then slid partly off the runway. The Federal Aviation Administration gave the account of passengers getting out by slide.",
+ "supported": "0f89ad57aba2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2027-01-02T00:01:54+00:00"
+  ],
+  [
+   "The Guardian",
+   "2027-01-02T00:17:54+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+  "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html"
+ ],
+ "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+ "logo_meta": [
+  {
+   "name": "JetBlue",
+   "file": "JetBlue Airways Logo.svg",
+   "licence": "Public domain",
+   "creator": "JetBlue Airways",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Logo.svg",
+   "retrieved": "2027-01-02"
+  }
+ ],
+ "photo_meta": {
+  "creator": "4300streetcar",
+  "licence": "CC BY 4.0",
+  "file": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A320_N534JB_on_final_approach_to_Boston_April_2025.jpg",
+  "title": "JetBlue Airbus A320 N534JB on final approach to Boston April 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-02T01:13:37+00:00",
+ "story": ""
+}
