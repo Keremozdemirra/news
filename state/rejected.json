@@ -29,11 +29,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.espn.com/college-football/story/_/id/50922318/transfer-portal-preview-60-million-rosters": {
-  "at": "2027-01-01T04:24:39+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect": {
   "at": "2027-01-01T05:30:01+00:00",
   "n": 1,
@@ -200,14 +195,14 @@
   "why": "repeats recent headline R57"
  },
  "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss": {
-  "at": "2027-01-01T22:43:41+00:00",
+  "at": "2027-01-02T04:48:02+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk": {
-  "at": "2027-01-01T22:43:41+00:00",
+  "at": "2027-01-02T04:48:02+00:00",
   "n": 2,
-  "why": "not relevant to the audience"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html": {
   "at": "2027-01-01T23:17:54+00:00",
@@ -258,5 +253,10 @@
   "at": "2027-01-02T04:13:22+00:00",
   "n": 2,
   "why": "repeats recent headline R7"
+ },
+ "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss": {
+  "at": "2027-01-02T04:47:44+00:00",
+  "n": 2,
+  "why": "repeats recent headline R8"
  }
 }
