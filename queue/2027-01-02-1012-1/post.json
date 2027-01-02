@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-02-1012-1",
+ "batch": "2027-01-02-1012",
+ "n": 1,
+ "created": "2027-01-02T10:12:19+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NFL Week 17 inactives list Christian McCaffrey as out\n\nNFL, Christian McCaffrey · Sport\n\nRunning back McCaffrey will sit in Week 17, and receiver CeeDee Lamb is listed as doubtful, according to the latest reports before kickoff. The report is updated with the latest reports and official announcements before kickoff.\n\nEarlier on BoardRead: BoardRead's 6th report on NFL in seven days. On 25 Dec: NFL Week 16 injury report: Jeremiyah Love set to return.\n\nReported by ESPN.\nFull article and sources: boardread.news/s/2027-01-02-1012-1\n\nSend this on if you follow the NFL or fantasy lineups.\n\n#nfl #mccaffrey #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active"
+ ],
+ "links": [
+  "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active"
+ ],
+ "headlines": [
+  "NFL Week 17 inactives list Christian McCaffrey as out"
+ ],
+ "share_for": "if you follow the NFL or fantasy lineups",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.328,
+ "figure": "",
+ "company": "NFL",
+ "ticker": null,
+ "person": "Christian McCaffrey",
+ "person_role": "American NFL running back",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Running back McCaffrey will sit in Week 17, and receiver CeeDee Lamb is listed as doubtful, according to the latest reports before kickoff.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The report is updated with the latest reports and official announcements before kickoff.",
+ "supported": "553d06dc2ed0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2027-01-02T00:03:53+00:00"
+  ]
+ ],
+ "weight": 3,
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-25-2238-1/",
+  "ref": "2026-12-25-2238-1",
+  "text": "BoardRead's 6th report on NFL in seven days. On 25 Dec: NFL Week 16 injury report: Jeremiyah Love set to return."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T10:12:19+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

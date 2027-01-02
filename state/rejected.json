@@ -19,16 +19,6 @@
   "n": 2,
   "why": "does not fit its slot"
  },
- "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss": {
-  "at": "2027-01-01T10:07:51+00:00",
-  "n": 2,
-  "why": "repeats recent headline R6"
- },
- "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss": {
-  "at": "2027-01-01T10:08:25+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/news-2/article/kwara-customs-generates-n12-32bn-revenue-seizes-contraband-worth-n2-52bn/": {
   "at": "2027-01-01T10:38:09+00:00",
   "n": 1,
@@ -55,7 +45,7 @@
   "why": "headline: numbers not in source ['404'], x_post: numbers not in source ['404'], does not fit its slot, not relevant to t"
  },
  "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city": {
-  "at": "2027-01-02T03:41:09+00:00",
+  "at": "2027-01-02T10:12:01+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -65,7 +55,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell": {
-  "at": "2027-01-02T03:41:09+00:00",
+  "at": "2027-01-02T10:12:01+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -238,5 +228,10 @@
   "at": "2027-01-02T08:18:57+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes": {
+  "at": "2027-01-02T10:09:04+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
  }
 }
