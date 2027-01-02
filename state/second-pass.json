@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T04:18:49+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T04:54:29+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,27 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T00:37:49+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "headline": "Argentina raises golden passport price to $500,000 from $350,000",
-   "claim": "H",
-   "text": "Milei's government raised the citizenship-by-investment price and added residency rules, which Bloomberg reads as a step toward launching the program.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T20:23:28+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-   "headline": "Pochettino says Balogun ban row had major impact on USA's exit",
-   "claim": "H",
-   "text": "Former USA coach Pochettino says the fight over Balogun's overturned World Cup ban weighed heavily on the team's elimination.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T20:24:49+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
    "headline": "Elizabeth Holmes's lawyers say prosecutors withheld key evidence",
@@ -3780,6 +3762,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T00:02:45+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "headline": "Iran fires missiles at Tel Aviv, Jerusalem and other Israeli cities",
+   "claim": "H",
+   "text": "Iran launched missiles at Israeli cities, with loud blasts in Tel Aviv and Jerusalem after US and Israeli strikes on Iran resumed.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T00:37:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "headline": "JetBlue A320 slides partly off Fort Lauderdale runway after nose gear failure",
+   "claim": "H",
+   "text": "JetBlue A320 slides partly off Fort Lauderdale runway after nose gear failure",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T00:37:49+00:00"
   }
  ]
 }
