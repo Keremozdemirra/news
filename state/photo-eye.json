@@ -1,47 +1,5 @@
 {
  "cache": {
-  "d4e2a1a672f3d4042359": {
-   "ok": false,
-   "why": "Empty tables in a Shenzhen mall restaurant; COFCO branding is minor and unrelated to Australian wheat trading.",
-   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 中粮前海創新中心 COFCO Qianhai Innovation Center at Base Commercial Street mall shop 五谷倉 Wugu Store Restaurant November 2026 R12S 03.jpg",
-   "at": "2026-12-17T06:30:58+00:00"
-  },
-  "ded1a6194dc7ee2c261d": {
-   "ok": false,
-   "why": "Cherry blossom trees and pedestrians dominate; the Capitol dome is a tiny distant detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-17T06:31:07+00:00"
-  },
-  "bd7ad31e19a180709f7e": {
-   "ok": true,
-   "why": "The US Capitol dome against blue sky, the institution's own building, matching the House story.",
-   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
-   "at": "2026-12-17T06:31:11+00:00"
-  },
-  "287c16f413bdaff97916": {
-   "ok": true,
-   "why": "Repsol's Campus headquarters building in Madrid, per file title; Repsol is a named company in the story.",
-   "file": "Madrid - Campus Repsol 10.jpg",
-   "at": "2026-12-17T07:02:09+00:00"
-  },
-  "012570c32ece05d0ebe6": {
-   "ok": true,
-   "why": "The European Central Bank's own tower in Frankfurt, seen from below behind a fence.",
-   "file": "European Central Bank building, Frankfurt.jpg",
-   "at": "2026-12-17T07:02:14+00:00"
-  },
-  "e67f8d9a4b4d80968d92": {
-   "ok": false,
-   "why": "Cherry blossoms and strollers dominate; Capitol dome is a tiny distant detail.",
-   "file": "Capitol and Blossoms (3378311493).jpg",
-   "at": "2026-12-17T07:59:25+00:00"
-  },
-  "d987b32663ad4d463fcf": {
-   "ok": true,
-   "why": "Dome of the United States Capitol, the institution the story is about, against blue sky.",
-   "file": "Capitol Dome on Blue Sky day in April (8614606690).jpg",
-   "at": "2026-12-17T07:59:29+00:00"
-  },
   "f0dba55f9833b276d640": {
    "ok": false,
    "why": "Generic cell tower in Janesville, Wisconsin, US; not Irancell, MTN, or Iran/South Africa.",
@@ -8999,6 +8957,48 @@
    "why": "Tanker amid offshore wind turbines in the North Sea, not the Strait of Hormuz.",
    "file": "Oil Tanker in North Sea 3928.jpg",
    "at": "2027-01-02T05:22:47+00:00"
+  },
+  "69cf6c89e0769b65df83": {
+   "ok": false,
+   "why": "Tanker small in frame with North Sea wind turbines; not Hormuz, generic and location mismatched.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2027-01-02T06:33:39+00:00"
+  },
+  "54985347273aea4b6859": {
+   "ok": false,
+   "why": "Painted tram on a Kyiv street in 2012; generic city scene, unrelated to ceasefire story.",
+   "file": "Kyiv, Ukraine 2012 - Trolleybus.jpg",
+   "at": "2027-01-02T06:33:51+00:00"
+  },
+  "e8c7b1d4648448331bfd": {
+   "ok": false,
+   "why": "Generic quiet street in Kyiv with monastery and few pedestrians; doesn't show ceasefire or conflict, 2017 stand-in.",
+   "file": "Kyiv 5 Nov 2017 - Street.jpg",
+   "at": "2027-01-02T06:34:00+00:00"
+  },
+  "ec71c4e016f200b97e53": {
+   "ok": false,
+   "why": "A McFoxy fast-food restaurant storefront in Kyiv; generic shop front, unrelated to ceasefire violation claims.",
+   "file": "McFoxy! Kyiv April 2014.jpg",
+   "at": "2027-01-02T06:34:05+00:00"
+  },
+  "8b10a4e16ac8a2e5fccd": {
+   "ok": false,
+   "why": "Passport pages with visa and immigration stamps from France, UK, US, Ethiopia; not Israel or Global Affairs.",
+   "file": "Canadian passport (Ethiopia, France, UK, US stamps).jpg",
+   "at": "2027-01-02T06:34:12+00:00"
+  },
+  "d1b1bfbccd5d4fd38159": {
+   "ok": false,
+   "why": "Passport pages with Colombia, UK and Belgium stamps; generic stand-in, not Israel or Global Affairs.",
+   "file": "Canadian passport pages (Colombia, UK stamps).jpg",
+   "at": "2027-01-02T06:34:16+00:00"
+  },
+  "dc808c7afe19ee1afc57": {
+   "ok": false,
+   "why": "Passport pages with US and UK stamps; not Israel, Global Affairs, or the Middle East travel warning.",
+   "file": "Canadian passport (US UK stamps).jpg",
+   "at": "2027-01-02T06:34:19+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 14,
-   "refused": 8,
+   "calls": 21,
+   "refused": 15,
    "error": 0
   }
  }

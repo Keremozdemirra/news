@@ -1,0 +1,123 @@
+{
+ "id": "2027-01-02-0634-1",
+ "batch": "2027-01-02-0634",
+ "n": 1,
+ "created": "2027-01-02T06:34:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iran's attacks on ships change how oil is shipped\n\nWest Texas Intermediate crude futures rose nearly 8 percent in weekend trading on brokerage IG's platform, Reuters reported on Saturday. Bitcoin fell more than 4 percent on Friday after the strikes.\n\nReported by The New York Times; South China Morning Post.\nFull article and sources: boardread.news/s/2027-01-02-0634-1\n\nSend this on if you trade oil or hold bitcoin.\n\n#oil #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+  "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+ ],
+ "headlines": [
+  "Iran's attacks on ships change how oil is shipped"
+ ],
+ "share_for": "if you trade oil or hold bitcoin",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.456,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [
+  "IG"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hormuz exports halted at the war's start and have resumed, yet oil futures jumped nearly 8 percent in weekend trading after new strikes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "West Texas Intermediate crude futures rose nearly 8 percent in weekend trading on brokerage IG's platform, Reuters reported on Saturday. Bitcoin fell more than 4 percent on Friday after the strikes. Observers said the broader impact on China's economy would likely remain limited.",
+ "supported": "416b3006c877",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2027-01-02T06:17:02+00:00"
+  ],
+  [
+   "The New York Times",
+   "2027-01-02T06:26:34+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 89,
+    "s": "8 percent",
+    "quote": "… Texas Intermediate crude futures surged nearly 8 per cent in weekend trading …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 50,
+    "s": "8 percent",
+    "quote": "… Texas Intermediate crude futures surged nearly 8 per cent in weekend trading …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 160,
+    "s": "4 percent",
+    "quote": "Meanwhile, bitcoin fell more than 4 per cent on Friday on the …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+  "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T06:34:28+00:00",
+ "story": ""
+}

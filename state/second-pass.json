@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T09:39:30+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T09:43:05+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,62 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T06:33:33+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-   "headline": "Meta AI chief calls humans stupid in leaked comments",
-   "claim": "H",
-   "text": "Meta AI chief calls humans stupid in leaked comments",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T22:58:53+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-   "headline": "Marmoush scores as Tottenham draw 1-1 with Brighton",
-   "claim": "H",
-   "text": "Marmoush answered criticism from his manager Roberto De Zerbi with a goal, then missed a sitter later in the 1-1 draw with Brighton.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T23:01:19+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "headline": "Meta AI chief Alexandr Wang says humans are so stupid in leaked recording",
-   "claim": "H",
-   "text": "Wang, 29, told startup founders at a private event that AI will outrun humans, and he described a future society where people don't work.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T23:19:20+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131",
-   "headline": "SpiceJet extends flight suspension a third time, sources say",
-   "claim": "H",
-   "text": "The Indian airline is short on cash, with staff owed wages and banks unwilling to lend, while lessors want their aircraft back.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T23:19:20+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612290496.html",
-   "headline": "Rwanda targets more than $1 billion in annual tourism revenue by 2029",
-   "claim": "C",
-   "text": "Rwanda targets over $1 billion tourism revenue by 2029",
-   "why": "drops 'annual' from the revenue figure",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T23:47:41+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612290496.html",
-   "headline": "Rwanda targets more than $1 billion in annual tourism revenue by 2029",
-   "claim": "S1",
-   "text": "Rwanda's plan is to bring in more than $1 billion a year from tourism by 2029, according to New Times.",
-   "why": "source says ambition, copy says plan",
-   "verdict": "line dropped",
-   "at": "2026-12-29T23:47:41+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
    "headline": "Rubio speaks with Raul Castro's grandson",
@@ -3777,6 +3724,59 @@
    "text": "Iran's ship attacks disrupt oil markets for months",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T05:57:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Russia and Ukraine trade ceasefire violation claims",
+   "claim": "S4",
+   "text": "Ukrainian civilians, worn down by near-constant air attacks, had a rare break in a war close to five years old.",
+   "why": "source says 'for many' civilians; copy generalizes to all civilians",
+   "verdict": "line dropped",
+   "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Russia and Ukraine trade ceasefire violation claims",
+   "claim": "S5",
+   "text": "Russian ballistic missiles hit Kyiv an hour after the earlier 48-hour Christmas ceasefire lapsed, so many fear attacks will resume fast.",
+   "why": "source has no causal 'so'; strike and fears are separate statements",
+   "verdict": "line dropped",
+   "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+   "headline": "UAE partially closes airspace to commercial aircraft for first time in months",
+   "claim": "C",
+   "text": "UAE partially closes airspace for first time in months",
+   "why": "drops 'to commercial aircraft' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "headline": "Iran's attacks on ships change how oil is shipped",
+   "claim": "H",
+   "text": "Hormuz exports halted at the war's start and have resumed, yet oil futures jumped nearly 8 percent in weekend trading after new strikes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+   "headline": "UAE partially closes airspace to commercial aircraft for first time in months",
+   "claim": "H",
+   "text": "UAE partially closes airspace to commercial aircraft for first time in months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/canada/article-ottawa-raises-middle-east-travel-risk-levels-amid-renewed-military/",
+   "headline": "Canada advises citizens to avoid all travel to Israel",
+   "claim": "H",
+   "text": "Global Affairs warns against non-essential trips to the UAE, Qatar, Oman and Jordan as military strikes resume.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T06:33:33+00:00"
   }
  ]
 }
