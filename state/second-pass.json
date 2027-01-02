@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T06:06:41+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T06:38:23+00:00",
-   "checked": 3,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T06:38:39+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T03:40:22+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T03:40:48+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
-   "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
-   "claim": "S2",
-   "text": "That decision referred to the evils of letting government control how public information is released.",
-   "why": "source says monopoly over dissemination; copy says control over release",
-   "verdict": "line dropped",
-   "at": "2026-12-29T22:26:42+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
    "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
@@ -3781,6 +3772,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T02:29:41+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html",
+   "headline": "BYD sells 4.6 million vehicles, its weakest growth in six years",
+   "claim": "H",
+   "text": "BYD sells 4.6 million vehicles, its weakest growth in six years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T03:40:22+00:00"
   }
  ]
 }

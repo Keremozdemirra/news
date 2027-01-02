@@ -1,9 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss": {
-  "at": "2027-01-01T03:10:23+00:00",
-  "n": 2,
-  "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
- },
  "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video": {
   "at": "2027-01-01T03:43:48+00:00",
   "n": 2,
@@ -24,11 +19,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official": {
-  "at": "2027-01-01T02:34:00+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17": {
   "at": "2027-01-01T15:34:04+00:00",
   "n": 1,
@@ -39,25 +29,10 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://businessday.ng/life-arts/article/creative-sector-bets-on-digital-platforms-sponsorships-to-boost-2027-earnings/": {
-  "at": "2027-01-01T02:40:04+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings": {
-  "at": "2027-01-01T02:41:11+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players": {
   "at": "2027-01-02T01:14:49+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/": {
-  "at": "2027-01-01T03:10:23+00:00",
-  "n": 2,
-  "why": "repeats recent headline R43"
  },
  "https://www.scmp.com/news/hong-kong/society/article/3378887/2007-hong-kong-bans-indoor-smoking-restaurants-and-workplaces-scmp-archive": {
   "at": "2027-01-01T03:43:48+00:00",
@@ -145,7 +120,7 @@
   "why": "headline: numbers not in source ['404'], x_post: numbers not in source ['404'], does not fit its slot, not relevant to t"
  },
  "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city": {
-  "at": "2027-01-01T19:47:57+00:00",
+  "at": "2027-01-02T03:41:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -155,7 +130,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell": {
-  "at": "2027-01-01T19:47:57+00:00",
+  "at": "2027-01-02T03:41:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -210,9 +185,9 @@
   "why": "repeats recent headline R31"
  },
  "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data": {
-  "at": "2027-01-01T20:22:04+00:00",
+  "at": "2027-01-02T03:40:22+00:00",
   "n": 1,
-  "why": "repeats recent headline R18"
+  "why": "repeats recent headline R27"
  },
  "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america": {
   "at": "2027-01-01T20:57:42+00:00",
@@ -283,5 +258,15 @@
   "at": "2027-01-02T02:31:07+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html": {
+  "at": "2027-01-02T03:40:22+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active": {
+  "at": "2027-01-02T03:41:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
