@@ -21,5 +21,10 @@
   "cost_usd": 0.012,
   "attempts": 1,
   "dry": false
+ },
+ "fb_story": {
+  "id": "1538839871394984",
+  "url": "https://www.facebook.com/1538839871394984",
+  "at": "2027-01-02T10:15:25+00:00"
  }
 }
