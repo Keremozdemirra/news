@@ -1,47 +1,5 @@
 {
  "cache": {
-  "3e1a163bf3c1c9ce7ddc": {
-   "ok": true,
-   "why": "Man in suit speaking at a microphone, file titled Mark Carney, the story's named subject",
-   "file": "Mark Carney.jpg",
-   "at": "2026-12-17T06:08:39+00:00"
-  },
-  "7daff16e19736edba879": {
-   "ok": true,
-   "why": "Centre Block of Canada's Parliament in Ottawa, the institution named in the story",
-   "file": "Centre Block - Canadian Parliament (14579970598).jpg",
-   "at": "2026-12-17T06:08:49+00:00"
-  },
-  "d99c22ebce449fcdeec0": {
-   "ok": true,
-   "why": "Single man in navy blazer outdoors; file title identifies him as PM Mark Carney, the story's subject.",
-   "file": "PM Mark Carney Canada Day Message (cropped).jpg",
-   "at": "2026-12-17T06:08:56+00:00"
-  },
-  "117599dc95beb320569f": {
-   "ok": true,
-   "why": "Centre Block and Peace Tower, Parliament of Canada, the institution named in the story.",
-   "file": "Centre Block (15298604113).jpg",
-   "at": "2026-12-17T06:09:06+00:00"
-  },
-  "d50e953f0130fcdda3e7": {
-   "ok": true,
-   "why": "Close-up portrait of an older man in suit and tie; file title names Prime Minister Mark Carney, the story's subject.",
-   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped).jpg",
-   "at": "2026-12-17T06:09:13+00:00"
-  },
-  "9cc274132342ed67201f": {
-   "ok": true,
-   "why": "Close-up portrait of a man in suit and tie; file title names PM Mark Carney, the story's subject.",
-   "file": "Prime Minister Mark Carney - 2025 (54591686189) (cropped2).jpg",
-   "at": "2026-12-17T06:09:20+00:00"
-  },
-  "06a534a1dd8d305215be": {
-   "ok": true,
-   "why": "Peace Tower of Canada's Parliament Centre Block in Ottawa, the national institution's own building.",
-   "file": "Centre Block and Centennial Flame (14766251442) (cropped to Peace Tower).jpg",
-   "at": "2026-12-17T06:09:30+00:00"
-  },
   "8700199602cbf205e8b4": {
    "ok": false,
    "why": "Cherry blossoms and pedestrians dominate; Capitol dome is a tiny distant detail.",
@@ -8999,6 +8957,48 @@
    "why": "MetLife Stadium exterior, the Giants' home ground, with MetLife sign and Super Bowl XLVIII numerals.",
    "file": "MetLife Stadium exterior Super Bowl XLVIII.jpg",
    "at": "2027-01-02T01:14:47+00:00"
+  },
+  "08734eea3eca78dffe2b": {
+   "ok": false,
+   "why": "Courtyard of Imam Reza Shrine with many worshippers; generic crowd, not the leader or attack.",
+   "file": "History History 29012011052 Mashhad, Iran (14130382636).jpg",
+   "at": "2027-01-02T01:48:31+00:00"
+  },
+  "0189d5fb7cc1adc1f105": {
+   "ok": false,
+   "why": "Crowded pilgrims in Imam Reza Shrine, Mashhad; generic crowd, not the named leader or attack.",
+   "file": "Dar ul-Hifaz - Holy Shrine of Ali al-Riha - Mashhad-Iran.jpg",
+   "at": "2027-01-02T01:48:36+00:00"
+  },
+  "c5a6319400cd62eaede9": {
+   "ok": false,
+   "why": "A hand holding a tray with coffee and a shot drink; generic café scene, unrelated to the story.",
+   "file": "Coffee shop in Iran, Mashhad City 10.jpg",
+   "at": "2027-01-02T01:48:55+00:00"
+  },
+  "0ff59910fcc40a955e14": {
+   "ok": false,
+   "why": "A hand holding a tray with coffee and a drink at a café; generic, unrelated to the story.",
+   "file": "Coffee shop in Iran, Mashhad City 09.jpg",
+   "at": "2027-01-02T01:49:03+00:00"
+  },
+  "5759a038d18b855d2f24": {
+   "ok": false,
+   "why": "Crowd of pro-Trump protesters at the Capitol in January 2021; not the Armed Services Committee or its chair.",
+   "file": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+   "at": "2027-01-02T01:49:26+00:00"
+  },
+  "6fdebf48d41b788430c0": {
+   "ok": false,
+   "why": "Distant Capitol dome over a car park, lawn and sidewalk; tiny subject, generic scene, not the committee.",
+   "file": "United States Capitol 9.jpg",
+   "at": "2027-01-02T01:49:36+00:00"
+  },
+  "3819295c799f0a02ecbb": {
+   "ok": false,
+   "why": "Distant Capitol dome behind fences and a road; small, generic street scene, not the committee.",
+   "file": "United States Capitol 10.jpg",
+   "at": "2027-01-02T01:49:50+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 2,
-   "refused": 0,
+   "calls": 9,
+   "refused": 7,
    "error": 0
   }
  }
