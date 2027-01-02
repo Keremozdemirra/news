@@ -2,5 +2,9 @@
  "2027-01-02-1117-1": {
   "at": "2027-01-02T12:12:59+00:00",
   "why": "other: The subtitle \"The US and Israel have resumed strikes\" is drawn over the map panel and collides with the \"Iran\" label, which reads \"Irah\". The word \"strikes\" is grey on a light field and hard to"
+ },
+ "2027-01-02-1259-1": {
+  "at": "2027-01-02T13:07:28+00:00",
+  "why": "old_design: The headline sits in a solid white plate with dark type on black, not the approved white type on near-black. Frames 3, 4 and 5 repeat this.; other: Frames 2-5 have no 'boardread.' at top l"
  }
 }

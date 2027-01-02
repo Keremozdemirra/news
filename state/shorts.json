@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2027-01-02-1117-1: already on the channel: Iran Says “We Are Ready for War” as Trump Reportedly Weighs New Strikes",
+ "build_error": "2027-01-02-1259-1: old_design: The headline sits in a solid white plate with dark type on black, not the approved white type on near-black. Frames 3, 4 and 5 repeat this.; other: Frames 2-5 have no 'boardread.' at top left and no 'boardread.news' at bottom right. Frame 6 puts 'boardread.news' large at mid-left instead",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1410,7 +1410,8 @@
    "2027-01-01-2318-1": "already on the channel: U.S. and Israel Launch New Strikes on Iran",
    "2027-01-02-0634-1": "no picture of the story's subject under CC0, CC BY or public domain",
    "2027-01-02-0003-1": "no picture of the story's subject under CC0, CC BY or public domain",
-   "2027-01-02-1117-1": "already on the channel: Iran Says “We Are Ready for War” as Trump Reportedly Weighs New Strikes"
+   "2027-01-02-1117-1": "already on the channel: Iran Says “We Are Ready for War” as Trump Reportedly Weighs New Strikes",
+   "2027-01-02-1259-1": "qa gate: old_design: The headline sits in a solid white plate with dark type on black, not the approved white type on near-black. Frames 3, 4 and 5 repeat this.; other: Frames 2-5 have no 'boardread.'"
   }
  }
 }
