@@ -29,8 +29,8 @@
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 19 hours (last at 31 Dec 16:51 UTC).",
   "big-story-web-only": "A big story is on the website and on no channel: 2027-01-01-2318-1 (9.4) 'US and Israel launch strikes on multiple targets in Iran': no visual: the cover shows no picture.",
-  "silent-ig-stories": "No story went out on Instagram for 11 hours (last 01 Jan 19:51 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 11 hours (last 01 Jan 19:52 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 12 hours (last 01 Jan 19:51 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 12 hours (last 01 Jan 19:52 UTC).",
   "live-verify-unreadable": "22 platform copies could not be read back in 4 tries (e.g. 2026-12-29-quiz-sofar|og|2026-12-29-quiz-sofar); nothing was verified or deleted for them.",
   "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 10% (3 of 29 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 29}"
  }
