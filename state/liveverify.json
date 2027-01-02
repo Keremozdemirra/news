@@ -1,93 +1,5 @@
 {
  "checked": {
-  "2026-12-29-quiz-sofar|instagram|18183110173448851": {
-   "post": "2026-12-29-quiz-sofar",
-   "platform": "instagram",
-   "at": "2026-12-29T12:35:44+00:00",
-   "sent": "2026-12-29T12:13:31+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "instagram slide 1",
-     "size": "1080x1920",
-     "bytes": 240900,
-     "phash_distance": 0,
-     "signals": {
-      "white": 0.019,
-      "bottom": 10.6,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": true
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-29-quiz-sofar|og|2026-12-29-quiz-sofar": {
-   "post": "2026-12-29-quiz-sofar",
-   "platform": "og",
-   "at": "2026-12-29T14:06:00+00:00",
-   "sent": "2026-12-29T12:13:31+00:00",
-   "findings": [],
-   "assets": [],
-   "status": "unverified",
-   "tries": 4,
-   "detail": "the article page is not on the site yet"
-  },
-  "2026-12-29-1135-1|facebook|1508957942295455_122117718249564316": {
-   "post": "2026-12-29-1135-1",
-   "platform": "facebook",
-   "at": "2026-12-29T12:35:44+00:00",
-   "sent": "2026-12-29T12:14:25+00:00",
-   "findings": [
-    {
-     "code": "aspect",
-     "detail": "630x630 is not 1.91:1",
-     "severity": "note",
-     "asset": "facebook image 1"
-    }
-   ],
-   "assets": [
-    {
-     "label": "facebook image 1",
-     "size": "630x630",
-     "bytes": 27720,
-     "signals": {
-      "white": 0.075,
-      "bottom": 27.3,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
-  "2026-12-29-1135-1|og|2026-12-29-1135-1": {
-   "post": "2026-12-29-1135-1",
-   "platform": "og",
-   "at": "2026-12-29T12:35:44+00:00",
-   "sent": "2026-12-29T12:14:25+00:00",
-   "findings": [],
-   "assets": [
-    {
-     "label": "og:image",
-     "size": "1200x630",
-     "bytes": 70346,
-     "signals": {
-      "white": 0.043,
-      "bottom": 23.4,
-      "plate": 0.0,
-      "chip": false
-     },
-     "had_reference": false
-    }
-   ],
-   "status": "ok",
-   "detail": ""
-  },
   "2026-12-29-1251-2|telegram|357": {
    "post": "2026-12-29-1251-2",
    "platform": "telegram",
@@ -1996,6 +1908,36 @@
    ],
    "status": "ok",
    "detail": ""
+  },
+  "2027-01-02-0413-1|facebook|1508957942295455_122118990009564316": {
+   "post": "2027-01-02-0413-1",
+   "platform": "facebook",
+   "at": "2027-01-02T12:35:51+00:00",
+   "sent": "2027-01-02T12:03:50+00:00",
+   "findings": [
+    {
+     "code": "aspect",
+     "detail": "630x630 is not 1.91:1",
+     "severity": "note",
+     "asset": "facebook image 1"
+    }
+   ],
+   "assets": [
+    {
+     "label": "facebook image 1",
+     "size": "630x630",
+     "bytes": 31895,
+     "signals": {
+      "white": 0.065,
+      "bottom": 34.1,
+      "plate": 0.0,
+      "chip": false
+     },
+     "had_reference": false
+    }
+   ],
+   "status": "ok",
+   "detail": ""
   }
  },
  "open": {},
@@ -2026,15 +1968,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2027-01-02T03:05:42+00:00",
-   "looked": 0,
-   "ok": 0,
-   "flaw": 0,
-   "unreadable": 0,
-   "acted": 0,
-   "mode": "act"
-  },
   {
    "at": "2027-01-02T03:36:03+00:00",
    "looked": 0,
@@ -2205,8 +2138,17 @@
    "unreadable": 0,
    "acted": 0,
    "mode": "act"
+  },
+  {
+   "at": "2027-01-02T12:35:51+00:00",
+   "looked": 1,
+   "ok": 1,
+   "flaw": 0,
+   "unreadable": 0,
+   "acted": 0,
+   "mode": "act"
   }
  ],
  "started": "2026-12-09T18:39:47+00:00",
- "last_run": "2027-01-02T12:05:42+00:00"
+ "last_run": "2027-01-02T12:35:51+00:00"
 }
