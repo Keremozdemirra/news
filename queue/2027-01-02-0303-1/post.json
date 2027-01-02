@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-02-0303-1",
+ "batch": "2027-01-02-0303",
+ "n": 1,
+ "created": "2027-01-02T03:03:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Taiwan Vice President Hsiao Bi-khim makes rare visit to Austria\n\nHsiao Bi-khim · Politics\n\nForeign Minister Lin Chia-lung went along on the visit to Austria. Hsiao was back in Taipei by Saturday morning.\n\nReported by The Japan Times; The Straits Times.\nFull article and sources: boardread.news/s/2027-01-02-0303-1\n\nSend this on if you follow Taiwan's diplomacy with Europe.\n\n#hsiaobikhim #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+  "https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official"
+ ],
+ "headlines": [
+  "Taiwan Vice President Hsiao Bi-khim makes rare visit to Austria"
+ ],
+ "share_for": "if you follow Taiwan's diplomacy with Europe",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Hsiao Bi-khim from VOA (1) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Hsiao Bi-khim from VOA (1) (cropped).jpg",
+ "score": 8.09,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Hsiao Bi-khim",
+ "person_role": "Taiwanese politician, Vice President of Taiwan",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hsiao traveled to Austria this week, according to a Taiwan official.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Foreign Minister Lin Chia-lung went along on the visit to Austria. Hsiao was back in Taipei by Saturday morning. Few leaders of such rank from Taiwan make the trip to Europe.",
+ "supported": "dfeaa692e564",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2027-01-02T01:32:37+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2027-01-02T02:33:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+  "https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official"
+ ],
+ "credit": "Photo: Voice of America, Public domain, via Wikimedia Commons",
+ "credit_file": "Hsiao Bi-khim from VOA (1) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Voice of America",
+  "licence": "Public domain",
+  "file": "Hsiao Bi-khim from VOA (1) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hsiao_Bi-khim_from_VOA_%281%29_%28cropped%29.jpg",
+  "title": "Hsiao Bi-khim from VOA (1) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-02T03:03:33+00:00",
+ "story": ""
+}
