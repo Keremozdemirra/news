@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T10:48:00+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T10:49:10+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T07:42:38+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-   "headline": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
-   "claim": "H",
-   "text": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T02:43:13+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
    "headline": "Chinese chip firms CVA and XTX debut strongly in Hong Kong",
@@ -3777,6 +3769,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T07:08:23+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Russia and Ukraine trade violation claims",
+   "claim": "S1",
+   "text": "Civilians across Ukraine got a rare break from near-constant air attacks during the pause, in a war now close to five years old.",
+   "why": "source says 'many' civilians; copy says all civilians",
+   "verdict": "line dropped",
+   "at": "2027-01-02T07:42:38+00:00"
   }
  ]
 }
