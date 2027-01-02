@@ -6,6 +6,7 @@
   "silent-instagram": "2027-01-01T13:31:54+00:00",
   "big-story-web-only": "2027-01-01T23:53:15+00:00",
   "silent-ig-stories": "2027-01-01T23:03:11+00:00",
+  "silent-fb-stories": "2027-01-02T11:52:04+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00"
  },
  "issue": 65,
@@ -24,8 +25,9 @@
   "videogate": "The video gate set aside 1 video(s) in 24 hours; latest short 2027-01-01-1119-1: one picture holds 5.2 s (beat 1, 0.0 to 5.2 s), more than 5 s; one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s; a bright shape stays in the top 250 px through the whole video (a wordmar",
   "wf-audit": "A pinned dependency has a known vulnerability ([audit run](https://github.com/Keremozdemirra/news/actions/runs/52615831130)): move the pin in requirements-*.txt or the workflow's npm line to a fixed version.",
   "silent-instagram": "Instagram has sent nothing for 23 hours (last at 31 Dec 16:51 UTC).",
-  "big-story-web-only": "A big story is on the website and on no channel: 2027-01-01-2318-1 (9.4) 'US and Israel launch strikes on multiple targets in Iran': no visual: the cover shows no picture.",
+  "big-story-web-only": "A big story is on the website and on no channel: 2027-01-01-2318-1 (9.4) 'US and Israel launch strikes on multiple targets in Iran': no visual: the cover shows no picture; 2027-01-02-1117-1 (9.1) 'Airlines cancel Middle East flights after new strikes on Iran': no visual: the cover shows no picture.",
   "silent-ig-stories": "No story went out on Instagram for 16 hours (last 01 Jan 19:51 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 2 hours (last 02 Jan 10:15 UTC).",
   "live-verify-unreadable": "22 platform copies could not be read back in 4 tries (e.g. 2026-12-29-quiz-sofar|og|2026-12-29-quiz-sofar); nothing was verified or deleted for them."
  }
 }
