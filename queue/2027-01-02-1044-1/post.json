@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-02-1044-1",
+ "batch": "2027-01-02-1044",
+ "n": 1,
+ "created": "2027-01-02T10:45:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "QatarEnergy suspends operations at its Persian Gulf ports\n\nQatarEnergy · Business\n\nThe suspension raises the risk of supply disruptions. The region is returning to crisis as the Iran war escalates again.\n\nReported by Bloomberg; The National.\nFull article and sources: boardread.news/s/2027-01-02-1044-1\n\nSend this on if you buy Gulf energy or ship through the region.\n\n#qatarenergy #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+  "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
+ ],
+ "headlines": [
+  "QatarEnergy suspends operations at its Persian Gulf ports"
+ ],
+ "share_for": "if you buy Gulf energy or ship through the region",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.917,
+ "figure": "",
+ "company": "QatarEnergy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "liquefied natural gas tanker",
+ "orgs": [
+  "QatarEnergy"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The suspension raises the risk of supply disruptions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A direct threat to its infrastructure led QatarEnergy to halt work at the ports, the company said. The region is returning to crisis as the Iran war escalates again.",
+ "supported": "3ca770ab7c8f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The National"
+ ],
+ "coverage": [
+  [
+   "The National",
+   "2027-01-02T08:29:18+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2027-01-02T09:06:58+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+  "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T10:45:05+00:00",
+ "story": ""
+}

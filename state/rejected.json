@@ -19,11 +19,6 @@
   "n": 2,
   "why": "does not fit its slot"
  },
- "https://businessday.ng/news-2/article/kwara-customs-generates-n12-32bn-revenue-seizes-contraband-worth-n2-52bn/": {
-  "at": "2027-01-01T10:38:09+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.lemonde.fr/en/france/article/2027/01/01/storm-eric-disrupts-travel-in-france-with-wind-rain-and-snow_6816890_7.html": {
   "at": "2027-01-01T12:34:13+00:00",
   "n": 2,
@@ -233,5 +228,10 @@
   "at": "2027-01-02T10:09:04+00:00",
   "n": 1,
   "why": "repeats recent headline R9"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_27_41": {
+  "at": "2027-01-02T10:44:43+00:00",
+  "n": 1,
+  "why": "same event as story 1"
  }
 }

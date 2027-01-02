@@ -1,29 +1,5 @@
 {
  "cache": {
-  "fe8c61a8944a95abee40": {
-   "ok": true,
-   "why": "Berlaymont building, European Commission seat in Brussels, with EU flags; matches the EU and Brussels setting.",
-   "file": "Berlaymont building in Brussels.jpg",
-   "at": "2026-12-17T09:44:25+00:00"
-  },
-  "001c175ad69ad6430252": {
-   "ok": true,
-   "why": "Front of the Storting parliament building in Oslo, the institution named in the story",
-   "file": "Stortinget, Oslo, Norway (cropped).jpg",
-   "at": "2026-12-17T10:20:19+00:00"
-  },
-  "b245a8c8d9673952aac0": {
-   "ok": true,
-   "why": "Official portrait of President Trump, per file title, whose administration's policy the story covers.",
-   "file": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-   "at": "2026-12-17T10:20:48+00:00"
-  },
-  "09a0a7b0aeb90aba3eaa": {
-   "ok": false,
-   "why": "Aerial of the EC's Sofia office in a Bulgarian cityscape; story is Brussels, with no visible cue.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-17T10:57:33+00:00"
-  },
   "46b8bae1fba6430eb8bf": {
    "ok": true,
    "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags outside.",
@@ -8999,6 +8975,30 @@
    "why": "MetLife Stadium exterior with sign, the Giants' home ground, named in the story",
    "file": "MetLife Stadium 2022.jpg",
    "at": "2027-01-02T10:13:06+00:00"
+  },
+  "450b9174c685e3685fb7": {
+   "ok": false,
+   "why": "Aerial view of Saint Sophia Cathedral and Kyiv rooftops; a generic scenic, not the strikes or victims.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2027-01-02T10:44:16+00:00"
+  },
+  "160fdd1a97690a5cdb69": {
+   "ok": false,
+   "why": "Kyiv City Express commuter train at a platform; a generic stand-in that doesn't relate to strikes or the ceasefire.",
+   "file": "Kyiv City Express EPL9T-009.jpg",
+   "at": "2027-01-02T10:44:24+00:00"
+  },
+  "4d4c895de36de36d2fe4": {
+   "ok": false,
+   "why": "Generic panoramic view of Kyiv skyline, river and monastery domes; not the strikes or their aftermath.",
+   "file": "The old and the new city in Kyiv.jpg",
+   "at": "2027-01-02T10:44:32+00:00"
+  },
+  "f513d4e6ed1ca1a598b5": {
+   "ok": false,
+   "why": "Generic Kyiv riverside skyline from 2016; a stand-in city view, not tied to the strikes.",
+   "file": "Kyiv city view 24 October 2016.jpg",
+   "at": "2027-01-02T10:44:37+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 33,
-   "refused": 18,
+   "calls": 37,
+   "refused": 22,
    "error": 0
   }
  }

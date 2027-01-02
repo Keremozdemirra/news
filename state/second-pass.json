@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T12:49:45+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T13:25:26+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,17 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T10:43:35+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "headline": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says",
-   "claim": "H",
-   "text": "Oracle borrows $15.7 billion from Broadcom for OpenAI chips, report says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T06:38:23+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
    "headline": "China says Taiwan betrays its own interests",
@@ -3783,6 +3775,15 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T10:09:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes killed 16 after New Year truce ends",
+   "claim": "C",
+   "text": "Kyiv says Russian strikes killed 16 after truce",
+   "why": "drops 'New Year', leaving truce ambiguous with the Christmas one.",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T10:43:35+00:00"
   }
  ]
 }

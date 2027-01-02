@@ -1,16 +1,4 @@
 {
- "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/": {
-  "at": "2027-01-01T09:39:26+00:00",
-  "n": 2
- },
- "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html": {
-  "at": "2027-01-01T09:39:26+00:00",
-  "n": 1
- },
- "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north": {
-  "at": "2027-01-01T09:40:20+00:00",
-  "n": 1
- },
  "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/": {
   "at": "2027-01-01T13:44:06+00:00",
   "n": 1
@@ -78,5 +66,9 @@
  "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/": {
   "at": "2027-01-02T09:33:50+00:00",
   "n": 1
+ },
+ "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html": {
+  "at": "2027-01-02T10:44:44+00:00",
+  "n": 2
  }
 }
