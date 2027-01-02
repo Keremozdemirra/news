@@ -1,35 +1,5 @@
 {
  "cache": {
-  "13970f00bbdc02c59d5e": {
-   "ok": true,
-   "why": "Portrait of a gray-haired man in glasses and leather jacket; file title names Jensen Huang, the story's subject.",
-   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
-   "at": "2026-12-17T10:59:21+00:00"
-  },
-  "2151919bfc8a1a783e81": {
-   "ok": true,
-   "why": "The U.S. Treasury Building in Washington, the institution's own building, clearly visible.",
-   "file": "Us-treasury-building.jpg",
-   "at": "2026-12-17T10:59:41+00:00"
-  },
-  "90702ca4b2c6dbf28e02": {
-   "ok": true,
-   "why": "Close-up of a man at microphones, identified by file title as Javier Milei, named in story",
-   "file": "Javier Milei in 2026 (cropped 1).jpg",
-   "at": "2026-12-17T11:18:28+00:00"
-  },
-  "c4152bde154be80a75e3": {
-   "ok": true,
-   "why": "TikTok's own headquarters building, with visible TikTok signage on the facade.",
-   "file": "TikTok Headquarters.jpg",
-   "at": "2026-12-17T11:40:02+00:00"
-  },
-  "b24c50c842debe08dd69": {
-   "ok": true,
-   "why": "Nvidia's own sign on a brick wall at its Toronto office",
-   "file": "NVIDIATorontoOffice.jpg",
-   "at": "2026-12-17T11:40:18+00:00"
-  },
   "1d8af88e1c839dd5f6ab": {
    "ok": false,
    "why": "Cherry blossoms and strolling people; the Capitol dome is a tiny distant detail.",
@@ -8999,6 +8969,36 @@
    "why": "ECB's euro sign sculpture with gold star in front of Frankfurt towers; institution's own landmark.",
    "file": "European Central Bank, Frankfurt, Germany (6620592883).jpg",
    "at": "2027-01-02T12:23:32+00:00"
+  },
+  "21f69f125e872fab065d": {
+   "ok": false,
+   "why": "Kyiv cathedral domes and skyline from bell tower; generic scenic stand-in, not the strikes or victims.",
+   "file": "Kyiv (234807751).jpeg",
+   "at": "2027-01-02T12:58:20+00:00"
+  },
+  "4373497827ab33ec0779": {
+   "ok": false,
+   "why": "Kyiv commuter electric train at a station; generic stand-in, unrelated to the Russian strikes story.",
+   "file": "Kyiv City Express EPL9T-009.jpg",
+   "at": "2027-01-02T12:58:27+00:00"
+  },
+  "936527a3ca1a78ecc18e": {
+   "ok": false,
+   "why": "Generic Kyiv skyline and river with Lavra churches; no link to strikes or deaths, a stand-in.",
+   "file": "The old and the new city in Kyiv.jpg",
+   "at": "2027-01-02T12:58:38+00:00"
+  },
+  "621358329762b341945a": {
+   "ok": false,
+   "why": "Generic Kyiv skyline and Dnipro riverfront view; no link to strikes, deaths or the story.",
+   "file": "Kyiv city view 24 October 2016.jpg",
+   "at": "2027-01-02T12:58:44+00:00"
+  },
+  "b6f2389759c5ecf906a1": {
+   "ok": true,
+   "why": "Arsenal's Emirates Stadium dressing room, 'We Are The Arsenal' banner, shirts on hooks including Rice's.",
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "at": "2027-01-02T13:01:12+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 40,
-   "refused": 23,
+   "calls": 45,
+   "refused": 27,
    "error": 0
   }
  }

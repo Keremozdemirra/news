@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T15:12:42+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T15:44:45+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T16:19:28+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T12:58:13+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T13:00:05+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
-   "headline": "Turkey's market regulator adds disclosure rules for listed companies",
-   "claim": "C",
-   "text": "Turkey's market regulator adds disclosure rules",
-   "why": "drops 'for listed companies' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-30T09:04:03+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
    "headline": "Chinese banks add payment controls after AI-driven cyberattacks, sources say",
@@ -3782,6 +3773,14 @@
    "text": "Ipswich Town hire Rafael Benitez as manager until 2029",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T12:24:06+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "headline": "Ipswich Town appoint Rafael Benitez as manager until 2029",
+   "claim": "H",
+   "text": "Ipswich Town appoint Rafael Benitez as manager until 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T13:00:05+00:00"
   }
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "id": "2027-01-02-1259-1",
+ "batch": "2027-01-02-1259",
+ "n": 1,
+ "created": "2027-01-02T12:59:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US drops its largest non-nuclear bomb on an Iranian island\n\nUS forces dropped a GBU-43/B MOAB on a tiny island as part of a renewed campaign against Iran. The island lies in the Strait of Hormuz.\n\nReported by Bloomberg; Al Jazeera.\nFull article and sources: boardread.news/s/2027-01-02-1259-1\n\nSend this on if you follow the US campaign against Iran.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+  "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video"
+ ],
+ "headlines": [
+  "US drops its largest non-nuclear bomb on an Iranian island"
+ ],
+ "cover": "US drops largest non-nuclear bomb on Iranian island",
+ "share_for": "if you follow the US campaign against Iran",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.155,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "GBU-43/B MOAB",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "US forces dropped a GBU-43/B MOAB on a tiny island as part of a renewed campaign against Iran.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The island lies in the Strait of Hormuz. Military experts say it likely had little military effect.",
+ "supported": "b0db622c7906",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2027-01-02T08:48:47+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2027-01-02T12:51:50+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T12:59:15+00:00",
+ "story": ""
+}

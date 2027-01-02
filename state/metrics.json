@@ -4391,18 +4391,18 @@
    ]
   },
   "2027-01-02": {
-   "attempted": 88,
-   "rejected": 48,
+   "attempted": 91,
+   "rejected": 49,
    "voice_rejected": 3,
-   "copied_cut": 27,
+   "copied_cut": 29,
    "rejected_by": {
-    "other": 41,
+    "other": 42,
     "voice_tells": 3,
     "fact_mismatch": 3,
     "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 88
+    "claude-sonnet-5-5": 91
    }
   }
  },

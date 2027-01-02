@@ -14684,6 +14684,26 @@
 "50 intitle:\"Air Space Intelligence\" filetype:bitmap": [
 "2027-01-02",
 []
+],
+"50 intitle:\"GBU-43/B MOAB\" filetype:bitmap": [
+"2027-01-02",
+[]
+],
+"50 GBU-43/B MOAB filetype:bitmap": [
+"2027-01-02",
+[
+"File:MOAB bomb.jpg",
+"File:MOAB grid fins.jpg",
+"File:MOABAFAM.JPG",
+"File:Aerial-Footage-of-MOAB-Bomb-Striking-Cave,-Tunnel-System.gif",
+"File:Untitled.pnged.png",
+"File:MOABprototype.jpg",
+"File:MOAB grid fins 2.jpg",
+"File:MOP m02008031400002.jpg",
+"File:MOABdisplay.jpg",
+"File:MOAB glide bomb.jpg",
+"File:April 12, 2003 anti-war protest -17- (50024332232).jpg"
+]
 ]
 },
 "found": {
@@ -15166,9 +15186,6 @@
 "Blue and grey shipping containers.jpg",
 "Shipping Containers Quebec (17218106720).jpg"
 ],
-"thing emirates stadium venue": [
-"Arsenal dressing room Emirates Stadium 2024-04-26.jpg"
-],
 "thing prime minister s office search": [
 "Views around the Prime Minister's office in April of 2019 in Shingal 05.jpg",
 "Views around the Prime Minister's office in April of 2019 in Shingal 06.jpg",
@@ -15343,9 +15360,6 @@
 "thing iphone object": [
 "IPhone 6s, iPhone 8 plus and iPhone X.jpg"
 ],
-"thing crypto com arena venue": [
-"Crypto.com Arena July 2022.JPG"
-],
 "thing dubai skyline query": [
 "Dubai Skyline at sunset from road.jpg",
 "Dubai Skyline from Business Bay - Dubai, UAE.jpg",
@@ -15482,14 +15496,6 @@
 "thing oil tanker object": [
 "Oil Tanker in North Sea 3928.jpg"
 ],
-"thing kyiv city": [
-"Kyiv (234807751).jpeg"
-],
-"thing kyiv city object": [
-"Kyiv City Express EPL9T-009.jpg",
-"The old and the new city in Kyiv.jpg",
-"Kyiv city view 24 October 2016.jpg"
-],
 "thing emirates hq": [
 "Office of Emirates in Bangkok (2021).jpg"
 ],
@@ -15513,13 +15519,23 @@
 "thing mercedes benz stadium venue": [
 "Mercedes Benz Stadium time lapse capture 2017-08-13.jpg",
 "Mercedes-Benz Stadium exterior 2026.jpg"
+],
+"thing kyiv city": [
+"Kyiv (234807751).jpeg"
+],
+"thing kyiv city object": [
+"Kyiv City Express EPL9T-009.jpg",
+"The old and the new city in Kyiv.jpg",
+"Kyiv city view 24 October 2016.jpg"
+],
+"thing crypto com arena venue": [
+"Crypto.com Arena July 2022.JPG"
+],
+"thing emirates stadium venue": [
+"Arsenal dressing room Emirates Stadium 2024-04-26.jpg"
 ]
 },
 "tries": {
-"2026-12-30-1251-1": [
-5,
-"2027-01-01T03:11:42+00:00"
-],
 "2026-12-30-1326-2": [
 5,
 "2027-01-01T03:44:09+00:00"
@@ -15737,16 +15753,16 @@
 "2027-01-02T12:24:07+00:00"
 ],
 "2026-12-31-2155-1": [
-4,
-"2027-01-01T12:34:33+00:00"
+5,
+"2027-01-02T13:00:06+00:00"
 ],
 "2026-12-31-2222-2": [
 4,
 "2027-01-01T13:14:23+00:00"
 ],
 "2026-12-31-2253-1": [
-4,
-"2027-01-01T12:34:33+00:00"
+5,
+"2027-01-02T13:00:06+00:00"
 ],
 "2027-01-01-0234-1": [
 4,
@@ -15821,12 +15837,8 @@
 "2027-01-02T04:14:14+00:00"
 ],
 "2027-01-01-2318-1": [
-3,
-"2027-01-02T03:41:10+00:00"
-],
-"2027-01-01-2331-1": [
-3,
-"2027-01-02T03:41:10+00:00"
+4,
+"2027-01-02T13:00:06+00:00"
 ],
 "2027-01-02-0003-1": [
 3,
@@ -15861,8 +15873,12 @@
 "2027-01-02T12:24:07+00:00"
 ],
 "2027-01-02-1156-1": [
+2,
+"2027-01-02T13:00:06+00:00"
+],
+"2027-01-02-1259-1": [
 1,
-"2027-01-02T11:56:17+00:00"
+"2027-01-02T13:00:06+00:00"
 ]
 }
 }
