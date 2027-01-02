@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T03:45:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T04:17:47+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T04:18:49+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,25 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T00:02:45+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T00:03:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-   "headline": "Judge schedules next steps in Elizabeth Holmes bid to overturn sentence",
-   "claim": "H",
-   "text": "Judge schedules next steps in Elizabeth Holmes bid to overturn sentence",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T19:49:17+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Juventus defender is on Manchester United's January transfer shortlist",
-   "claim": "H",
-   "text": "Juventus defender is on Manchester United's January transfer shortlist",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T19:51:49+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
    "headline": "Argentina raises golden passport price to $500,000 from $350,000",
@@ -3778,6 +3762,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-01T22:42:48+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/270101/p15#a270101p15",
+   "headline": "China's draft AI law gives Beijing power to shut down AI systems",
+   "claim": "H",
+   "text": "The draft bill lets Beijing halt AI systems to curb extreme risks, such as models that slip out of human control.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T00:02:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "headline": "Floods and landslides hit at least six Indonesian provinces",
+   "claim": "H",
+   "text": "At least five people died across the region, and on Sulawesi an overflowing river flooded homes and cut off access over a bridge.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T00:02:45+00:00"
   }
  ]
 }

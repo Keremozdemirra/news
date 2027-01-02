@@ -190,9 +190,9 @@
   "why": "dek: points back 'It', x_post: points back 'It', not relevant to the audience"
  },
  "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action": {
-  "at": "2027-01-01T17:20:04+00:00",
+  "at": "2027-01-02T00:03:49+00:00",
   "n": 1,
-  "why": "dek: numbers not in source ['12', '30'], x_post: numbers not in source ['12', '30'], does not fit its slot, not relevant"
+  "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss": {
   "at": "2027-01-01T17:55:59+00:00",

@@ -1,0 +1,94 @@
+{
+ "id": "2027-01-02-0003-1",
+ "batch": "2027-01-02-0003",
+ "n": 1,
+ "created": "2027-01-02T00:03:38+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's draft AI law gives Beijing power to shut down AI systems\n\nThe draft bill lets Beijing halt AI systems to curb extreme risks, such as models that slip out of human control. The draft stops short of mandatory independent safety testing.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2027-01-02-0003-1\n\nSend this on if you build or sell AI systems in China.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/270101/p15#a270101p15"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+  "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+  "https://www.techmeme.com/270101/p15#a270101p15"
+ ],
+ "headlines": [
+  "China's draft AI law gives Beijing power to shut down AI systems"
+ ],
+ "cover": "China's draft AI law lets Beijing shut down AI systems",
+ "share_for": "if you build or sell AI systems in China",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.611,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The draft bill lets Beijing halt AI systems to curb extreme risks, such as models that slip out of human control.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The draft stops short of mandatory independent safety testing.",
+ "supported": "dbbdf31eb425",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "Breaking News, Latest News and Videos",
+   "2027-01-01T08:41:10+00:00"
+  ],
+  [
+   "FT",
+   "2027-01-01T09:18:00+00:00"
+  ],
+  [
+   "Los Angeles Times",
+   "2027-01-01T17:39:19+00:00"
+  ],
+  [
+   "The Guardian",
+   "2027-01-01T23:50:02+00:00"
+  ]
+ ],
+ "weight": 5,
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T00:03:38+00:00",
+ "story": ""
+}

@@ -13613,6 +13613,61 @@
 "File:Declan Rice 4 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
 "File:Declan Rice England v Ghana 23 June 2026-150 (cropped).jpg"
 ]
+],
+"50 flood Indonesia filetype:bitmap": [
+"2027-01-02",
+[
+"File:Indonesia Snapshot on Flood (Jan 2000 Oct 2010).png",
+"File:Stamp of Indonesia - 1961 - Colnect 260729 - Flood Relief Fund.jpeg",
+"File:Flooded building and tree trunk in the muddy water of the Mekong in Si Phan Don, Laos, September 2019.jpg",
+"File:Severe flooding in Sumatra, Indonesia ESA515114.jpg",
+"File:Flooding in northern Sumatra, Indonesia (Copernicus 2025-12-02).png",
+"File:Stamp of Indonesia - 1961 - Colnect 260727 - Flood Relief Fund.jpeg",
+"File:Stamp of Indonesia - 1961 - Colnect 260728 - Flood Relief Fund.jpeg",
+"File:Flooding in northern Sumatra, Indonesia (Copernicus 2025-12-02).webp",
+"File:Flood in Southeast Aceh Regency, Sumatra.jpg",
+"File:Flood in Gambut Area.jpg",
+"File:Inundação na Indonésia Flood in Indonesia - Disasters Charter (50218364591).jpg",
+"File:Flood in Katingan Regency.jpg",
+"File:Flood in Tanah Laut Regency.jpg",
+"File:Flood Aftermath in East Flores (2021).jpg",
+"File:October 1882 flood level marker, St Werburgh's, Bristol - DSC 9099.jpg",
+"File:Flood 2007 - Taxi drowned.jpg",
+"File:Murwillumbah flood, 1954. Damaged building off stumps with flood waters.jpg",
+"File:Flood Building 2017.jpg",
+"File:Stamp of Indonesia - 1967 - Colnect 259798 - National Disaster Fund.jpeg",
+"File:2024 Most Żelazny w Kłodzku (8), powódź.jpg",
+"File:20240517 Flood Saarland 07.jpg",
+"File:20240517 Flood Saarland 04.jpg",
+"File:20240517 Flood Saarland 03.jpg",
+"File:Murwillumbah flood, 1954. Flood waters near Knox Park, looking towards Hartigan Hill.jpg",
+"File:Darby Creek Flood Gauge 1.jpg",
+"File:Murwillumbah flood, 1954. House destroyed by flood water south side Murwillumbah.jpg",
+"File:2024 Kłodzko, zespół klasztorny franciszkanów (3), powódź.jpg",
+"File:20240517 Flood Saarland 08.jpg",
+"File:20240517 Flood Saarland 02.jpg",
+"File:20240517 Flood Saarland 05.jpg",
+"File:20240517 Flood Saarland 01.jpg",
+"File:Flood in Dayeukolot (2024).jpg",
+"File:British Museum Flood Tablet 1.jpg",
+"File:Fernbridge 2017-02-08 Flood USGS.png",
+"File:20240517 Flood Saarland 06.jpg",
+"File:Flood 002.jpg",
+"File:Flood apocalypse7.jpg",
+"File:Flood apocalypse8.jpg",
+"File:Flood apocalypse5.jpg",
+"File:Flood apocalypse6.jpg",
+"File:Miva Crossing (near Maryborough) in flood. 1917.png",
+"File:Flood apocalypse9.jpg",
+"File:Murwillumbah flood, 1954. Looking south along Brisbane Street, Murwillumbah, in flood.jpg",
+"File:Curt Flood 58-69.JPG",
+"File:Pekalongan landslide evacuation.jpg",
+"File:Murwillumbah Flood, 1954. View of South Murwillumbah across flooded river.jpg",
+"File:Flood apocalypse3.jpg",
+"File:Flood apocalypse4.jpg",
+"File:Flood in potiskum.jpg",
+"File:Flood apocalypse2.jpg"
+]
 ]
 },
 "found": {
@@ -14141,11 +14196,6 @@
 "The South Eastern Electricity Board electricity meter.jpg",
 "Electricians fixing electricity meter 3.jpg"
 ],
-"thing data center object": [
-"Former data center in Lelystad, 2026-12-21, 3.jpeg",
-"Former data center in Lelystad, 2026-12-21, 2.jpeg",
-"Former data center in Lelystad, 2026-12-21, 4.jpeg"
-],
 "thing new york state capitol object": [
 "New York State Capitol South Side -- Albany (NY) July 2015 (20161434660).jpg"
 ],
@@ -14389,6 +14439,11 @@
 ],
 "thing alexandra palace venue": [
 "Alexandra Palace (2025).jpg"
+],
+"thing data center object": [
+"Former data center in Lelystad, 2026-12-21, 3.jpeg",
+"Former data center in Lelystad, 2026-12-21, 2.jpeg",
+"Former data center in Lelystad, 2026-12-21, 4.jpeg"
 ]
 },
 "tries": {
@@ -14781,8 +14836,8 @@
 "2027-01-01T23:19:01+00:00"
 ],
 "2027-01-01-2243-1": [
-1,
-"2027-01-01T22:44:03+00:00"
+2,
+"2027-01-02T00:03:51+00:00"
 ],
 "2027-01-01-2318-1": [
 1,
@@ -14791,6 +14846,10 @@
 "2027-01-01-2331-1": [
 1,
 "2027-01-01T23:31:30+00:00"
+],
+"2027-01-02-0003-1": [
+1,
+"2027-01-02T00:03:51+00:00"
 ]
 }
 }
