@@ -1393,7 +1393,7 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "2027-01-01-2318-1: already on the channel: U.S. and Israel Launch New Strikes on Iran",
+ "build_error": "2027-01-02-0634-1: no picture of the story's subject under CC0, CC BY or public domain",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "story",
  "brief_day": "2026-11-29",
@@ -1407,7 +1407,8 @@
  },
  "refused": {
   "2027-01-02": {
-   "2027-01-01-2318-1": "already on the channel: U.S. and Israel Launch New Strikes on Iran"
+   "2027-01-01-2318-1": "already on the channel: U.S. and Israel Launch New Strikes on Iran",
+   "2027-01-02-0634-1": "no picture of the story's subject under CC0, CC BY or public domain"
   }
  }
 }
