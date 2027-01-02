@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/": {
-  "at": "2027-01-01T08:30:16+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17": {
   "at": "2027-01-01T15:34:04+00:00",
   "n": 1,
@@ -15,14 +10,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players": {
-  "at": "2027-01-02T01:14:49+00:00",
+  "at": "2027-01-02T08:56:04+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban": {
-  "at": "2027-01-01T08:29:42+00:00",
-  "n": 1,
-  "why": "headline too long, not relevant to the audience"
  },
  "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live": {
   "at": "2027-01-01T15:34:04+00:00",
@@ -195,9 +185,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html": {
-  "at": "2027-01-02T02:31:07+00:00",
+  "at": "2027-01-02T08:54:38+00:00",
   "n": 3,
-  "why": "not relevant to the audience"
+  "why": "linkedin_post: points back 'It', not relevant to the audience"
  },
  "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss": {
   "at": "2027-01-02T02:31:07+00:00",

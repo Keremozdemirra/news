@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5167ae7af23c271e14c9": {
-   "ok": false,
-   "why": "Icelandic town with a cell tower; wrong country, generic stand-in unrelated to Irancell or MTN.",
-   "file": "Cell Tower in Stykkishólmur.jpg",
-   "at": "2026-12-17T07:59:47+00:00"
-  },
   "731821cc0e090f2d5d6a": {
    "ok": true,
    "why": "Smiling bearded man in glasses and suit; file title identifies Wayne Brown, the story's subject.",
@@ -8999,6 +8993,12 @@
    "why": "MetLife Stadium exterior, the Giants' home ground, with Super Bowl XLVIII signage; named place in the story.",
    "file": "MetLife Stadium exterior Super Bowl XLVIII.jpg",
    "at": "2027-01-02T07:08:29+00:00"
+  },
+  "fb3e4e618862f9d04747": {
+   "ok": true,
+   "why": "Close portrait of a bearded man in beanie and All-Star jersey; file title identifies LeBron James, the story's subject.",
+   "file": "LeBron James (51914946203) (cropped).jpg",
+   "at": "2027-01-02T08:55:57+00:00"
   }
  },
  "days": {
@@ -9118,7 +9118,7 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 22,
+   "calls": 23,
    "refused": 15,
    "error": 0
   }

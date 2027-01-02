@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T11:25:22+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T11:41:38+00:00",
-   "checked": 4,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T11:43:09+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T08:54:06+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T08:55:28+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10984118",
-   "headline": "Samsung Biologics workers approve wage deal with 6.2% raise",
-   "claim": "H",
-   "text": "Samsung Biologics workers approve wage deal with 6.2% raise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T04:17:47+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-   "headline": "Arteta hints Arsenal will play teenager Dowman more",
-   "claim": "H",
-   "text": "Arteta hints Arsenal will play teenager Dowman more",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T04:18:49+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
-   "headline": "China warns Mongolia after it enthrones 11-year-old Buddhist leader",
-   "claim": "H",
-   "text": "Beijing cautioned Mongolia over the American-born boy, whom the Dalai Lama recognized in 2023 as a 10th reincarnation.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-30T04:54:29+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10984118",
    "headline": "Samsung Biologics workers accept a 6.2% wage increase",
@@ -3778,6 +3753,33 @@
    "text": "US suspends Hormuz shipping support",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T08:18:09+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
+   "headline": "LeBron James, 42, sets record",
+   "claim": "C",
+   "text": "LeBron James, 42, is oldest player with a triple-double",
+   "why": "Names the triple-double record; the headline does not",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T08:55:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+   "headline": "Giants claim quarterback Carson Wentz off waivers",
+   "claim": "H",
+   "text": "The Giants took Wentz to back up Jameis Winston, and J.J. McCarthy goes on injured reserve for at least four games.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T08:55:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
+   "headline": "LeBron James, 42, sets record",
+   "claim": "H",
+   "text": "The record covers the oldest player to post a triple-double, and James held it before this game.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T08:55:28+00:00"
   }
  ]
 }
