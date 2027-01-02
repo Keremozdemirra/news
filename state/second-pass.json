@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T08:28:13+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T09:04:03+00:00",
    "checked": 4,
    "held": 1,
@@ -1199,26 +1193,15 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T05:22:42+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
-   "headline": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
-   "claim": "C",
-   "text": "Cooper signs with Seattle Reign in NWSL record transfer",
-   "why": "Drops 'intra-league' qualifier from the record claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-29T22:28:39+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
-   "headline": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
-   "claim": "H",
-   "text": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
-   "why": "Source says intra-league record; headline drops that qualifier",
-   "at": "2026-12-29T22:28:39+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
    "headline": "Democrats plan a vote next week to halt US military action in Cuba",
@@ -3779,6 +3762,23 @@
    "text": "BYD's 2026 sales rise to 4.6 million, slowest growth in six years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T04:12:43+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
+   "headline": "Crude flows through Hormuz again",
+   "claim": "C",
+   "text": "Crude flows through Hormuz as Iran still attacks ships",
+   "why": "adds Iran still attacks ships, which headline lacks",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T05:22:42+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/canada/article-ottawa-raises-middle-east-travel-risk-levels-amid-renewed-military/",
+   "headline": "Global Affairs Canada advises against all travel to Israel",
+   "claim": "H",
+   "text": "Global Affairs Canada advises against all travel to Israel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T05:22:42+00:00"
   }
  ]
 }

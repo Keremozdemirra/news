@@ -1,11 +1,5 @@
 {
  "cache": {
-  "5a7a9be8176e32e03c5e": {
-   "ok": false,
-   "why": "Shenzhen Aviva-COFCO insurance tower sign, a cluttered reflection; not the grain trader or the Australian court.",
-   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 樞紐八街 Shuniu 8th Street n 深商街 51 ShenShang Street 中英人壽大廈 AVIVA COFCO Tower November 2026 N13P 04.jpg",
-   "at": "2026-12-17T06:30:49+00:00"
-  },
   "d4e2a1a672f3d4042359": {
    "ok": false,
    "why": "Empty tables in a Shenzhen mall restaurant; COFCO branding is minor and unrelated to Australian wheat trading.",
@@ -8999,6 +8993,12 @@
    "why": "Levi's Stadium, the 49ers' home ground, with red seating and concourse; named place in story.",
    "file": "Levi's Stadium - panoramio.jpg",
    "at": "2027-01-02T04:14:08+00:00"
+  },
+  "362a6e3aa6d2aa7823c8": {
+   "ok": false,
+   "why": "Tanker amid offshore wind turbines in the North Sea, not the Strait of Hormuz.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2027-01-02T05:22:47+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 13,
-   "refused": 7,
+   "calls": 14,
+   "refused": 8,
    "error": 0
   }
  }
