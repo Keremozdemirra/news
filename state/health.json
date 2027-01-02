@@ -7,7 +7,6 @@
   "big-story-web-only": "2027-01-01T23:53:15+00:00",
   "silent-ig-stories": "2027-01-01T23:03:11+00:00",
   "silent-fb-stories": "2027-01-01T23:03:11+00:00",
-  "silent-shorts": "2027-01-01T14:01:26+00:00",
   "live-verify-unreadable": "2026-12-13T19:05:56+00:00",
   "quality-drift": "2027-01-01T11:35:49+00:00"
  },
@@ -18,7 +17,6 @@
   "silent-fb-stories",
   "silent-ig-stories",
   "silent-instagram",
-  "silent-shorts",
   "trial-unavailable",
   "videogate",
   "wf-audit"
@@ -32,7 +30,6 @@
   "big-story-web-only": "A big story is on the website and on no channel: 2027-01-01-2318-1 (9.4) 'US and Israel launch strikes on multiple targets in Iran': no visual: the cover shows no picture.",
   "silent-ig-stories": "No story went out on Instagram for 4 hours (last 01 Jan 19:51 UTC).",
   "silent-fb-stories": "No story went out on the Page for 4 hours (last 01 Jan 19:52 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 23:53 UTC).",
   "live-verify-unreadable": "22 platform copies could not be read back in 4 tries (e.g. 2026-12-29-quiz-sofar|og|2026-12-29-quiz-sofar); nothing was verified or deleted for them.",
   "quality-drift": "Writer quality drift on 2027-01-01: gaps holds 10% (3 of 29 posts) against 0% over the previous 7 days (0 of 291). Writers that day: {'claude-sonnet-5-5': 29}"
  }
