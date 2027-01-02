@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T09:43:05+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 1
-  },
-  {
-   "at": "2026-12-30T10:13:28+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T10:48:00+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T07:07:49+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T07:08:23+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
-   "headline": "Rubio speaks with Raul Castro's grandson",
-   "claim": "C",
-   "text": "Rubio speaks with Raul Castro's grandson after strikes",
-   "why": "adds 'after strikes', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-30T00:24:48+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
-   "headline": "Trump received Israeli intelligence on Iran drones in Cuba, sources say",
-   "claim": "H",
-   "text": "The briefing said Iran had sent drones to Cuba that could hit the U.S., and Trump has cited a drone danger to defend Monday's airstrikes.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-30T00:58:03+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
-   "headline": "Mongolia installs 11-year-old as highest Buddhist leader",
-   "claim": "H",
-   "text": "Mongolia installs 11-year-old as highest Buddhist leader",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T01:35:55+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
-   "headline": "Mongolia installs US-born boy, 11, as its top Buddhist leader",
-   "claim": "C",
-   "text": "Mongolia installs US-born boy, 11, as Buddhist leader",
-   "why": "drops the headline's 'top' qualifier, leaving just 'Buddhist leader'",
-   "verdict": "cover dropped",
-   "at": "2026-12-30T02:08:00+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-   "headline": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
-   "claim": "S1",
-   "text": "Wednesday's two chip debuts came after two other companies called off their listings at the last minute.",
-   "why": "source says companies postponed listings; copy says called off",
-   "verdict": "line dropped",
-   "at": "2026-12-30T02:43:13+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
    "headline": "CVA and XTX surge in Hong Kong debuts, closing the year's IPO calendar",
@@ -3777,6 +3733,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T06:33:33+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes kill 16",
+   "claim": "C",
+   "text": "Kyiv says Russian strikes kill 16 after truce",
+   "why": "adds 'after truce', not in headline",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T07:07:49+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes kill 16",
+   "claim": "S2",
+   "text": "An air raid alert sounded only seconds before the official deadline passed.",
+   "why": "source says only 'an alert', not air raid",
+   "verdict": "line dropped",
+   "at": "2027-01-02T07:07:49+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes kill 16",
+   "claim": "S3",
+   "text": "The earlier 48-hour Christmas ceasefire ended the same way, and an hour later Russian ballistic missiles hit Kyiv.",
+   "why": "source doesn't say Christmas truce ended with an alert",
+   "verdict": "line dropped",
+   "at": "2027-01-02T07:07:49+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes kill 16",
+   "claim": "H",
+   "text": "Kyiv says Russian strikes kill 16",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T07:07:49+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+   "headline": "Giants claim quarterback Carson Wentz off waivers",
+   "claim": "H",
+   "text": "New York put J.J. McCarthy on injured reserve for at least four games and picked Wentz as depth behind Jameis Winston.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T07:08:23+00:00"
   }
  ]
 }

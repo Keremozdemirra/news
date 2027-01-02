@@ -24,21 +24,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651": {
-  "at": "2027-01-01T06:03:42+00:00",
-  "n": 1,
-  "why": "repeats recent headline R40"
- },
- "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/": {
-  "at": "2027-01-01T06:04:51+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas": {
-  "at": "2027-01-01T06:04:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban": {
   "at": "2027-01-01T08:29:42+00:00",
   "n": 1,
@@ -90,7 +75,7 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics": {
-  "at": "2027-01-01T19:47:57+00:00",
+  "at": "2027-01-02T07:08:41+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -200,9 +185,9 @@
   "why": "repeats recent headline R20"
  },
  "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview": {
-  "at": "2027-01-01T23:31:08+00:00",
+  "at": "2027-01-02T07:08:41+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals": {
   "at": "2027-01-02T05:58:03+00:00",
@@ -243,5 +228,15 @@
   "at": "2027-01-02T04:47:44+00:00",
   "n": 2,
   "why": "repeats recent headline R8"
+ },
+ "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-02T07:07:49+00:00",
+  "n": 2,
+  "why": "repeats recent headline R42"
+ },
+ "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings": {
+  "at": "2027-01-02T07:08:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
