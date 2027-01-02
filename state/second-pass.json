@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T13:59:08+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T14:34:58+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T14:39:06+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T11:54:46+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T11:55:48+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.techmeme.com/261230/p5#a261230p5",
-   "headline": "China says Taiwan betrays its own interests over US AI chip bill",
-   "claim": "H",
-   "text": "Beijing said Wednesday the US curbs would hit Taiwan's chip supply chain, and Trump has warned the bill could invite an invasion.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-30T07:18:59+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612300089.html",
-   "headline": "Nigeria's Tinubu orders comprehensive probe into Owerri air crash",
-   "claim": "H",
-   "text": "Tinubu ordered top medical care for the sole survivor and mourned the four crew members killed in the Owerri crash.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-30T07:18:59+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261230/p5#a261230p5",
    "headline": "China accuses Taiwan of betraying its own interests over US chip bill",
@@ -3786,6 +3768,23 @@
    "why": "drops 'after leaving Everton' timing qualifier",
    "verdict": "cover dropped",
    "at": "2027-01-02T11:19:14+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Kyiv says Russian strikes killed 16",
+   "claim": "C",
+   "text": "Kyiv says Russian strikes killed 16 after truce ends",
+   "why": "adds 'after truce ends', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T11:54:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "headline": "Ipswich name Rafael Benitez manager until 2029",
+   "claim": "H",
+   "text": "Ipswich name Rafael Benitez manager until 2029",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T11:55:48+00:00"
   }
  ]
 }

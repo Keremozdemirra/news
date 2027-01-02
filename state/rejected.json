@@ -243,5 +243,15 @@
   "at": "2027-01-02T11:16:45+00:00",
   "n": 3,
   "why": "repeats recent headline R45"
+ },
+ "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss": {
+  "at": "2027-01-02T11:54:59+00:00",
+  "n": 2,
+  "why": "repeats recent headline R13"
+ },
+ "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-02T11:55:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

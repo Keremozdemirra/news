@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-02-1156-1",
+ "batch": "2027-01-02-1156",
+ "n": 1,
+ "created": "2027-01-02T11:56:17+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Raducanu beats Parry 7-5 6-4 in United Cup return\n\nUnited Cup, Emma Raducanu · Sport\n\nBritain's Emma Raducanu took the match in two sets, 7-5 6-4, in Sydney after almost seven months out with an injury. Arthur Fery won his match 6-0 6-0.\n\nReported by BBC Sport; The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2027-01-02-1156-1\n\nSend this on if you follow Raducanu or Britain at the United Cup.\n\n#unitedcup #raducanu #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory",
+  "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury"
+ ],
+ "headlines": [
+  "Raducanu beats Parry 7-5 6-4 in United Cup return"
+ ],
+ "share_for": "if you follow Raducanu or Britain at the United Cup",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.946,
+ "figure": "",
+ "company": "United Cup",
+ "ticker": null,
+ "person": "Emma Raducanu",
+ "person_role": "British tennis player",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Britain's Emma Raducanu took the match in two sets, 7-5 6-4, in Sydney after almost seven months out with an injury.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Raducanu had months of rehab for a stress fracture in her right foot and passed a fitness test in the match. Great Britain swept France to start the United Cup with a win. Arthur Fery won his match 6-0 6-0.",
+ "supported": "db6f0816c66f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2027-01-02T03:59:28+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2027-01-02T07:15:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2027-01-02T11:34:29+00:00"
+  ]
+ ],
+ "weight": 2,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory",
+  "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T11:56:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
