@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-02-0231-2",
+ "batch": "2027-01-02-0231",
+ "n": 2,
+ "created": "2027-01-02T02:31:30+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prosecutors investigate voting-systems exporter Miru after ballot shortages\n\nMiru · Politics\n\nBallot paper ran short during the local polls held in June. South Korea's National Election Commission is now the target of an inquiry led by special prosecutors over those polls.\n\nReported by The Japan Times; The Straits Times.\nFull article and sources: boardread.news/s/2027-01-02-0231-2\n\nSend this on if you follow South Korean elections or voting technology.\n\n#miru #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+  "https://www.straitstimes.com/asia/east-asia/south-korean-voting-systems-exporter-probed-over-election-woes"
+ ],
+ "headlines": [
+  "Prosecutors investigate voting-systems exporter Miru after ballot shortages"
+ ],
+ "cover": "Prosecutors investigate Miru after ballot shortages",
+ "share_for": "if you follow South Korean elections or voting technology",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.275,
+ "figure": "",
+ "company": "Miru",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ballot box",
+ "orgs": [
+  "Miru",
+  "National Election Commission"
+ ],
+ "venue": "National Election Commission",
+ "logo_names": [],
+ "dek": "Miru is under investigation as part of the wider inquiry into the commission.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ballot paper ran short during the local polls held in June. South Korea's National Election Commission is now the target of an inquiry led by special prosecutors over those polls.",
+ "supported": "ba519cbc599c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2027-01-01T08:16:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2027-01-01T23:55:00+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+  "https://www.straitstimes.com/asia/east-asia/south-korean-voting-systems-exporter-probed-over-election-woes"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T02:31:30+00:00",
+ "story": ""
+}

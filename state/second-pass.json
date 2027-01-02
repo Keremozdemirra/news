@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T05:30:46+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T06:05:15+00:00",
    "checked": 5,
    "held": 2,
@@ -1199,26 +1193,15 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T02:29:41+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-   "headline": "Holmes's lawyers argue prosecutors withheld key evidence in fraud trial",
-   "claim": "H",
-   "text": "A federal judge in San Jose laid out next steps at a brief hearing on the Theranos founder's bid to overturn her sentence.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T21:39:02+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
-   "headline": "Seattle Reign sign Michelle Cooper in record NWSL intra-league transfer",
-   "claim": "H",
-   "text": "Seattle Reign sign Michelle Cooper in record NWSL intra-league transfer",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-29T21:40:07+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
    "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
@@ -3780,6 +3763,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2027-01-02T01:48:16+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+   "headline": "Cupid shares fall as much as 26%",
+   "claim": "C",
+   "text": "Cupid falls as much as 26% after joining derivatives",
+   "why": "adds 'after joining derivatives', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T02:29:41+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+   "headline": "Cupid shares fall as much as 26%",
+   "claim": "H",
+   "text": "Cupid fell as much as 26% once derivatives trading began, giving traders a way to bet against a stock up about 126-fold since 2021.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T02:29:41+00:00"
   }
  ]
 }

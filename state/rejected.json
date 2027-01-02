@@ -4,11 +4,6 @@
   "n": 2,
   "why": "report: drops the source's hedge ('With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potenti"
  },
- "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream": {
-  "at": "2027-01-01T01:54:12+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video": {
   "at": "2027-01-01T03:43:48+00:00",
   "n": 2,
@@ -278,5 +273,15 @@
   "at": "2027-01-02T01:14:49+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html": {
+  "at": "2027-01-02T02:31:07+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss": {
+  "at": "2027-01-02T02:31:07+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

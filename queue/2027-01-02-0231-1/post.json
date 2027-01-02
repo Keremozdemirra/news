@@ -1,0 +1,86 @@
+{
+ "id": "2027-01-02-0231-1",
+ "batch": "2027-01-02-0231",
+ "n": 1,
+ "created": "2027-01-02T02:31:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sources say Israel tried to kill Iran's supreme leader\n\nThree sources briefed on the issue say the attempt targeted Iranian Supreme Leader Mojtaba Khamenei in the northeastern city of Mashhad. Al Jazeera notes that Fox News and Axios both carry the report.\n\nReported by Axios; Al Jazeera.\nFull article and sources: boardread.news/s/2027-01-02-0231-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+  "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+ ],
+ "headlines": [
+  "Sources say Israel tried to kill Iran's supreme leader"
+ ],
+ "share_for": "if you follow the Iran war",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.159,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Iranian cleric, Iran's Supreme Leader",
+ "image_query": "Mashhad",
+ "orgs": [
+  "Axios",
+  "Fox News"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Three sources briefed on the issue say the attempt targeted Iranian Supreme Leader Mojtaba Khamenei in the northeastern city of Mashhad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Israel's attempt on the supreme leader is the second in under a year. Axios calls it a major escalation in the Iran war. The attempt points to a U.S.-Israel offensive that reaches past Iran's nuclear and energy infrastructure. Al Jazeera notes that Fox News and Axios both carry the report.",
+ "supported": "0ce46fc41178",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2027-01-02T01:30:16+00:00"
+  ],
+  [
+   "Axios",
+   "2027-01-02T02:23:29+00:00"
+  ]
+ ],
+ "weight": 8,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2027-01-02T02:31:22+00:00",
+ "story": ""
+}
