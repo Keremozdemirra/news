@@ -223,6 +223,15 @@
     "one picture holds 6.0 s (beat 3, 7.9 to 13.8 s), more than 5 s",
     "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
    ]
+  },
+  {
+   "at": "2027-01-02T12:12:50+00:00",
+   "lane": "trial",
+   "post": "2027-01-02-1117-1",
+   "outcome": "rebuilt",
+   "reasons": [
+    "a bright shape stays in the top 250 px through the whole video (a wordmark or text under the platform's overlay)"
+   ]
   }
  ]
 }
