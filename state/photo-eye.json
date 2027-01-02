@@ -1,17 +1,5 @@
 {
  "cache": {
-  "b77a38e081e9543dd9ea": {
-   "ok": false,
-   "why": "Tilted view of a Shenzhen office tower named for an insurance venture, not COFCO's grain trading arm.",
-   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 桂灣二街 Guiwan 2nd Street AVIVA COFCO Tower November 2026 R12S 06.jpg",
-   "at": "2026-12-17T06:30:38+00:00"
-  },
-  "d1af3de5573459ff1789": {
-   "ok": false,
-   "why": "Generic glass office tower in Shenzhen, no visible COFCO signage; insurance building, unrelated to Australian wheat case.",
-   "file": "SZ 深圳 Shenzhen 南山區 Nanshan 前海 Qianhai 樞紐八街 Shuniu 8th Street n 深商街 51 ShenShang Street 中英人壽大廈 AVIVA COFCO Tower November 2026 N13P 01.jpg",
-   "at": "2026-12-17T06:30:43+00:00"
-  },
   "5a7a9be8176e32e03c5e": {
    "ok": false,
    "why": "Shenzhen Aviva-COFCO insurance tower sign, a cluttered reflection; not the grain trader or the Australian court.",
@@ -8999,6 +8987,18 @@
    "why": "MetLife Stadium exterior with sign and large Super Bowl XLVIII numerals; the Giants' home ground, named in the story.",
    "file": "MetLife Stadium exterior Super Bowl XLVIII.jpg",
    "at": "2027-01-02T03:40:59+00:00"
+  },
+  "e07f2a269103162900ba": {
+   "ok": true,
+   "why": "U.S. Capitol dome, the House's own building, clearly recognisable in daylight.",
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "at": "2027-01-02T04:13:17+00:00"
+  },
+  "1297b558f2cb442974ef": {
+   "ok": true,
+   "why": "Levi's Stadium, the 49ers' home ground, with red seating and concourse; named place in story.",
+   "file": "Levi's Stadium - panoramio.jpg",
+   "at": "2027-01-02T04:14:08+00:00"
   }
  },
  "days": {
@@ -9118,7 +9118,7 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 11,
+   "calls": 13,
    "refused": 7,
    "error": 0
   }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T06:38:39+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T07:18:59+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T07:53:14+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,18 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T04:12:43+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T04:13:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106",
-   "headline": "Judge says Trump's paid Truth Social feed likely violates Constitution",
-   "claim": "H",
-   "text": "Citing a 40-year-old appeals ruling, Judge J. Paul Oetken said Trump likely breaks the Constitution by selling firms early access.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T22:26:42+00:00"
-  },
   {
    "url": "https://www.cbssports.com/soccer/news/michelle-cooper-signs-with-seattle-reign-in-nwsl-intra-league-record-transfer/",
    "headline": "Michelle Cooper signs with Seattle Reign in NWSL record transfer",
@@ -3780,6 +3771,14 @@
    "text": "BYD sells 4.6 million vehicles, its weakest growth in six years",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T03:40:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html",
+   "headline": "BYD's 2026 sales rise to 4.6 million, slowest growth in six years",
+   "claim": "H",
+   "text": "BYD's 2026 sales rise to 4.6 million, slowest growth in six years",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T04:12:43+00:00"
   }
  ]
 }

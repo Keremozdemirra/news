@@ -1,0 +1,126 @@
+{
+ "id": "2027-01-02-0413-1",
+ "batch": "2027-01-02-0413",
+ "n": 1,
+ "created": "2027-01-02T04:13:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+   "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ron Cogswell from Arlington, Virginia, USA",
+    "licence": "CC BY 2.0",
+    "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+    "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House Democrats list 25 priority bills for the new Congress\n\nHouse Democrats · Politics\n\nHouse Democrats released the 25 bills and resolutions on Friday, ahead of the 120th Congress convening Sunday. The list sits inside a rules package that members are expected to adopt after they elect Rep. Hakeem Jeffries speaker.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2027-01-02-0413-1\n\n#housedemocrats #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
+ ],
+ "links": [
+  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
+ ],
+ "headlines": [
+  "House Democrats list 25 priority bills for the new Congress"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "score": 8.437,
+ "figure": "25",
+ "company": "House Democrats",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House Democrats"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "House Democrats released the 25 bills and resolutions on Friday, ahead of the 120th Congress convening Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The list sits inside a rules package that members are expected to adopt after they elect Rep. Hakeem Jeffries speaker. Under that package, the measures would go straight to the floor without procedural votes.",
+ "supported": "5eecdbb62ac8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2027-01-02T03:48:37+00:00"
+  ]
+ ],
+ "weight": 4,
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "25",
+    "quote": "… House Democrats plot their first 25 votes back in power.",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 29,
+    "s": "25",
+    "quote": "… House Democrats plot their first 25 votes back in power.",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
+ ],
+ "credit": "Photo: Ron Cogswell from Arlington, Virginia, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ron Cogswell from Arlington, Virginia, USA",
+  "licence": "CC BY 2.0",
+  "file": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Restored_Dome_of_the_U.S._Capitol_%28West_Front%29_Washington_%28DC%29_October_2016_%2829766573323%29.jpg",
+  "title": "Restored Dome of the U.S. Capitol (West Front) Washington (DC) October 2016 (29766573323)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2027-01-02T04:13:38+00:00",
+ "story": ""
+}
