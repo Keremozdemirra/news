@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T09:04:03+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T09:07:20+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T09:39:30+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T05:57:39+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T05:58:03+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "headline": "Democrats plan a vote next week to halt US military action in Cuba",
-   "claim": "S1",
-   "text": "The Iran measure would end the war with that country, and the party had already planned to push it through.",
-   "why": "source gives measure's aim, copy says it would end the war",
-   "verdict": "line dropped",
-   "at": "2026-12-29T22:58:53+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-   "headline": "MSF suspends operations at two South Sudan clinics",
-   "claim": "H",
-   "text": "MSF staff faced armed threats and harassment, and fear of renewed fighting is pushing residents and medical workers to flee.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T22:58:53+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "headline": "Democrats plan a vote next week to halt US military action in Cuba",
-   "claim": "H",
-   "text": "The Cuba resolution joins a separate push to end the war with Iran that the party had already planned.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-29T22:58:53+00:00"
-  },
   {
    "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
    "headline": "Meta AI chief calls humans stupid in leaked comments",
@@ -3779,6 +3752,31 @@
    "text": "Global Affairs Canada advises against all travel to Israel",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2027-01-02T05:22:42+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Russia and Ukraine accuse each other of truce violations as 48-hour pause ends",
+   "claim": "H",
+   "text": "Kyiv put Saturday's death toll from Russian strikes at 16, a child among them, while Moscow counted thousands of Ukrainian breaches.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T05:57:39+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/canada/article-ottawa-raises-middle-east-travel-risk-levels-amid-renewed-military/",
+   "headline": "Canada advises against all travel to Israel",
+   "claim": "H",
+   "text": "Canada advises against all travel to Israel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T05:57:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "headline": "Iran's ship attacks disrupt oil markets for months",
+   "claim": "H",
+   "text": "Iran's ship attacks disrupt oil markets for months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T05:57:39+00:00"
   }
  ]
 }
