@@ -1,17 +1,5 @@
 {
  "cache": {
-  "731821cc0e090f2d5d6a": {
-   "ok": true,
-   "why": "Smiling bearded man in glasses and suit; file title identifies Wayne Brown, the story's subject.",
-   "file": "Wayne Brown 2024 (cropped).jpg",
-   "at": "2026-12-17T08:35:31+00:00"
-  },
-  "e5cbcf4459505a746a5b": {
-   "ok": false,
-   "why": "Rooppur nuclear plant cooling towers in Bangladesh, not Nigeria; wrong country and not Nigeria's grid.",
-   "file": "Cooling Tower of Rooppur Nuclear Power Plant (3).jpg",
-   "at": "2026-12-17T08:35:35+00:00"
-  },
   "33c43ef5c8ebd2dc8961": {
    "ok": true,
    "why": "East front of the U.S. Capitol, the Congress building named in the story",
@@ -8999,6 +8987,18 @@
    "why": "Close portrait of a bearded man in beanie and All-Star jersey; file title identifies LeBron James, the story's subject.",
    "file": "LeBron James (51914946203) (cropped).jpg",
    "at": "2027-01-02T08:55:57+00:00"
+  },
+  "ca4c97bec53e797f12f6": {
+   "ok": false,
+   "why": "Irving Oil refinery in Saint John, Canada, not Reliance's refinery in India.",
+   "file": "Irving Oil Refinery - Saint John, NB.jpg",
+   "at": "2027-01-02T09:33:24+00:00"
+  },
+  "630d45a31d28a29c1ba2": {
+   "ok": false,
+   "why": "Tanker small amid North Sea wind farm; wrong location, not Gulf or Oman terminals.",
+   "file": "Oil Tanker in North Sea 3928.jpg",
+   "at": "2027-01-02T09:33:46+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 23,
-   "refused": 15,
+   "calls": 25,
+   "refused": 17,
    "error": 0
   }
  }

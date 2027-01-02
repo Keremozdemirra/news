@@ -105,6 +105,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2027-01-02T09:31:59+00:00",
+   "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-plans-visit-to-reliance-refinery-in-india-bloomberg-news-reports",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+    "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-plans-visit-to-reliance-refinery-in-india-bloomberg-news-reports"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Reliance reported revenue of $5.21 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 27, 2026, against $3.65 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/861884/000110465926119157/0001104659-26-119157-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000861884 10-Q filed 2026-10-27: 2026-07-01 to 2026-09-30 val 5213200000; year earlier 2025-07-01 to 2025-09-30 val 3651200000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000861884/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Reliance reported net income of $402.9 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 27, 2026, against $189.5 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/861884/000110465926119157/0001104659-26-119157-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000861884 10-Q filed 2026-10-27: 2026-07-01 to 2026-09-30 val 402900000; year earlier 2025-07-01 to 2025-09-30 val 189500000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000861884/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }
