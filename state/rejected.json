@@ -1,9 +1,4 @@
 {
- "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/": {
-  "at": "2027-01-01T07:53:10+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/": {
   "at": "2027-01-01T08:30:16+00:00",
   "n": 1,
@@ -238,5 +233,20 @@
   "at": "2027-01-02T07:08:41+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://businessday.ng/world/article/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/": {
+  "at": "2027-01-02T08:18:40+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
+ },
+ "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live": {
+  "at": "2027-01-02T08:18:57+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss": {
+  "at": "2027-01-02T08:18:57+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

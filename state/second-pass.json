@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T10:49:10+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T11:23:15+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T11:25:22+00:00",
    "checked": 2,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T08:18:09+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T08:18:57+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-   "headline": "Chinese chip firms CVA and XTX debut strongly in Hong Kong",
-   "claim": "H",
-   "text": "CVA Innovation drew retail orders worth 6,377.59 times the shares offered, the most of any Hong Kong IPO in the second half of 2026.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-30T03:19:20+00:00"
-  },
-  {
-   "url": "https://businessday.ng/energy/article/oil-revenue-gap-threatens-nigerias-n69-3trn-2027-spending-plan/",
-   "headline": "Nigeria's N69.3trn 2027 spending plan counts on far more oil income",
-   "claim": "S1",
-   "text": "President Bola Tinubu is wagering that Nigeria's oil fields will produce much more next year than they have so far.",
-   "why": "source cuts off comparison period; 'so far' unsupported",
-   "verdict": "line dropped",
-   "at": "2026-12-30T03:43:21+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
-   "headline": "South Korea blocks Naver's takeover of the country's largest crypto exchange",
-   "claim": "H",
-   "text": "South Korea blocks Naver's takeover of the country's largest crypto exchange",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T03:43:21+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-   "headline": "Arteta says Dowman needs to feel important at Arsenal",
-   "claim": "H",
-   "text": "Arteta says Dowman needs to feel important at Arsenal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T03:45:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
-   "headline": "South Korea blocks Naver's takeover of its largest crypto exchange",
-   "claim": "C",
-   "text": "South Korea blocks Naver's crypto exchange takeover",
-   "why": "drops 'largest' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-30T04:17:47+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10984118",
    "headline": "Samsung Biologics workers approve wage deal with 6.2% raise",
@@ -3778,6 +3735,49 @@
    "why": "source says 'many' civilians; copy says all civilians",
    "verdict": "line dropped",
    "at": "2027-01-02T07:42:38+00:00"
+  },
+  {
+   "url": "https://businessday.ng/africa/article/afdb-approves-6-14m-youthadapt-phase-to-unlock-38-4m-for-100-african-climate-firms/",
+   "headline": "AfDB approves $6.14m for 100 youth-owned African climate firms",
+   "claim": "C",
+   "text": "AfDB approves $6.14m for 100 youth-owned climate firms",
+   "why": "drops 'African', broadening the scope of the firms",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T08:18:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+   "headline": "US suspends Hormuz shipping support",
+   "claim": "C",
+   "text": "US suspends Hormuz shipping support after airstrikes",
+   "why": "adds 'after airstrikes', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T08:18:09+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "New Year truce between Russia and Ukraine ends with claims of violations",
+   "claim": "H",
+   "text": "Kyiv says Russian strikes killed 16 people, among them a child, while Moscow accuses Ukraine of thousands of breaches.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T08:18:09+00:00"
+  },
+  {
+   "url": "https://businessday.ng/africa/article/afdb-approves-6-14m-youthadapt-phase-to-unlock-38-4m-for-100-african-climate-firms/",
+   "headline": "AfDB approves $6.14m for 100 youth-owned African climate firms",
+   "claim": "H",
+   "text": "AfDB approves $6.14m for 100 youth-owned African climate firms",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T08:18:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+   "headline": "US suspends Hormuz shipping support",
+   "claim": "H",
+   "text": "US suspends Hormuz shipping support",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2027-01-02T08:18:09+00:00"
   }
  ]
 }
