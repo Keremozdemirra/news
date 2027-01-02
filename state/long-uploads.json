@@ -293,6 +293,12 @@
    "release": "long-upload-fate",
    "notify": false,
    "video_id": "lLe9FI3m748"
+  },
+  "ff69ae789560a0a84c286c45faf20bc9417826cebf06499d6ef329f0d0f9ad0b": {
+   "at": "2027-01-02T08:46:17+00:00",
+   "title": "U.S. Embassy in Saudi Arabia Hit in Attack, Official Reports a Fire",
+   "release": "long-upload-embassy-20270102",
+   "notify": false
   }
  }
 }
