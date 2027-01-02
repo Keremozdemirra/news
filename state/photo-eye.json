@@ -1,17 +1,5 @@
 {
  "cache": {
-  "46b8bae1fba6430eb8bf": {
-   "ok": true,
-   "why": "Berlaymont building in Brussels, the European Commission's headquarters, with EU flags outside.",
-   "file": "Berlaymont building Brussels.jpg",
-   "at": "2026-12-17T10:58:05+00:00"
-  },
-  "81181d6ce5dede020f73": {
-   "ok": true,
-   "why": "Aerial view of the European Commission's representation building in Sofia, the institution's own building.",
-   "file": "The European Commission in Bulgaria (37850509161).jpg",
-   "at": "2026-12-17T10:58:12+00:00"
-  },
   "c5b257456b508f13194f": {
    "ok": true,
    "why": "Curved glass facade of the Berlaymont building, the European Commission's headquarters in Brussels.",
@@ -8999,6 +8987,18 @@
    "why": "Generic Kyiv riverside skyline from 2016; a stand-in city view, not tied to the strikes.",
    "file": "Kyiv city view 24 October 2016.jpg",
    "at": "2027-01-02T10:44:37+00:00"
+  },
+  "e78bc2d4bb4c94fad973": {
+   "ok": true,
+   "why": "Emirates aircraft at a Dubai gate at night, with the name legible on the fuselage.",
+   "file": "Dubai International Airport, UAE November 3, 2025 - 01.jpg",
+   "at": "2027-01-02T11:17:33+00:00"
+  },
+  "8c8cfd4603c98d1ebcc0": {
+   "ok": false,
+   "why": "Statue of Kevin Beattie outside Portman Road; a different person than Leif Davis, the story's subject.",
+   "file": "Kevin Beattie; Portman Road Stadium; Ipswich - 54744514583.jpg",
+   "at": "2027-01-02T11:19:43+00:00"
   }
  },
  "days": {
@@ -9118,8 +9118,8 @@
    "error": 0
   },
   "2027-01-02": {
-   "calls": 37,
-   "refused": 22,
+   "calls": 39,
+   "refused": 23,
    "error": 0
   }
  }

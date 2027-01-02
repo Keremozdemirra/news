@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-30T13:25:26+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-30T13:27:32+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-30T13:59:08+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,25 +1187,21 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T11:15:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2027-01-02T11:19:14+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
-   "headline": "China says Taiwan betrays its own interests",
-   "claim": "H",
-   "text": "China says Taiwan betrays its own interests",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T06:38:23+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612300089.html",
-   "headline": "Nigeria's Tinubu orders comprehensive probe of Owerri air crash",
-   "claim": "H",
-   "text": "Nigeria's Tinubu orders comprehensive probe of Owerri air crash",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-30T06:38:23+00:00"
-  },
   {
    "url": "https://www.techmeme.com/261230/p5#a261230p5",
    "headline": "China says Taiwan betrays its own interests over US AI chip bill",
@@ -3784,6 +3768,24 @@
    "why": "drops 'New Year', leaving truce ambiguous with the Christmas one.",
    "verdict": "cover dropped",
    "at": "2027-01-02T10:43:35+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "headline": "Ukraine says Russian strikes killed 16 after New Year truce ends",
+   "claim": "H",
+   "text": "Kyiv says Russian strikes killed 16, a child among them, after the 48-hour truce lapsed; Moscow cites thousands of Ukrainian violations.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2027-01-02T11:15:54+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "headline": "Calvert-Lewin says his family received death threats after leaving Everton",
+   "claim": "C",
+   "text": "Calvert-Lewin says family received death threats",
+   "why": "drops 'after leaving Everton' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2027-01-02T11:19:14+00:00"
   }
  ]
 }

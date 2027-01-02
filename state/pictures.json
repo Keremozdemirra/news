@@ -14471,6 +14471,86 @@
 "File:Monument to Taras Shevchenko near Kyiv City Council (cropped).jpg",
 "File:Kyiv City Council.jpg"
 ]
+],
+"50 intitle:\"Dubai International Airport\" filetype:bitmap": [
+"2027-01-02",
+[
+"File:Dubai International Airport Automated People Mover, 2014.jpg",
+"File:Emirates Boeing 777 fleet at Dubai International Airport Wedelstaedt.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 55.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 59.jpg",
+"File:Flydubai Boeing 737-800 (A6-FDN) on final approach at Dubai International Airport.jpg",
+"File:Dubai International Airport, UAE November 3, 2025 - 09.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 28.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 47.jpg",
+"File:Air Madagascar ATR 72-500 (5R-MJF) parked at Dubai International Airport.jpg",
+"File:Flydubai Boeing 737-800 (A6-FDN) on final approach at Dubai International Airport (2011).jpg",
+"File:Dubai International Airport Wikivoyage Banner.jpg",
+"File:Looking down Runway 30L at Dubai International Airport.jpeg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 44.jpg",
+"File:Dubai International Airport, UAE November 3, 2025 - 01.jpg",
+"File:A6-EMJ, Boeing 777-200ER of Emirates at Dubai International Airport, 2009, 198.jpg",
+"File:Boeing 737 of Jet Airways at Dubai International Airport, 2013 (9690351703).jpg",
+"File:Dubai International Airport 1.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 14.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 22.jpg",
+"File:Dubai International Airport, UAE November 3, 2025 - 14.jpg",
+"File:Dubai International Airport Winston smoking room outside.JPG",
+"File:Dubai International Airport 2.jpg",
+"File:1 Dubai International Airport Terminal 3.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 16.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 34.jpg",
+"File:Dubai International Airport Terminal three.JPG",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 64.jpg",
+"File:Dubai International Airport, UAE November 3, 2025 - 03.jpg",
+"File:Qantas A380 receiving a water cannon salute at Dubai International Airport.jpg",
+"File:Dubai International Airport Passenger Destinations Map.png",
+"File:Dubai International Airport, UAE November 3, 2025 - 13.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 02.jpg",
+"File:Emirates A330's at Dubai International Airport.JPG",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 66.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 61.jpg",
+"File:View of Dubai International airport from an Emirates flight.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 46.jpg",
+"File:Dubai International Airport, UAE November 3, 2025 - 08.jpg",
+"File:Dubai International Airport by Yahya (02).jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 13.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 58.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 03.jpg",
+"File:Boeing 737 of Jet Airways at Dubai International Airport, 2014 (11884589404).jpg",
+"File:Can of Coca-Cola in Dubai International Airport, United Arab Emirates - 20120125.jpg",
+"File:Dubai International Airport مطار دبي الدولي 2012 - panoramio (3).jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 38.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 10.jpg",
+"File:Dubai International Airport interior of Terminal 3, 2019, 04.jpg",
+"File:Dubai International Airport - 2024-10-24 - Andy Mabbett - 54.jpg",
+"File:Kish Air Tupolev TU-154M at Dubai International Airport.jpg"
+]
+],
+"50 intitle:\"dominic calvert lewin\" filetype:bitmap": [
+"2027-01-02",
+[
+"File:Dominic Calvert-Lewin 13092025 (4).jpg",
+"File:Dominic Calvert-Lewin 13092025 (2).jpg",
+"File:Chris Domogalla, Jayden Bogle, Dominic Calvert-Lewin and Ao Tanaka 13092025 (1).jpg",
+"File:Dominic Calvert-Lewin 13092025 (5).jpg",
+"File:Dominic Calvert-Lewin 13092025 (3).jpg",
+"File:Dominic Calvert-Lewin 2017.png",
+"File:Dominic Calvert-Lewin 13092025 (1).jpg",
+"File:Dominic Calvert Lewin 2020.jpg",
+"File:Chris Domogalla, Jayden Bogle, Dominic Calvert-Lewin, Christopher John and Ao Tanaka 13092025 (1).jpg",
+"File:Dominic Calvert-Lewin, Christopher John and Ao Tanaka 13092025 (1).jpg",
+"File:Dominic Calvert-Lewin Leeds v Sunderland 30 July 2026-072.jpg"
+]
+],
+"50 intitle:\"leif davis\" filetype:bitmap": [
+"2027-01-02",
+[
+"File:Leif Davis.jpg",
+"File:Leif Davis 2024.jpg",
+"File:Leif Davis Corner.png",
+"File:Leif Davis 2021.jpg"
+]
 ]
 },
 "found": {
@@ -15276,10 +15356,6 @@
 "thing oil tanker object": [
 "Oil Tanker in North Sea 3928.jpg"
 ],
-"thing metlife stadium venue": [
-"MetLife Stadium exterior Super Bowl XLVIII.jpg",
-"MetLife Stadium 2022.jpg"
-],
 "thing kyiv city": [
 "Kyiv (234807751).jpeg"
 ],
@@ -15287,13 +15363,22 @@
 "Kyiv City Express EPL9T-009.jpg",
 "The old and the new city in Kyiv.jpg",
 "Kyiv city view 24 October 2016.jpg"
+],
+"thing emirates hq": [
+"Office of Emirates in Bangkok (2021).jpg"
+],
+"thing dubai international airport query": [
+"Dubai International Airport, UAE November 3, 2025 - 01.jpg"
+],
+"thing portman road venue": [
+"Kevin Beattie; Portman Road Stadium; Ipswich - 54744514583.jpg"
+],
+"thing metlife stadium venue": [
+"MetLife Stadium exterior Super Bowl XLVIII.jpg",
+"MetLife Stadium 2022.jpg"
 ]
 },
 "tries": {
-"2026-12-30-1048-1": [
-5,
-"2027-01-01T01:21:01+00:00"
-],
 "2026-12-30-1124-1": [
 5,
 "2027-01-01T01:54:14+00:00"
@@ -15635,16 +15720,20 @@
 "2027-01-02T10:45:06+00:00"
 ],
 "2027-01-02-1012-1": [
-1,
-"2027-01-02T10:12:30+00:00"
+2,
+"2027-01-02T11:19:57+00:00"
 ],
 "2027-01-02-1012-2": [
-1,
-"2027-01-02T10:12:30+00:00"
+2,
+"2027-01-02T11:19:57+00:00"
 ],
 "2027-01-02-1044-1": [
 1,
 "2027-01-02T10:45:06+00:00"
+],
+"2027-01-02-1117-1": [
+1,
+"2027-01-02T11:19:57+00:00"
 ]
 }
 }

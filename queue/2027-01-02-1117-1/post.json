@@ -1,0 +1,104 @@
+{
+ "id": "2027-01-02-1117-1",
+ "batch": "2027-01-02-1117",
+ "n": 1,
+ "created": "2027-01-02T11:18:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 11,
+ "render_version": 7,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Airlines cancel Middle East flights after new strikes on Iran\n\nEmirates · World\n\nCheck-in for flights leaving Dubai was suspended temporarily by Emirates, and several UAE-bound flights landed in Muscat, Oman. The US and Israel resumed strikes on Iran.\n\nReported by Al Jazeera; CNBC; The New York Times; BusinessDay Nigeria.\nFull article and sources: boardread.news/s/2027-01-02-1117-1\n\nSend this on if you fly through Dubai or the Gulf.\n\n#emirates #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+  "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+  "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+  "https://businessday.ng/world/article/iran-threatens-crushing-response-as-attacks-hit-us-missions-in-iraq-saudi-arabia/",
+  "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response"
+ ],
+ "headlines": [
+  "Airlines cancel Middle East flights after new strikes on Iran"
+ ],
+ "cover": "Airlines cancel Middle East flights after Iran strikes",
+ "share_for": "if you fly through Dubai or the Gulf",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.088,
+ "figure": "",
+ "company": "Emirates",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Dubai International Airport",
+ "orgs": [
+  "Emirates"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Check-in for flights leaving Dubai was suspended temporarily by Emirates, and several UAE-bound flights landed in Muscat, Oman.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gulf and global carriers have delayed or cancelled flights into, out of and inside the region. The US and Israel resumed strikes on Iran.",
+ "supported": "7c5558026c56",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "CNBC",
+  "The New York Times",
+  "BusinessDay Nigeria"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2027-01-02T10:00:45+00:00"
+  ],
+  [
+   "CNBC",
+   "2027-01-02T10:42:00+00:00"
+  ]
+ ],
+ "weight": 7,
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+  "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+  "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+  "https://businessday.ng/world/article/iran-threatens-crushing-response-as-attacks-hit-us-missions-in-iraq-saudi-arabia/",
+  "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "story": "",
+ "published": "2027-01-02T11:18:17+00:00",
+ "photo_dropped": {
+  "file": "Dubai International Airport, UAE November 3, 2025 - 01.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Dubai International Airport, which the story does not name",
+   "photo file names UAE, which the story does not name"
+  ],
+  "at": "2027-01-02T11:18:20+00:00"
+ }
+}
